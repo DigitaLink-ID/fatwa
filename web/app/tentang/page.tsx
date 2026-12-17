@@ -149,7 +149,7 @@ export default function Tentang() {
 
           <section id="privasi" className={kartu}>
             <h2 className={h2}>Privasi</h2>
-            <p className="m-0">Situs ini statis: tidak ada akun, tidak ada pelacak, dan pencarian berjalan di perangkat Anda. Form koreksi dan konfirmasi dikirim lewat Web3Forms dengan hCaptcha untuk menangkal spam; isinya hanya dipakai untuk menindaklanjuti masukan Anda.</p>
+            <p className="m-0">Situs ini statis: tidak ada akun, tidak ada cookie, dan pencarian berjalan di perangkat Anda. Jumlah kunjungan dihitung dengan Cloudflare Web Analytics, yang tidak memakai cookie, tidak mengikuti Anda ke situs lain, dan tidak menyimpan data pribadi. Form koreksi dan konfirmasi dikirim lewat Web3Forms dengan hCaptcha untuk menangkal spam; isinya hanya dipakai untuk menindaklanjuti masukan Anda.</p>
           </section>
         </main>
 
