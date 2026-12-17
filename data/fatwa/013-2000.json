@@ -1,0 +1,114 @@
+{
+  "lembaga": "DSN",
+  "id": "013-2000",
+  "nomor": "13/DSN-MUI/IX/2000",
+  "tema": null,
+  "judul": "Uang Muka dalam Murabahah",
+  "tanggal_masehi": "2000-09-16",
+  "tanggal_hijriah": "17 Jumadil Akhir 1421 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "murabahah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa untuk menunjukkan kesungguhan nasabah dalam permintaan pembiayaan murabahah dari Lembaga Keuangan Syari'ah (LKS), LKS dapat meminta uang muka;",
+    "bahwa agar dalam pelaksanaan akad murabahah dengan memakai uang muka tidak ada pihak yang dirugikan, sesuai dengan prinsip ajaran Islam, DSN memandang perlu menetapkan fatwa tentang uang muka dalam murabahah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 282:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوْا إِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوْهُ …",
+      "terjemah": "\"Hai orang yang beriman! Jika kamu melakukan transaksi utang-piutang untuk jangka waktu yang ditentukan, tuliskanlah ….\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 1:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan Malik dari Yahya:",
+      "arab": "لاَ ضَرَرَ وَلاَضِرَارَ.",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri dan tidak boleh pula membahayakan orang lain.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.\nالضَّرَرُ يُزَالُ",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”\n\"Bahaya (beban berat) harus dihilangkan.\""
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "Para ulama sepakat bahwa meminta uang muka dalam akad jual beli adalah boleh (jawaz).",
+      "arab": "",
+      "terjemah": ""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional bersama dengan Dewan Standar Akuntansi Keuangan Ikatan Akuntan Indonesia pada hari Sabtu, tanggal 7 Rabi’ul Awwal 1421 H./10 Juni 2000.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Sabtu, tanggal 17 Jumadil Akhir 1421 H./16 September 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Uang Muka",
+      "butir": [
+        "Dalam akad pembiayaan murabahah, Lembaga Keuangan Syari'ah (LKS) dibolehkan untuk meminta uang muka apabila kedua belah pihak bersepakat.",
+        "Besar jumlah uang muka ditentukan berdasarkan kesepakatan.",
+        "Jika nasabah membatalkan akad murabahah, nasabah harus memberikan ganti rugi kepada LKS dari uang muka tersebut.",
+        "Jika jumlah uang muka lebih kecil dari kerugian, LKS dapat meminta tambahan kepada nasabah.",
+        "Jika jumlah uang muka lebih besar dari kerugian, LKS harus mengembalikan kelebihannya kepada nasabah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzX2hISlNXclhvN2M/view?usp=sharing&#038;resourcekey=0-v-JOlAdLjifP8msBi429zw",
+    "sha256": "38ac56504d550e2217c47acd9d9de9566305863f6fec3de1cecbf74ca592fa5b",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/uang-muka-dalam-murabahah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

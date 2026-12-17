@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-217",
+  "nomor": "FATWA MUI TAHUN 1984",
+  "tema": "Aqidah dan Aliran Keagamaan",
+  "judul": "Faham Syiah",
+  "tanggal_masehi": "1984-03-07",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/217/06.-Faham-Syiah.pdf",
+    "sha256": "59856c454bab7fe5641cc4c3cf04b8486a5d10ad7d4e3d3f04e1704f97955e3a",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "FAHAM SYIAH\n\nAL\n\nMajelis Ulama Indonesia dalam Rapat Kerja Nasional bulan\nJumadil Akhir 1404 H./Maret 1984 M merekomendasikan tentang\nfaham Syi' ah sebagai berikut :\n\nFaham Syi'ah sebagai salah satu faham yang terdapat dalam\ndunia Islam mempunyai perbedaan-perbedaan pokok dengan mazhab\nSunni (Ahlus Sunnah Wal Jamm'ah) yang dianut oleh Umat Islam\nIndonesia.\n\nPerbedaan itu di antaranya :\n\n1. Syi'ah menolak hadis yang tidak diriwayatkan oleh Ahlu Bait,\nsedangkan Ahlu Sunnah wal Jama'ah tidak membeda-bedakan\nasalkan hadits itu memenuhi syarat ilmu mustalah hadis.\n\n2. Syi'ah memandang “Imam” itu ma sum (orang suci), sedangkan\nAhlus Sunnah wal Jama'ah memandangnya sebagai manusia biasa\nyang tidak luput dari kekhilafan (kesalahan).\n\n3. Syi'ah tidak mengakui Ijma' tanpa adanya “Imam”, sedangkan\nAhlus Sunnah wal Jama' ah mengakui Ijma' tanpa mensyaratkan\nikut sertanya “Imam”.\n\n4. Syiah memandang bahwa menegakkan  kepemimpinan/\npemerintahan (imamah) adalah termasuk rukun agama,\nsedangkan Sunni (Ahlus Sunnah wal Jama'ah) memandang dari\nsegi kemaslahatan umum dengan tujuan keimamahan adalah\nuntuk menjamin dan melindungi da'wah dan kepentingan umat.\n\n5. Syi'ah pada umumnya tidak mengakui kekhalifahan Abu Bakar\nas-Siddig, Umar Ibnul Khatab, dan Usman bin Affan, sedangkan\nAhlus Sunnah wal Jama'ah mengakui keempat Khulafa' Rasyidin\n(Abu Bakar, Umar, Usman dan Ali bin Abi Thalib).\n\n48\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nMengingat perbedaan-perbedaan pokok antara Syi'ah dan Ahlus\nSunnah wal Jama'ah seperti tersebut di atas, terutama mengenai\nperbedaan tentang “Imamah” (pemerintahan)”, Majelis Ulama\nIndonesia menghimbau kepada umat Islam Indonesia yang berfaham\nAhlus Sunnah wal Jama'ah agar meningkatkan kewaspadaan terhadap\nkemungkinan masuknya faham yang didasarkan atas ajaran Syi'ah\n\nDitetapkan : Jakarta, 7 Maret 1984 M\n4 Jumadil Akhir 1404 H\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua Sekretaris\nttd ttd\n\nProf. K.H. Ibrahim Hosen, LML H. Musytari Yusuf, LA\n\n49\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

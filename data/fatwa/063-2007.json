@@ -1,0 +1,167 @@
+{
+  "lembaga": "DSN",
+  "id": "063-2007",
+  "nomor": "63/DSN-MUI/XII/2007",
+  "tema": null,
+  "judul": "Sertifikat Bank Indonesia Syariah",
+  "tanggal_masehi": "2007-12-06",
+  "tanggal_hijriah": "26 Dzul Qa’dah 1428 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam rangka pelaksanaan pengendalian moneter berdasarkan prinsip syariah diperlukan instrumen yang sesuai dengan syariah yang diterbitkan bank sentral, dengan tidak mengabaikan salah satu misi utama perbankan syariah yaitu untuk menggerakkan sektor riil;",
+    "bahwa instrumen moneter yang telah diterbitkan oleh bank sentral --Bank Indonesia-- berdasarkan sistem bunga tidak boleh dimanfaatkan oleh bank syariah;",
+    "bahwa instrumen pengendalian moneter yang telah diterbitkan oleh Bank Indonesia berdasarkan prinsip syariah dengan menggunakan wadi’ah berupa Sertifikat Wadi’ah Bank Indonesia (SWBI) dipandang belum sepenuhnya dapat menjadi instrumen pengendalian moneter secara optimal;",
+    "bahwa oleh karena itu, DSN-MUI memandang perlu menetapkan fatwa tentang Sertifikat Bank Indonesia Syariah (SBIS) untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ وَلاَ تَقْتُلُوْا أَنْفُسَكُمْ إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا (النساء: 29)",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. Dan janganlah kamu membunuh dirimu; sungguh Allah adalah Maha Penyayang kepadamu.\" (QS. al-Nisa' [4] : 29)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "... وَأَحَلَّ اللهُ الْبـَيْعَ وَ حَرَّمَ الرِّبَوا ... (البقرة: 275)",
+      "terjemah": "\"… Allah telah menghalalkan jual beli dan meng-haramkan riba …\" (QS. al-Baqarah [2]: 275)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ ... (المائدة: 1)",
+      "terjemah": "\"Hai orang beriman! Penuhilah akad kalian …\" (QS. al-Maidah [5]: 1)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "... فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذِى اؤْتُمِنَ أَمَانَتَهُ، وَلْيَتَّقِ اللهَ رَبَّهُ... (البقرة: 283)",
+      "terjemah": "\"… Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya (hutang-nya) dan hendaklah ia bertakwa kepada Allah Tuhannya …\" (QS. al-Baqarah [2]: 283)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ إِنَّ اللهَ نِعِمَّا يَعِظُكُمْ بِهِ، إِنَّ اللهَ كَانَ سَمِيْعًا بَصِيْرًا (النساء: 58)",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah dengan adil. Sesungguhnya Allah memberi pengajaran yang sebaik-baiknya kepadamu. Sesungguhnya Allah adalah Maha Mendengar lagi Maha Melihat.\" (QS. al-Nisa' [4]: 58)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى وَلاَ تَعَاوَنُوْا عَلَى اْلإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (المائدة: 2)",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.\" (QS. al-Maidah [5]: 2)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "أَدِّ اْلأَمَانَةَ إِلَى مَنِ ائْتَمَنَكَ وَلاَ تَخُنْ مَنْ خَانَكَ (رواه أبو داود والترمذي، وقال: حديث حسن)",
+      "terjemah": "\"Tunaikanlah amanat itu kepada orang yang memberi amanat kepadamu dan jangan kamu mengkhianati orang yang mengkhianatimu.\" (HR. Abu Dawud dan Tirmizi; Tirmizi berkata, hadis ini adalah hadis hasan)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا. (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (HR. Tirmidzi dari 'Amr bin 'Auf)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ الدَلِيْلُ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\" (As-Suyuthi, al-Asybah wa al-Nadza'ir, 60)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلىَ الرَّعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ",
+      "terjemah": "\"Tindakan Imam [pemegang otoritas] terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, al-Asybah wa al-Nadzair, 121)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ",
+      "terjemah": "\"Keperluan dapat menduduki posisi darurat.\" (As-Suyuthi, al-Asybah wa al-Nadzair, 63)"
+    }
+  ],
+  "memperhatikan": [
+    "Substansi Fatwa DSN-MUI No. 01/DSN-MUI/IV/2000 tentang Giro, No. 07/DSN-MUI/IV/2000 tentang Mudharabah, No. 08/DSN-MUI/IV/2000 tentang Musyarakah, No. 10/DSN-MUI/IV/2000 tentang Wakalah, No. 19/DSN-MUI/IV/2001 tentang Qardh, dan No. 62/DSN-MUI/XII/2007 tentang Ju'alah.",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada Kamis, 26 Dzul Qa’dah 1428 H/06 Desember 2007 M.."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Umum Sertifikat Bank Indonesia Syariah (SBIS) adalah surat berharga dalam mata uang rupiah yang diterbitkan oleh Bank Indonesia berjangka waktu pendek berdasarkan prinsip syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Sertifikat Bank Indonesia Syariah (SBIS) sebagai instrumen pengendalian moneter boleh diterbitkan untuk memenuhi kebutuhan operasi pasar terbuka (OPT).",
+        "Bank Indonesia memberikan imbalan kepada pemegang SBIS sesuai dengan akad yang dipergunakan.",
+        "Bank Indonesia wajib mengembalikan dana SBIS kepada pemegangnya pada saat jatuh tempo.",
+        "Bank Syariah boleh memiliki SBIS untuk memanfaatkan dananya yang belum dapat disalurkan ke sektor riil."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Akad yang dapat digunakan untuk penerbitan instrumen SBIS adalah akad:\na. Mudharabah (Muqaradhah)/Qiradh\nb. Musyarakah\nc. Ju'alah\nd. Wadi'ah\ne. Qardh\nf. Wakalah",
+        "Penggunakan akad sebagaimana tersebut dalam butir ketiga angka 1 dalam penerbitan SBIS mengikuti substansi fatwa DSN-MUI yang berkaitan dengan akad tersebut."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Penutup Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzMnVVQ19lblhNUkk/view?usp=sharing&#038;resourcekey=0-QvuUOjDzpmytu_9Pxr-DIw",
+    "sha256": "bc493bdf1e17f4024db70b093d1d2b3daeb2785b33ebf86980de6674543456cb",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/sertifikat-bank-indonesia-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 8,
+      "butir_sesudah": 8,
+      "sub_butir_terpisah": 6,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

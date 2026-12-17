@@ -1,0 +1,142 @@
+{
+  "lembaga": "DSN",
+  "id": "058-2007",
+  "nomor": "58/DSN-MUI/V/2007",
+  "tema": null,
+  "judul": "Hawalah bil Ujrah",
+  "tanggal_masehi": "2007-05-30",
+  "tanggal_hijriah": "13 Jumadil Awal 1428 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "hawalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa fatwa DSN No.12/DSN-MUI/IV/2000 tentang Hawalah belum mengatur hawalah muthlaqah dan ketentuan ujrah/fee dalam hawalah;",
+    "bahwa akad Hawalah bil ujrah diperlukan oleh lembaga keuangan syariah (LKS) guna memenuhi kebutuhan objektif dalam rangka memberikan pelayanan terhadap nasabah;",
+    "bahwa agar cara tersebut dilakukan sesuai dengan prinsip syariah, DSN-MUI memandang perlu menetapkan fatwa tentang Hawalah bil Ujrah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 1:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُواْ أَوْفُواْ بِالْعُقُوْدِ ...",
+      "terjemah": "\"Hai orang yang beriman, penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS.al-Baqarah [2]: 282:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُواْ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَى أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ وَلْيَكْتُبْ بَّيْنَكُمْ كَاتِبٌ بِالْعَدْلِ وَلاَ يَأْبَ كَاتِبٌ أَنْ يَكْتُبَ كَمَا عَلَّمَهُ اللّهُ فَلْيَكْتُبْ وَلْيُمْلِلِ الَّذِيْ عَلَيْهِ الْحَقُّ وَلْيَتَّقِ اللّهَ رَبَّهُ وَلاَ يَبْخَسْ مِنْهُ شَيْئًا ...",
+      "terjemah": "\"Hai orang yang beriman! Apabila kamu bermu'amalah tidak secara tunai untuk waktu yang ditentukan, hendaklah kamu menuliskannya. Dan hendaklah seorang penulis di antara kamu menuliskannya dengan benar. Dan janganlah penulis enggan menuliskannya sebagaimana Allah mengajarkannya, maka hendaklah ia menulis, dan hendaklah orang yang berutang itu mengimlakkan (apa yang akan ditulis itu), dan hendaklah ia bertakwa kepada Allah Tuhannya, dan janganlah ia mengurangi sedikitpun daripada hutangnya …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari, Muslim, Abu Dawud, dan Ibnu Majah dari Abu Hurairah, Rasulullah bersabda:",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ، فَإِذَا أُتْبِعَ أَحَدُكُمْ عَلَى مَلِيْءٍ فَلْيَتْبَعْ.",
+      "terjemah": "\"Menunda-nunda pembayaran utang yang dilakukan oleh orang mampu adalah suatu kezaliman. Maka, jika seseorang di antara kamu dialihkan hak penagihan piutangnya (dihawalahkan) kepada pihak yang mampu, terimalah\"(HR. Bukhari)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Tirmidzi dan Ibnu Majah dari 'Amr bin 'Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Ahmad dan al-Baihaqi dari Ibnu Umar, Nabi SAW bersabda:",
+      "arab": "مَنْ أُحِيْلَ بِحَقِّهِ عَلَى مَلِيءٍ فَلْيَحْتَلْ.",
+      "terjemah": "\"Siapa saja yang dialihkan hak-nya pada yang mampu maka dia harus menerima pengalihan itu.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Baihaqi dari Abu Hurairah serta 'Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi SAW bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma'. Para ulama sepakat atas kebolehan akad hawalah.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ مَا لَمْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, segala bentuk mu'amalah boleh dilakukan sepanjang tidak ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُزَالُ",
+      "terjemah": "\"Bahaya (beban berat) harus dihilangkan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama, antara lain Mushthafa ‘Abdullah al-Hamsyari sebagaimana dikutip oleh Syaikh ‘Athiyah Shaqr, dalam kitab Ahsan al-Kalam fi al-Fatawa wa al-Ahkam,jilid 5, hal. 542-543: إِنَّ اْلإِعْتِمَادَاتِ الْمُسْتَنَدِيَّةَ الَّتِيْ يَتَعَهَّدُ فِيْهَا الْبَنْكُ لِلْمُصَدِّرِ بِدَفْعِ الْمُسْتَحَقَّاتِ لَهُ عَلَى الْمُسْتَوْرِدِ جَائِزَةٌ، وَاْلأَجْرُ الَّذِيْ يُؤْخَذُ فِيْ مُقَابِلِهَا جَائِزٌ. وَخَرَّجَ الْجَوَازَ عَلَى أَنَّ طَبِيْعَةَ هَذَا التَّعَامُلِ تَدُوْرُ بَيْنَ الْوَكَالَةِ وَالْحَوَالَةِ وَالضَّمَانِ. وَالْوَكَالَةُ بِأَجْرٍ لاَ حُرْمَةَ فِيْهَا، وَكَذَلِكَ الْحَوَالَةُ بِأَجْرٍ. وَالضَّمَانُ بِأَجْرٍ خَرَّجَهُ عَلَى ثَمَنِ الْجَاهِ الَّذِيْ قِيْلَ فِيْهِ بِالْحُرْمَةِ وَبِالْكَرَاهَةِ، وَقَالَ بِجَوَازِهِ الشَّافِعِيَّةُ، كَمَا خَرَّجَهُ عَلَى الْجُعَالَةِ الَّتِيْ أَجَازَهَا الشَّافِعِيَّةُ أَيْضًا. وَتَحَدَّثَ عَنْ خِطَابَاتِ الضَّمَانِ وَأَنْوَاعِهَا، وَهِيَ الَّتِيْ يَتَعَهَّدُ فِيْهَا الْبَنْكُ بِمَكْتُوْبٍ يُرْسِلُهُ --بِنَاءً عَلَى طَلَبِ عَمِيْلِهِ-- إِلَى دَائِنِ الْعَمِيْلِ يَضْمَنُ فِيْهِ تَنْفِيْذَ الْعَمِيْلِ لاِلْتِزَامَاتِهِ، وَقَالَ إِنَّهَا جَائِزَةٌ. وَخَرَّجَ ذَلِكَ عَلَى أَنَّهَا وَكَالَةٌ أَوْ كَفَالَةٌ، وَهُمَا جَائِزَتَانِ، وَالْعُمُوْلَةُ عَلَيْهِمَا لاَ حُرْمَةَ فِيْهَا. وَاعْتَمَدَ فِيْ دِرَاسَتِهِ عَلَى الْمَرَاجِعِ وَالْمَصَادِرِ الاِقْتِصَادِيَّةِ وَعَلَى كُتُبِ الْفِقْهِ فِي الْمَذََاهِبِ الْمُخْتَلِفَةِ. \"Letter of Credit (L/C) yang berisi ketetapan bahwa bank berjanji kepada eksportir untuk membayar hak-haknya (eksportir) atas importir adalah boleh. Upah yang diterima oleh bank sebagai imbalan atas penerbitan L/C adalah boleh. Hukum \"boleh\" ini oleh Muhsthafa al-Hamsyari didasarkan pada karakteristik muamalah L/C tersebut yang berkisar pada akad wakalah, hawalah dan dhaman (kafalah). Wakalah dengan imbalan (fee) tidak haram; demikian juga (tidak haram) hawalah dengan imbalan. Adapun dhaman (kafalah) dengan imbalan oleh Musthafa al-Hamsyari disandarkan pada imbalan atas jasa jah (dignity, kewibawaan) yang menurut mazhab Syafi'i, hukumnya boleh (jawaz) walaupun menurut beberapa pendapat yang lain hukumnya haram atau makruh. Musthafa al-Hamsyari juga menyandarkan dhaman (kafalah) dengan imbalan pada ju'alah yang dibolehkan oleh madzhab Syafi'i. Mushthafa 'Abdullah al-Hamsyari juga berpendapat tentang bank garansi dan berbagai jenisnya. Bank garansi adalah dokumen yang diberikan oleh bank --atas permohonan nasabahnya-- yang berisi jaminan bank bahwa bank akan memenuhi kewajiban-kewajiban nasabahnya terhadap rekanan nasabah. Musthafa menyatakan bahwa bank garansi hukumnya boleh. Bank garansi tersebut oleh Musthafa disejajarkan dengan wakalah atau kafalah; dan kedua akad ini hukumnya boleh. Demikian juga pengambilan imbalan (fee) atas kedua akad itu tidak diharamkan.",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Rabu, 13 Jumadil Awal 1428 H / 30 Mei 2007."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini, yang dimaksud dengan",
+      "butir": [
+        "Hawalah adalah pengalihan utang dari satu pihak ke pihak lain, terdiri atas hawalah muqayyadah dan hawalah muthlaqah.",
+        "Hawalah muqayyadah adalah hawalah di mana muhil adalah orang yang berutang kepada muhal sekaligus berpiutang kepada muhal ’alaih sebagaimana dimaksud dalam Fatwa No.12/DSN-MUI/IV/2000 tentang Hawalah.",
+        "Hawalah muthlaqah adalah hawalah di mana muhil adalah orang yang berutang tetapi tidak berpiutang kepada muhal ’alaih;",
+        "Hawalah bil ujrah adalah hawalah dengan pengenaan ujrah/fee."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Akad",
+      "butir": [
+        "Hawalah bil ujrah hanya berlaku pada hawalah muthlaqah.",
+        "Dalam hawalah muthlaqah, muhal ’alaih boleh menerima ujrah/fee atas kesediaan dan komitmennya untuk membayar utang muhil.",
+        "Besarnya fee tersebut harus ditetapkan pada saat akad secara jelas, tetap dan pasti sesuai kesepakatan para pihak.",
+        "Pernyataan ijab dan qabul harus dinyatakan oleh para pihak untuk menunjukkan kehendak mereka dalam mengadakan kontrak (akad).",
+        "Akad dituangkan secara tertulis, melalui korespondensi, atau menggunakan cara-cara komunikasi modern;",
+        "Hawalah harus dilakukan atas dasar kerelaan dari para pihak yang terkait.",
+        "Kedudukan dan kewajiban para pihak harus dinyatakan dalam akad secara tegas.",
+        "Jika transaksi hawalah telah dilakukan, hak penagihan muhal berpindah kepada muhal ‘alaih.",
+        "LKS yang melakukan akad Hawalah bil Ujrah boleh memberikan sebagian fee hawalah kepada shahibul mal."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzeXlwRzN0ZlNldEU/view?usp=sharing&#038;resourcekey=0-H6iuGS7QcFzDpPUP-IbEiQ",
+    "sha256": "b560fc8c85b9e8d0d22c4d5f211afc4ceb7a3c92a9f4959a415f5c43b40a9f64",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/hawalah-bil-ujrah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

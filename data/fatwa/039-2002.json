@@ -1,0 +1,181 @@
+{
+  "lembaga": "DSN",
+  "id": "039-2002",
+  "nomor": "39/DSN-MUI/X/2002",
+  "tema": null,
+  "judul": "Asuransi Haji",
+  "tanggal_masehi": "2002-10-23",
+  "tanggal_hijriah": "16 Sya’ban 1423 H",
+  "industri": [
+    "asuransi",
+    "bisnis-riil"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa perjalanan haji mengandung risiko berupa kecelakaan atau kematian dan untuk meringankan beban risiko tersebut perlu adanya asuransi;",
+    "bahwa asuransi haji sudah termasuk dalam komponen biaya perjalanan ibadah haji (BPIH) yang dibayar oleh calon jamaah haji melalui Departemen Agama RI;",
+    "bahwa setiap calon jamaah haji mengharapkan semua proses pelaksanaan ibadah haji termasuk asuransinya sesuai dengan syariah agar mendapatkan haji mabrur;",
+    "bahwa penyelenggaraan asuransi konvensional dinilai bertentangan dengan prinsip-prinsip syariah, maka asuransi yang digunakan harus sesuai dengan syariah;",
+    "bahwa oleh karena itu, dipandang perlu menetapkan fatwa tentang Asuransi Haji."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang perintah mempersiapkan hari depan::",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوا اتَّقُوا اللّهَ وَلْتَنْظُرْ نَفْسٌ مَاقَدَّمَتْ لِغَدٍ، وَاتَّقُوا اللّهَ، إِنَّ اللّهَ خَبِيْرٌ بِمَاتَعْمَلُوْنَ (الحشر: 18)",
+      "terjemah": "\"Hai orang yang beriman! Bertaqwalah kepada Allah dan hendaklah setiap diri memperhatikan apa yang telah dibuat untuk hari esok (masa depan). Dan bertaqwalah kepada Allah. Sesungguhnya Allah Maha Mengetahui apa yang kamu kerjakan.\" (QS. al-Hasyr [59]: 18)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang perintah untuk saling tolong menolong dalam amal kebajikan, antara lain:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (المائدة: 2)",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya\" (QS. al-Maidah [5]: 2)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang prinsip-prinsip bermu'amalah, baik yang harus dilaksanakan maupun dihindarkan, antara lain:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ اْلأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّى الصَّيْدِ وَأَنْتُمْ حُرُمٌ، إِنَّ اللهَ يَحْكُمُ مَا يُرِيْدُ (المائدة: 1)",
+      "terjemah": "\"Hai orang-orang yang beriman tunaikanlah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hukum-hukum menurut yang dikehendaki-Nya.\" (QS. al-Maidah [5]: 1)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. an-Nisa [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ (النساء: 58)",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah dengan adil …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Maidah [5]: 90:",
+      "arab": "يَاأَيُّهَا الَّذِينَ ءَامَنُوا إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوْهُ لَعَلَّكُمْ تُفْلِحُونَ (المائدة: 90)",
+      "terjemah": "\"Hai orang-orang yang beriman, sesungguhnya (meminum) khamar, berjudi, (berkorban untuk) berhala, mengundi nasib dengan panah, adalah perbuatan keji termasuk perbuatan syaitan. Maka jauhilah perbuatan-perbuatan itu agar kamu mendapat keberuntungan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Baqarah [2]: 275:",
+      "arab": "وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا (البقرة: 275)",
+      "terjemah": "\"Allah menghalalkan jual beli dan mengharamkan riba.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Baqarah [2]: 279:",
+      "arab": "وَإِنْ تُبْتُمْ فَلَكُمْ رُءُوْسُ أَمْوَالِكُمْ لاَ تَظْلِمُوْنَ وَلاَ تُظْلَمُوْنَ",
+      "terjemah": "\"Dan jika kamu bertaubat (dari pengambilan riba), maka bagimu pokok hartamu; kamu tidak menganiaya dan tidak (pula) dianiaya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. an-Nisa` [4]: 29:",
+      "arab": "يَا أَيُّهَا الَّذَيْنِ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman, janganlah kamu memakan harta saudaramu dengan cara yang bathil, kecuali dengan cara perniagaan yang saling rela di antara kalian … \""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Maidah [5]: 2:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari dan Muslim dari Abu Hurairah:",
+      "arab": "حَجٌّ مَبْرُوْرٌ لَيْسَ لَهُ جَزَاءٌ إِلاَّ الْجَنَّةُ (متفق عليه)",
+      "terjemah": "\"Tiada balasan bagi haji yang mabrur kecuali surga.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis-hadis Nabi shallallahu alaihi wasallam tentang beberapa prinsip bermu'amalah, antara lain:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم)\nالمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا (رواه مسلم عن أبي موسى)\nوَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا. (رواه الترمذي عن عمرو بن عوف)\nنَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ (رواه مسلم والترمذي والنسائي وأبو داود وابن ماجة عن أَبِي هُرَيْرَةَ)\nإِنَّ خَيْرَكُمْ أَحْسَنُكُمْ قَضَاءً (رواه البخاري)\nلاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجة عن عبادة بن الصامت، وأحمد عن ابن عباس، ومالك عن يحي)",
+      "terjemah": "\"Barang siapa melepaskan dari seorang muslim suatu kesulitan di dunia, Allah akan melepaskan kesulitan darinya pada hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.\" (HR. Muslim dari Abu Hurairah)\n\"Seorang mu'min dengan mu'min yang lain ibarat sebuah bangunan, satu bagian menguatkan bagian yang lain\" (HR Muslim dari Abu Musa al-Asy'ari)\n\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (HR. al-Tirmidzi dari 'Amr bin 'Auf)\n\"Rasulullah SAW melarang jual beli yang mengandung gharar\" (HR. Muslim, al-Tirmizi, al-Nasa'i, Abu Daud, dan Ibnu Majah dari Abu Hurairah).\n\"Orang yang terbaik di antara kamu adalah orang yang paling baik dalam pembayaran utangnya\" (HR. Bukhari dari Abu Rafi')\n\"Tidak boleh membahayakan orang lain dan menolak bahaya dengan bahaya yang lain\" (Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan Malik dari Yahya)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا\nالحَاجَةُ قَدْ تَنْزِلُ مَنْزَلَةَ الضَّرُوْرَةِ\nالضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ\nالضَّرَرُ يُزَالُ\nتَصَرُّفُ اْلإِمَامِ عَلىَ الرَّعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\" (As-Suyuthi, Al-Asybah wan Nadza`ir, 60)\n\"Keperluan dapat menduduki posisi darurat.\" (As-Suyuthi, Al-Asybah wan Nadzair, 63)\n\"Segala madharat (bahaya) harus dihindarkan sedapat mungkin.\" (As-Suyuthi, Al-Asybah wan Nadza`ir, 62)\n\"Segala madharat (bahaya) harus dihilangkan.\" (As-Suyuthi, Al-Asybah wan Nadza`ir, 60)\n\"Tindakan Imam [pemegang otoritas] terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, Al-Asybah wan Nadza`ir, 121)"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama tentang bolehnya asuransi syari’ah: لا شكَّ فى جوازِ التَأْمِيْنِ التعاونيِّ فى الإسلامِ لأنه يدخلُ فى عُقودِ التبرُّعاتِ, ومن قبيلِ التعاونِ على البِرِّ لأنَّ كلَّ مشترِكٍ يدفعُ اشتراكَه بطيِّبِ نفسٍ لتخفيفِ آثارِ المخاطرِ و ترمِيمِ الأضرارِ التي تصيبُ أحدَ المشتركَينِ \"Tidak diragukan lagi bahwa asuransi ta'awuni (tolong-menolong) dibolehkan dalam syariat Islam, karena hal itu termasuk akad Tabarru' dan sebagai bentuk tolong-menolong dalam kebaikan karena setiap peserta membayar kepesertaaannya (preminya) secara sukarela untuk meringankan dampak risiko dan memulihkan kerugian yang dialami salah seorang peserta asuransi.\" (Wahbah Al-Zuhaily, al-Fiqh al-Islami, cet. IV tahun 1997, juz V/3416) إنَّ أساسَ المنعِ فى التأمينِ هو اشتمالُه على الغَرَرِ الذى نَهى الشارعُ عنه، و نهيُ الشارعِ عن الغررِ ينطبقُ على العقُودِ التى يُقصد بها المعاوضةُ. \"Asas pelarangan dalam asuransi (konvensional) adalah karena ia mengandung (unsur) gharar yang dilarang oleh syariat. Larangan syariah terhadap gharar yang dimaksud disini adalah pada akad-akad pertukaran (mu'awadhah).\" (Husain Hamid Hasan, Hukmu al-Syari'ah al-Islamiyyah fi 'Uquud al-Ta'miin, Darul I'tisham, 1976)",
+    "Substansi fatwa DSN nomor 21/DSN-MUI/X/2001 tentang Pedoman Umum Asuransi Syar'iah.",
+    "Undang-undang nomor 17 tahun 1999 tentang Penyelengga-raan Ibadah Haji dan pasal 7 Keppres nomor 55 tahun 2002.",
+    "Surat dari AJB Bumiputera 1912 No.277/Dir/BS/X/2002 tertanggal 16 Oktober 2002 perihal permohonan fatwa Asuransi Haji.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Rabu, tanggal 23 Oktober 2002 M./ 16 Sya'ban 1423 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Umum"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Menteri Agama bertindak sebagai pemegang polis induk dari seluruh jama'ah haji dan bertanggung jawab atas pelaksana- an ibadah haji, sesuai dengan ketentuan yang berlaku. 2. Jama'ah",
+        "Jama'ah haji berkewajiban membayar premi sebagai dana tabarru' yang merupakan bagian dari komponen Biaya Perjalanan Ibadah",
+        "asuransi haji yang diterima oleh asuransi syariah harus dipisahkan dari premi-premi asuransi lainnya.",
+        "Asuransi syariah dapat menginvestasikan dana tabarru' sesuai dengan Fatwa DSN No. 21/DSN-MUI/X /2001 tentang Pedoman Umum Asuransi Syariah, dan hasil investasi ditambahkan ke dalam dana tabarru'. 5.",
+        "Asuransi Syariah berhak memperoleh ujrah (fee) atas pengelolaan dana tabarru' yang besarnya ditentukan sesuai dengan prinsip adil dan",
+        "Syariah berkewajiban membayar klaim kepada jama'ah haji sebagai peserta asuransi berdasarkan akad yang disepakati pada awal perjanjian. 7. Surplus Operasional adalah",
+        "Surplus Operasional adalah hak jama'ah haji yang pengelolaannya diamanatkan kepada Menteri A gama sebagai pemegang polis induk untuk kemaslahatan umat. Ketiga :"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dapat dilakukan melalui Badan Arbitrasi Syari'ah yang berkedudukan di Indonesia setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penutup Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan akan diperbaiki sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dapat dilakukan melalui Badan Arbitrasi Syari'ah yang berkedudukan di Indonesia setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzQTZnaEJ4ZzZUOWs/view?usp=sharing&#038;resourcekey=0-OoWOm3CeamAXSVUoKcFiMg",
+    "sha256": "60ae7a74fc141e30f5f407e3e5ab71f1334264b1888f05f4641a7a5fd42c772b",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/asuransi-haji"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 9,
+      "butir_dipertahankan_teks_lama": 1,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

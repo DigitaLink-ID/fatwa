@@ -1,0 +1,167 @@
+{
+  "lembaga": "DSN",
+  "id": "034-2002",
+  "nomor": "34/DSN-MUI/IX/2002",
+  "tema": null,
+  "judul": "Letter of Credit (L/C) Impor Syari’ah",
+  "tanggal_masehi": "2002-09-14",
+  "tanggal_hijriah": "07 Rajab 1423 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk jasa perbankan adalah memberikan fasilitas transaksi impor yang dilakukan oleh nasabah, yang dikenal dengan istilah Letter of Credit (L/C) Impor;",
+    "bahwa transaksi L/C Impor yang berlaku selama ini belum sesuai dengan ketentuan syariah;",
+    "bahwa agar mekanisme transaksi L/C Impor tersebut dilakukan sesuai dengan prinsip-prinsip syari’ah, Dewan Syariah Nasional memandang perlu menetapkan fatwa mengenai hal tersebut untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. An-Nisa [4]: 29:",
+      "arab": "يَا أَيُّهَا الَّذَيْنِ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman, janganlah kamu memakan harta saudaramu dengan cara yang bathil, kecuali dengan cara perniagaan yang saling rela di antara kalian … \""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Ma'idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah aqad-aqad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS Al-Kahfi [18]: 19:",
+      "arab": "فَابْعَثُوْا أَحَدَكُمْ بِوَرِقِكُمْ هذِهِ إِلَى الْمَدِيْنَةِ فَلْيَنْظُرْ أَيُّهَا أَزْكَى طَعَامًا فَلْيَأْتِكُمْ بِرِزْقٍ مِنْهُ وَلْيَتَلَطَّفْ وَلاَ يُشْعِرَنَّ بِكُمْ أَحَدًا (الكهف:19)",
+      "terjemah": "\" Maka suruhlah salah seorang di antara kamu pergi ke kota dengan membawa uang perakmu ini. Dan hendaklah ia lihat manakah makanan yang lebih baik, maka hendaklah ia membawa makanan yang lebih baik bagimu, dan hendaklah ia berlaku lemah lembut, dan janganlah sekali-kali menceritakan halmu kepada seseorangpun.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS . Yusuf [12]: 55:",
+      "arab": "قَالَ اجْعَلْنِيْ عَلَى خَزَائِنِ اْلأَرْضِ إِنِّى حَفِيْظٌ عَلِيْمٌ.",
+      "terjemah": "\"Jadikanlah aku bendaharawan negara (Mesir). Sesungguhnya aku adalah orang yang pandai menjaga lagi berpengalaman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS . Al-Baqarah [2]: 283:",
+      "arab": "فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذَيْ اؤْتُمِنَ أَمَانَتَهُ وَلْيَتَّقِ اللهَ رَبَّهُ ... (البقرة: 283)",
+      "terjemah": "\"… Maka jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertaqwa kepada Allah Tuhannya …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. Al-Qashash [28]: 26:",
+      "arab": "قاَلَتْ اِحْدَاهُمَا يَآ أَبَتِ اسْتَئْجِرْهُ إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِيْنُ (القصص: 26)",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata : Hai ayahku ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dipercaya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Yusuf [12]: 72:",
+      "arab": "قَالُوْا نَفْقِدُ صُوَاعَ الْمَلِكِ وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيْرٌ وَأَنَا بِهِ زَعِيْمٌ",
+      "terjemah": "\"Penyeru-penyeru itu berseru: Kami kehilangan piala raja, dan barangsiapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ... (البقرة: 275)",
+      "terjemah": "\"… Allah menghalalkan jual-beli dan mengharamkan riba …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Shad [38]: 24:",
+      "arab": "وَإِنَّ كَثِيْرًا مِنَ الْخُلَطَاءِ لَيَبْغِى بَعْضُهُمْ عَلَى بَعْضٍ إِلاَّ الَّذِيْنَ آمَنُوْا وَعَمِلُوْا الصَّالِحَاتِ وَقَلِيْلٌ مَا هُمْ ... (ص: 24)",
+      "terjemah": "\"… Dan sesungguhnya kebanyakan dari orang-orang yang bersyarikat itu sebagian dari mereka berbuat zalim kepada yang lain, kecuali orang yang beriman dan mengerjakan amal saleh, dan amat sedikitlah mereka ini …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Thabarani dari Ibn Abbas:",
+      "arab": "كَانَ سَيِّدُنَا الْعَبَّاسُ بْنُ عَبْدِ الْمُطَّلِبِ إِذَا دَفَعَ الْمَال مُضَارَبَةً اِشْتَرَطَ عَلَى صَاحِبِهِ أَنْ لاَ يَسْلُكَ بِهِ بَحْرًا وَلاَ يَنْزِلَ بِهِ وَادِيًا وَلاَ يَشْتَرِيَ بِهِ دَابَّةً ذَاتَ كَبِدٍ رَطْبَةٍ، فَإِنْ فَعَلَ ذَلِكَ ضَمِنَ. فَبَلَغَ شَرْطُهُ رَسُوْلَ اللهِ صلى الله عليه وسلم فَأَجَازَهُ (رواه الطبَراني في الأوسط)",
+      "terjemah": "\"Abbas bin Abdul Muthallib, jika menyerahkan harta sebagai Mudharabah- ia mensyaratkan kepada mudharib nya agar tidak mengarungi lautan dan tidak menuruni lembah, serta tidak membeli hewan ternak. Jika persyaratan itu dilanggar, ia (mudharib) harus menanggung risikonya. Ketika persyaratan yang ditetapkan Abbas itu didengar Rasulullah, beliau membolehkannya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibnu Majah dari Shuhaib:",
+      "arab": "أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ: ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ : اَلْبَيْعُ اِلَى أَجَلٍ, وَالْمُقَارَضَةُ, وَخَلْطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ (رواه ابن ماجه)",
+      "terjemah": "\"Nabi bersabda: Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum halus dengan jewawut (gandum kasar) untuk keperluan rumah tangga, bukan untuk dijual.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat 'Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi SAW bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Dawud dan Al-Tirmidzi:",
+      "arab": "أنَّ الرسولَ صلى الله عليه وسلم دَفَعَ دِيْنَارًا إِلَى حَكيْمِ بْنِ حِزَامٍ لِيَشْتَرِيَ لَهُ بِهِ أُضْحِيَةً (رواه أبو داود والترمذي)",
+      "terjemah": "\"Nabi SAW menyerahkan satu dinar kepada Hakim bin Hizam untuk membeli hewan qurban.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits riwayat Tirmidzi dari 'Amr bin 'Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا\nأَيْنَمَا وُجِدَتِ الْمَصْلَحَةُ فَثَمَّ حُكْمُ اللهِ.\nالـمَشَقَّةُ تَجْلِبُ التَّيْسِيْرَ\nالحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ\nالثَّابِتُ بِالْعُرْفِ كَالثَّابِتِ بِالشَّرْعِ",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\"\n\"Di mana terdapat kemaslahatan, di sana terdapat hukum Allah.\"\n\"Kesulitan dapat menarik kemudahan.\"\n\"Keperluan dapat menduduki posisi darurat.\"\n\"Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syari'at).\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat ulama tentang Wakalah bil-Ujrah: تَصِحُّ الْوَكَالَةُ بأجرٍ وبغيرِ أجرٍ, لأنَّ النبيَّ صلى الله عليه وسلم كان يبعثُ عمَّالَه لقبضِ الصَّدقاتِ ويجعلُ لهم عُمولةً ... وإذا كانتِ الوكالةُ بأجر أي (بجعل) فحكمُها حكمُ الإِجَارَاتِ. Ibnu Qudamah dalam Al-Mughni (V/85), Asy-Syarkhasi dalamTakmilah Fathul Qadir (VI/2), Wahbah Al-Zuhaili dalam al-Fiqh al-Islami wa Adillatuhu (V/4058).",
+    "Pendapat ulama bahwa biaya dan ongkos yang dikeluarkan untuk memperoleh barang diperhitungkan sebagai harga perolehan barang (dimasukkan dalam komponen modal). Wahbah Al-Zuhaili dalam al-Fiqh al-Islami wa Adillatuhu(V/3771) berkata: وأمَّا ما يلحَقُ برأسِ الْمالِ فهو كلُّ نفقةٍ أُنْفِقَتْ على السِّلعة وأوجبتْ زيادةً فى المعقودِ عليه سواءٌ فى العَين أو فى القِيمةِ وكان ذلك مُعْتَادًا إلحاقُه برأسِ المالِ عند التُّجارِ...اعتبارًا لِلْعُرْفِ والعرفُ حُجَّةٌ لمِا ورد من الأثر: مَا رَآهُ المُسْلِمُوْنَ حَسَناً فَهُوَ عِنْدَ اللهِ حَسَنٌ.",
+    "Fatwa-fatwa DSN-MUI mengenai Ijarah, Qardh, Murabahah, Salam/Istishna', Mudharabah, Musyarakah, dan Hawalah.",
+    "Surat Direksi BMI Nomor 150/BMI/FSG/VII/2002 ter-tanggal 11 Juli 2002 perihal permohonan fatwa tentang Skema Transaksi LC Impor dan LC Ekspor.",
+    "Pendapat peserta Rapat Pleno DSN-MUI tanggal 14 September 2002/ 7 Rajab 1423 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Letter of Credit (L/C) Impor Syariah adalah surat pernyataan akan membayar kepada Eksportir yang diterbitkan oleh Bank untuk kepentingan Importir dengan pemenuhan persyaratan tertentu sesuai dengan prinsip syariah",
+        "L/C Impor Syariah dalam pelaksanaannya menggunakan akad-akad: Wakalah bil Ujrah, Qardh, Murabahah, Salam/Istishna’, Mudharabah, Musyarakah, dan Hawalah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Akad Akad untuk L/C Impor yang sesuai dengan syariah dapat digunakan beberapa bentuk"
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Ketentuan Penutup Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzdTVIdEhIdVh0WkE/view?usp=sharing&#038;resourcekey=0-tYdzFgaCLkTn7S_-D6RNQQ",
+    "sha256": "6d7a34b0d2b1c8a22deb1bede617fc995bbda5a8e44aeceea3ab6dbfffca6696",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/letter-of-credit-lc-impor-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

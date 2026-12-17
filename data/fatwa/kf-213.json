@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-213",
+  "nomor": "Fatwa MUI Tahun 1978",
+  "tema": "Aqidah dan Aliran Keagamaan",
+  "judul": "Islam Jama'Ah",
+  "tanggal_masehi": "1978-08-02",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/213/02.-Islam-Jama'ah.pdf",
+    "sha256": "0830d2800e792774960eb4cfa4a3d1e312a96b0cf4900fe93c9eefce7ec6dbe0",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "ISLAM JAMA AH\n\nea\n\nDewan Pimpinan Majelis Ulama Indonesia, setelah :\n\nMemperhatikan: 1. Bahwa faham Islam Jama'ah mulai ada\ndi Indonesia sekitar tahun 70-an. Karena\najarannya sesat dan menyesatkan serta\nmenimbulkan keresahan di masyarakat,\nfaham ini dilarang oleh pemerintah pada\ntahun 1971. Larangan pemerintah tersebut\ntidak diacuhkan. Mereka terus beroperasi\ndengan berbagai nama yang terus berubah\nhingga memuncak pada sekitar 1977-1978.\n\n2. Faham ini menganggap bahwa umat Islam\nyang tidak termasuk Islam Jama'ah adalah\ntermasuk 72 golongan yang pasti masuk\nneraka, umat Islam harus mengangkat\n“Amirul Mukminin” yang menjadi pusat\npimpinan dan harus mentaatinya, umat\nIslam yang masuk golongan ini harus dibai'at\ndan setia kepada “Amirul Mukminin” dan\ndijamin masuk surga, ajaran Islam yang sah\ndan boleh dituruti hanya ajaran Islam yang\nbersumber dari “Amirul Mukminin”.\n\n3. Pengikut aliran ini harus memutuskan\nhubungan dari golongan lain walaupun\norang tuanya sendiri, tidak sah shalat di\nbelakang orang yang bukan Islam Jama'ah,\npakaian shalat pengikut Islam Jama'ah\n\n38\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nyang tersentuh oleh orang lain yang bukan\npengikutnya harus disucikan, suami harus\nmengusahakan agar isterinya turut masuk\ngolongan Islam Jama'ah, dan jika tidak mau\nmaka perkawinannya harus diputuskan,\nperkawinan yang sah adalah perkawinan\nyang direstui oleh “Amirul Mukminin”, dan\nkhutbah yang sah bila dilafazkan dalam\nbahasa Arab.\n\nMEMUTUSKAN\n\nMenyatakan : 1. Bahwa ajaran Islam Jama'ah, Darul Hadits\n(atau apapun nama yang dipakainya)\nadalah ajaran yang sangat bertentangan\ndengan ajaran Islam yang sebenarnya dan\npenyiarannya itu memancing-memancing\ntimbulnya keresahan yang akan mengganggu\nkestabilan Negara\n\n2. Menyerukan agar umat Islam berusaha\nmengindahkan saudara-saudara kita yang\ntersesat itu untuk kembali kepada ajaran\nagama Islam yang murni dengan dasar\nniat dan keinginan menyelamatkan sesama\nhamba Allah yang telah memilih Islam\nsebagai agamanya dari kemurkaan Allah\nSWT.\n\n3. AgarumatIslamlebih meningkatkan kegiatan\ndakwah Islamiah melalui media pengajian\natau media lainnya, terutama terhadap para\nremaja, pemuda, pelajar, seniman, dan lain-\nlain, yang sedang haus terhadap siraman\nagama Islam yang murni terutama kepada\ncalon-calon pengikut Islam Jama'ah dalam\ntahap pertama, dengan metode atau cara-\ncara penyampaian yang lebih sesuai dengan\numat yang dihadapi\n\n4. Agar segera melaporkan kepada Kejaksaan\nsetempat dengan memberikan bukti-bukti\nyang cukup lengkap manakala gerakan atau\n\n39\n\nBIDANG AOIDAH DAN ALIRAN KEAGAMAAN\n\nkegiatan Islam Jama'ah (atau apapun nama\nlain yang dipakainya) sampai menimbulkan\nkeresahan dan kegoncangan rumah tangga\ndan masyarakat.\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris\nttd ttd\nProf. Dr. HAMKA Drs. H. Kafrawi\n\n40\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

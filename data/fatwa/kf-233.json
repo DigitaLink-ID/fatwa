@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-233",
+  "nomor": "FATWA MUNAS MUI TAHUN 1980",
+  "tema": "Ibadah",
+  "judul": "Shalat dan Puasa di Daerah yang Waktu Siang dan Malamnya Tidak Seimbang",
+  "tanggal_masehi": "1980-06-01",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/233/07.-Shalat-Dan-Puasa-Di-Daerah-Yang-Waktu-Siang-Dan-Malamnya.pdf",
+    "sha256": "634d4ce83c8dcdf3031612bd736da6abf725e1f9b029d8083256f9acf9b7d004",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "SALAT DAN PUASA DI DAERAH YANG WAKTU\nSIANG DAN MALAMNYA TIDAK SEIMBANG\n\n1s\n\nMajelis Ulama Indonesia dalam Musyawarah Nasional II tanggal\n11-17 Rajab 1400 H, bertepatan dengan tanggal 26 Mei 1980 M,\n\nMEMUTUSKAN\n\nMemfatwakan :\n\nBahwa waktu ibadah shalat dan puasa di daerah yang malam dan\nsiangnya tidak seimbang disesuaikan dengan waktu daerah mw'tadilah\n(seimbang terdekat).\n\nDitetapkan : Jakarta, 17 Rajab 1400 H\n1 Juni 1980M\n\nDEWAN PIMPINAN/\nMUSYAWARAH NASIONAL II\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris Umum\nttd ttd\n\nProf. Dr. HAMKA Drs. H. Kafrawi\n\n145\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

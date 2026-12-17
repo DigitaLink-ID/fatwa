@@ -1,0 +1,139 @@
+{
+  "lembaga": "DSN",
+  "id": "105-2016",
+  "nomor": "105/DSN-MUI/X/2016",
+  "tema": null,
+  "judul": "Penjaminan Pengembalian Modal Pembiayaan Mudharabah, Musyarakah, dan Wakalah bil Istitsmar",
+  "tanggal_masehi": "2016-10-01",
+  "tanggal_hijriah": "29 Dzulhijjah 1437 H",
+  "industri": [
+    "perbankan",
+    "penjaminan"
+  ],
+  "akad": [
+    "mudharabah",
+    "musyarakah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Lembaga Keuangan Syariah (LKS) memerlukan penjelasan terkait ketentuan hukum penjaminan untuk pengembalian modal dalam akad mudharabah, musyarakah, dan wakalah bil istitsmar;",
+    "bahwa ketentuan hukum terkait penjaminan untuk pengembalian modal dalam akad mudharabah, musyarakah, dan wakalah bil istitsmar belum diatur dalam fatwa DSN-MUI;",
+    "bahwa berdasarkan pertimbangan huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang penjaminan pengembalian modal pembiayaan mudharabah, musyarakah dan wakalah bil istitsmar untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. An-Nisa` (4): 29:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا لا تَأكُلوا أَموٰلَكُم بَينَكُم بِالبٰطِلِ إِلّا أَن تَكونَ تِجٰرَةً عَن تَراضٍ مِنكُم ...",
+      "terjemah": "“Hai orang-orang yang beriman, janganlah kamu saling memakan harta sesamamu dengan jalan yang bathil, kecuali dengan jalan perniagaan yang berlaku dengan suka sama-suka di antara kamu.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah (5): 1:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَوفوا بِالعُقودِ ...",
+      "terjemah": "“Hai orang yang beriman, penuhilah akad-akad itu ...”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW yang diriwayatkan oleh At-Tirmidzi:",
+      "arab": "عَنْ عَائِشَةَ، أَنَّ رَجُلًا اشْتَرَى عَبْدًا فَاسْتَغَلَّهُ ، ثُّمَّ وَجَدَ بِهِ عَيْبًا، فَرَدَّهُ، فَقَالَ: يَا رَسُوْلَ اللهِ، إِنّهُ قَدْ اسْتَغَلَّ غُلَامِي فَقَالَ رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ : الْخَرَاجُ بِالضَّمَانِ.",
+      "terjemah": "“Dari Aisyah RA, bahwa seorang laki-laki membeli seorang budak dan sudah memanfaatkannya. Kemudian pembeli tersebut mengembalikannya karena mendapatkan cacat badannya tersebut. Dia mengadu kepada Rasulullah dan dikembalikan kepadanya. Laki-laki penjual mengatakan, \"Wahai Rasulullah, ia sudah memanfaatkan budakku.\" Rasulullah menjawab, \"Manfaat (didapatkan oleh seseorang) disebabkan ia menanggung risiko.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "أ. الْغُرْمُ بِالْغُنْمِ\nب‌. إِنَّ اشْتِرَاطَ الضَّمَانِ عَلىَ الأَمِيْنِ بَاطِلٌ",
+      "terjemah": "“Risiko berbanding dengan manfaat.”\n“Mensyaratkan kewajiban memberikan penjaminan oleh Al-Amin (mudharib, mitra, wakil) adalah tidak sah (batal)” (al-Bahr al-Ra`iq, 7/274)"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat ulama bahwa menjamin modal dalam akad mudharabah menyebabkan akad mudharabah menjadi akad fasid. Di antara pendapat tersebut, yaitu:\na. Pendapat Ibnu Qudamah: إِنْ شَرَطَ عَلىَ الْعَامِلِ (فِيْ الْمُضَارَبَةِ) الضَّمَانَ فَالشَّرْطُ فَاسِدٌ لِأَنَّهُ لَيْسَ مِنْ مَصْلَحَةِ الْعَقْدِ وَلاَ مِنْ مُقْتَضَاه “Jika pemilik modal (shahib al-mal) mensyaratkan kepada pengelola (mudharib) agar bertanggung jawab terhadap risiko usaha, maka syarat itu fasid karena hal itu bukan merupakan bagian dari kemaslahatan dan bertentangan dengan karakeristik akad.” (al-Khathib, Al-Mughni, 7/179)\nb. Pendapat Ibnu Qudamah: الْقِسْمُ الثَّالِثُ أَيْ مِنَ الشُّرُوْطِ الْفَاسِدَةِ: اِشْتِرَاطُ مَا لَيْسَ مِنْ مَصْلَحَةِ الْعَقْدِ وَلَا مِنْ مُقْتَضَاهُ مِثْلُ أَنْ يَشْتَرِطَ عَلَى الْمُضَارِبِ ضَمَانَ الْمَالِ أَوْ سَهْمًا مِنَ الْمَضِيْعَةِ وَلَاخِلَافَ بَيْنَ الْفُقَهَاءِ عَلَى فَسَادِ هَذَا الشَّرْطِ. “Bagian ketiga (syarat-syarat fasid) adalah mensyaratkan hal-hal yang bukan termasuk kemaslahatan dan karakteristik akad, seperti mensyaratkan kepada mudharib untuk menjamin seluruh atau sebagian modal dari kerugian. Tidak ada perbedaan di kalangan ulama tentang fasadnya syarat ini.”\nc. Pendapat Qadhi Abdul Wahhab: ... لِأَنَّ أَصْلَ الْقِرَاضِ مَوْضُوْعٌ عَلَى الْأَمَانَةِ، فَإِذَا شُرِطَ فِيْهَا الضَّمَانُ فَذَلِكَ خِلَافُ مُوْجَبِ أَصْلِهِ. وَالْعَقْدُ إِذَا ضَامَّهُ شَرْطٌ يُخَالِفُ مُوْجَبَ أَصْلِهِ وَجَبَ بُطْلَانُهُ. “... karena mudharabah itu dibentuk atas dasar amanah, Oleh karena itu, jika dalam mudharabah disyaratkan adanya dhaman (penjaminan pengembalian modal), maka hal itu bertentangan dengan prinsip dasar. Jika suatu akad mengandung syarat yang bertentangan dengan prinsip dasarnya, maka akad tersebut batal.” (al-Ma’unah ‘ala Mazhab ‘Alim al-Madinah, 2/1122)\nd. Pendapat Qadhi Syuraih Ibnu al-Harits al-Kindi sebagaimana dikutip oleh Ali Ahmad an-Nadawi: مَنْ شَرَطَ عَلَى نَفْسِهِ طَائِعًا غَيْرَ مُكْرَهٍ فَهُوَ عَلَيْهِ “Siapa saja yang membebankan sesuatu kepada dirinya secara sukarela tanpa paksaan, maka sesuatu itu wajib ia laksanakan.” (al-Qawaid al-Fiqhiyah, Ali Ahmad an-Nadawi, Dar al-Qalam, Dimasyq, 1994, cet. III, hal. 93)\ne. Pendapat ad-Dusuqi: مَنِ الْتَزَمَ مَعْرُوْفًا لَزِمَهُ “Siapa yang berkomitmen melaksanakan suatu kebaikan, maka ia wajib menunaikannya.” (Hasyiyah ad-Dusuqi ‘ala asy-Syarh al-Kabir, ad-Dusuqi, 4/26)\nf. Pendapat Ibnu ‘Arabi: مَنِ الْتَزَمَ شَيْئَا لَزِمَهُ شَرْعًا “Siapa yang berkomitmen untuk melaksanakan sesuatu, maka ia – menurut syara’ – wajib menunaikannya.” (Ahkam al-Qur’an, Ibnu ‘Arabi, 4/241).\ng. Pendapat Asy-Syaukani tentang alasan kebolehan menjamin modal atas inisiatif sendiri: لِأَنَّهُمْ قَدْ اخْتَارُوْا ذَالِكَ لِأَنْفُسِهِمْ وَالتَّرَاضِي هُوَ الْمَنَاطُ فِيْ تَحْلِيْلِ أَمْوَالِ اْلعِبَادِ “Karena mereka (para mudharib) telah memilih hal tersebut (menjamin modal) dengan sukarela, dan kerelaan di antara mereka menjadi alasan penghalalan harta hamba.”(As-Sail al-Jarrar, 3/217)",
+    "Pendapat lembaga-lembaga fatwa internasional yang menjelaskan bahwa penjaminan pengembalian modal oleh mudharib menyebabkan akad mudharabah menjadi fasid dan mudharib mendapatkan ribh al-mitsl: وَمُسْتَنَدُ عَدَمِ جَوَازِ اشْتِرَاطِ تَحَمُّلِ الْمُدِيْرِ ضَمَانَ الْمَالِ، أَنَّ هَذَا الشَّرْطَ يُفَرِّغُ عَقْدَ الْمُضَارَبَةِ أَوْ الْمُشَارَكَةِ أَوْ الْوَكَالَةِ مِنْ مَضْمُوْنِهِ وَيُحَوِّلُهُ إِلَى قَرْضٍ مَضْمُوْنٍ فِيْ ذِمَّةِ الْمُدِيْرِ وَلِأَنَّ هَذِهِ الْعُقُوْدَ مَبْنِيَّةٌ عَلَى الْأَمَانَةِ وَهَذَا الشَّرْطُ يُخَالِفُ مُقْتَضَاهَا فَيُحْكَمُ بِفَسَادِهِ “Dasar hukum ketidakbolehan mensyaratkan untuk menjamin pengembalian modal kepada pengelola;adalah karena syarat ini mengeluarkan akad mudharabah,musyarakah atau wakalah dari kerangkanya ; dan mengubahnya menjadi akad pinjaman (qardh) yang dijamin pengelola (untuk mengembalikannya), karena akad-akad ini didasarkan pada amanah, dan syarat ini (menjamin pengembalian modal) bertentangan dengan prinsip akad tersebut, maka akadnya tidak sah”. (al-Ma’ayir asy-sayr’iyyah, AAOIFI, Standar no. 45 tentang Himayatu Ra’si al-mal, Manama Bahrain, 2015, hal. 45)\na. Standar Syariah AAOIFI: لاَ يَجُوْزُ اشْتِرَاطُ الرَّهْنِ فِيْ عُقُوْدِ الأَمَانَةِ كَالْوَكَالَةِ وَالْإِيْدَاعِ وَالْمُشَارَكَةِ وَالْمُضَارَبَةِ وَالْعَيْنِ لَدَي الْمُسْتَأْجِرِ. فَإِنْ كَان لِلْإِسْتِيْفَاءِ مِنْهُ فِيْ حَالَاتِ التَّعَدِّي أَوِ التَّقْصِيْرِ أَوْ الْمُخَالَفَةِ لِلشُّرُوْطِ جَازَ . “Tidak boleh mensyaratkan adanya jaminan barang (rahn) atas akad yang bersifat amanah, seperti akad wakalah, akad wadi'ah, akad musyarakah, akad mudharabah, dan barang sewa di tangan musta`jir. Jika rahn dijadikan sumber pembayaran (hak pemberi amanah) pada kasus pemegang amanah melampaui batas, lalai dan/atau menyalahi syarat-syarat, maka rahn tersebut diperbolehkan.” (al-Ma'ayir al-Syar'iyyah No: 39 (2-3-3)",
+    "Fatwa-fatwa DSN-MUI:\na. Fatwa DSN-MUI Nomor 92/DSN-MUI/IV/2014 tentang Pembiayaan Yang Disertai Rahn (al-Tamwil al-Mautsuq bi al-Rahn)\nb. Fatwa DSN-MUI Nomor 07/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah (Qiradh)\nc. Fatwa DSN-MUI Nomor 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah\nd. Fatwa DSN-MUI Nomor 10/DSN-MUI/IV/2000 tentang Wakalah\ne. Fatwa DSN-MUI Nomor 25/DSN-MUI/III/2002 tentang Rahn\nf. Fatwa DSN-MUI Nomor 74/DSN-MUI/III/2009 tentang Penjaminan syariah",
+    "Hasil kajian yang dilakukan Tim DSN-MUI tentang Penjaminan Terhadap Modal dalam Akad Mudharabah, Musyarakah dan Wakalah Bil Istitsmar pada 04-06 Juni 2014 di Jakarta; dan",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Sabtu dan Ahad / 01 – 02 Oktober 2016 M ."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Akad mudharabah adalah kerjasama suatu usaha antara dua pihak di mana pihak pertama (malik, shahib al-mal, LKS) menyediakan seluruh modal, sedangkan pihak kedua ('amil, mudharib, nasabah) bertindak selaku pengelola, dan keuntungan usaha dibagi di antara mereka sesuai nisbah yang disepakati dalam kontrak, sedangkan kerugian ditanggung oleh shahib al-mal.",
+        "Akad musyarakah adalah pembiayaan berdasarkan akad kerjasama antara dua pihak atau lebih untuk suatu usaha tertentu, di mana masing-masing pihak memberikan kontribusi modal dengan ketentuan bahwa keuntungan dibagi sesuai nisbah yang disepakati dan kerugian akan ditanggung bersama secara proporsional.",
+        "Akad wakalah bil istitsmar adalah pemberian kuasa oleh satu pihak kepada pihak lain untuk menginvestasikan modalnya.",
+        "Penjaminan pengembalian modal adalah penjaminan dari mudharib/syarik/wakil bil istitsmar untuk mengembalikan modal secara penuh kepada Shahib al-Mal/Syarik/Muwakkil;",
+        "Modal adalah :\na. Dana (ra`s al-mal) yang diserahkan oleh shahib al-mal kepada mudharib dalam akad mudharabah,\nb. Dana (ra`s al-mal) yang diserahkan oleh salah satu syarik kepada syarik lain dalam akad musyarakah, atau\nc. Dana yang diserahkan oleh muwakkil (pemberi kuasa) kepada wakil (penerima kuasa) dalam akad wakalah bil istitsmar,",
+        "Pemilik modal adalah shahib al-mal dalam akad mudharabah, mitra (syarik) dalam akad musyarakah, atau muwakkil (pemberi kuasa) dalam akad wakalah bil istismar.",
+        "Pengelola adalah mudharib dalam akad mudharabah, syarik (mitra) dalam akad musyarakah, atau wakil (penerima kuasa) dalam akad wakalah bil istitsmar.",
+        "Ta'addi (ifrath) adalah melakukan sesuatu yang tidak boleh/tidak semestinya dilakukan;",
+        "Taqshir (tafrith) adalah tidak melakukan sesuatu yang semestinya dilakukan;",
+        "Mukhalafat al-syuruthadalah melanggar ketentuan-ketentuan (yang tidak bertentangan dengan syariah) yang disepakati pihak-pihak yang berakad."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Pengelola tidak wajib mengembalikan modal usaha secara penuh pada saat terjadi kerugian, kecuali kerugian karena ta'addi, tafrith atau mukhalafat al-syuruth.",
+        "Pemilik Modal tidak boleh meminta Pengelola untuk menjamin pengembalian modal.",
+        "Pengelola boleh menjamin pengembalian modal atas kehendaknya sendiri tanpa permintaan dari Pemilik Modal.",
+        "Pemilik Modal boleh meminta pihak ketiga untuk menjamin pengembalian modal.",
+        "Dalam hal usaha mengalami kerugian sementara pemilik modal berbeda pendapat atas kerugian tersebut, Pengelola wajib membuktikan bahwa kerugian yang dialami bukan karena ta'addi, tafrith atau mukhalafat al-syuruth.",
+        "Dalam hal pembuktian diterima oleh Pemilik Modal, kerugian tersebut menjadi tanggung jawab Pemilik Modal.",
+        "Dalam hal pembuktian tidak diterima oleh Pemilik Modal, perselisihan diselesaikan melalui jalur litigasi atau non-litigasi.",
+        "Sebelum adanya keputusan yang ditetapkan dan mengikat, kerugian menjadi tanggung jawab Pengelola."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Penutup",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa di antara para pihak dapat dilakukan melalui musyawarah mufakat. Apabila musyawarah mufakat tidak tercapai, maka penyelesaian sengketa dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa di antara para pihak dapat dilakukan melalui musyawarah mufakat. Apabila musyawarah mufakat tidak tercapai, maka penyelesaian sengketa dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku.\nFatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzR0xkMU5GakhtcHM/view?usp=sharing&#038;resourcekey=0-ldokNaKH_3Zd5DHqk_zuLQ",
+    "sha256": "96b163603fe876fcb9954b4fade3605c9ac483f0372fc680a85054788c6bf236",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/penjaminan-pengembalian-modal-pembiayaan-mudharabah-musyarakah-dan-wakalah-bil-istitsmar"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 20,
+      "butir_sesudah": 20,
+      "sub_butir_terpisah": 3,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

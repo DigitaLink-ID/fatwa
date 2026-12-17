@@ -1,0 +1,301 @@
+{
+  "lembaga": "DSN",
+  "id": "169-2026",
+  "nomor": "169/DSN-MUI/IX/2026",
+  "tema": null,
+  "judul": "Efek Beragun Aset Syariah Berbentuk Surat Partisipasi dengan Mekanisme Penerbitan Surat Berharga Syariah",
+  "tanggal_masehi": "2026-09-29",
+  "tanggal_hijriah": "19 Rabi'ul Akhir 1448 H",
+  "industri": [
+    "pasar-modal"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "mudharabah",
+    "musyarakah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "za. bahwa dalam rangka memenuhi kebutuhan pembiayaan pemilikan rumah berdasarkan Prinsip Syariah yang terus meningkat, Lembaga Keuangan Syariah (LKS) perlu memperluas sumber pendanaan antara lain melalui penawaran kepada pemodal untuk berpartisipasi dalam kegiatan usaha LKS yang kemudian menjadi dasar penerbitan Efek Beragun Aset Syariah Berbentuk Surat Partisipasi dengan Mekanisme Penerbitan Surat Berharga Syariah,",
+    "bahwa ketentuan, batasan, dan mekanisme penerbitan Ffek Beragun Aset Syariah Berbentuk Surat Partisipasi dengan Mekanisme Penerbitan Surat Berharga Syariah sebagaimana dimaksud dalam huruf a, belum diatur dalam Fatwa DSN-MUI:",
+    "bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan huruf b, Dewan Syariah Nasional-Majelis Ulama Indonesia memandang perlu menetapkan fatwa tentang Efek Beragun Aset Syariah Berbentuk Surat Partisipasi dengan Mekanisme Penerbitan Surat Berharga Syariah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman, penuhilah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman, janganlah kalian memakan harta sesama . kalian dengan cara yang batil (tidak benar), kecuali berupa perniagaan atas dasar suka sama suka di antara kamu ...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "“..Allah telah menghalalkan jual beli dan mengharamkan riba...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 282:",
+      "arab": "",
+      "terjemah": "“Jika kamu dalam perjalanan, sedangkan kamu tidak mendapatkan seorang pencatat, hendaklah ada barang jaminan yang dipegang. Akan tetapi, jika sebagian kamu memercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya (utangnya) dan hendaklah dia bertakwa kepada Allah. Janganlah kamu menyembunyikan kesaksian...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 2:",
+      "arab": "",
+      "terjemah": "“..Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan. Bertakwalah kepada Allah, sesungguhnya Allah sangat berat siksaan-Nya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua (perempuan) itu berkata, Wahai ayahku, pekerjakanlah dia. Sesungguhnya sebaik-baik orang yang engkau pekerjakan adalah orang yang kuat lagi dapat dipercaya'.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 55:",
+      "arab": "",
+      "terjemah": "“Dia (Yusuf) berkata, Jadikanlah aku pengelola perbendaharaan negeri (Mesir). Sesungguhnya aku adalah orang yang pandai menjaga (amanah) lagi sangat berpengetahuan.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Shad (38): 24:",
+      "arab": "",
+      "terjemah": "“..Memang banyak di antara orang-orang yang bersekutu itu berbuat zalim kepada yang lain, kecuali orang-orang yang beriman dan mengerjakan kebajikan, dan hanya sedikitlah mereka yang begitu... ”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Kahfi (18): 19:",
+      "arab": "",
+      "terjemah": "“..Maka utuslah salah seorang di antara kamu membawa uang perakmu ini ke kota, dan hendaklah dia melihat manakah makanan yang lebih baik, lalu hendaklah dia membawa sebagian makanan itu untukmu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa' (4): 35:",
+      "arab": "",
+      "terjemah": "“Dan jika kamu khawatirkan ada persengketaan antara keduanya, maka kirimlah seorang hakam dari keluarga laki-laki dan seorang hakam dari keluarga perempuan...”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Bukhari dan Imam Muslim dari Ibn al-Sa'idi al-Maliki r.a.:",
+      "arab": "",
+      "terjemah": "“Dari Ibn as-Sa'idiy al-Maliki bahwasanya ia berkata, “Umar ibn al- Khattab r.a. mempekerjakan saya untuk menghimpun sedekah (zakat). . Setelah selesai dan sesudah saya menyerahkan zakat kepadanya, (Umar r.a.) memerintahkan agar saya diberi imbalan. Saya berkata, “Saya bekerja hanya karena Allah.” Umar r.a. menjawab, “Ambillah apa yang diberikan kepadamu, saya pernah bekerja (seperti kamu) pada masa Rasulullah s.a.w., lalu beliau memberiku imbalan. Saya pun berkata seperti apa yang kamu katakan. Kemudian Rasulullah s.a.w. bersabda kepada saya, “Apabila kamu diberi sesuatu tanpa kamu meminta, makanlah (terimalah) dan bersedekahlah”.””"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Tirmidzi dari “Amr ibn “Awf al-Muzani",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum Muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum Muslimin terikat dengan syarat-syarat mereka (perjanjian yang mereka buat) kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Imam Malik, Imam Ahmad, dan Ibnu Majah dari Abu Sa'id al-Khudri r.a.:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/merugikan (orang lain) dan tidak boleh membalas bahaya dengan bahaya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Imam Muslim, Abu Dawud, at-Tirmidzi, al-Nasa'i, dan Ibnu Majah dari Abu Hurairah r.a.:",
+      "arab": "",
+      "terjemah": "“Rasulullah s.a.w. melarang jual beli yang mengandung gharar (ketidakpastian). ”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Imam Muslim dari Abu Hurairah r.a.:",
+      "arab": "",
+      "terjemah": "“Siapa yang menipu kami, maka dia bukan termasuk golongan kami.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Oudsi riwayat Abu Dawud dari Abu Hurairah r.a.:",
+      "arab": "",
+      "terjemah": "“Allah SWT berfirman: Aku adalah pihak ketiga dari dua orang yang berserikat selama salah seorang dari keduanya tidak mengkhianati pihak yang lain. Jika salah satu pihak telah berkhianat, Aku keluar dari mereka.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Nasa'i dari Abdullah bin Mas'ud r.a.:",
+      "arab": "",
+      "terjemah": "“Aku, Ammar, dan Sa'd telah berserikat dalam apa yang kami peroleh pada Perang Badar.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Prinsip dalam muamalah adalah boleh kecuali ada dalil menunjukkan keharamannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Prinsip dalam akad adalah kerelaan kedua belah pihak yang berakad dan kewajibannya adalah apa yang telah mereka bebankan kepada diri mereka sendiri berdasarkan kesepakatan (saat) berakad.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Bahaya/kerugian itu harus dihilangkan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Adat kebiasaan dapat dijadikan dasar hukum.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Kesepakatan yang sudah makruf di tengah-tengah pelaku bisnis itu sama dengan kesepakatan yang tertulis yang dibuat pelaku transaksi. ”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Sesuatu yang telah menjadi kebiasaan berdasarkan “urf kedudukannya sama seperti syarat yang dinyatakan secara eksplisit.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Sesuatu yang mengikuti tunduk pada hukum yang diikutinya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Keuntungan sebanding dengan kesiapan menanggung risiko.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Mabda 'al-Ifta' DSN-MUI, antara lain:",
+      "arab": "",
+      "terjemah": "“(Dasar penetapan fatwa) adalah mengambil pendapat yang lebih rajih dan lebih maslahat jika memungkinkan, jika tidak, maka mengambil pendapat yang lebih maslahat (saja).”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Ibnu Oudamah dalam al-Mughni, juz 6, h. 468 dan h. 470: “Akad taukil (wakalah) boleh dilakukan, baik dengan imbalan maupun tanpa imbalan. Hal itu karena Nabi shallallahu 'alaihi wa alihi wa sallam pernah mewakilkan kepada Unais untuk melaksanakan hukuman, kepada Urwah untuk membeli kambing, dan kepada Abu Rafi' untuk melakukan gabul nikah, (semuanya) tanpa memberikan imbalan. Nabi pernah juga mengutus para pegawainya untuk memungut sedekah (zakat) dan beliau memberikan imbalan kepada mereka.”",
+    "Pendapat Ibnu Oudamah dalam al-Mughni, juz 6, h. 468 dan h. 470: “(Jika) muwakkil mengizinkan wakil untuk mewakilkan (kepada orang lain), maka hal itu boleh, karena hal tersebut merupakan akad yang telah diizinkan kepada wakil: oleh karena itu, ia boleh melakukannya (mewakilkan kepada orang lain).”",
+    "juz 5, h. 4058: “Wakalah sah dilakukan baik dengan imbalan maupun tanpa imbalan, hal itu karena Nabi s.a.w pernah mengutus para pegawainya untuk memungut sedekah (zakat) dan beliau memberikan imbalan kepada mereka... Apabila wakalah dilakukan dengan memberikan imbalan maka hukumnya sama dengan hukum ijarah.”",
+    "Pendapat imam al-Haramain al-Juwaini dalam Nihayah al-Mathlab Si Dirayah al-Madzhab, juz 7, h. 34: “Setiap orang yang memiliki kewenangan melakukan sesuatu secara langsung untuk dirinya, di mana hal itu dapat digantikan, maka dalam hal ini ia boleh mewakilkannya.”",
+    "15: “Disyaratkan pada muwakkil harus mampu melakukan secara . langsung sesuatu yang diwakilkan, baik sesuatu itu menyangkut dengan hak kepemilikannya atau hak wilayah kepada pihak lain.”",
+    "Pendapat Yahya bin Syaraf al-Nawawi dalam Minhaj al-Thalibin “Jika pemilik modal (dalam mudharabah) menarik kembali sebagian modalnya sebelum tampak adanya keuntungan dan kerugian, maka modal pokok dikembalikan kepada jumlah modal yang masih tersisa. Dan apabila pemilik modal menarik kembali (sebagian modal) setelah diperoleh keuntungan, maka jumlah yang ditarik tersebut terdiri atas bagian keuntungan dan bagian modal pokok. Contohnya: modal pokok sebesar 100, sedangkan keuntungan yang diperoleh . sebesar 20. Kemudian, pemilik modal menarik kembali 20. (Karena keuntungan sebesar 20) merupakan seperenam dari keseluruhan harta (yang berjumlah 120), maka jumlah yang ditarik tersebut juga mencakup seperenam bagian keuntungan. Dengan demikian, bagian keuntungan yang menjadi hak pengelola (“amil/mudharib) sesuai dengan yang telah disyaratkan untuknya menjadi tetap, sedangkan sisanya berasal dari modal. Jika ia menarik kembali setelah terjadi kerugian, maka kerugian tersebut terbagi (secara proporsional) antara bagian yang ditarik dan bagian yang tersisa. Karena itu, bagian kerugian yang melekat pada bagian yang telah ditarik tidak wajib ditutup/diganti apabila setelah itu terjadi keuntungan. Contohnya: harta adalah 100 dan terjadi kerugian 20, kemudian ia menarik 20. Maka seperempat dari 20 merupakan bagian yang ditarik, dan modal kembali menjadi 75.”",
+    "Pendapat Ibnu al-Gudamah dalam al-Mughni, juz 5, h. 173: “Apabila salah satu dari dua yang bermitra (syarik) membeli porsi (bagian, hishshah) dari syarik lainnya, maka hukumnya boleh, karena (sebenarnya) ia membeli milik pihak lain.”",
+    "Majelis Ulama Indonesia pada hari Selasa, 19 Rabi'ul Akhir 1448 H / 29 September 2026 M di Jakarta."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Efek Beragun Aset Syariah Berbentuk Surat Partisipasi (EBAS-SP) dengan Mekanisme Penerbitan Surat Berharga Syariah adalah surat berharga (efek) yang diterbitkan oleh Penerbit yang merupakan bukti kepemilikan secara proporsional atas aset Kegiatan Usaha Originator yang direpresentasikan dalam Surat Berharga Syariah dan dana Pemodal sudah mulai digunakan sesuai peruntukannya,",
+        "Surat Berharga Syariah adalah surat penawaran investasi syariah berupa surat/dokumen penawaran kepada Pemodal untuk berpartisipasi dalam Kegiatan Usaha Originator yang kemudian menjadi dasar penerbitan EBAS-SP dengan Mekanisme Penerbitan Surat Berharga Syariah,",
+        "Originator adalah Lembaga Keuangan Syariah (LKS) yang menjalankan Kegiatan Usaha berdasarkan Prinsip Syariah dan menerbitkan Surat Berharga Syariah,",
+        "Kegiatan Usaha adalah kegiatan usaha Originator dalam bentuk pembiayaan pemilikan perumahan dan atau pemukiman baik yang sudah ada maupun yang akan ada yang tidak bertentangan dengan prinsip syariah,",
+        "Penerbit adalah pihak yang menerbitkan EBAS-SP, bertindak untuk kepentingan Pemodal, dan memiliki serta/atau menatausahakan aset EBAS-SP sesuai ketentuan yang berlaku,",
+        "Pemodal adalah pihak yang memiliki EBAS-SP dan melalui Penerbit mempunyai hak proporsional atas Kegiatan Usaha Originator yang direpresentasikan oleh Surat Berharga Syariah,",
+        "Pendukung Pembiayaan adalah pihak yang memberikan fasilitas untuk meningkatkan kualitas EBAS-SP:",
+        "Tagwim adalah proses penilaian Kegiatan Usaha Originator yang ada oleh pihak yang berwenang berdasarkan metode yang berlaku umum pada saat penyertaan modal dan Istirdad:",
+        "Hishshah adalah porsi penyertaan modal masing-masing syarik dalam Musyarakah yang ditentukan berdasarkan perbandingan nilai penyertaan modal para syarik dan menunjukkan porsi penyertaan masing-masing syarik dalam modal Musyarakah secara keseluruhan,",
+        "Modal Originator adalah dana dan/atau harta serta hak yang secara syariah memenuhi syarat sebagai ras al-mal, yang disertakan dalam Kegiatan Usaha,",
+        "Nisbah Bagi Hasil adalah perbandingan yang dinyatakan dengan angka seperti persentase untuk membagi hasil usaha, baik nisbah-proporsional maupun nisbah-kesepakatan,",
+        "Istirdad Juz \"al-Hishshah (selanjutnya disebut Istirdad) adalah penarikan kembali sebagian Modal Originator atau dana Pemodal yang disertakan dalam akad Musyarakah atau akad Mudharabah Musytarakah berdasarkan nilai yang ditentukan melalui Tagwim, berdasarkan jumlah dana yang telah digunakan dalam Kegiatan Usaha, atau metode lain yang disepakati."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Efek Beragun Aset Syariah Berbentuk Surat Partisipasi (EBAS-SP) dengan Mekanisme Penerbitan Surat Berharga Syariah boleh diterbitkan dengan syarat (hudud) dan ketentuan (dhawabit) sebagaimana diatur dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penerbitan EBAS-SP",
+      "pengantar": null,
+      "butir": [
+        "Penerbitan Surat Berharga Syariah yang menjadi dasar penerbitan EBAS-SP merupakan penawaran (ijab) untuk menerima dana dari Pemodal dalam rangka berpartisipasi dalam Kegiatan Usaha Originator.",
+        "Surat Berharga Syariah harus memuat sekurang-kurangnya: a. nominal dana penyertaan Pemodal, b. akad yang akan digunakan, c. jangka waktu penyertaan, d. dasar penerbitan Surat Berharga Syariah, dan e. nisbah bagi hasil dan ketentuan pembagiannya.",
+        "Persetujuan (gabul) atas ijab dilakukan oleh Penerbit sebagai wakil dari Pemodal.",
+        "Dalam hal Pemodal menyerahkan uang terlebih dahulu kepada Penerbit, maka persetujuan sebagaimana angka 3 diikuti dengan penyerahan dana.",
+        "Dalam hal akad yang digunakan dalam penerbitan Surat Berharga Syariah berupa musyarakah atau mudharabah musytarakah, Originator dan Pemodal dapat melakukan Istirdad.",
+        "Penerbit menerbitkan EBAS-SP sesuai dengan peraturan perundang- undangan yang"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Hubungan Hukum (Akad) antara Para Pihak",
+      "pengantar": null,
+      "butir": [
+        "Para pihak dalam penerbitan EBAS-SP dengan Mekanisme Penerbitan Surat Berharga Syariah adalah: a. Originator, b. Pemodal: c. Penerbit, d. Bank Kustodian: e. Wali Amanat: f. Pendukung Pembiayaan.",
+        "Akad yang digunakan dalam hubungan hukum antara para pihak dalam proses penerbitan EBAS-SP dengan Mekanisme Penerbitan Surat Berharga Syariah adalah: a. Akad yang dapat digunakan oleh Originator dan Penerbit dalam rangka pengelolaan dana untuk penerbitan EBAS-SP adalah akad Musyarakah, Mudharabah Musytarakah, atau akad lain yang tidak bertentangan dengan Prinsip Syariah. b. Akad antara Originator dan Penerbit dalam rangka penerbitan EBAS-SP adalah akad wakalah bi al-ujrah di mana Originator sebagai muwakrkil dan Penerbit sebagai wakil. c. Hubungan hukum antara Pemodal dan Penerbit secara prinsip berdasarkan wakalah bi al-ujrah di mana Pemodal sebagai muwakkil dan Penerbit sebagai wakil. d. Hubungan hukum antara Pemodal dan Wali Amanat secara prinsip berdasarkan wakalah bi al-ujrah di mana Pemodal sebagai muwakkil dan Wali Amanat sebagai wakil. e. Hubungan hukum antara Pemodal dan Bank Kustodian secara prinsip berdasarkan wakalah bi al-ujrah di mana Pemodal sebagai muwakkil dan Bank Kustodian sebagai wakil. f. Dalam hal adanya penjaminan oleh Pendukung Pembiayaan dalam proses penerbitan EBAS-SP, maka hubungan hukum antara Pemodal dan Pendukung Pembiayaan (financing enhancer) dapat dilakukan Dewan Syariah Nasional-Majelis Ulama Indonesia EBAS-SP dengan Mekanisme Penerbitan Surat Berharga Syariah 11",
+        "Pelaksanaan akad-akad yang digunakan sebagaimana angka 2 mengikuti Fatwa-fatwa DSN-MUI yang terkait."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Perdagangan di Pasar Sekunder",
+      "pengantar": null,
+      "butir": [
+        "Efek Beragun Aset Syariah Berbentuk Surat Partisipasi (EBAS-SP) melalui Mekanisme Penerbitan Surat Berharga Syariah dapat diperdagangkan di pasar sekunder setelah:\na. seluruh dana hasil penerbitan EBAS-SP telah diterima,\nb. masa penawaran EBAS-SP telah berakhir, dan\nc. dana hasil penerbitan EBAS-SP sudah mulai digunakan sesuai dengan tujuan penerbitannya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan terkait Efek Beragun Aset Syariah Berbentuk Surat Partisipasi (EBAS-SP) dengan Mekanisme Penerbitan Surat Berharga Syariah yang diatur di dalam ketentuan peraturan perundang-undangan mengikat sepanjang tidak bertentangan dengan fatwa ini.",
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan: a. melalui musyawarah mufakat, b. melalui lembaga penyelesaian sengketa, antara lain Badan Arbitrase Syariah Nasional — Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama, apabila musyawarah mufakat tidak tercapai.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan apabila di kemudian hari terdapat kekeliruan, akan diperbaiki dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan: -a. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain Badan Arbitrase Syariah Nasional — Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama, apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1fw0TYPKaPl5jJobJwGQGJiktf9-cpQB9/view?usp=sharing",
+    "sha256": "ca4e0e2a45cc77db7f10f84c6bb01f1c0946b253c1c354657b11f910c30973a6",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 24,
+      "butir_dipertahankan_teks_lama": 3,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

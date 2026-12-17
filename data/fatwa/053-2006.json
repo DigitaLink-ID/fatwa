@@ -1,0 +1,234 @@
+{
+  "lembaga": "DSN",
+  "id": "053-2006",
+  "nomor": "53/DSN-MUI/III/2006",
+  "tema": null,
+  "judul": "Akad Tabarru’ pada Asuransi Syari’ah",
+  "tanggal_masehi": "2006-03-23",
+  "tanggal_hijriah": "23 Shafar 1427 H",
+  "industri": [
+    "asuransi",
+    "umum"
+  ],
+  "akad": [
+    "hibah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa fatwa No. 21/DSN-MUI/X/2001 tentang Pedoman Umum Asuransi Syariah dinilai sifatnya masih sangat umum sehingga perlu dilengkapi dengan fatwa yang lebih rinci;",
+    "bahwa salah satu fatwa yang diperlukan adalah fatwa tentang Akad Tabarru’ untuk asuransi;",
+    "bahwa oleh karena itu, Dewan Syariah Nasional memandang perlu menetapkan fatwa tentang Akad Tabarru’ untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Nisa' [4]: 2:",
+      "arab": "وَآتُواْ الْيَتَامَى أَمْوَالَهُمْ وَلاَ تَتَبَدَّلُواْ الْخَبِيثَ بِالطَّيِّبِ وَلاَ تَأْكُلُواْ أَمْوَالَهُمْ إِلَى أَمْوَالِكُمْ إِنَّهُ كَانَ حُوباً كَبِيراً",
+      "terjemah": "\"Dan berikanlah kepada anak-anak yatim (yang sudah balig) harta mereka, jangan kamu menukar yang baik dengan yang buruk dan jangan kamu makan harta mereka bersama hartamu. Sesungguhnya tindakan-tindakan (menukar dan memakan) itu, adalah dosa yang besar.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Nisa' [4]: 9:",
+      "arab": "وَلْيَخْشَ الَّذِينَ لَوْ تَرَكُواْ مِنْ خَلْفِهِمْ ذُرِّيَّةً ضِعَافاً خَافُواْ عَلَيْهِمْ فَلْيَتَّقُوا اللّهَ وَلْيَقُولُواْ قَوْلاً سَدِيداً",
+      "terjemah": "\"Dan hendaklah takut kepada Allah orang-orang yang seandainya meninggalkan dibelakang mereka anak-anak yang lemah, yang mereka khawatir terhadap (kesejahteraan) mereka. Oleh sebab itu hendaklah mereka bertakwa kepada Allah dan hendaklah mereka mengucapkan perkataan yang benar.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Hasyr [59]: 18:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوا اتَّقُوا اللّهَ وَلْتَنْظُرْ نَفْسٌ مَاقَدَّمَتْ لِغَدٍ، وَاتَّقُوا اللّهَ، إِنَّ اللّهَ خَبِيْرٌ بِمَاتَعْمَلُوْنَ",
+      "terjemah": "\"Hai orang yang beriman! Bertaqwalah kepada Allah dan hendaklah setiap diri memperhatikan apa yang telah dibuat untuk hari esok (masa depan). Dan bertaqwalah kepada Allah. Sesungguhnya Allah Maha Mengetahui apa yang kamu kerjakan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]: 1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ اْلأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّى الصَّيْدِ وَأَنْتُمْ حُرُمٌ، إِنَّ اللهَ يَحْكُمُ مَا يُرِيْدُ",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hokum-hukum menurut yang dikehendaki-Nya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ إِنَّ اللهَ نِعِمَّا يَعِظُكُمْ بِهِ، إِنَّ اللهَ كَانَ سَمِيْعًا بَصِيْرًا",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah dengan adil. Sesungguhnya Allah memberi pengajaran yang sebaik-baiknya kepadamu. Sesungguhnya Allah adalah Maha Mendengar lagi Maha Melihat.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 29:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ ءَامَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ وَلاَ تَقْتُلُوْا أَنْفُسَكُمْ، إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. Dan janganlah kamu membunuh dirimu; sesung-guhnya Allah adalah Maha Penyayang kepadamu.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT tentang perintah untuk saling tolong menolong dalam perbuatan positif, antara lain:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى، وَلاَ تَعَاوَنُوا عَلَى اْلإِثْمِ وَالْعُدْوَانِ، وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (المائدة: 2)",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesung-guhnya Allah amat berat siksa-Nya.\" (QS. al-Maidah [5]: 2)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Hurairah:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم عن أبي هريرة)",
+      "terjemah": "\"Barang siapa melepaskan dari seorang muslim suatu kesulitan di dunia, Allah akan melepaskan kesulitan darinya pada hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Nu'man bin Basyir:",
+      "arab": "مَثَلُ الْمُؤْمِنِيْنَ فِيْ تَوَادّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مِثْلُ الْجَسَدِ إِذَا اشْتَكَى مِنْهُ عَضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَى (رواه مسلم عن النعمان بن بشير)",
+      "terjemah": "\"Perumpamaan orang beriman dalam kasih sayang, saling mengasihi dan mencintai bagaikan tubuh (yang satu); jikalau satu bagian menderita sakit maka bagian lain akan turut menderita.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Musa al-Asy'ari:",
+      "arab": "المُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا (رواه مسلم عن أبي موسى)",
+      "terjemah": "\"Seorang mu'min dengan mu'min yang lain ibarat sebuah bangunan, satu bagian menguatkan bagian yang lain.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmizi, Daraquthni, dan Baihaqi dari 'Amr bin Syu'aib, dari ayahnya, dari kakeknya Abdullah bin 'Amr bin Ash:",
+      "arab": "مَنْ وَلِيَ يَتِيْمًا لَهُ مَالٌ فَلْيَتَّجِرْ بِهِ، وَلاَ يَتْرُكْهُ حَتَّى تَأْكُلَهُ الصَّدَقَةُ (رواه الترمذي والدار قطني والبيهقي من حديث عمرو بن شعيب عن أبيه عن جده عبد الله بن عمرو بن العاص)",
+      "terjemah": "\"Barang siapa mengurus anak yatim yang memiliki harta, hendaklah ia perniagakan, dan janganlah membiarkannya (tanpa diperniagakan) hingga habis oleh sederkah (zakat dan nafakah).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "... وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا. (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"… Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan Malik dari Yahya:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجة عن عبادة بن الصامت، وأحمد عن ابن عباس، ومالك عن يحي)",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri dan tidak boleh pula membahayakan orang lain.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ.",
+      "terjemah": "\"Segala mudharat harus dihindarkan sedapat mungkin.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُزَالُ.",
+      "terjemah": "\"Segala mudharat (bahaya) harus dihilangkan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama:\na. فَالْمَبْلَغُ الَّذِيْ يَدْفَعُهُ الْمُشْتَرِكُ يَكُوْنُ تَبَرُّعًا مِنْهَ لِلشِّرْكَةِ، يُعَانُ مِنْهُ الْمُحْتَاجُ بِحَسَبِ النِّظَامِ الْمُتَّفَقِّ عَلَيْهِ، وَالشِّرْكَةُ تُقَدِّمُهُ بِصِفَةِ تَبَرُّعٍ أَوْ هِبَةٍ مَحْضَةٍ مِنْ غَيْرِ مُقَابِلٍ أَوْ عِوَضٍ. (المعاملات المالية المعاصرة، ص. 276) \"Sejumlah dana (premi) yang diberikan oleh peserta asuransi adalah tabarru' (amal kebajikan) dari peserta kepada (melalui) perusahaan yang digunakan untuk membantu peserta yang memerlukan berdasarkan ketentuan yang telah disepakati; dan perusahaan memberikannya (kepada peserta) sebagai tabarru' atau hibah murni tanpa imbalan.\" (Wahbah al-Zuhaili, al-Mu'amalat al-Maliyyah al-Mu'ashirah, [Dimasyq: Dar al-Fikr, 2002], h. 287).\nb. وَالتَّخْرِيْجُ الْفِقْهِيُّ لِتَبادُلِ اْلاِلْتِزَامِ بِالتَّبَرُّعِ فِيْ عَقْدِ التَّأْمِيْنِ التَّعَاوُنِيِّ أَسَاسُهُ قَاعِدَةُ اْلاِلْتِزَامِ بِالتَّبَرُّعَاتِ عِنْدَ الْمَالِكِيَّةِ. (نظام التأمين لمصطفى الزرقاء، ص. 58-59، عقود التأمين وعقود ضمان الاستثمار لأحمد السعيد شرف الدين ص.244-247، التأمين بين الحظر والإباحة لسعدي أبي جيب، ص.53) \"Analisis fiqh terhadap kewajiban (peserta) untuk memberikan tabarru' secara bergantian dalam akad asuransi ta'awuni adalah \"kaidah tentang kewajiban untuk memberikan tabarru'\" dalam mazhab Malik. (Mushthafa Zarqa', Nizham al-Ta'min, h. 58-59; Ahmad Sa'id Syaraf al-Din, 'Uqud al-Ta'min wa 'Uqud Dhaman al-Istitsmar, h. 244-147; dan Sa'di Abu Jaib, al-Ta'min bain al-Hazhr wa al-Ibahah, h. 53)\nc. إِنَّ الْعَلاَقَةَ الْقَانُوْنِيَّةَ الَّتِيْ تَنْشَأُ بَيْنَ الْمُسْتَأْمِنِيْنَ نَتِيْجَةَ عَقْدِ التَّأْمِيْنَ الْجَمَاعِيِّ تَتَّسِمُ بِالطَّابِعِ التَّبَرُّعِيِّ؛ فَكُلُّ مُسْتَأْمِنٍ مُتَبَرِّعٌ لِغَيْرِهِ بِمَا يَسْتَحِقُّ عَلَيْهِ مِنَ التَّعْوِيْضَاتِ الَّتِيْ تُدْفَعُ لِلْمُتَضَرِّرِيْنَ مِنَ الْمُسْتَأْمِنِيْنَ؛ وَفِي الْوَقْتِ نَفْسِهِ هُوَ مُتَبَرَّعٌ لَهُ بِمَا يَأْخُذُ مِنْ تَعْوِيْضٍ عِنْدَ تَضَرُّرِهِ (التَّأْمِيْنَ الإسلامي لأحمد سالم ملحم، ص. 83) \"Hubungan hukum yang timbul antara para peserta asuransi sebagai akibat akad ta'min jama'i (asuransi kolektif) adalah akad tabarru'; setiap peserta adalah pemberi dana tabarru' kepada peserta lain yang terkena musibah berupa ganti rugi (bantuan, klaim) yang menjadi haknya; dan pada saat yang sama ia pun berhak menerima dana tabarru' ketika terkena musibah.\" (Ahmad Salim Milhim, al-Ta'min al-Islami, h, 83)",
+    "Hasil Lokakarya Asuransi Syari’ah DSN-MUI dengan AASI (Asosiasi Asuransi Syariah Indonesia) tanggal 7-8 Jumadi al-Ula 1426 H / 14-15 Juni 2005 M.",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syari'ah Nasional pada 23 Shafar 1427 H/23 Maret 2006."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Akad Tabarru’ merupakan akad yang harus melekat pada semua produk asuransi.",
+        "Akad Tabarru’ pada asuransi adalah semua bentuk akad yang dilakukan antar peserta pemegang polis.",
+        "Asuransi syariah yang dimaksud pada point 1 adalah asuransi jiwa, asuransi kerugian dan reasuransi."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Akad Tabarru’ pada asuransi adalah akad yang dilakukan dalam bentuk hibah dengan tujuan kebajikan dan tolong­ menolong antar peserta, bukan untuk tujuan komersial.",
+        "Dalam akad Tabarru’, harus disebutkan sekurang-kurangnya:\na. hak dan kewajiban masing-masing peserta secara individu;\nb. hak dan kewajiban antara peserta secara individu dalam akun tabarru’ selaku peserta dalam arti badan/kelompok;\nc. cara dan waktu pembayaran premi dan klaim;\nd. syarat-syarat lain yang disepakati, sesuai dengan jenis asuransi yang diakadkan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Kedudukan Para Pihak dalam Akad Tabarru'",
+      "pengantar": null,
+      "butir": [
+        "Dalam akad tabarru’ (hibah), peserta memberikan dana hibah yang akan digunakan untuk menolong peserta atau peserta lain yang tertimpa musibah.",
+        "Peserta secara individu merupakan pihak yang berhak menerima dana tabarru’ (mu’amman/mutabarra’ lahu, مؤمّن/متبرَّع له) dan secara kolektif selaku penanggung (mu’ammin/mutabarri’ مؤمّن/متبرِّع).",
+        "Perusahaan asuransi bertindak sebagai pengelola dana hibah, atas dasar akad wakalah dari para peserta selain pengelolaan investasi."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Pengelolaan",
+      "pengantar": null,
+      "butir": [
+        "Pengelolaan asuransi dan reasuransi syariah hanya boleh dilakukan oleh suatu lembaga yang berfungsi sebagai pemegang amanah.",
+        "Pembukuan dana tabarru’ harus terpisah dari dana lainnya.",
+        "Hasil investasi dari dana tabarru’ menjadi hak kolektif peserta dan dibukukan dalam akun tabarru’.",
+        "Dari hasil investasi, perusahaan asuransi dan reasuransi syariah dapat memperoleh bagi hasil berdasarkan akad Mudharabah atau akad Mudharabah Musytarakah, atau memperoleh ujrah (fee) berdasarkan akad wakalah bil ujrah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Surplus Underwriting",
+      "pengantar": null,
+      "butir": [
+        "Jika terdapat surplus underwriting atas dana tabarru’, maka boleh dilakukan beberapa alternatif sebagai berikut:\na. Diperlakukan seluruhnya sebagai dana cadangan dalam akun tabarru’.\nb. Disimpan sebagian sebagai dana cadangan dan dibagikan sebagian lainnya kepada para peserta yang memenuhi syarat aktuaria/manajemen risiko.\nc. Disimpan sebagian sebagai dana cadangan dan dapat dibagikan sebagian lainnya kepada perusahaan asuransi dan para peserta sepanjang disepakati oleh para peserta.",
+        "Pilihan terhadap salah satu alternatif tersebut di atas harus disetujui terlebih dahulu oleh peserta dan dituangkan dalam akad."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Defisit Underwriting",
+      "pengantar": null,
+      "butir": [
+        "Jika terjadi defisit underwriting atas dana tabarru’ (defisit tabarru’), maka perusahaan asuransi wajib menanggulangi kekurangan tersebut dalam bentuk Qardh (pinjaman).",
+        "Pengembalian dana qardh kepada perusahaan asuransi disisihkan dari dana tabarru’."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzTVRURjI5c3VJTk0/view?usp=sharing&#038;resourcekey=0-HRw_hOUXlPQBCVYAtrxUFA",
+    "sha256": "a2e3438d52e6387ad1119c4ba43248b8fd98c195f219c9db3c5fa7b1cddf8648",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/akad-tabarru-pada-asuransi-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 18,
+      "butir_sesudah": 18,
+      "sub_butir_terpisah": 7,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

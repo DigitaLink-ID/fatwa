@@ -1,0 +1,143 @@
+{
+  "lembaga": "DSN",
+  "id": "029-2002",
+  "nomor": "29/DSN-MUI/VI/2002",
+  "tema": null,
+  "judul": "Pembiayaan Pengurusan Haji Lembaga Keuangan Syari’ah",
+  "tanggal_masehi": "2002-06-26",
+  "tanggal_hijriah": "15 Rabi’ul Akhir 1423 H",
+  "industri": [
+    "perbankan",
+    "bisnis-riil"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk jasa pelayanan keuangan yang menjadi kebutuhan masyarakat adalah pengurusan haji dan talangan pelunasan Biaya Perjalanan Ibadah Haji (BPIH);",
+    "bahwa lembaga keuangan syari'ah (LKS) perlu merespon kebutuhan masyarakat tersebut dalam berbagai produknya;",
+    "bahwa agar pelaksanaan transaksi tersebut sesuai dengan prinsip syari’ah, Dewan Syariah Nasional memandang perlu menetapkan fatwa tentang pengurusan dan pembiayaan haji oleh LKS untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Maidah [5]: 1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ اْلأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّى الصَّيْدِ وَأَنْتُمْ حُرُمٌ، إِنَّ اللهَ يَحْكُمُ مَا يُرِيْدُ (المائدة: 1)",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hukum-hukum menurut yang dikehendaki-Nya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Qashash [28]: 26:",
+      "arab": "قَالَتْ إِحْدَاهُمَا يَاأَبَتِ اسْتَأْجِرْهُ إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِينُ.",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata: \"Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.\"."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Baqarah [2]: 282::",
+      "arab": "يأَيُّهَا الَّذِيْنَ آمَنُوْا إِذَا تَدَايَنْتُمْ بِدَيْنِ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوْهُ ...",
+      "terjemah": "\"Hai orang yang beriman! Jika kamu bermu'amalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Baqarah [2]: 280:",
+      "arab": "وَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ …",
+      "terjemah": "\"Dan jika ia (orang yang berutang itu) dalam kesulitan, berilah tangguh sampai ia berkelapangan ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang perintah untuk saling tolong menolong dalam perbuatan positif, antara lain QS.al-Maidah [5]: 2:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلاَ تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ.",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesung-guhnya Allah amat berat siksa-Nya\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat 'Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis-hadis Nabi shallallahu alaihi wasallam tentang beberapa prinsip bermu'amalah, antara lain hadis riwayat Muslim dari Abu Hurairah:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم).",
+      "terjemah": "\"Barang siapa melepaskan dari seorang muslim suatu kesulitan di dunia, Allah akan melepaskan kesulitan darinya pada hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Jama'ah:",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ …",
+      "terjemah": "\"Penundaan (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman ….\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Nasa'i, Abu Daud, Ibn Majah, dan Ahmad:",
+      "arab": "لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ.",
+      "terjemah": "\"Penundaan (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga dirinya dan memberikan sanksi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Bukhari:",
+      "arab": "إِنَّ خَيْرَكُمْ أَحْسَنُكُمْ قَضَاءً .",
+      "terjemah": "\"Orang yang terbaik di antara kamu adalah orang yang paling baik dalam pembayaran utangnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmizi dari 'Amr bin 'Auf al-Muzani, Nabi s.a.w. bersabda:",
+      "arab": "الصُلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh:",
+      "arab": "الأصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.\nالمَشَقَّةُ تَجْلِبُ التَّيْسِيْرَ\nالحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\"\n\"Kesulitan dapat menarik kemudahan.\"\n\"Keperluan dapat menduduki posisi darurat.\""
+    }
+  ],
+  "memperhatikan": [
+    "Permohonan fatwa dari berbagai LKS, baik tertulis maupun lisan, tentang pembiayaan dana talangan haji.",
+    "Pendapat peserta rapat pleno DSN pada hari Rabu, 26 Juni 2002 M./ 15 Rabi’ul Akhir 1423 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Dalam pengurusan haji bagi nasabah, LKS dapat memperoleh imbalan jasa (ujrah) dengan menggunakan prinsip al-Ijarah sesuai Fatwa DSN-MUI nomor 9/DSN-MUI/IV/2000.",
+        "Apabila diperlukan, LKS dapat membantu menalangi pembayaran BPIH nasabah dengan menggunakan prinsip al-Qardh sesuai Fatwa DSN-MUI nomor 19/DSN-MUI/IV/2001.",
+        "Jasa pengurusan haji yang dilakukan LKS tidak boleh dipersyaratkan dengan pemberian talangan haji.",
+        "Besar imbalan jasa al-Ijarah tidak boleh didasarkan pada jumlah talangan al-Qardh yang diberikan LKS kepada nasabah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Keterangan penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui badan arbitrase syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui badan arbitrase syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzSzA4MjgweFlWTUU/view?usp=sharing&#038;resourcekey=0-5M1rLBZ1I4qFnml45QG8hQ",
+    "sha256": "2ec08c701e2646cf4100771fca745489cc579de3b1c2b73bfab7bbc2a75b535f",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pembiayaan-pengurusan-haji-lembaga-keuangan-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

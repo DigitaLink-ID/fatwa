@@ -1,0 +1,5 @@
+services:
+  web:
+    build: { context: ., target: web }
+    ports: ["8080:8080"]
+    restart: unless-stopped

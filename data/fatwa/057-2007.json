@@ -1,0 +1,142 @@
+{
+  "lembaga": "DSN",
+  "id": "057-2007",
+  "nomor": "57/DSN-MUI/V/2007",
+  "tema": null,
+  "judul": "Letter of Credit (L/C) dengan Akad Kafalah bil Ujrah",
+  "tanggal_masehi": "2007-05-30",
+  "tanggal_hijriah": "13 Jumadil Awal 1428 H",
+  "industri": [
+    "perbankan",
+    "penjaminan"
+  ],
+  "akad": [
+    "kafalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk jasa Lembaga Keuangan Syariah (LKS) adalah penyediaan fasilitas penjaminan transaksi perdagangan luar negeri yang dilakukan oleh nasabah, yang dikenal dengan istilah Letter of Credit (L/C);",
+    "bahwa untuk memenuhi kebutuhan transaksi L/C tersebut, LKS berkewajiban untuk menyediakan skema penjaminan yang berdasarkan prinsip-prinsip syariah;",
+    "bahwa di antara prinsip syariah dalam menjalankan transaksi tersebut adalah penggunaan akad kafalah;",
+    "bahwa agar kegiatan L/C tersebut dilakukan sesuai dengan prinsip syariah, DSN-MUI memandang perlu menetapkan fatwa tentang Letter Of Credit (L/C) dengan Akad Kafalah bil Ujrah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Kahfi [18]: 19:",
+      "arab": "فَابْعَثُوْا أَحَدَكُمْ بِوَرِقِكُمْ هذِهِ إِلَى الْمَدِيْنَةِ فَلْيَنْظُرْ أَيُّهَا أَزْكَى طَعَامًا فَلْيَأْتِكُمْ بِرِزْقٍ مِنْهُ وَلْيَتَلَطَّفْ وَلاَ يُشْعِرَنَّ بِكُمْ أَحَدًا (الكهف:19)",
+      "terjemah": "\"Maka suruhlah salah seorang di antara kamu pergi ke kota dengan membawa uang perakmu ini. Dan hendaklah ia lihat manakah makanan yang lebih baik, maka hendaklah ia membawa makanan yang lebih baik bagimu, dan hendaklah ia berlaku lemah lembut, dan janganlah sekali-kali menceritakan halmu kepada seseorangpun \"."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Qashash [28]: 26:",
+      "arab": "قاَلَتْ اِحْدَاهُمَا يَآ أَبَتِ اسْتَئْجِرْهُ إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِيْنُ (القصص: 26)",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata : Hai ayahku ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dipercaya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Yusuf [12]: 72:",
+      "arab": "قَالُوْا نَفْقِدُ صُوَاعَ الْمَلِكِ وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيْرٍ وَأَنَا بِهِ زَعِيْمٌ.",
+      "terjemah": "\"Penyeru-penyeru itu berseru: 'Kami kehilangan piala Raja; dan barang siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 2:",
+      "arab": "وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى، وَلاَ تَعَاوَنُوْا عَلَى اْلإِثْمِ وَالْعُدْوَانِ.",
+      "terjemah": "\"Dan tolong-menolonglah dalam (mengerjakan) kebajikan dan taqwa, dan janganlah tolong-menolong dalam (mengerjakan) dosa dan pelanggaran.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Bukhari dari Salamah bin Akwa':",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ أُتِيَ بِجَنَازَةٍ لِيُصَلِّيَ عَلَيْهَا، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: لاَ، فَصَلَّى عَلَيْهِ، ثُمَّ أُتِيَ بِجَنَازَةٍ أُخْرَى، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: نَعَمْ، قَالَ: صَلُّوْا عَلَى صَاحِبِكُمْ، قَالَ أَبُوْ قَتَادَةَ: عَلَيَّ دَيْنُهُ يَارَسُوْلَ اللهِ، فَصَلَّى عَلَيْهِ.",
+      "terjemah": "\"Telah dihadapkan kepada Rasulullah SAW jenazah seorang laki-laki untuk disalatkan. Rasulullah SAW bertanya, 'Apakah ia mempunyai utang?' Sahabat menjawab, 'Tidak'. Maka, beliau men-salatkannya. Kemudian dihadapkan lagi jenazah lain, Rasulullah pun bertanya, 'Apakah ia mempunyai utang?' Sahabat menjawab, 'Ya'. Rasulullah berkata, 'Salatkanlah temanmu itu' (beliau sendiri tidak mau mensalatkannya). Lalu Abu Qatadah berkata, 'Saya menjamin utangnya, ya Rasulullah'. Maka Rasulullah pun mensalatkan jenazah tersebut.\" (HR. Bukhari dari Salamah bin Akwa')."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim, Abu Dawud, al-Tirmidzi, dan Ibn Majah dari Abu Hurairah, Nabi SAW bersabda:",
+      "arab": "وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَاكَانَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ.",
+      "terjemah": "\"Allah menolong hamba selama hamba menolong saudaranya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Tirmidzi dan Ibn Majah dari 'Amr bin 'Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ مَا لَمْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, segala bentuk mu'amalah boleh dilakukan sepanjang tidak ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُزَالُ",
+      "terjemah": "\"Bahaya (beban berat) harus dihilangkan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama, antara lain Mushthafa 'Abdullah al-Hamsyari sebagaimana dikutip oleh Syaikh 'Athiyah Shaqr, dalam kitab Ahsan al-Kalam fi al-Fatawa wa al-Ahkam, jilid 5, hal. 542-543: إِنَّ اْلإِعْتِمَادَاتِ الْمُسْتَنَدِيَّةَ الَّتِيْ يَتَعَهَّدُ فِيْهَا الْبَنْكُ لِلْمُصَدِّرِ بِدَفْعِ الْمُسْتَحَقَّاتِ لَهُ عَلَى الْمُسْتَوْرِدِ جَائِزَةٌ، وَاْلأَجْرُ الَّذِيْ يُؤْخَذُ فِيْ مُقَابِلِهَا جَائِزٌ. وَخَرَّجَ الْجَوَازَ عَلَى أَنَّ طَبِيْعَةَ هَذَا التَّعَامُلِ تَدُوْرُ بَيْنَ الْوَكَالَةِ وَالْحَوَالَةِ وَالضَّمَانِ. وَالْوَكَالَةُ بِأَجْرٍ لاَ حُرْمَةَ فِيْهَا، وَكَذَلِكَ الْحَوَالَةُ بِأَجْرٍ. وَالضَّمَانُ بِأَجْرٍ خَرَّجَهُ عَلَى ثَمَنِ الْجَاهِ الَّذِيْ قِيْلَ فِيْهِ بِالْحُرْمَةِ وَبِالْكَرَاهَةِ، وَقَالَ بِجَوَازِهِ الشَّافِعِيَّةُ، كَمَا خَرَّجَهُ عَلَى الْجُعَالَةِ الَّتِيْ أَجَازَهَا الشَّافِعِيَّةُ أَيْضًا. وَتَحَدَّثَ عَنْ خِطَابَاتِ الضَّمَانِ وَأَنْوَاعِهَا، وَهِيَ الَّتِيْ يَتَعَهَّدُ فِيْهَا الْبَنْكُ بِمَكْتُوْبٍ يُرْسِلُهُ --بِنَاءً عَلَى طَلَبِ عَمِيْلِهِ-- إِلَى دَائِنِ الْعَمِيْلِ يَضْمَنُ فِيْهِ تَنْفِيْذَ الْعَمِيْلِ لاِلْتِزَامَاتِهِ، وَقَالَ إِنَّهَا جَائِزَةٌ. وَخَرَّجَ ذَلِكَ عَلَى أَنَّهَا وَكَالَةٌ أَوْ كَفَالَةٌ، وَهُمَا جَائِزَتَانِ، وَالْعُمُوْلَةُ عَلَيْهِمَا لاَ حُرْمَةَ فِيْهَا. وَاعْتَمَدَ فِيْ دِرَاسَتِهِ عَلَى الْمَرَاجِعِ وَالْمَصَادِرِ الاِقْتِصَادِيَّةِ وَعَلَى كُتُبِ الْفِقْهِ فِي الْمَذََاهِبِ الْمُخْتَلِفَةِ. \"Letter of Credit (L/C) yang berisi ketetapan bahwa bank berjanji kepada eksportir untuk membayar hak-haknya (eksportir) atas importir adalah boleh. Upah yang diterima oleh bank sebagai imbalan atas penerbitan L/C adalah boleh. Hukum \"boleh\" ini oleh Muhsthafa al-Hamsyari didasarkan pada karakteristik muamalah L/C tersebut yang berkisar pada akad wakalah, hawalah dan dhaman (kafalah). Wakalah dengan imbalan (fee) tidak haram; demikian juga (tidak haram) hawalah dengan imbalan. Adapun dhaman (kafalah) dengan imbalan oleh Musthafa al-Hamsyari disandarkan pada imbalan atas jasa jah (dignity, kewibawaan) yang menurut mazhab Syafi'i, hukumnya boleh (jawaz) walaupun menurut beberapa pendapat yang lain hukumnya haram atau makruh. Musthafa al-Hamsyari juga menyandarkan dhaman (kafalah) dengan imbalan pada ju'alah yang dibolehkan oleh madzhab Syafi'i. Mushthafa 'Abdullah al-Hamsyari juga berpendapat tentang bank garansi dan berbagai jenisnya. Bank garansi adalah dokumen yang diberikan oleh bank --atas permohonan nasabahnya-- yang berisi jaminan bank bahwa bank akan memenuhi kewajiban-kewajiban nasabahnya terhadap rekanan nasabah. Musthafa menyatakan bahwa bank garansi hukumnya boleh. Bank garansi tersebut oleh Musthafa disejajarkan dengan wakalah atau kafalah; dan kedua akad ini hukumnya boleh. Demikian juga pengambilan imbalan (fee) atas kedua akad itu tidak diharamkan.",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Rabu, 13 Jumadil Awal 1428 H. / 30 Mei 2007."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini, yang dimaksud dengan",
+      "butir": [
+        "Kafalah adalah akad penjaminan yang diberikan oleh penanggung (kafil) kepada pihak ketiga (makful lahu) untuk memenuhi kewajiban pihak kedua atau yang ditanggung (makful 'anhu, ashil);",
+        "L/C Akad Kafalah Bil Ujrah adalah penjaminan yang diberikan oleh LKS atas transaksi perdagangan ekspor impor yang dilakukan oleh nasabah berdasarkan akad Kafalah, dan atas jasa penjaminan tersebut LKS memperoleh fee (ujrah)."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Hukum Transaksi L/C ekspor impor boleh menggunakan akad Kafalah bil Ujrah."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "butir": [
+        "Seluruh rukun dan syarat akad Kafalah Bil Ujrah dalam fatwa ini merujuk pada fatwa No.11/DSN-MUI/IV/2000 tentang Kafalah.",
+        "Penerapan akad Kafalah dalam transaksi L/C ekspor maupun impor merujuk kepada fatwa No.34/DSN-MUI/IX/2002 tentang Letter of Credit (L/C) Impor Syariah dan fatwa No.35/DSN-MUI/IX/2002 tentang Letter of Credit (L/C) Ekspor Syariah.",
+        "Fee atas transaksi akad Kafalah harus disepakati dan dituangkan di dalam akad."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzWUlEak9mS3J1RnM/view?usp=sharing&#038;resourcekey=0-erDk0ffo1j78vI9ZUUF8Ng",
+    "sha256": "a666f8339b1f67bc283ac85f2a1a8d9bed215998546ed2f1968a2049ce48a13d",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/letter-of-credit-lc-dengan-akad-kafalah-bil-ujrah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "lembaga": "DSN",
+  "id": "028-2002",
+  "nomor": "28/DSN-MUI/III/2002",
+  "tema": null,
+  "judul": "Jual Beli Mata Uang (al-Sharf)",
+  "tanggal_masehi": "2002-03-28",
+  "tanggal_hijriah": "14 Muharram 1423 H",
+  "industri": [
+    "umum"
+  ],
+  "akad": [
+    "sharf"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam sejumlah kegiatan untuk memenuhi berbagai keperluan, seringkali diperlukan transaksi jual-beli mata uang (al-sharf), baik antar mata uang sejenis maupun antar mata uang berlainan jenis;",
+    "bahwa dalam 'urf tijari (tradisi perdagangan) transak-si jual-beli mata uang dikenal beberapa bentuk transaksi yang status hukumnya dalam pandang ajaran Islam berbeda antara satu bentuk dengan bentuk lain;",
+    "bahwa agar kegiatan transaksi tersebut dilakukan sesuai dengan ajaran Islam, DSN memandang perlu menetapkan fatwa tentang al-sharf untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Baqarah [2]: 275:",
+      "arab": "… وَأَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا …",
+      "terjemah": "\"… Dan Allah telah menghalalkan jual beli dan mengharamkan riba ….\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat al-Baihaqi dan Ibnu Majah dari Abu Sa'id al-Khudri:",
+      "arab": "أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: إِنِّمَا الْبَيْعُ عَنْ تَرَاضٍ، (رواه البيهقي وابن ماجه وصححه ابن حبان)",
+      "terjemah": "Rasulullah SAW bersabda, \"Sesungguhnya jual beli itu hanya boleh dilakukan atas dasar kerelaan (antara kedua belah pihak)\" (HR. al-Baihaqi dan Ibnu Majah, dan dinilai shahih oleh Ibnu Hibban)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Muslim, Abu Daud, Tirmizi, Nasa'i, dan Ibn Majah, dengan teks Muslim dari 'Ubadah bin Shamit, Nabi s.a.w. bersabda:",
+      "arab": "الذَّهَبُ بِالذَّهَبِ وَالْفِضَّةُ بِالْفِضَّةِ وَالْبُرُّ بِالْبُرِّ وَالشَّعِيرُ بِالشَّعِيرِ وَالتَّمْرُ بِالتَّمْرِ وَالْمِلْحُ بِالْمِلْحِ مِثْلاً بِمِثْلٍ، سَوَاءً بِسَوَاءٍ، يَدًا بِيَدٍ، فَإِذَا اخْتَلَفَتْ هَذِهِ اْلأَصْنَافُ فَبِيْعُوْا كَيْفَ شِئْتُمْ إِذَا كَانَ يَدًا بِيَدٍ.",
+      "terjemah": "\"(Juallah) emas dengan emas, perak dengan perak, gandum dengan gandum, sya'ir dengan sya'ir, kurma dengan kurma, dan garam dengan garam (dengan syarat harus) sama dan sejenis serta secara tunai. Jika jenisnya berbeda, juallah sekehendakmu jika dilakukan secara tunai.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Muslim, Tirmidzi, Nasa'i, Abu Daud, Ibnu Majah, dan Ahmad, dari Umar bin Khatthab, Nabi s.a.w. bersabda:",
+      "arab": "الذَّهَبُ بِالْوَرِقِ رِبًا إِلاَّ هَاءَ وَهَاءَ ...",
+      "terjemah": "\"(Jual beli) emas dengan perak adalah riba kecuali (dilakukan) secara tunai.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Muslim dari Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "لاَ تَبِيْعُوا الذَّهَبَ بِالذَّهَبِ إِلاَّ مِثْلاً بِمِثْلٍ وَلاَ تُشِفُّوْا بَعْضَهَا عَلَى بَعْضٍ، وَلاَ تَبِيْعُوا الْوَرِقَ بِالْوَرِقِ إِلاَّ مِثْلاً بِمِثْلٍ وَلاَ تُشِفُّوا بَعْضَهَا عَلَى بَعْضٍ، وَلاَ تَبِيْعُوا مِنْهَا غَائِبًا بِنَاجِزٍ.",
+      "terjemah": "\"Janganlah kamu menjual emas dengan emas kecuali sama (nilainya) dan janganlah menambahkan sebagian atas sebagian yang lain; janganlah menjual perak dengan perak kecuali sama (nilainya) dan janganlah menambahkan sebagian atas sebagian yang lain; dan janganlah menjual emas dan perak tersebut yang tidak tunai dengan yang tunai.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Muslim dari Bara' bin 'Azib dan Zaid bin Arqam:",
+      "arab": "نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْوَرِقِ بِالذَّهَبِ دَيْنًا.",
+      "terjemah": "\"Rasulullah saw melarang menjual perak dengan emas secara piutang (tidak tunai).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Tirmidzi dari 'Amr bin 'Auf al-Muzani, Nabi s.a.w. bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma'. Ulama sepakat (ijma') bahwa akad al-sharf disyari'at-kan dengan syarat-syarat tertentu.",
+      "arab": "",
+      "terjemah": ""
+    }
+  ],
+  "memperhatikan": [
+    "Surat dari pimpinan Unit Usaha Syariah Bank BNI Nomor: UUS/2/878.",
+    "Pendapat peserta Rapat Pleno DSN pada hari Kamis, tanggal 14 Muharram 1423 H/ 28 Maret 2002 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum. Transaksi jual beli mata uang pada prinsipnya boleh dengan ketentuan sebagai berikut",
+      "butir": [
+        "Tidak untuk spekulasi (untung-untungan)",
+        "Ada kebutuhan transaksi atau untuk berjaga-jaga (simpanan)",
+        "Apabila transaksi dilakukan terhadap mata uang sejenis maka nilainya harus sama dan secara tunai (at-taqabudh).",
+        "Apabila berlainan jenis maka harus dilakukan dengan nilai tukar (kurs) yang berlaku pada saat transaksi dilakukan dan secara tunai."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Jenis-jenis Transaksi Valuta Asing.",
+      "butir": [
+        "Transaksi Spot, yaitu transaksi pembelian dan pen-jualan valuta asing (valas) untuk penyerahan pada saat itu (over the counter) atau penyelesaiannya paling lambat dalam jangka waktu dua hari. Hukumnya adalah boleh, karena dianggap tunai, sedangkan waktu dua hari dianggap sebagai proses penyelesaian yang tidak bisa dihindari (مِمَّا لاَ بُدّ منه) dan merupakan transaksi internasional.",
+        "Transaksi Forward, yaitu transaksi pembelian dan penjualan valas yang nilainya ditetapkan pada saat sekarang dan diberlakukan untuk waktu yang akan datang, antara 2 x 24 jam sampai dengan satu tahun. Hukumnya adalah haram, karena harga yang diguna-kan adalah harga yang diperjanjikan (muwa'adah) dan penyerahannya dilakukan di kemudian hari, padahal harga pada waktu penyerahan tersebut belum tentu sama dengan nilai yang disepakati, kecuali dilakukan dalam bentuk forward agreement untuk kebutuhan yang tidak dapat dihindari (lil hajah).",
+        "Transaksi Swap, yaitu suatu kontrak pembelian atau penjualan valas dengan harga spot yang dikombinasi-kan dengan pembelian antara penjualan valas yang sama dengan harga forward. Hukumnya haram, karena mengandung unsur maisir (spekulasi).",
+        "Transaksi Option, yaitu kontrak untuk memperoleh hak dalam rangka membeli atau hak untuk menjual yang tidak harus dilakukan atas sejumlah unit valuta asing pada harga dan jangka waktu atau tanggal akhir tertentu. Hukumnya haram, karena mengandung unsur maisir (spekulasi)."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan keten-tuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzbVd5VE5WV1ZqcW8/view?usp=sharing&#038;resourcekey=0-Hy7g6_DjIQN0EdnGdfJTpg",
+    "sha256": "1d0d50c5a08dd8165d26781d7a1b4b6039f69bb7ca24467b3db2d6cb62a8d283",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/jual-beli-mata-uang-al-sharf"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

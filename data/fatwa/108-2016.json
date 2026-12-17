@@ -1,0 +1,281 @@
+{
+  "lembaga": "DSN",
+  "id": "108-2016",
+  "nomor": "108/DSN-MUI/X/2016",
+  "tema": null,
+  "judul": "Pedoman Penyelenggaraan Pariwisata Berdasarkan Prinsip Syariah",
+  "tanggal_masehi": "2016-10-01",
+  "tanggal_hijriah": "29 Dzulhijjah 1436 H",
+  "industri": [
+    "bisnis-riil"
+  ],
+  "akad": [
+    "ijarah",
+    "jualah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa saat ini sektor periwisata berbasis syariah mulai berkembang di dunia termasuk Indonesia, sehingga memerlukan pedoman penyelenggaraan pariwisata berdasarkan prinsip syariah;",
+    "bahwa ketentuan hukum mengenai pedoman penyelenggaraan pariwisata berdasarkan prinsip syariah belum diatur dalam fatwa DSN-MUI;",
+    "bahwa atas dasar pertimbangan huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang pedoman penyelenggaraan pariwisata berdasarkan prinsip syariah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Mulk (67): 15:",
+      "arab": "هُوَ الَّذِيْ جَعَلَ لَكُمُ الْأَرْضَ ذَلُوْلاً فَامْشُوْا فِي مَنَاكِبِهَا وَكُلُوْا مِن رِّزْقِهِ وَإِلَيْهِ النُّشُوْرُ.",
+      "terjemah": "\"Dialah yang menjadikan bumi itu mudah bagi kamu, maka berjalanlah di segala penjurunya dan makanlah sebagian dari rezeki-Nya. Dan hanya kepada-Nya-lah kamu (kembali setelah) dibangkitkan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Nuh (71): 19-20:",
+      "arab": "وَاللَّهُ جَعَلَ لَكُمُ الْأَرْضَ بِسَاطاً لِتَسْلُكُوا مِنْهَا سُبُلاً فِجَاجاً .",
+      "terjemah": "\"Dan Allah menjadikan bumi untukmu sebagai hamparan, supaya kamu melakukan perjalanan di bumi yang luas itu.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Rum (30): 9:",
+      "arab": "أَوَلَمْ يَسِيرُوا فِي الْأَرْضِ فَيَنْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الَّذِينَ مِنْ قَبْلِهِمْ كَانُوا أَشَدَّ مِنْهُمْ قُوَّةً وَأَثَارُوا الْأَرْضَ وَعَمَرُوهَا أَكْثَرَ مِمَّا عَمَرُوهَا وَجَاءَتْهُمْ رُسُلُهُمْ بِالْبَيِّنَاتِ فَمَا كَانَ اللهُ لِيَظْلِمَهُمْ وَلَكِنْ كَانُوا أَنْفُسَهُمْ يَظْلِمُونَ.",
+      "terjemah": "\"Dan apakah mereka tidak mengadakan perjalanan di muka bumi dan memperhatikan bagaimana akibat (yang diderita) oleh orang-orang sebelum mereka? orang-orang itu adalah lebihkuat dari mereka (sendiri) dan telah mengolah bumi (tanah) serta memakmurkannya lebih banyak dari apa yang telah mereka makmurkan. Dan telah datang kepada mereka rasul-rasul mereka dengan membawa bukti-bukti yang nyata. Maka Allah sekali-kali tidak berlaku zalim kepada mereka, akan tetapi merekalah yang berlaku zalim kepada diri sendiri.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Ankabut (29): 20:",
+      "arab": "قُلْ سِيرُوا فِي الْأَرْضِ فَانظُرُوا كَيْفَ بَدَأَ الْخَلْقَ ثُمَّ اللهُ يُنشِئُ النَّشْأَةَ الْآخِرَةَ إِنَّ اللهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+      "terjemah": "Katakanlah: \"Berjalanlah di (muka) bumi, maka perhatikanlah bagaimana Allah menciptakan (manusia) dari permulaannya, kemudian Allah menjadikannya sekali lagi.Sesungguhnya Allah Maha Kuasa atas segala sesuatu.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Jumu'ah (62): 10:",
+      "arab": "فَإِذَا قُضِيَتِ الصَّلَاةُ فَانْتَشِرُوا فِي الْأَرْضِ وَابْتَغُوْا مِنْ فَضْلِ اللهِ وَاذْكُرُوا اللهَ كَثِيرًا لَعَلَّكُمْ تُفْلِحُونَ.",
+      "terjemah": "\"Apabila telah ditunaikan shalat, maka bertebaranlah kamu di muka bumi; dan carilah karunia Allah dan ingatlah Allah banyak-banyak supaya kamu beruntung.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ahmad:",
+      "arab": "عَنْ أَبِي هُرَيْرَةَ أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ سَافِرُوا تَصِحُّوا وَاغْزُوا تَسْتَغْنُوا.",
+      "terjemah": "“Dari Abi Hurairah, bahwasanya Nabi saw. bersabda: Bepergianlah kalian niscaya kalian menjadi sehat dan berperanglah niscaya kalian akan tercukupi.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat al-Baihaqi:",
+      "arab": "عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ عَنْهُمَا قَالَ: قَالَ رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: سَافِرُوْا تَصِحُّوْا وَتَغْنَمُوْا",
+      "terjemah": "“Dari Ibnu Abbas ra. Berkata, bahwa Rasulullah saw. bersabda: Bepergianlah, kalian akan sehat dan tercukupi.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Abdu al-Razzaq:",
+      "arab": "عَنْ مَعْمَرٍ عَنِ ابْنِ طَاوُوْسٍ عَنْ أَبِيْهِ قَالَ: قَالَ عُمَرُ: سَافِرُوْا تَصِحُّوْا وَتُرْزَقُوْا",
+      "terjemah": "“Dari Ma’mar, dari Thawus dari ayahnya, berkata: bahwa Umar berkata: Bepergianlah, kalian akan sehat dan akan mendapat rezeki.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat al-Bukhari dan Muslim:",
+      "arab": "عَنْ عَبْدِ اللهِ بْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا :أَنَّ رَسُوْلَ الله – صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ – قَالَ: لَا تَدْخُلُوْا عَلَى هَؤُلَاءِ الْمُعَذَّبِيْنَ إِلَّا أَنْ تَكُوْنُوْا بَاكِيْنَ؛ فَإِنْ لَمْ تَكُوْنُوْا بَاكِيْنَ فَلَا تَدْخُلُوْا عَلَيْهِمْ لَا يُصِيْبُكُمْ مَا أَصَابَهُمْ",
+      "terjemah": "“Janganlah kalian masuk ke tempat satu kaum yang mendapat azab kecuali kalian dalam keadaan menangis (di tempat tersebut). Jika tidak bisa menangis, maka janganlah kamu masuk ke mereka, agar kalian tidak tertimpa musibah yang menimpa mereka (kaum Tsamud).”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "أ‌. الأَصْلُ فِي الْمُعَامَلاَتِ اَلْإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى التَّحْرِيْمِ.\nب‌. الْأَمْرُ إِذَا ضَاقَ اتَّسَعَ\nت‌. دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ\nث‌. مَا حَرُمَ فِعْلُهُ حَرُمَ طَلَبُهُ",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat diperbolehkan kecuali ada dalil yang mengharamkannya.”\n“Apabila sempit suatu urusan, maka (urusan itu) menjadi luas.”\n“Mencegah kerugian lebih didahulukan daripada mengambil maslahat.”\n“Sesuatu yang haram dikerjakan maka haram juga diminta/ dicari.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Al-Qasimi dalam Mahasin al-Ta’wil, ketika menjelaskan kata سِيرُوا pada Q.S. Al-Naml (27): 69, berkata:",
+      "arab": "هُمُ السَّائِرُوْنَ الذَاهِبُوْنَ فِي الدِّيَارِ لِأَجْلِ اْلوُقُوْفِ عَلَى اْلآثَارِ، تَوَصُّلاً لِلْعِظَةِ بِهَا وَاْلاِعْتِبَارِ وَلِغَيْرِهَا مِنَ اْلفَوَائِد.",
+      "terjemah": "“Mereka (yang diperintahkan bepergian) adalah orang-orang yang bepergian ke berbagai tempat untuk melihat peninggalan bersejarah dalam rangka mengambil pelajaran dan manfaat lain.”"
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "Ibn ‘Abidin dalam Radd al-Muhtar:",
+      "arab": "الأَصْلُ... وَفِي السَّفَرِ الإِبَاحَةُ إِلَّا بِعَارِضٍ نَحْوِ حَجٍّ أَوْ جِهَادٍ فَيَكُوْنَ طَاعَةً، أَوْ نحوِ قَطْعِ طَرِيْقٍ فَيَكُوْنَ مَعْصِيَّة",
+      "terjemah": "“(Hukum asal) bepergian adalah mubah kecuali disebabkan kondisi lain seperti haji atau jihad, maka menjadi ibadah (ketaatan), atau untuk tujuan merampok maka bepergian termasuk maksiat.”"
+    }
+  ],
+  "memperhatikan": [
+    "Fatwa MUI No. 287 tahun 2001 tentang Pornografi dan Pornoaksi;",
+    "Fatwa MUI No. 6/MUNAS VII/MUI/10/2005 tentang Kriteria Maslahat;",
+    "Fatwa MUI tentang Panti Pijat tanggal 19 Juli 1982;",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Sabtu, tanggal 01 Oktober 2016 di Bogor;"
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Wisata adalah kegiatan perjalanan yang dilakukan oleh seseorang atau sekelompok orang dengan mengunjungi tempat tertentu untuk tujuan rekreasi, pengembangan pribadi, atau mempelajari keunikan daya tarik wisata yang dikunjungi dalam jangka waktu sementara;",
+        "Wisata Syariah adalah wisata yang sesuai dengan prinsip syariah;",
+        "Pariwisata adalah berbagai macam kegiatan wisata dan didukung berbagai fasilitas serta layanan yang disediakan oleh masyarakat, pengusaha, pemerintah dan pemerintah daerah;",
+        "Pariwisata Syariah adalah pariwisata yang sesuai dengan prinsip syariah;",
+        "Destinasi Wisata Syariah adalah kawasan geografis yang berada dalam satu atau lebih wilayah administratif yang di dalamnya terdapat daya tarik wisata, fasilitas ibadah dan umum, fasilitas pariwisata, aksesibilitas, serta masyarakat yang saling terkait dan melengkapi terwujudnya kepariwisataan yang sesuai dengan prinsip syariah;",
+        "Wisatawan adalah orang yang melakukan wisata;",
+        "Biro Perjalanan Wisata Syariah (BPWS) adalah kegiatan usaha yang bersifat komersial yang mengatur, dan menyediakan pelayanan bagi seseorang atau sekelompok orang, untuk melakukan perjalanan dengan tujuan utama berwisata yang sesuai dengan prinsip syariah;",
+        "Pemandu Wisata adalah orang yang memandu dalam pariwisata syariah;",
+        "Pengusaha Pariwisata adalah orang atau sekelompok orang yang melakukan kegiatan usaha pariwisata;",
+        "Usaha Hotel Syariah adalah penyediaan akomodasi berupa kamar-kamar di dalam suatu bangunan yang dapat dilengkapi dengan jasa pelayanan makan dan minum, kegiatan hiburan dan atau fasilitas lainnya secara harian dengan tujuan memperoleh keuntungan yang dijalankan sesuai prinsip syariah;",
+        "Kriteria Usaha Hotel Syariah adalah rumusan kualifikasi dan/atau klasifikasi yang mencakup aspek produk, pelayanan, dan pengelolaan;",
+        "Terapis adalah pihak yang melakukan spa, sauna, dan/atau massage;",
+        "Akad ijarah adalah akad pemindahan hak guna (manfaat) atas suatu barang atau jasa dalam waktu tertentu dengan pembayaran atau upah;",
+        "Akad wakalah bil ujrah adalah akad pemberian kuasa yang disertai dengan ujrah dari hotel syariah kepada BPWS untuk melakukan pemasaran.",
+        "Akad ju'alah adalah janji atau komitmen (iltizam) perusahaan untuk memberikan imbalan (reward/'iwadh/ju'l) tertentu kepada pekerja ('amil) atas pencapaian hasil (prestasi/natijah) yang ditentukan dari suatu pekerjaan (obyek akad ju'alah)."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Hukum Penyelenggaraan pariwisata berdasarkan prinsip syariah boleh dilakukan dengan syarat mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Prinsip Umum Penyelenggaraan Pariwisata Syariah Penyelenggaraan wisata wajib",
+      "pengantar": null,
+      "butir": [
+        "Terhindar dari kemusyrikan, kemaksiatan, kemafsadatan, tabdzir/israf, dan kemunkaran;",
+        "Menciptakan kemaslahatan dan kemanfaatan baik secara material maupun spiritual."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Para Pihak dan Akad",
+      "pengantar": null,
+      "butir": [
+        "Pihak-pihak yang Berakad Pihak-pihak dalam penyelenggaraan Pariwisata Syariah adalah:\na. Wisatawan;\nb. Biro Perjalanan Wisata Syariah (BPWS);\nc. Pengusaha Pariwisata;\nd. Hotel syariah;\ne. Pemandu Wisata;\nf. Terapis.",
+        "Akad antar Pihak\na. Akad antara Wisatawan dengan BPWS adalah akad ijarah;\nb. Akad antara BPWS dengan Pemandu Wisata adalah akad ijarah atau ju'alah;\nc. Akad antara Wisatawan dengan Pengusaha Pariwisata adalah ijarah;\nd. Akad antara hotel syariah dengan wisatawan adalah akad ijarah;\ne. Akad antara hotel syariah dengan BPWS untuk pemasaran adalah akad wakalah bil ujrah;\nf. Akad antara Wisatawan dengan Terapis adalah akad ijarah;\ng. Akad untuk penyelenggaraan asuransi wisata, penyimpanan dan pengelolaan serta pengembangan dana pariwisata wajib menggunakan akad-akad yang sesuai fatwa dengan DSN-MUI dan peraturan perundang-undangan yang berlaku."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Hotel Syariah",
+      "pengantar": null,
+      "butir": [
+        "Hotel syariah tidak boleh menyediakan fasilitas akses pornografi dan tindakan asusila;",
+        "Hotel syariah tidak boleh menyediakan fasilitas hiburan yang mengarah pada kemusyrikan, maksiat, pornografi dan/atau tindak asusila;",
+        "Makanan dan minuman yang disediakan hotel syariah wajib telah mendapat sertifikat halal dari MUI;",
+        "Menyediakan fasilitas, peralatan dan sarana yang memadai untuk pelaksanaan ibadah, termasuk fasilitas bersuci;",
+        "Pengelola dan karyawan/karyawati hotel wajib mengenakan pakaian yang sesuai dengan syariah;",
+        "Hotel syariah wajib memiliki pedoman dan/atau panduan mengenai prosedur pelayanan hotel guna menjamin terselenggaranya pelayanan hotel yang sesuai dengan prinsip syariah;",
+        "Hotel syariah wajib menggunakan jasa Lembaga Keuangan Syariah dalam melakukan pelayanan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan terkait Wisatawan Wisatawan wajib memenuhi ketentuan-ketentuan berikut",
+      "pengantar": null,
+      "butir": [
+        "Berpegang teguh pada prinsip-prinsip syariah dengan menghindarkan diri dari syirik, maksiat, munkar, dan kerusakan (fasad);",
+        "Menjaga kewajiban ibadah selama berwisata;",
+        "Menjaga akhlak mulia;",
+        "Menghindari destinasi wisata yang bertentangan dengan prinsip-prinsip syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Destinasi wisata wajib diarahkan pada ikhtiar untuk:\na. Mewujudkan kemaslahatan umum;\nb. Pencerahan, penyegaran dan penenangan;\nc. Memelihara amanah, keamanan dan kenyamanan;\nd. Mewujudkan kebaikan yang bersifat universal dan inklusif;\ne. Memelihara kebersihan, kelestarian alam, sanitasi, dan lingkungan;\nf. Menghormati nilai-nilai sosial-budaya dan kearifan lokal yang tidak melanggar prinsip syariah.",
+        "Destinasi wisata wajib memiliki:\na. Fasilitas ibadah yang layak pakai, mudah dijangkau dan memenuhi persyaratan syariah;\nb. Makanan dan minuman halal yang terjamin kehalalannya dengan Sertifikat Halal MUI.",
+        "Destinasi wisata wajib terhindar dari:\na. Kemusyrikan dan khurafat;\nb. Maksiat, zina, pornografi, pornoaksi, minuman keras, narkoba dan judi;\nc. Pertunjukan seni dan budaya serta atraksi yang bertentangan prinsip-prinsip syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Ketentuan Spa, Sauna dan Massage Spa, sauna, dan massage yang dilakukan wajib memenuhi ketentuan berikut",
+      "pengantar": null,
+      "butir": [
+        "Menggunakan bahan yang halal dan tidak najis yang terjamin kehalalannya dengan Sertifikat Halal MUI;",
+        "Terhindar dari pornoaksi dan pornografi;",
+        "Terjaganya kehormatan wisatawan;",
+        "Terapis laki-laki hanya boleh melakukan spa, sauna, dan massage kepada wisatawan laki-laki; dan terapis wanita hanya boleh melakukan spa, sauna, dan massage kepada wisatawan wanita;",
+        "Tersedia sarana yang memudahkan untuk melakukan ibadah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesembilan",
+      "judul": "Ketentuan terkait Biro Perjalanan Wisata Syariah Biro Perjalanan Wisata Syariah wajib memenuhi ketentuan-ketentuan berikut",
+      "pengantar": null,
+      "butir": [
+        "Menyelenggarakan paket wisata yang sesuai dengan prinsip-prinsip syariah;",
+        "Memiliki daftar akomodasi dan destinasi wisata yang sesuai dengan prinsip-prinsip syariah.",
+        "Memiliki daftar penyedia makanan dan minuman halal yang memiliki Sertifikat Halal MUI.",
+        "Menggunakan jasa Lembaga Keuangan Syariah dalam melakukan pelayanan jasa wisata, baik bank, asuransi, lembaga pembiayaan, lembaga penjaminan, maupun dana pensiun;",
+        "Mengelola dana dan investasinya wajib sesuai dengan prinsip syariah;",
+        "Wajib memiliki panduan wisata yang dapat mencegah terjadinya tindakan syirik, khurafat, maksiat, zina, pornografi, pornoaksi, minuman keras, narkoba dan judi."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesepuluh",
+      "judul": "Ketentuan terkait Pemandu Wisata Syariah Pemandu Wisata Syariah wajib memenuhi ketentuan-ketentuan berikut",
+      "pengantar": null,
+      "butir": [
+        "Memahami dan mampu melaksanakan nilai-nilai syariah dalam menjalankan tugas; terutama yang berkaitan dengan fikih pariwisata;",
+        "Berakhlak mulia, komunikatif, ramah, jujur dan bertanggungjawab;",
+        "Memiliki kompetensi kerja sesuai standar profesi yang berlaku yang dibuktikan dengan sertifikat;",
+        "Berpenampilan sopan dan menarik sesuai dengan nilai dan prinsip-prinsip syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesebelas",
+      "judul": "Penutup",
+      "pengantar": null,
+      "butir": [
+        "Pelaksanaan fatwa ini diatur lebih lanjut dalam Pedoman Implementasi Fatwa;",
+        "Apabila terjadi perselisihan di antara para pihak dalam penyelenggaraan pariwisata berdasarkan prinsip syariah, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku setelah tidak tercapai kesepakatan melalui musyawarah;",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzV0dPcEdtd0kwN2M/view?usp=sharing&#038;resourcekey=0-ZW0VKJGV2YqoVoRC4kuszg",
+    "sha256": "c854165b20d8c9d23ea026d010f6c4adb3b4ac6ba8a16f45c7e9c610456fd263",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pedoman-penyelenggaraan-pariwisata-berdasarkan-prinsip-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 52,
+      "butir_sesudah": 52,
+      "sub_butir_terpisah": 24,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

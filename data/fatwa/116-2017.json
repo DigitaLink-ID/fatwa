@@ -1,0 +1,307 @@
+{
+  "lembaga": "DSN",
+  "id": "116-2017",
+  "nomor": "116/DSN-MUI/IX/2017",
+  "tema": null,
+  "judul": "Uang Elektronik Syariah",
+  "tanggal_masehi": "2017-09-19",
+  "tanggal_hijriah": "28 Dzulhijjah 1438 H",
+  "industri": [
+    "perbankan",
+    "fintech"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "ijarah",
+    "wadiah",
+    "jualah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa alat pembayaran berupa uang elektronik yang diterbitkan oleh bank maupun lembaga selain bank saat ini semakin berkembang di Indonesia:",
+    "bahwa masyarakat Indonesia memerlukan penjelasan mengenai ketentuan dan batasan hukum terkait uang elektronik dari segi syariah,",
+    "bahwa berdasarkan pertimbangan huruf a dan huruf b, DSN-MUI memandang perlu untuk menetapkan fatwa tentang Uang Elektronik Syariah untuk dijadikan pedoman,"
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa” (4): 58:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya ...”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Tunaikanlah akad-akad itu ...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra' (17): 34:",
+      "arab": "",
+      "terjemah": "Dan tunaikanlah janji-janji itu: sesungguhnya janji itu akan dimintai pertanggungjawaban...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian....”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Al-Kahfi (18): 19:",
+      "arab": "",
+      "terjemah": "“Maka suruhlah salah seorang di antara kamu untuk pergi ke kota dengan membawa uang perakmu ini, dan hendaklah dia lihat manakah makanan yang paling baik, maka hendaklah ia membawa makanan itu untukmu, dan hendaklah ia berlaku lemah-lembut dan janganlah sekali-kali menceritakan halmu kepada seorang pun”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Furgan (25): 67:",
+      "arab": "",
+      "terjemah": "“Dan orang-orang yang apabila membelanjakan (harta), mereka tidak berlebih-lebihan, dan tidak (pula) kikir, dan adalah (pembelanjaan itu) di tengah-tengah antara yang demikian. ”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya. '”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "\"Orang yang makan (mengambil) riba tidak dapat berdiri melainkan seperti berdirinya orang yang kemasukan syaitan lantaran (tekanan) penyakit gila. Keadaan mereka yang demikian itu adalah disebabkan mereka berkata — (berpendapat), sesungguhnya jual beli itu sama dengan riba, padahal Allah telah menghalalkan jual beli dan mengharamkan riba. Orang yang telah sampai kepadanya larangan dari Tuhannya, lalu terus berhenti (dari mengambil riba), maka baginya apa yang telah diambilnya dahulu (sebelum datang larangan): dan urusannya (terserah) kepada Allah. Orang yang mengulangi (mengambil riba), maka orang itu adalah penghuni-penghuni neraka, mereka kekal di dalamnya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 282:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Jika kamu bermu'amalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis...”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Muslim, Abu Daud, Tirmizi, Nasa'i, dan Ibn Majah, dengan teks Muslim dari “Ubadah bin Shamit:",
+      "arab": "",
+      "terjemah": "“(Jual beli/pertukaran) emas dengan emas, perak dengan perak, gandum dengan gandum, sya'ir dengan sya'ir, kurma dengan kurma, dan garam dengan garam (disyaratkan harus dalam ukuran yang) sama (jika yang dipertukarkan) satu jenis dan (harus) secara tunai. Jika jenisnya berbeda, juallah sekehendakmu jika dilakukan secara tunai.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Sa'id al-Khudri:",
+      "arab": "",
+      "terjemah": "\"Janganlah kamu menjual emas dengan emas kecuali sama (ukurannya) dan janganlah menambahkan sebagian atas sebagian yang lain, janganlah menjual perak dengan perak kecuali sama (ukurannya) dan janganlah menambahkan sebagian atas sebagian yang lain, dan janganlah menjual emas dan perak tersebut yang tidak tunai dengan yang tunai. \""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud dan Tirmidzi:",
+      "arab": "",
+      "terjemah": "“Tunaikanlah amanah (titipan) kepada yang berhak menerimanya dan janganlah berkhianat kepada orang yang menghianatimu. ”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari “Ubadah bin al-Shamit r.a., riwayat Ahmad dari Ibnu “Abbas r.a., riwayat Malik dari bapaknya Yahya al-Mazini r.a., dan riwayat al-Hakim dan al- Dar al-Outhni dari Abu Sa'id al-Khudriy r.a.:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya). \""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari kakeknya “Amr bin “Auf al- Muzani, dan riwayat al-Hakim dari kakeknya Katsir bin Abdillah bin “Amr bin “Aufr.a.:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram: dan kaum muslimin terikat dengan syarat-syarat yang mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram. ”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat “Abd ar-Razzag dari Abu Hurairah r.a. dan Abu Sa'id al-Khudri r.a.:",
+      "arab": "",
+      "terjemah": "“Barang siapa mempekerjakan pekerja, — beritahukanlah upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibn Majah dari Ibnu Umar r.a., riwayat al- Thabrani dari Jabir r.a., dan riwayat al-Baihagi dari Abu Hurairah r.a.:",
+      "arab": "",
+      "terjemah": "“Berikanlah upah kepada pekerja sebelum keringatnya kering.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim, dari “Aisyah dan dari Tsabit dari Anas:",
+      "arab": "",
+      "terjemah": "“Kalian lebih mengetahui urusan dunia kalian”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat diperbolehkan kecuali ada dalil yang mengharamkannya atau meniadakan kebolehannya ”."
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Segala dharar (bahaya/kerugian) harus dihilangkan ”."
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "SEGI YA S3 YA “Dharar (bahaya/kerugian) harus dicegah sebisa mungkin”. “Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara” (selama tidak bertentangan dengan syariat). ” IAI 3",
+      "arab": "",
+      "terjemah": "“Hukum yang didasarkan pada adat (kebiasaan) berlaku bersama adat tersebut dan batal (tidak berlaku) bersamanya ketika adat itu batal, seperti mata uang dalam muamalat...”. (Al-Garafi, Anwar al- Burug fi Anwa' al-Furug, j. 2, h. 228) S5 Ji Ae Hn 36 IP Je IA SE IS BAGS 1 Ips Ia AAN A3 AS Gas “(Dikutip) dari kitab al-Dzakhirah sebuah kaidah: Setiap hukum yang didasarkan pada suatu '“urf (tradisi) atau adat (kebiasaan masyarakat) menjadi batal (tidak berlaku) ketika adat tersebut hilang. Oleh karena itu, jika adat berubah, maka hukum pun berubah.” (Al-Taj wa al-Iklil li-Mukhtashar Khalil, j. 7, h. 68) A52 bia KI IE ALI Si “Kebijakan pemimpin terhadap rakyat harus mengikuti kepada kemashlahatan (masyarakat) ”."
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "SEGI YA S3 YA “Dharar (bahaya/kerugian) harus dicegah sebisa mungkin”. “Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara” (selama tidak bertentangan dengan syariat). ” IAI 3",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah ”."
+    }
+  ],
+  "memperhatikan": [
+    "Diriwayatkan dari Umar bin Khattab, sebagaimana dikutip dalam Tafsir al-Shan 'any, Jili 3, hal 93: Umar bin Khattab berkata “Aku berkeinginan membuat uang dirham dari kulit unta”, lalu dikatakan kepadanya “kalau begitu, tidak akan ada lagi unta..”, lalu Umar mengurungkan niatnya”",
+    "Hal. 90: masyarakat membolehkan uang dibuat dari kulit dan dijadikan sebagai alat tukar, pasti saya melarang uang kulit itu ditukar dengan emas dan perak secara tidak tunai”",
+    "Pendapat Ibnu Hazm dalam kitab A/-Muhalla, Jilid 8, hal. 477: “Segala sesuatu yang boleh diperjualbelikan boleh digunakan sebagai alat bayar, dan tidak terdapat satu nash pun yang menyatakan bahwa uang harus terbuat dari emas dan perak”",
+    "Pendapat Ibnu Taimiyah dalam Kitab Majmu' al-Fatawa, Jilid 19, hal. 251: 9 2 Ia 3 3.3 Bg 22 Abu La at wa Te SISA SISA IL Wil Yg ES AG SL “Adapun dinar dan dirham, maka tidak ada batasan secara alami maupun secara syar'i, tapi rujukannya adalah pada kebiasaan (adah) dan kesepakatan. Hal itu karena pada dasarnya tujuan orang (dalam penggunaan dinar dan dirham) tidak berhubungan dengan substansinya, tetapi tujuannya adalah agar dinar dan dirham menjadi standar bagi objek transaksi yang mereka lakukan. Fisik dinar dan dirham tidaklah dimaksudkan (bukan tujuan), tetapi hanya sebagai sarana untuk melakukan transaksi dengannya. Oleh karena itu, dinar dan dirham (hanya) berfungsi sebagai tsaman (harga, standar nilai). Berbeda dengan harta yang lain (barang): barang dimaksudkan untuk dimanfaatkan fisiknya. Oleh karena itu, barang harus diukur dengan perkara-perkara (ukuran-ukuran) yang bersifat alami atau syar'i. Sarana semata yang fisik maupun bentuknya bukan merupakan tujuan boleh digunakan untuk mencapai tujuan, seperti apa pun bentuknya.”",
+    "Uang — yang dalam literatur figh disebut dengan tsaman atau nugud (jamak dari nagd)-- didefinisikan oleh para ulama, antara lain, sebagai berikut:",
+    "uga PN INA, s0 0 Bi in n (uang) adalah segala sesuatu yang menjadi media pertukaran dan diterima secara umum, apa pun bentuk dan dalam kondisi seperti apa pun media tersebut.” (Abdullah bin Sulaiman al-Mani',",
+    "178) adalah sesuatu yang dijadikan harga (tsaman) oleh masyarakat, baik terdiri dari logam atau kertas yang dicetak maupun dari bahan lainnya, dan diterbitkan oleh lembaga keuangan pemegang otoritas.” (Muhammad Rawas Oal'ah Ji, al-Mu 'amalat al-Maliyah al-Mu 'ashirah fi Dhau' al-Figh wa al-Syari 'ah, Beirut: Dar al-Nafa'is, 1999, h. 23). 6. Surat permohonan fatwa perihal Uang elektronik yang sesuai dengan prinsip syariah dari PT Veritra Sentosa Internasional (VSI) Nomor: 043/Treni/Legal/2017 tanggal 04 April 2017. “Kajian Uang Elektronik Ditinjau dari Kesesuaian Prinsip-Prinsip Syariah” antara Tim Paytren dengan Tim Dewan Syariah Nasional-Majelis Ulama Indonesia (DSN-MUI), di Jakarta, tanggal 22 Agustus 2017. 8. Pendapat dan saran Working Group Perbankan Syariah (WGPS) yang terdiri atas DSN-MUI, OJK, DSAS-IAI, dan Mahkamah Agung, tanggal 07 September 2017 di Jakarta. 9. Pendapat peserta Rapat Pleno Dewan Syariah Nasional-Majelis Ulama Indonesia pada hari Selasa tanggal 28 Dzulhijjah 1438 H / 19 September 2017."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Uang elektronik (electronic money) adalah alat pembayaran yang memenuhi unsur-unsur berikut: a. diterbitkan atas dasar jumlah nominal uang yang disetor terlebih dahulu kepada penerbit, b. jumlah nominal uang disimpan secara elektronik dalam suatu media yang teregistrasi: c. jumlah nominal uang elektronik yang dikelola oleh penerbit bukan merupakan simpanan sebagaimana dimaksud dalam undang-undang yang mengatur mengenai perbankan, dan d. digunakan sebagai alat pembayaran kepada pedagang yang bukan merupakan penerbit uang elektronik tersebut.",
+        "Uang elektronik syariah adalah uang elektronik yang sesuai dengan prinsip-prinsip syariah.",
+        "Jumlah nominal uang elektronik adalah jumlah nominal uang yang disimpan secara elektronik yang dapat dipindahkan karena keperluan transaksi pembayaran dan/atau transfer dana.",
+        "Penerbit adalah bank atau lembaga selain bank yang menerbitkan uang elektronik.",
+        "Pemegang uang elektronik adalah pihak yang menggunakan uang elektronik.",
+        "Prinsipal adalah bank atau lembaga selain bank yang bertanggungjawab atas pengelolaan sistem dan/atau jaringan antar anggotanya yang berperan sebagai penerbit dan/atau acguirer, dalam transaksi uang elektronik yang kerja sama dengan anggotanya didasarkan atas suatu perjanjian tertulis.",
+        "Acguirer adalah bank atau lembaga selain bank yang: a. melakukan kerja sama dengan pedagang sehingga pedagang mampu memproses transaksi dari uang elektronik yang diterbitkan oleh pihak selain acguirer yang bersangkutan: dan b. bertanggungjawab atas penyelesaian pembayaran kepada pedagang.",
+        "Pedagang (merchant) adalah penjual barang dan/atau jasa yang menerima transaksi pembayaran dari Pemegang.",
+        "Penyelenggara kliring adalah bank atau lembaga selain bank yang melakukan perhitungan hak dan kewajiban keuangan masing- masing Penerbit dan/atau Acguirer dalam rangka transaksi uang",
+        "Penyelenggara penyelesaian akhir adalah bank atau lembaga selain bank yang melakukan dan bertanggungjawab terhadap penyelesaian akhir atas hak dan kewajiban keuangan masing-masing penerbit dan/atau acguirer dalam rangka transaksi uang elektronik berdasarkan hasil perhitungan dari penyelenggara kliring.",
+        "Agen Layanan Keuangan Digital (LKD) adalah pihak ketiga yang bekerjasama dengan penerbit dan bertindak untuk dan atas nama penerbit dalam memberikan layanan keuangan digital.",
+        "Akad wadi'ah adalah akad penitipan uang dari pemegang uang elektronik kepada penerbit dengan ketentuan pemegang uang elektronik dapat mengambil/menarik/menggunakan kapan saja sesuai kesepakatan.",
+        "Akad gardh adalah akad pinjaman dari pemegang uang elektronik kepada penerbit dengan ketentuan bahwa penerbit wajib mengembalikan uang yang diterimanya kepada pemegang kapan saja sesuai dengan kesepakatan.",
+        "Akad ijarah adalah akad pemindahan hak guna (manfaat) atas suatu barang atau jasa dalam waktu tertentu dengan pembayaran atau upah.",
+        "Akad ju'alah adalah akad untuk memberikan imbalan (reward/ 'iwadh//ju 'D) tertentu atas pencapaian hasil (natijah) yang ditentukan dari suatu pekerjaan.",
+        "Akad wakalah bi al-ujrah adalah akad wakalah dengan imbalan (ujrah).",
+        "Biaya layanan fasilitas uang elektronik adalah biaya yang dikenakan penerbit kepada pemegang berupa: a. biaya penggantian media uang elektronik untuk penggunaan"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pertama",
+      "judul": "kali atau penggantian media uang elektronik yang rusak",
+      "pengantar": null,
+      "butir": [
+        "atau hilang: b. biaya pengisian ulang (top up) melalui pihak lain yang bekerjasama dengan penerbit atau menggunakan delivery channel pihak lain: c. biaya tarik tunai melalui pihak lain yang bekerjasama dengan Penerbit atau menggunakan delivery channel pihak lain: dan/atau d. biaya administrasi untuk uang elektronik yang tidak digunakan dalam jangka waktu tertentu.",
+        "Riba adalah tambahan yang diberikan dalam pertukaran barang- barang ribawi (al-amwal al-ribawiyah) dan tambahan yang diberikan atas pokok utang dengan imbalan penangguhan pembayaran secara",
+        "Gharar adalah ketidakpastian dalam suatu akad, baik mengenai kualitas atau kuantitas obyek akad maupun mengenai penyerahannya.",
+        "Maysir adalah setiap akad yang dilakukan dengan tujuan yang tidak jelas, dan perhitungan yang tidak cermat, spekulasi, atau untung-",
+        "Tadlis adalah tindakan menyembunyikan kecacatan obyek akad yang dilakukan oleh penjual untuk mengelabui pembeli seolah-olah obyek akad tersebut tidak cacat.",
+        "Risywah adalah suatu pemberian yang bertujuan untuk mengambil sesuatu yang bukan haknya, membenarkan yang batil dan menjadikan sesuatu yang batil sebagai sesuatu yang benar.",
+        "Israf adalah pengeluaran harta yang berlebihan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Uang elektronik boleh digunakan sebagai alat pembayaran dengan mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan terkait Akad dan Personalia Hukum",
+      "pengantar": null,
+      "butir": [
+        "Akad antara penerbit dengan pemegang uang elektronik adalah akad wadi 'ah atau akad gardh. a. Dalam hal akad yang digunakan adalah akad wadi'ah, maka berlaku ketentuan dan batasan akad wadi 'ah sebagai berikut: 1) Jumlah nominal uang elektronik bersifat titipan yang dapat diambil/digunakan oleh pemegang kapan saja, 2) Jumlah nominal uang elektronik yang dititipkan tidak boleh digunakan oleh penerima titipan (penerbit), kecuali atas izin pemegang kartu: 3) Dalam hal jumlah nominal uang elektronik yang dititipkan digunakan oleh penerbit atas izin pemegang kartu, maka akad titipan (wadiah) berubah menjadi akad pinjaman (gardh), dan tanggung jawab penerima titipan sama dengan tanggung jawab dalam akad gardh. 4) Otoritas terkait wajib membatasi penerbit dalam penggunaan dana titipan dari pemegang kartu (dana float). 5) Penggunaan dana oleh penerbit tidak boleh bertentangan dengan prinsip syaraih dan peraturan perundang-undangan. b. Dalam hal akad yang digunakan adalah akad gardh, maka berlaku ketentuan dan batasan akad gardh sebagai berikut: 1) Jumlah nominal uang elektronik bersifat hutang yang dapat diambil/digunakan oleh pemegang kapan saja. 2) Penerbit dapat menggunakan (menginvestasikan) uang hutang dari pemegang uang elektronik. 3) Penerbit wajib mengembalikan jumlah pokok piutang Pemegang uang elektronik kapan saja sesuai kesepakatan: 4) Otoritas terkait wajib membatasi penerbit dalam penggunaan dana pinjaman (utang) dari pemegang kartu (dana float). 5) Penggunaan dana oleh penerbit tidak boleh bertentangan dengan prinsip syariah dan peraturan perundang-undangan.",
+        "Di antara akad yang dapat digunakan penerbit dengan para pihak dalam penyelenggaraan uang elektronik (prinsipal, acguirer, Pedagang (merchant), penyelenggara kliring, dan penyelenggara penyelesai akhir) adalah akad ijarah, akad ju'alah, dan akad wakalah bi al-ujrah. a. Dalam hal akad yang digunakan akad ijarah, maka berlaku ketentuan dan batasan akad ijarah sebagaimana terdapat dalam DSN-MUI Nomor: 112/DSN-MUI/IX/2017 tentang Akad Ijarah. Dewan Syariah Nasional-Majelis Ulama Indonesia Ak 116 Uang Elektronik Syariah 11 b. Dalam hal akad yang digunakan akad ju 'alah, maka berlaku ketentuan dan batasan akad ju 'alah sebagaimana terdapat dalam DSN-MUI Nomor: 62/DSN-MUI/XI1/2007 tentang Akad Ju'alah. c. Dalam hal akad yang digunakan akad wakalah bi al-ujrah, maka berlaku ketentuan dan batasan akad wakalah bi",
+        "Di antara akad yang dapat digunakan antara penerbit dengan agen layanan keuangan digital adalah akad ijarah, akad ju 'alah, dan akad wakalah bi al-ujrah.\na. Dalam hal akad yang digunakan akad ijarah, maka berlaku ketentuan dan batasan akad ijarah sebagaimana terdapat dalam DSN-MUI Nomor: 112/DSN-MUN/IX/2017 tentang Akad Ijarah.\nb. Dalam hal akad yang digunakan akad ju 'alah, maka berlaku ketentuan dan batasan akad ju 'alah sebagaimana terdapat dalam DSN-MUI Nomor: 62/DSN-MUI/XI1/2007 tentang Akad Ju 'alah.\nc. Dalam hal akad yang digunakan akad wakalah bi al-ujrah, maka berlaku ketentuan dan batasan akad wakalah bi al-ujrah sebagaimana terdapat dalam DSN-MUI Nomor: 113/DSN-MUN/IX/2017 tentang Wakalah bi al-Ujrah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Biaya Layanan Fasilitas",
+      "pengantar": null,
+      "butir": [
+        "Dalam penyelenggaraan uang elektronik, penerbit dapat mengenakan biaya layanan fasilitas uang elektronik kepada pemegang dengan ketentuan sebagai berikut:",
+        "Biaya-biaya layanan fasilitas harus berupa biaya riil untuk mendukung proses kelancaran penyelenggaraan uang elektronik: dan",
+        "Pengenaan biaya-biaya layanan fasilitas harus disampaikan kepada pemegang kartu secara benar sesuai syariah dan peraturan perundang-undangan yang berlaku."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan dan Batasan Penyelenggaraan dan Penggunaan Uang",
+      "pengantar": "Elektronik Penyelenggaraan dan penggunaan uang elektronik wajib terhindar dari:",
+      "butir": [
+        "Transaksi yang ribawi, gharar, maysir, tadlis, risywah, dan israf, dan",
+        "Transaksi atas objek yang haram atau maksiat."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Jumlah nominal uang elektronik yang ada pada penerbit harus ditempatkan di bank syariah.",
+        "Dalam hal kartu yang digunakan sebagai media uang elektronik hilang maka jumlah nominal uang yang ada di penerbit tidak boleh hilang."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Penyelesaian Perselisihan",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai dengan peraturan perundang-undangan yang berlaku setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai dengan peraturan perundang-undangan yang berlaku setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1KPAvhhziJ61Pt8EFxxTFfDPNmRHJoQDG/view?usp=sharing",
+    "sha256": "38a6b1ff370e55d8466874ae07fb0102b5c6916797f5c722012e2ff3d2a91f95",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 0.9464,
+      "skor_glosarium_sesudah": 0.962,
+      "butir_diselaraskan": 38,
+      "butir_dipertahankan_teks_lama": 1,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "lembaga": "DSN",
+  "id": "120-2018",
+  "nomor": "120/DSN-MUI/II/2018",
+  "tema": null,
+  "judul": "Sekuritisasi Berbentuk Efek Beragun Aset Berdasarkan Prinsip Syariah",
+  "tanggal_masehi": "2018-02-22",
+  "tanggal_hijriah": null,
+  "industri": [
+    "pasar-modal",
+    "penjaminan"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "kafalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa sekuritisasi aset syariah sebagai sarana pembiayaan melalui h pasar modal merupakan instrumen yang dibutuhkan pelaku industri keuangan syariah pada masa kini,",
+    "bahwa dhawabith (ketentuan) dan hudud (batasan) terkait sekuritisasi dalam bentuk efek beragun aset (EBA) belum diatur dalam fatwa DSN-MUI,",
+    "bahwa berdasarkan pertimbangan pada huruf a, dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang sekuritisasi berbentuk Efek Beragun Aset (EBA) berdasarkan prinsip syariah untuk dijadikan pedoman,"
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (SJ: 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Penuhilah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa' (4|: 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil (tidak benar), kecuali dalam perdagangan yang berlaku atas dasar suka sama suka di antara kamu.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "“...Dan Allah telah menghalalkan jual beli dan mengharamkan riba...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (21: 283:",
+      "arab": "",
+      "terjemah": "“..Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya... ”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (51: 2:",
+      "arab": "",
+      "terjemah": "“..Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan janganlah kamu tolong-menolong dalam (mengerjakan) dosa dan pelanggaran.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash |28|: 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya'”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 55:",
+      "arab": "",
+      "terjemah": "“Jadikanlah aku bendaharawan negara (Mesir). Sesungguhnya aku adalah orang yang pandai menjaga lagi berpengetahuan.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Muslim dari Ubadah bin as-Shamit r.a.: (Juallah) emas dengan emas, perak dengan perak, gandum dan garam dengan garam (dengan syarat harus) sama dan sejenis serta secara tunai. Jika jenisnya berbeda, juallah sekehendakmu jika dilakukan secara tunai.”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Imam al-Bukhari dan Imam Muslim dari Busr bin Said r.a. :",
+      "arab": "",
+      "terjemah": "“Bahwa Ibn Sa'diy al-Maliki berkata: Umar mempekerjakan saya untuk menghimpun sedekah (zakat). Setelah selesai dan sesudah — saya menyerahkan — zakat kepadanya, — Umar memerintahkan agar saya diberi imbalan (fee). Saya berkata: saya bekerja hanya karena Allah. Umar menjawab: Ambillah apa yang diberikan kepadamu, saya pernah bekerja (seperti kamu) pada masa Rasul, lalu beliau memberiku imbalan: saya pun berkata seperti apa yang kamu katakan. Kemudian Rasul bersabda kepada saya: Apabila kamu diberi sesuatu tanpa kamu minta, makanlah (terimalah) dan bersedekahlah”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Oudsi riwayat Imam al-Bukhari, Ahmad dan Ibnu Majah dari Abu Hurairah r.a. :",
+      "arab": "",
+      "terjemah": "“Allah Subhanahu wa Ta'ala berfirman: “Ada tiga kelompok yang Aku memusuhi mereka pada Hari Kiamat nanti. Pertama, orang yang bersumpah atas nama-Ku lalu ia mengkhianatinya. Kedua, orang yang menjual orang merdeka (bukan budak belian), lalu ia memakan (mengambil) harganya. Ketiga, orang yang memperkerjakan seseorang, lalu ia meminta pekerja itu memenuhi kewajibannya, sedangkan ia tidak membayarkan upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Ibn Majah dari Ibnu Umar r.a.:",
+      "arab": "",
+      "terjemah": "\"Berikanlah upah pekerja sebelum kering keringatnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis s.a.w. riwayat Abd ar-Razzag dari Abu Huarirah r.a.:",
+      "arab": "",
+      "terjemah": "“Siapa saja mempekerjakan pekerja, beritahukanlah upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Ahmad, Abu Dawud, dan al-Daraguthni dari Sa'ad bin abi Waggash r.a.:",
+      "arab": "",
+      "terjemah": "“Dulu kami menyewakan tanah dengan (bayaran) hasil pertanian yang tumbuh di pinggir selokan dan yang tumbuh di bagian yang dialiri air, maka, Rasulullah s.a.w. melarang kami melakukan hal tersebut dan memerintahkan agar kami menyewakannya dengan emas atau perak.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat al-Baihagi dari Ibnu Umar r.a.:",
+      "arab": "",
+      "terjemah": "“Dari Ibnu Umar, dia berkata, \"Aku pernah menjual unta di Bagi,\" aku menjualnya dengan beberapa dinar, dan kuambil beberapa dirham, kemudian aku datang menemui Nabi saw ketika beliau hendak masuk rumah Hafshah, aku pun berkata, “Wahai Rasulullah, saya ingin bertanya. Sesungguhnya aku menjual unta di Bagi', aku menjualnya dengan dinar dan mengambil dirham. '"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Tirmidzi dari Amr bin Auf r.a.:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali sulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya. ”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Mencegah mafsadah (kerusakan/kerugian) harus didahulukan dari mendatangkan kemaslahatan. ”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Setiap utang piutang yang mendatangkan manfaat (bagi yang berpiutang, mugridh) adalah riba, apabila dipersyaratkan (di awal) dan sudah menjadi kebiasaan."
+    }
+  ],
+  "memperhatikan": [
+    "Ketentuan AAOIFI dalam al-Ma 'ayir al-Syar 'iyah, Mi'yar no. 17 tentang Sukuk al-Istitsmar, bagian penerbitan, perdagangan, dan penarikan kembali (redemption) Sukuk Milkiyah al-Maujudat: B3 AG SG MEI ha SI (S3) US HE Boleh melakukan sekuritisasi aset, baik barang (tangible assets), manfaat (usufructs) maupun jasa (services), dengan cara membagi/memecah aset tersebut menjadi beberapa bagian yang sama dan menerbitkan efeksesuai dengan nilainya. Sedangkan piutang yang masih menjadi tanggung jawab orang lain tidak boleh disekuritisasi dengan tujuan untuk diperdagangkan (5/1/2).",
+    "Keputusan Lembaga Fikih Islam OKI dan pb Oa il An Oa JA ai AA HE US AJ) tas sb “Tidak boleh menjual piutang yang belum jatuh tempo kepada selain debitur dengan uang yang dibayar tunai, baik mata uang sejenis atau berbeda jenis, karena menyebabkan terjadinya riba. Begitu pula tidak boleh menjual piutang dengan uang yang dibayar tidak tunai, baik dengan mata uang sejenis atau berbeda jenis, karena termasuk bai' al-kali' bi al-kali' yang diharamkan menurut syariah. Larangan tersebut berlaku pada piutang yang timbul dari akad gardh atau jual beli tangguh (tidak tunai).” (Keputusan Lembaga Fikih Islam OKI no. 101 (11/4|) tentang bai al-dain) 3. Keputusan Nadwah al-Baraka JA HA HA R3 KAA Alah AGE BR Ka WejAN (PAN ag AGAN GAN II Sa SMG DA yA AR Ie JSI cp MN AA Baal oAh 3 G3 Ng AI JALAN BETA 333 J3 ai ya PA ITS PE ae Ty KI ag ga “Di antara bentuk-bentuk (transaksi) yang dilarang menurut Jumhur Ulama Figh, di antaranya pendapat Al-Syafi 'iyyah adalah menjual piutang kepada selain debitur dengan harga (pembayaran) berupa uang yang dibayar oleh pembeli yang lebih kecil jumlahnya dari nilai utang. Karena transaksi ini merupakan salah satu bentuk riba karena terjadi pertukaran dua mata uang sejenis (transaksi sharf) yang tidak memenuhi unsur tamatsul (sama nilainya) dan tagabudh (tunai). Bentuk transaksi yang dilarang ini tidak ada bedanya baik piutang itu ditimbulkan dari akad gardh ataupun jual beli tidak tunai.” (Oararat wa Taushiyat Nadawat al-Barakah', Al-Amanah al-“Ammah li al-Hai at al-Syar'iyah, Majmu'ah Dallah al-Barakah, Jeddah, cet. VII, Tahun 2006) 4. Fatwa-fatwa DSN-MUI yang terkait Pembaruan Utang a. Fatwa DSN-MUI Nomor: 12/DSN-MUVIV/2000 tentang Hawalah, b. Fatwa DSN-MUI Nomor: 58/DSN-MUI/V/2007 tentang Hawalah bil Ujrah: c. Fatwa DSN-MUI Nomor: 90/DSN-MUI/XII/2013 tentang Pengalihan Pembiayaan Murabahah Antar Lembaga Keuangan Syariah (LKS): d. Fatwa DSN-MUI Nomor: 103/DSN-MUI/X/2016 tentang Novasi Subjektif Berdasarkan Prinsip Syariah. e. Fatwa DSN-MUI Nomor: 104/DSN-MUI/X/2016 tentang Subrogasi Berdasarkan Prinsip Syariah. f. Fatwa DSN-MUI Nomor: 113/DSN-MUI/IX/2017 tentang Akad Wakalah Bi Al-Ujrah. 7. Surat dari PT Sarana Multigriya Finansial (Persero) No. S- 1623/DIR/SMF/VI/2017 tertanggal 19 Juni 2017 tentang permohonan fatwa atau opini syariah sekuritisasi atas KPR Syariah 8. Pembahasan dalam Focus Group Discussion antara PT Sarana Multigriya Finansial (Persero) dengan BPH DSN-MUI pada tanggal 29-30 September 2017 di Bogor: dan tanggal 9 November 2017 di Jakarta, serta Focus Group Discussion antara BPH-DSN MUI, Otoritas Jasa Keuangan (OJK), Bank Indonesia, Kementerian Keuangan, Kementerian Pekerjaan Umum dan Perumahan Rakyat, PT Sarana Multigriya Finansial (Persero) dan PT Bank Tabungan Negara (Persero) pada tanggal 20 Februari 2018 di Jakarta, 9. Pendapat peserta Rapat Pleno DSN-MUI pada hari Kamis, tanggal 22 Februari 2018 di Jakarta"
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Sekuritisasi adalah transformasi aset yang tidak likuid menjadi likuid dengan cara penjualan Aset oleh Originator kepada Pemodal dengan menerbitkan Efek Beragun Aset:",
+        "Efek Beragun Aset (“EBA”) adalah surat berharga (efek) yang diterbitkan oleh penerbit yang terdiri dari sekumpulan aset,",
+        "Efek Beragun Aset (“EBA”) Syariah adalah surat berharga (efek) yang diterbitkan oleh penerbit yang terdiri dari sekumpulan Aset Dewan Syariah Nasional-Majelis Ulama Indonesia 4 120 Sekuritisasi Berbentuk Efek Beragun Aset Berdasarkan Prinsip Syariah 7 Syariah dan",
+        "Aset Syariah Berbentuk Dain (ASBD) adalah asset yang timbul dari jual beli (bai), pinjaman (gardh) dan sewa (piutang ujrah).",
+        "Aset Syariah Berbentuk Bukan Dain (ASBBD) adalah aset yang timbul dari pembiayaan atau transaksi yang berdasarkan akad mudharabah, musyarakah dan/atau akad-akad lain yang kedudukan kepemilikan aset masih berada pada originator.",
+        "Penerbit adalah Pihak yang melakukan penerbitan EBA-Syariah.",
+        "Originator (Pemberi Pembiayaan Asal) adalah Pihak yang menjual Aset Syariahnya kepada para pemegang EBA-Syariah secara kolektif dimana aset tersebut diperoleh pihak yang bersangkutan karena pemberian pembiayaan, penjualan, dan/atau pemberian jasa lain yang berkaitan dengan usahanya,",
+        "Penyedia Jasa (Servicer) adalah Pihak yang bertanggung jawab untuk memproses dan mengawasi pembayaran yang dilakukan debitur, melakukan tindakan awal berupa peringatan atau hal lain karena debitur terlambat atau gagal memenuhi kewajibannya, melakukan negosiasi, menyelesaikan tuntutan terhadap debitur dan jasa lain yang ditetapkan dalam kontrak,",
+        "Pemodal 'adalah pihak (orang atau badan usaha) yang membeli/pemegang EBA-Syariah:",
+        "Pendukung Pembiayaan adalah pihak yang memberikan fasilitas untuk meningkatkan kualitas dan nilai Aset dan/atau surat berharga syariah dalam proses Sekuritisasi maupun untuk pemberian fasilitas pembiayaan:",
+        "Wakalah adalah akad pemberian kuasa dari muwakkil kepada wakil untuk melakukan perbuatan hukum tertentu.",
+        "Wakalah bi al-Ujrah adalah akad wakalah yang disertai dengan imbalan berupa ujrah (fee).",
+        "Kafalah adalah akad penjaminan yang diberikan oleh penanggung (kafil) kepada pihak ketiga (makful lahu)y untuk memenuhi kewajiban pihak kedua atau yang ditanggung (makful “anhu, ashil),",
+        "Kafalah bi al-Ujrah adalah penjaminan (kafalah) yang disertai dengan imbalan berupa ujrah (fee)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Sekuritisasi Aset Syariah dalam rangka penerbitan Efek Beragun Aset dibolehkan dengan syarat sesuai dengan prinsip syariah sebagaimana diatur dalam fatwa ini.",
+        "EBA Syariah dapat diterbitkan dalam bentuk Surat Partisipasi dan Kontrak Investasi Kolektif."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Terkait Sekuritisasi Aset Syariah dalam Rangka",
+      "pengantar": null,
+      "butir": [
+        "Penerbitan Efek Beragun Aset Syariah Sekuritisasi berdasarkan prinsip syariah wajib mematuhi pedoman umum sebagai berikut:",
+        "Sekuritisasi wajib terhindar dari dharar, gharar, riba, maisir, barang haram, risywah, maksiat dan kezhaliman,",
+        "Sekuritisasi hanya boleh dilakukan atas Aset Syariah Berbentuk Bukan Dain (ASBBD)",
+        "Sekuritisasi tidak boleh dilakukan atas Aset Syariah Berbentuk Dain (ASBD) karena termasuk transaksi sharf (pertukaran dua jenis uang) yang tidak memenuhi unsur famatsul (sama nilainya) dan tagabudh (tunai),",
+        "Penggunaan dana hasil penerbitan EBA-Syariah tidak boleh bertentangan dengan prinsip syariah,",
+        "Transaksi pemindahan kepemilikan ASBBD dari Originator kepada penerbit, wajib dilakukan dengan akad jual beli yang sesungguhnya (al-bai' al-hagigi)",
+        "Pemindahan kepemilikan dengan akad jual beli EBA-Syariah oleh pemegang EBA-Syariah kepada pihak lain, boleh dilakukan dengan harga pasar atau harga yang disepakati: Keempat : Ketentuan Hubungan Hukum (Akad) antara Para pihak 1.",
+        "Akad yang digunakan dalam hubungan hukum antar para pihak dalam penerbitan EBA Syariah adalah: a. Akad antara Pemodal dengan Penerbit adalah akad wakalah bi al-ujrah, b. Dalam hal adanya penjaminan oleh Pendukung Pembiayaan dalam proses Sekuritisasi, maka akad antara Pemodal dengan pendukung pembiayaan/financing enhancer adalah kafalah bi al-ujrah, c. Dilakukan wa'd antara Originator dengan Penerbit sebagai wakil Pemodal dalam penataan sekuritisasi sebelum ada Wali Amanat dimana Originator berjanji untuk menjual Asetnya dan Penerbit sebagai wakil Pemodal berjanji untuk membelinya, d. Akad antara Penerbit sebagai wakil dari Pemodal dengan Originator dalam mengalihkan kepemilikan aset adalah akad jual beli secara sesungguhnya (al-bai ' al-hagigi), e. Akad antara Pemodal dengan Penyedia Jasa (Servicer) adalah wakalah bi al-ujrah.",
+        "Dalam hal akad yang digunakan adalah akad wakalah bi al-ujrah, wajib tunduk dan patuh pada dhawabith (ketentuan) dan hudud (batasan) yang terdapat dalam fatwa DSN-MUI No 113/DSN- MUJI/IX/2017 tentang Wakalah bi",
+        "Dalam hal akad yang digunakan adalah akad wakalah bi al-ujrah, wajib tunduk dan patuh pada dhawabith (ketentuan) dan hudud (batasan) yang terdapat dalam fatwa DSN-MUI No 113/DSN- MUJI/IX/2017 tentang",
+        "Dalam hal para pihak menggunakan janji (wa d), wajib tunduk dan patuh pada dhawabith (ketentuan) dan hudud (batasan) yang terdapat dalam fatwa DSN-MUI No 85/DSN-MUI/XI1/2012 tentang Janji (Wa 'd) dalam Transaksi Keuangan dan Bisnis Syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/14FzNv3iUcTeNpQlOTAV5HcTJsOctvXxa/view",
+    "sha256": "2ab94dc830b4a8e3bd61bab3f0585d66d419d55ea1ed95d26637aed461189335",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 0.9877,
+      "skor_glosarium_sesudah": 0.9771,
+      "butir_diselaraskan": 30,
+      "butir_dipertahankan_teks_lama": 0,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

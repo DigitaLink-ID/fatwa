@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-259",
+  "nomor": "Fatwa MUI Tahun 1977",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Penulisan Al-Qur`an dengan Selain Huruf Arab",
+  "tanggal_masehi": "1977-06-27",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/259/02.-Penulisan-Alquran-dengan-selain-huruf-arab.pdf",
+    "sha256": "5fcee75dd29673d815d1861a6e3cd587dfea4131b18d66ea342827cd093b951a",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "PENULISAN 41-0111 AN\nDENGAN SELAIN HURUF ARAB\n\nAL\n\nSidang Komisi Fatwa Majelis Ulama Indonesia yang diadakan\npada hari Rabu tanggal 22 Juni dan hari Senin tanggal 27 Juni 1977 oleh\npara anggotanya serta beberapa ulama yang sengaja diundang untuk\nmembahas masalah “PENULISAN KITAB SUCI AL-GUR'AN\nDENGAN HURUF SELAIN ARAB”, setelah dibahas dalam dua kali\nsidang dengan mengemukakan berbagai hujjah dan dalil berkesimpulan\ndan memberi fatwa mengenai hal tersebut sebagai berikut :\n\n1. Penulisan Kitab Suci Al-Our'an dengan huruf selain huruf Arab ada\nyang mengharamkan (melarang) dan ada pula yang men-jawaz-\nkan (membolehkan).\n\n2. Dengan huruf apapunkitab suci Al-Our'an itu ditulis pembacaannya\nwajib dengan bacaan Arabiyah Fasihah Mujawwadah (arab fasih\ndengan tajwid).\n\n3. Penulisan Kitab Suci Al-Our'an dengan huruf selain huruf Arab\nberarti membuka jalan ke arah mempelajari bacaan Al-OGur'an\nmelalui jalan yang tidak langsung dan mudah keliru bacaannya.\n\n4. Penulisan kitab suci Al-Gur'an dengan huruf selain Arab, karena\nmengikuti pendapat yang membolehkan dan dianggap sangat\nperlu, harus dibatasi sekedar hajat dan ditulis di samping huruf\nArab aslinya.\n\nDemikian fatwa yang diputuskan dalam sidang tersebut.\n\nDitetapkan : Jakarta, 27 Juni 1977\n\n268\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua Sekretaris\nttd ttd\nK.H. M. Syukri Ghozali H. Amiruddin Siregar\n\n269\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

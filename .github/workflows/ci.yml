@@ -1,0 +1,23 @@
+name: ci
+# Validasi data + build situs untuk setiap PR dan push ke main. Deploy ditangani Cloudflare Pages.
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run validate
+      - run: npm ci
+        working-directory: web
+      - run: npm run build
+        working-directory: web
+        env:
+          NEXT_TELEMETRY_DISABLED: 1

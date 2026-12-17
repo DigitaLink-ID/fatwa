@@ -1,0 +1,136 @@
+{
+  "lembaga": "DSN",
+  "id": "019-2001",
+  "nomor": "19/DSN-MUI/IV/2001",
+  "tema": null,
+  "judul": "Al-Qardh",
+  "tanggal_masehi": "2001-04-18",
+  "tanggal_hijriah": "24 Muharram 1422 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "qardh"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Lembaga Keuangan Syari’ah (LKS) di samping sebagai lembaga komersial, harus dapat berperan sebagai lembaga sosial yang dapat meningkatkan perekonomian secara maksimal;",
+    "bahwa salah satu sarana peningkatan perekonomian yang dapat dilakukan oleh LKS adalah penyaluran dana melalui prinsip al-Qardh, yakni suatu akad pinjaman kepada nasabah dengan ketentuan bahwa nasabah wajib mengembalikan dana yang diterimanya kepada LKS pada waktu yang telah disepakati oleh LKS dan nasabah.",
+    "bahwa agar akad tersebut sesuai dengan syari’ah Islam, DSN memandang perlu menetapkan fatwa tentang akad al-Qardh untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, antara lain:",
+      "arab": "يأَيُّهَا الَّذِيْنَ آمَنُوْا إِذَا تَدَايَنْتُمْ بِدَيْنِ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوْهُ ...\nيَآأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ\nوَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ …",
+      "terjemah": "\"Hai orang yang beriman! Jika kamu bermu'amalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis...\" (QS. al-Baqarah [2]: 282)\n\"Hai orang yang beriman! Penuhilah akad-akad itu ...\"\n\"Dan jika ia (orang yang berutang itu) dalam kesulitan, berilah tangguh sampai ia berkelapangan…\" (QS. al-Baqarah [2]: 280)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis-hadis Nabi s.a.w., antara lain:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم)\nمَطْلُ الْغَنِيِّ ظُلْمٌ … (رواه الجماعة)\nلَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ (رواه النسائي وأبو داود وابن ماجه وأحمد)\nإِنَّ خَيْرَكُمْ أَحْسَنُكُمْ قَضَاءً (رواه البخاري)",
+      "terjemah": "\"Orang yang melepaskan seorang muslim dari kesulitannya di dunia, Allah akan melepaskan kesulitannya di hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya\" (HR. Muslim)\n\"Penundaan (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman …\" (HR. Jama'ah)\n\"Penundaan (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan memberikan sanksi kepadanya\" (HR. Nasa'i, Abu Daud, Ibn Majah, dan Ahmad)\n\"Orang yang terbaik di antara kamu adalah orang yang paling baik dalam pembayaran utangnya\" (HR. Bukhari)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari ‘Amr bin ‘Auf:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "كُلُّ قَرْضٍ جَرَّ مَنْفَعَةً فَهُوَ رِبَا.",
+      "terjemah": "\"Setiap utang piutang yang mendatangkan manfaat (bagi yang berpiutang, muqridh) adalah riba.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Senin, 24 Muharram 1422 H/18 April 2001 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum al-Qardh",
+      "pengantar": null,
+      "butir": [
+        "Al-Qardh adalah pinjaman yang diberikan kepada nasabah (muqtaridh) yang memerlukan.",
+        "Nasabah al-Qardh wajib mengembalikan jumlah pokok yang diterima pada waktu yang telah disepakati bersama.",
+        "Biaya administrasi dibebankan kepada nasabah.",
+        "LKS dapat meminta jaminan kepada nasabah bilamana dipandang perlu.",
+        "Nasabah al-Qardh dapat memberikan tambahan (sumbangan) dengan sukarela kepada LKS selama tidak diperjanjikan dalam akad.",
+        "Jika nasabah tidak dapat mengembalikan sebagian atau seluruh kewajibannya pada saat yang telah disepakati dan LKS telah memastikan ketidakmampuannya, LKS dapat:\na. memperpanjang jangka waktu pengembalian, atau\nb. menghapus (write off) sebagian atau seluruh kewajibannya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Sanksi",
+      "pengantar": null,
+      "butir": [
+        "Dalam hal nasabah tidak menunjukkan keinginan mengembalikan sebagian atau seluruh kewajibannya dan bukan karena ketidak-mampuannya, LKS dapat menjatuhkan sanksi kepada nasabah.",
+        "Sanksi yang dijatuhkan kepada nasabah sebagaimana dimaksud butir 1 dapat berupa --dan tidak terbatas pada-- penjualan barang jaminan.",
+        "Jika barang jaminan tidak mencukupi, nasabah tetap harus memenuhi kewajibannya secara penuh."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Sumber Dana Dana al-Qardh dapat bersumber dari",
+      "pengantar": null,
+      "butir": [
+        "Bagian modal LKS;",
+        "Keuntungan LKS yang disisihkan; dan",
+        "Lembaga lain atau individu yang mempercayakan penyaluran infaqnya kepada LKS."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzMGFYQ1FXVGQ5X3M/view?usp=sharing&#038;resourcekey=0-8t3ZTcPJKVYeFZGt_-8hMw",
+    "sha256": "99baad9ec553f5a78e698b2f92e4b88214a4779bba6b002db879a9c6e45e74d9",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/al-qardh"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 14,
+      "butir_sesudah": 14,
+      "sub_butir_terpisah": 2,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

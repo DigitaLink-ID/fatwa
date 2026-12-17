@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-274",
+  "nomor": "FATWA MUI TAHUN 1996",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Pengucapan Sighat Ta’Liq Talaq pada Waktu Upacara Akad Nikah",
+  "tanggal_masehi": "1996-09-07",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/274/17.-Pengucapan-Sighat-Taliq-Talak-Pada-Waktu-Upacara-Akad-Ni.pdf",
+    "sha256": "88a3e53d02fb53b6a5c1e2b7a5f34e9bad01b77de03600ae1ea4fc8abee19fdf",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "PENGUCAPAN SIGHAT TATLIO TALAO\nPADA WAKTU UPACARA AKAD NIKAH\n\n23\n\nSidang Komisi Fatwa MUI, yang berlangsung di ruang rapat\nMUI, Magjid Istiglal Jakarta, pada tanggal 23 Rabi'ul Akhir 1417 H.,\nbertepatan dengan 7 September 1996, setelah :\n\nMemperhatikan : a. Surat Direktur Jenderal Bimas Islam dan\nUrusan Haji Departemen Agama RI Nomor:\nd/PN.o1/3103/1996 tanggal 6 Juni 1996\nperihal pengucapan sighat talig talag\nsesudah upacara akad nikah.\n\nb. Pendapat para peserta sidang dalam\npembahasan masalah tersebut.\n\nMEMUTUSKAN\n\nBerpendapat : 1. Materi yang tercantum dalam sighat talig\ntalag pada dasarnya telah dipenuhi dan\ntercantum dalam Undang-Undang No.\n1/1974 tentang Perkawinan dan Undang-\nUndang Nomor 7/1989 tentang Peradilan\nAgama.\n\n2. Menurut Kompilasi Hukum Islam Indonesia\n(KHI), perjanjian ta'lig talag bukan meru-\npakan keharusan dalam setiap perkawinan\n(KHI Pasal 46 ayat 3).\n\n334\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nMenyarankan : Pengucapan sighat ta'lig talag, yang menurut\nsejarahnya untuk melindungi hak-hak wanita\n(isteri) yang ketika itu belum ada peraturan\nperundang-undangan tentang hal tersebut,\nsekarang ini pengucapan sighat talig talag\ntidak diperlukan lagi. Untuk pembinaan ke arah\npembentukan keluarga bahagia sudah dibentuk\nBP4 dari tingkat pusat sampai dengan tingkat\nkecamatan.\n\nJakarta, 23 Rabi'ul Akhir 1417 H\n7 September 1996 M\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris Umum\nK.H. HASAN BASRI DRS. H.A. NAZRIADLANI\nKetua Komisi Fatwa\n\nPROF. K.H. IBRAHIM HOSEN, LML\n\n335\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

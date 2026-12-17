@@ -1,0 +1,166 @@
+{
+  "lembaga": "DSN",
+  "id": "050-2006",
+  "nomor": "50/DSN-MUI/III/2006",
+  "tema": null,
+  "judul": "Akad Mudharabah Musytarakah",
+  "tanggal_masehi": "2006-03-23",
+  "tanggal_hijriah": "23 Shafar 1427 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "mudharabah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa beberapa fatwa DSN yang memuat mudharabah, seperti Fatwa No. 1/DSN-MUI/IV/2000 tentang Giro, Fatwa No. 2/DSN-MUI/IV/2000 tentang Tabungan, Fatwa No.3/DSN-MUI/IV/2000 tentang Deposito, Fatwa No. 7/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah dan Fatwa No. 21/DSN-MUI/X/2001 tentang Pedoman Umum Asuransi Syariah khususnya mengenai akad Tijarah (Mudharabah) belum memuat akad Mudharabah Musytarakah;",
+    "bahwa akad Mudharabah Musytarakah, yaitu salah satu bentuk akad Mudharabah di mana pengelola (mudharib) turut menyertakan modalnya dalam kerjasama investasi; diperlukan karena mengandung unsur kemudahan dalam pengelolaannya serta dapat memberikan manfaat yang lebih besar bagi para pihak;",
+    "bahwa oleh karena itu, Dewan Syariah Nasional memandang perlu menetapkan fatwa tentang Mudharabah Musytarakah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]:1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ اْلأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّى الصَّيْدِ وَأَنْتُمْ حُرُمٌ، إِنَّ اللهَ يَحْكُمُ مَا يُرِيْدُ",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hukum-hukum menurut yang dikehendaki-Nya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. an-Nisa [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ إِنَّ اللهَ نِعِمَّا يَعِظُكُمْ بِهِ، إِنَّ اللهَ كَانَ سَمِيْعًا بَصِيْرًا",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamiu menetapkan hukum di antara manusia, hendaklah dengan adil Sesungguhnya Allah memberi pengajaran yang sebaik-baiknya kepadamu. Sesungguhnya Allah adalah Maha Mendengar lagi Maha Melihat.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 90:",
+      "arab": "يَاأَيُّهَا الَّذِينَ ءَامَنُوا إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوْهُ لَعَلَّكُمْ تُفْلِحُونَ.",
+      "terjemah": "\"Hai orang-orang yang beriman, sesungguhnya (meminum) khamar, berjudi, (berkorban untuk) berhala, mengundi nasib dengan panah, adalah perbuatan keji termasuk perbuatan syaitan. Maka jauhilah perbuatan-perbuatan itu agar kamu mendapat keberuntungan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ...",
+      "terjemah": "\"… Dan Allah menghalalkan jual beli dan mengharamkan riba ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 278:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا اتَّقُوا اللهَ وَذَرُوْا مَا بَقِيَ مِنَ الرِّبَوا إِنْ كُنْتُمْ مُؤْمِنِيْنَ .",
+      "terjemah": "\"Hai orang yang beriman! Bertaqwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. an-Nisa [4] : 29:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ ءَامَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ وَلاَ تَقْتُلُوْا أَنْفُسَكُمْ، إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا .",
+      "terjemah": "\"Hai orang-orang yang beriman, janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. Dan janganlah kamu membunuh dirimu; sesungguhnya Allah adalah Maha Penyayang dirimu.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat at-Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "... وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Muslim, Tirmizi, Nasa'i, Abu Daud, dan Ibnu Majah dari Abu Hurairah:",
+      "arab": "نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ (رواه مسلم والترمذي والنسائي وأبو داود وابن ماجة عن أَبِي هُرَيْرَةَ)",
+      "terjemah": "\"Rasulullah SAW melarang jual beli yang mengandung gharar.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan riwayat Malik dari Yahya:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri dan tidak boleh pula membahayakan orang lain.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ .",
+      "terjemah": "\"Segala mudharat harus dihindarkan sedapat mungkin.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُزَالُ .",
+      "terjemah": "\"Segala mudharat (bahaya) harus dihilangkan.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma’, sebagaimana dikemukakan oleh Wahbah Zuhaili: (Wahbah al-Zuhaili, al-Fiqh al-Islami wa Adillatuhu, [Damsyiq: Dar al-Fikr, 2004], juz V, h. 3925)",
+      "arab": "وَأَمَّا اْلإِجْمَاعُ فَمَا رُوِيَ عَنْ جَمَاعَةٍ مِنَ الصَّحَابَةِِ أَنَّهُمْ دَفَعُوْا مَالَ الْيَتِيْمِ مُضَارَبَةً، وَلَمْ يُنْكِرْ عَلَيْهِمْ أَحَدٌ، فَكَانَ إِجْمَاعًا (الفقه الإسلامي وأدلته، لوهبة الزحيلي، الجزء الخامس، ص. 3925).",
+      "terjemah": "\"Mengenai Ijma', diriwayatkan bahwa sejumlah sahabat menyerahkan harta anak yatim sebagai mudharabah, dan tidak ada seorang pun megingkarinya. Oleh karena itu, hal tersebut adalah ijma'.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama, antara lain: al-Mu'amalat al-Maliyyah al-Mu'ashirah",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syari'ah Nasional pada 23 Shafar 1427 H/23 Maret 2006."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "butir": [
+        "Ketentuan Umum Mudharabah Musytarakah adalah bentuk akad Mudharabah di mana pengelola (mudharib) menyertakan modalnya dalam kerjasama investasi tersebut."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Hukum Mudharabah Musytarakah boleh dilakukan oleh LKS, karena merupakan bagian dari hukum Mudharabah."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "butir": [
+        "Akad yang digunakan adalah akad Mudharabah Musytarakah, yaitu perpaduan dari akad Mudharabah dan akad Musyarakah.",
+        "LKS sebagai mudharib menyertakan modal atau dananya dalam investasi bersama nasabah.",
+        "LKS sebagai pihak yang menyertakan dananya (musytarik) memperoleh bagian keuntungan berdasarkan porsi modal yang disertakan.",
+        "Bagian keuntungan sesudah diambil oleh LKS sebagai musytarik dibagi antara LKS sebagai mudharib dengan nasabah dana sesuai dengan nisbah yang disepakati.",
+        "Apabila terjadi kerugian maka LKS sebagai musytarik menanggung kerugian sesuai dengan porsi modal yang disertakan."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzTS1oOUtuSXY2bU0/view?usp=sharing&#038;resourcekey=0-D0S8gTIhw_FAEZa1eXVZaA",
+    "sha256": "942a1c4d5d5abfe4ee69a695dddc875ff9e15d84258fe0006222cc59fb9a9b52",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/akad-mudharabah-musytarakah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

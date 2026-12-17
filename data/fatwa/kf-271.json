@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-271",
+  "nomor": "Fatwa MUI Tahun 1993",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Sumbangan Dana Sosial Berhadiah (Sdsb) Ii",
+  "tanggal_masehi": "1993-11-12",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/271/14.-Sumbangan-Dana-Sosial-Berhadiah-(II).pdf",
+    "sha256": "5c4ab38b9765b7c90234cc90adcc224fd9bb2a5b809aa890f050999bae48ffdd",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                14\n       SUMBANGAN DANA SOSIAL BERHADIAH\n                   (SDSB) II\n\n\n\n\n     Dewan Pimpinan Majelis Ulama Indonesia dan Ikatan\nCendikiawan Muslim se-Indonesia, setelah memantau dan mempelajari\nperkembangan serta aspirasi masyarakat mengenai SDSB, dengan\ndidasari semangat pengabdian kepada Allah SWT dan tanggung jawab\nkepada Bangsa dan Negara. Dengan ini :\n\n                          MEMUTUSKAN\n\nMenyatakan :\n1.    Bahwa perjudian dengan segala bentuknya diharam-\n      kan oleh agama. Sehubungan dengan itu, Majelis Ulama\n      Indonesia dan Ikatan Cendekiawan Muslim se-Indonesia\n      menyerukan kepada seluruh masyarakat, khususnya umat Islam,\n      untuk tidak melibatkan diri dengan segala macam bentuk perju-\n      dian, baik di dalam maupun luar negeri.\n2. Kegiatan-kegiatan penyampaian terdapat mengenai berbagai\n   masalah dalam masyarakat akhir-akhir ini dapat mengarah kepada\n   situasi yang tidak menguntungkan pembangunan bangsa. Oleh\n   karena itu, Majelis Ulama Indonesia dan Ikatan Cendekiawan\n   Muslim se-Indonesia menyerukan kepada segenap masyarakat,\n   khususnya generasi muda, untuk meningkatkan rasa kekeluargaan\n   dan semangat kesetiakawanan dalam rangka bersama-sama\n   memelihara persatuan dan kesatuan nasional.\n\n\n                           Ditetapkan : Jakarta, 12 Nopember 1993 M\n                                             27 Jumadil Akhir 1414 H\n\n\n318\n\f                            HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n                     DEWAN PIMPINAN\n                MAJELIS ULAMA INDONESIA\n\n\n\n     Ketua Umum                       Ketua Umum\nMajelis Ulama Indonesia   Ikatan Cendikiawan Muslim Indonesia\n\n          ttd                               ttd\n\n  K.H. Hasan Basri              Prof. DR. IR. B.J Habibie\n\n\n\n\n                                                              319\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

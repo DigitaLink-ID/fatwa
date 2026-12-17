@@ -1,0 +1,97 @@
+{
+  "lembaga": "DSN",
+  "id": "012-2000",
+  "nomor": "12/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Hawalah",
+  "tanggal_masehi": "2000-04-13",
+  "tanggal_hijriah": "08 Muharram 1421 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "hawalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa terkadang seseorang tidak dapat membayar utang-utangnya secara langsung; karena itu, ia boleh memindahkan penagihannya kepada pihak lain, yang dalam hukum Islam disebut dengan hawalah, yaitu akad pengalihan utang dari satu pihak yang berutang kepada pihak lain yang wajib menanggung (membayar)-nya;",
+    "bahwa akad hawalah saat ini bisa dilakukan oleh LKS;",
+    "bahwa agar cara tersebut dilakukan sesuai dengan ajaran Islam, DSN memandang perlu menetapkan fatwa tentang hawalah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Bukhari dari Abu Hurairah, Rasulullah bersabda:",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ، فَإِذَا أُتْبِعَ أَحَدُكُمْ عَلَى مَلِيٍّ فَلْيَتَّبِعْ.",
+      "terjemah": "\"Menunda-nunda pembayaran utang yang dilakukan oleh orang mampu adalah suatu kezaliman. Maka, jika seseorang di antara kamu dialihkan hak penagihan piutangnya (dihawalahkan) kepada pihak yang mampu, terimalah\" (HR. Bukhari)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma. Para ulama sepakat atas kebolehan akad hawalah.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.\nالضَّرَرُ يُزَالُ",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”\n\"Bahaya (beban berat) harus dihilangkan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Kamis, tanggal 8 Muharram 1421 H./13 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum dalam Hawalah",
+      "butir": [
+        "Rukun hawalah adalah muhil (المحيل , yakni orang yang berutang dan sekaligus berpiutang, muhal atau muhtal (المحال او المحتال , yakni orang berpiutang kepada muhil, muhal ‘alaih (المحال عليه , yakni orang yang berutang kepada muhil dan wajib membayar utang kepada muhtal, muhal bih (المحال به , yakni utang muhil kepada muhtal, dan shighat (ijab-qabul).",
+        "Pernyataan ijab dan qabul harus dinyatakan oleh para pihak untuk menunjukkan kehendak mereka dalam mengadakan kontrak (akad).",
+        "Akad dituangkan secara tertulis, melalui korespondensi, atau menggunakan cara-cara komunikasi modern.",
+        "Hawalah dilakukan harus dengan persetujuan muhil, muhal/muhtal, dan muhal ‘alaih.",
+        "Kedudukan dan kewajiban para pihak harus dinyatakan dalam akad secara tegas.",
+        "Jika transaksi hawalah telah dilakukan, pihak-pihak yang terlibat hanyalah muhtal dan muhal ‘alaih; dan hak penagihan muhal berpindah kepada muhal ‘alaih."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzb3JhRS05UjJUeEk/view?usp=sharing&#038;resourcekey=0-y00PEZrUI0kNZmQ13mdl-Q",
+    "sha256": "6ad081301aa871e1c2f11f71d453adfa9a140c9a674d86dfd032bc06cd6e85cb",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/hawalah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

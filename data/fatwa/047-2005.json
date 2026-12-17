@@ -1,0 +1,123 @@
+{
+  "lembaga": "DSN",
+  "id": "047-2005",
+  "nomor": "47/DSN-MUI/II/2005",
+  "tema": null,
+  "judul": "Penyelesaian Piutang Murabahah bagi Nasabah Tidak Mampu Membayar",
+  "tanggal_masehi": "2005-02-17",
+  "tanggal_hijriah": "08 Muharram 1426 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "murabahah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa sistem pembayaran dalam akad murabahah pada Lembaga Keuangan Syari'ah (LKS) pada umumnya dilakukan secara cicilan dalam kurun waktu yang telah disepakati antara LKS dengan nasabah;",
+    "bahwa dalam hal nasabah tidak mampu membayar, maka diselesaikan dengan prinsip-prinsip syari'ah Islam;",
+    "bahwa untuk kepastian hukum tentang masalah tersebut menurut Syari'ah Islam, DSN memandang perlu menetapkan fatwa untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 280:",
+      "arab": "... وَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ، وَأَنْ تَصَدَّقُوْا خَيْرٌ لَكُمْ ...",
+      "terjemah": "\"... Dan jika (orang berutang itu) dalam kesukaran, maka berilah tangguhan sampai dia berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu lebih bik bagimu, jika kamu mengetahui.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Nisa' [4]: 29:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian saling memakan (mengambil) harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan sukarela di antaramu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 2:",
+      "arab": "… وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى ولا وَتَعَاوَنُوْا عَلَى الإِثم وَالعُدْوَان",
+      "terjemah": "\"… dan tolong-menolonglah dalam (mengerjakan) kebajikan dan taqwa ….\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadist Nabi riwayat al-Baihaqi dan Ibnu Majah dan shahihkan oleh Ibnu Hibban :",
+      "arab": "عَنْ أَبِيْ سَعِيْدٍ الْخُدْرِيّ رضي الله عنه أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: إِنِّمَا الْبَيْعُ عَنْ تَرَاضٍ، (رواه البيهقي وابن ماجة وصححه ابن حبان)",
+      "terjemah": "Dari Abu Sa'id Al-Khudri bahwa Rasulullah SAW bersabda, \"Sesungguhnya jual beli itu hanya boleh dilakukan dengan kerelaan kedua belah pihak."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Thabarani dalam al-Kabir dan al-Hakim dalam al-Mustadrakyang menyatakan bahwa hadis ini shahih sanadnya :",
+      "arab": "روى ابنُ عباسٍ أنَّ النبيَّ صلى الله عليه وآله وسلم لَمَّا أَمَرَ بإخرَاجِ بَنِي النَضِيْرِ جَاءه ناسٌ منهم، فقَالُوا: يَا نَبي الله، إِنكَ أمَرتَ بإخراجِنا ولَنا على النَّاس دُيُوْنٌ لم تَحِلَّ، فقال رسول الله صلى الله عليه وآله وسلم: ضَعُوْا وتَعَجَّلُوْا (رواه الطبرني والحاكم في المستدرك وصححه)",
+      "terjemah": "Ibnu Abbas meriwayatkan bahwa Nabi Saw. ketika beliau memerintahkan untuk mengusir Bani Nadhir, datanglah beberapa orang dari mereka seraya mengatakan: \"Wahai Nabiyallah, sesungguhnya Engkau telah memerintahkan untuk mengusir kami sementara kami mempunyai piutang pada orang-orang yang belum jatuh tempo\" Maka Rasulullah saw berkata: \"Berilah keringanan dan tagihlah lebih cepat.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi Riwayat Muslim:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم).",
+      "terjemah": "\"Orang yang melepaskan seorang muslim dari kesulitannya di dunia, Allah akan melepaskan kesulitannya di hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya\"."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh, antara lain:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Fatwa DSN No. 23/DSN-MUI/III/2002 tentang Potongan Pelunasan Dalam Murabahah.",
+    "Hasil workshop BPH DSN, 9-10 Dzulqa'dah 1425/21-22 Desember 2004.",
+    "Surat Direksi BSM No. 6/552/DIR tertanggal 21 September 2004 perihal Permohonan Fatwa.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Selasa, tanggal 13 Muharram 1426 H./ 22 Februari 2005."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Penyelesaian LKS boleh melakukan penyelesaian (settlement) murabahah bagi nasabah yang tidak bisa menyelesaikan/melunasi pembiayaannya sesuai jumlah dan waktu yang telah disepakati, dengan ketentuan",
+      "butir": [
+        "Obyek murabahah atau jaminan lainnya dijual oleh nasabah kepada atau melalui LKS dengan harga pasar yang disepakati;",
+        "Nasabah melunasi sisa utangnya kepada LKS dari hasil penjualan;",
+        "Apabila hasil penjualan melebihi sisa utang maka LKS mengembalikan sisanya kepada nasabah;",
+        "Apabila hasil penjualan lebih kecil dari sisa utang maka sisa utang tetap menjadi utang nasabah;",
+        "Apabila nasabah tidak mampu membayar sisa utangnya, maka LKS dapat membebaskannya."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah Nasional setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah Nasional setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzcnY2OGZBbVVtdE0/view?usp=sharing&#038;resourcekey=0-ASurhlh83j79hT24NlB3dQ",
+    "sha256": "da196199923b43ff349b2610817e76c9efdc17b963400c661592f92838167ecb",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/penyelesaian-piutang-murabahah-bagi-nasabah-tidak-mampu-membayar"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

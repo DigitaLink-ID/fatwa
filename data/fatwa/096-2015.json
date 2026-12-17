@@ -1,0 +1,283 @@
+{
+  "lembaga": "DSN",
+  "id": "096-2015",
+  "nomor": "96/DSN-MUI/VI/2015",
+  "tema": null,
+  "judul": "Transaksi Lindung Nilai Syariah (Al-Tahawwuth Al-Islami / Islamic Hedging) Atas Nilai Tukar",
+  "tanggal_masehi": "2015-04-02",
+  "tanggal_hijriah": "12 J. Tsani 1436 H",
+  "industri": [
+    "pasar-modal"
+  ],
+  "akad": [
+    "murabahah",
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa adanya paparan (exposure) risiko dalam mata uang asing memerlukan lindung nilai dalam rangka memitigasi risiko ketidakpastian pergerakan nilai tukar;",
+    "bahwa ketentuan dan instrumen lindung nilai yang sesuai dengan prinsip syariah belum tersedia;",
+    "bahwa transaksi lindung nilai yang berdasarkan prinsip syariah diperlukan untuk mendukung perkembangan industri keuangan syariah;",
+    "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b dan c, perlu ditetapkan fatwa tentang Transaksi Lindung Nilai Syariah (al-Tahawwuth al-Islami/Islamic Hedging) atas Nilai Tukar."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَوفوا بِالعُقودِ ...",
+      "terjemah": "\"Hai orang-orang yang beriman! Tunaikanlah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS al-Isra` [17]: 34:",
+      "arab": "... وَأَوفوا بِالعَهدِ إِنَّ العَهدَ كانَ مَسـٔولًا",
+      "terjemah": "\"… Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa’ [4] : 29:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍ مِّنكُمْ …",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Hasyr [59]: 18:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ...",
+      "terjemah": "\"Wahai orang yang beriman! Bertakwalah kepada Allah dan hendaklah setiap diri memperhatikan apa yang telah dibuat untuk hari esok (masa depan) ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari ‘Ubadah bin Shamit, riwayat Ahmad dari Ibnu ‘Abbas, dan riwayat Imam Malik dari Yahya: ”",
+      "arab": "أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَضَى أَنْ لاَ ضَرَرَ وَلاَ ضِرَارَ.",
+      "terjemah": "\"Rasulullah SAW menetapkan: “Tidak boleh membahayakan / merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Riwayat al-Hakim:",
+      "arab": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ لِرَجُلٍ وَهُوَ يَعِظُهُ: اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ : شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاءَكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ )هَذَا حَدِيثٌ صَحِيحٌ عَلَى شَرْطِ الشَّيْخَيْنِ وَلَمْ يُخْرِجَاهُ (.",
+      "terjemah": "\"Rasulullah SAW bersabda kepada seseorang dalam rangka menasihati; \"Ambillah kesempatan dalam lima kondisi sebelum datang kondisi lainnya: mudamu sebelum tuamu, sehatmu sebelum sakitmu, kayamu sebelum miskinmu, waktu luangmu sebelum sibukmu, dan hidupmu sebelum matimu.\" (HR. al-Hakim. Dia berkata, \"Hadis ini adalah hadis shahih berdasarkan syarat-syarat Imam al-Bukhari dan Imam Muslim, namun keduanya tidak meriwayatkannya.\")"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Ibn Hibban RA:",
+      "arab": "قَالَ رَجُلٌ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أُرْسِلُ نَاقَتِي وَأَتَوَكَّلُ قَالَ اِعْقِلْهَا وَتَوَكَّلْ.",
+      "terjemah": "\"Seseorang bertanya kepada Rasulullah terkait untanya, apakah saya (boleh) membiarkan (tidak mengikat) unta saya kemudian bertawakkal (kepada Allah), Rasulullah SAW bersabda: \"Ikatlah untanya dan bertawakallah (kepada Allah).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim, Abu Daud, al-Tirmidzi, Nasa'i, dan Ibn Majah, dengan teks Muslim dari ‘Ubadah bin Shamit, Nabi SAW bersabda:",
+      "arab": "الذَّهَبُ بِالذَّهَبِ وَالْفِضَّةُ بِالْفِضَّةِ وَالْبُرُّ بِالْبُرِّ وَالشَّعِيرُ بِالشَّعِيرِ وَالتَّمْرُ بِالتَّمْرِ وَالْمِلْحُ بِالْمِلْحِ مِثْلاً بِمِثْلٍ، سَوَاءً بِسَوَاءٍ، يَدًا بِيَدٍ، فَإِذَا اخْتَلَفَتْ هَذِهِ اْلأَصْنَافُ فَبِيْعُوْا كَيْفَ شِئْتُمْ إِذَا كَانَ يَدًا بِيَدٍ.",
+      "terjemah": "\"(Juallah) emas dengan emas, perak dengan perak, gandum dengan gandum, sya'ir dengan sya'ir, kurma dengan kurma, dan garam dengan garam (dengan syarat harus) sama dan sejenis serta secara tunai. Jika jenisnya berbeda, juallah sekehendakmu jika dilakukan secara tunai.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Sa’id al-Khudri, Nabi SAW bersabda:",
+      "arab": "لاَ تَبِيْعُوا الذَّهَبَ بِالذَّهَبِ إِلاَّ مِثْلاً بِمِثْلٍ وَلاَ تُشِفُّوْا بَعْضَهَا عَلَى بَعْضٍ، وَلاَ تَبِيْعُوا الْوَرِقَ بِالْوَرِقِ إِلاَّ مِثْلاً بِمِثْلٍ وَلاَ تُشِفُّوا بَعْضَهَا عَلَى بَعْضٍ، وَلاَ تَبِيْعُوا مِنْهَا غَائِبًا بِنَاجِزٍ.",
+      "terjemah": "\"Janganlah kamu menjual emas dengan emas kecuali sama (nilainya) dan janganlah menambahkan sebagian atas sebagian yang lain; janganlah menjual perak dengan perak kecuali sama (nilainya) dan janganlah menambahkan sebagian atas sebagian yang lain; dan janganlah menjual emas dan perak tersebut yang tidak tunai dengan yang tunai.\" (HR. Muslim)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Riwayat Imam al-Bukhari:",
+      "arab": "عَنْ أَبِيْ هُرَيْرَةَ رَضِيَ اللهُ عَنْهُ عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، قَالَ: آيَةُ الْمُنَافِقِ ثَلاَثٌ إِذَا حَدَّثَ كَذَبَ وَإِذَا اؤْتُمِنَ خَانَ وَإِذَا وَعَدَ أَخْلَفَ.",
+      "terjemah": "\"Dari Abu Hurairah RA dari Nabi SAW, beliau bersabda, \"Ciri-ciri munafik ada tiga: 1. jika berbicara, ia bohong; 2. jika dipercaya, ia khianat, dan 3. Jika berjanji, ia ingkar.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari ‘Amr bin ‘Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِي اْلأشْيَاءِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى التَّحْرِيْمِ.",
+      "terjemah": "\"Pada dasarnya, segala sesuatu (bentuk muamalat) boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُزَالُ.",
+      "terjemah": "\"Segala mudharat (bahaya) harus dihilangkan.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ.",
+      "terjemah": "\"Bahaya (dharar) dicegah sebisa mungkin.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "المَوَاعِيْدُ بِصُوَرِ التَّعَالِيْقِ تَكُوْنُ لاَزِمَةً.",
+      "terjemah": "\"Janji dengan bentuk bersyarat adalah mengikat.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الـمُعَلَّقُ بِالشَّرْطِ يَجِبُ ثُبُوْتُهُ عِنْدَ ثُبُوْتِ الشَّرْطِ.",
+      "terjemah": "\"(Janji) yang dikaitkan dengan syarat, wajib dipenuhi apabila syaratnya telah terpenuhi.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلَى الرَعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ.",
+      "terjemah": "Tindakan Imam (pemegang otoritas) terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 121)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "أَيْنَمَا وُجِدَتِ الْمَصْلَحَةُ فَثَمَّ حُكْمُ اللهِ.",
+      "terjemah": "\"Di mana terdapat kemaslahatan, di sana terdapat hukum Allah.\""
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "",
+      "arab": "َقَالَ الْإِمَامُ الشَّافِعِيُّ : وَإِذَا تَوَاعَدَ الرَّجُلاَنِ الصَّرْفَ فَلاَ بَأْسَ أَنْ يَشْتَرِيَ )الرَّجُلاَنِ( الْفِضَّةَ ثُمَّ يُقِرَّانِهَا عِنْدَ أَحَدِهِمَا حَتَّى يَتَبَايَعَاهَا وَيَصْنَعَا بِهَا مَا شَاءَا. (الأم، المنصورة : دار الوفاء، الطبعة الثالثة، 1426 هـ ، تحقيق وتخريج الدكتور رفعت فوزي عبد المطلب [4/58] )",
+      "terjemah": "\"Imam Syafi’i berkata, \"Jika dua pihak saling berjanji (muwa’adah) untuk melakukan transaksi sharf, maka mereka boleh membeli perak, kemudian menitipkannya pada salah satu pihak hingga mereka melakukan jual beli atas perak tersebut (sharf) dan mempergunakannya sesuai kehendak mereka.\""
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "",
+      "arab": "وَقَالَ ابْنُ حَزْمٍ : وَالتَّوَاعُدُ فِي بَيْعِ الذَّهَبِ بِالذَّهَبِ أَوْ بِالْفِضَّةِ وَفِي بَيْعِ الْفِضَّةِ بِالْفِضَّةِ وَفِي سَائِرِ الْأَصْنَافِ الْأَرْبَعَةِ بَعْضِهَا بِبَعْضٍ جَائِزٌ تَبَايَعَا بَعْدَ ذَلِكَ أَوْ لَمْ يَتَبَايَعَا لِأَنَ التَّوَاعُدَ لَيْسَ بَيْعاً. (المحلى بالأثار، 76/465-466)",
+      "terjemah": "\"Imam Ibnu Hazm berkata : “Muwa’adah untuk bertransaksi jual beli emas dengan emas, jual beli emas dengan perak, jual beli perak dengan perak, dan jual beli antara keempat barang-barang ribawi lainnya hukumnya boleh, baik setelah itu mereka melakukan transaksi jual beli atau tidak, karena muwa’adah bukan jual beli.\""
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "",
+      "arab": "(وَفَسَدَ عَقْدُ الصَّرْفِ النَّاشِئُ عَنْ مُوَاعَدَةٍ مِنْ غَيْرِ إِنْشَاءِ عَقْدٍ...) أَيْ بَعْدَ ذَلِكَ أَيْ بَلْ جَعَلَاهَا نَفْسَ الْعَقْدِ. وَأَمَا لَوْ أَرَادَا أَنْ يَعْقِدَا بَعْدَ ذَلِكَ فَلَا ضَرَرَ، كَأَنْ يَّقُوْلَ لَهُ سِرْ بِنَا إِلَى السُّوْقِ بِدَرَاهِمِكَ فَإِنْ كَانَتْ جِيَاداً تَصَارَفْنَا أَيْ أَوْقَعْنَا عَقْدَ الصَّرْفِ بَعْدَ ذَلِكَ وَيُوَافِقُهُ الْآَخَرُ فَلَا ضَرَرَ فِيْهِ (حاشية العدوي على شرح الخرشي على مختصر خليل، مصر : مطبعة كبرى الأميرية، 1317 هـ، [5/38])",
+      "terjemah": "\"(Akad sharf [pertukaran mata uang] yang timbul dari muwa’adah tanpa dilakukan akad adalah fasad. …), maksudnya, tanpa dilakukan akad sharf lagi setelah muwa’adah; dalam arti, para pihak menjadikan muwa’adah sebagai akad. … Jika kedua belah pihak berkehendak untuk melakukan akad sharf setelah itu (muwa’adah), maka hal itu tidak mengandung bahaya (tidak haram, boleh). Misalnya, seseorang berkata kepada orang lain: ‘Mari kita pergi ke pasar dengan membawa dirhammu. Jika ternyata dirham milikmu itu bagus, maka kita melakukan sharf, yakni kita melakukan akad sharf.’ Pihak kedua (pihak yang diajak bicara) pun menyetujuinya, maka hal itu tidak mengandung bahaya (tidak haram, boleh).\""
+    }
+  ],
+  "memperhatikan": [
+    "Rekomendasi Ijtima’ Sanawi (Annual Meeting) Dewan Pengawas Syariah di Jakarta, Tahun 2014 tanggal 08-11 Desember 2014;",
+    "Substansi fatwa DSN-MUI Nomor: 28/DSN-MUI/III/2002 tentang Jual-Beli Uang (al-Sharf);",
+    "Substansi fatwa DSN-MUI Nomor: 82/DSN-MUI/III/2011 tentang Perdagangan Komoditi Berdasarkan Prinsip Syariah di Bursa Komoditi;",
+    "Substansi fatwa DSN-MUI Nomor: 85/DSN-MUI/XII/2012 tentang Janji (Wa'd) dalam Transaksi Keuangan dan Bisnis Syariah;",
+    "Rekomendasi Working Group Perbankan Syariah (WGPS) Otoritas Jasa Keuangan, Dewan Syariah Nasional MUI, Mahkamah Agung RI, dan Dewan Standar Akuntansi Syariah IAI pada tanggal 18 Maret 2015.",
+    "Pendapat Peserta Rapat Pleno Dewan Syariah Nasional pada hari Kamis tanggal 12 Jumadil Tsani 1436 H./ 02 April 2015 M. ."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Lindung Nilai (al-Tahawwuth/Hedging) atas Nilai Tukar adalah cara atau teknik untuk mengurangi risiko yang timbul maupun yang diperkirakan akan timbul akibat adanya fluktuasi nilai tukar;",
+        "Lindung Nilai Syariah (al-Tahawwuth al-Islami/Islamic Hedging) atas Nilai Tukar adalah cara atau teknik lindung nilai atas nilai tukar berdasarkan prinsip syariah;",
+        "Transaksi Lindung Nilai atas nilai tukar adalah transaksi (akad) yang bertujuan untuk lindung nilai;",
+        "Forward Agreement (al-Muwa'adat li 'aqd al-sharf al-fawri fi al-mustaqbal) adalah saling berjanji untuk transaksi mata uang asing secara spot dalam jumlah tertentu di masa yang akan datang dengan nilai tukar atau perhitungan nilai tukar yang disepakati pada saat itu;",
+        "Transaksi Mata Uang Asing secara Spot (selanjutnya disebut, Transaksi Spot)adalah transaksi pembelian dan penjualan mata uang asing untuk penyerahan pada saat itu atau penyelesaiannya paling lambat dalam jangka waktu dua hari atau sesuai kelaziman;",
+        "'Aqd al-Tahawwuth al-Basith (Transaksi Lindung Nilai Sederhana) adalah transaksi lindung nilai dengan skema Forward Agreementyang diikuti dengan Transaksi Spot pada saat jatuh tempo serta penyelesaiannya berupa serahterima mata uang;",
+        "'Aqd al-Tahawwuthal-Murakkab (Transaksi Lindung Nilai Kompleks) adalah transaksi lindung nilai dengan skema berupa rangkaian Transaksi Spotdan Forward Agreement yang diikuti dengan Transaksi Spot pada saat jatuh tempo serta penyelesaiannya berupa serahterima mata uang;",
+        "'Aqd al-Tahawwuth fi Suq al-Sil'ah (Transaksi Lindung Nilai melalui Bursa Komoditi Syariah) adalah transaksi lindung nilai dengan skema berupa rangkaian transaksi jual-beli komoditi (sil'ah) dalam mata uang rupiah yang diikuti dengan jual-beli komoditi (sil'ah) dalam mata uang asing serta penyelesaiannya berupa serah terima mata uang pada saat jatuh tempo;",
+        "Bursa Komoditi Syariah adalah Bursa yang menyelenggarakan kegiatan pasar komoditi syariah;",
+        "Penjual Komoditi Syariah adalah Peserta Pedangan Komoditi yang menjadi Peserta Komersial atau Konsumen Komoditi;",
+        "Konsumen Komoditi Syariah adalah pihak yang membeli komoditi dari Peserta Komersial;",
+        "Peserta Komersial adalah pembeli komoditi dari pedagang komoditi;",
+        "Surat Penguasaan Atas Komoditi Tersetujui (SPAKT) adalah surat yang diterbitkan oleh Bursa Komoditi Syariah sebagai bukti atas kepemilikan dan penguasaan komoditi syariah;",
+        "Peserta Pedagang Komoditi adalah peserta yang menyediakan stok komoditi di pasar komoditi syariah;",
+        "Mata Uang yang Diterima adalah mata uang yang akan diterima oleh pihak yang melakukan lindung nilai pada akhir transaksi;",
+        "Mata Uang yang Diserahkan adalah mata uang yang akan diserahkan oleh pihak yang melakukan lindung nilai pada akhir transaksi."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Hukum Transaksi Lindung Nilai Syariah (al-Tahawwuth al-Islami/Islamic Hedging) atas Nilai Tukar berdasarkan kebutuhan nyata (al-hajah al-massah) boleh dilakukan dengan syarat mengikuti ketentuan-ketentuan yang diatur dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "pengantar": "Transaksi Lindung Nilai Syariah atas Nilai Tukar dapat menggunakan salah satu dari akad sebagai berikut:",
+      "butir": [
+        "Lindung nilai yang dilakukan dengan menggunakan akad sebagaimana angka 1 di atas, berlaku ketentuan yang diatur dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Mekanisme",
+      "pengantar": "Mekanisme Transaksi Lindung Nilai Syariah atas Nilai Tukar dengan 'Aqd al-ahawwuth al-Basith adalah sebagai berikut:",
+      "butir": [
+        "Mekanisme Transaksi Lindung Nilai Syariah atas Nilai Tukar dengan 'Aqd al-Tahawwuth al-Murakkab adalah sebagai berikut:",
+        "Mekanisme Transaksi Lindung Nilai Syariah atas Nilai Tukar dengan 'Aqd al-Tahawwuth bi al-Sil'ah adalah sebagai berikut: Mekanisme 1: Transaksi Pertama: Transaksi Kedua: Mekanisme 2: Transaksi Pertama: Transaksi kedua:\na. Bursa Komoditi Syariah memfasilitasi pelaku transaksi lindung nilai syariah atas nilai tukar untuk melakukan transaksi atas sil'ah di Bursa Komoditi Syariah;\nb. Para pihak melakukan dua transaksi sil'ah secara berurutan:\nc. Konsumen Komoditi yang memiliki kewajiban mata uang asing melakukan pemesanan sil'ah dan berjanji (wa'd) untuk membeli sil'ah tersebut secara tunai, bertahap, atau tangguh kepada Peserta Komersial dalam mata uang yang diserahkan;\nd. Berdasarkan pemesanan sebagaimana dimaksud pada angka 1) di atas, Peserta Komersial membeli sil'ah secara tunai dari sejumlah Peserta Pedagang Komoditi dalam mata uang yang diserahkan;\ne. Peserta Komersial menerima dokumen kepemilikan yang berupa Surat Penguasaan Atas Komoditi Tersetujui (SPAKT) yang diterbitkan Bursa Komoditi Syariah sebagai bukti pembelian komoditi;\nf. Konsumen Komoditi membeli sil'ah dari Peserta Komersial dengan akad jual-beli murabahah dalam mata uang yang diserahkan, yang pembayarannya dilakukan secara tunai, bertahap, atau tangguh sesuai kesepakatan, dan diikuti dengan serah terima dokumen kepemilikan;\ng. Konsumen Komoditi menjual sil'ah secara tunai kepada Peserta Pedagang Komoditi dalam mata uang yang diserahkan;\nh. Konsumen Komoditi (LKS atau Nasabah) memberikan kuasa (akad wakalah) kepada Peserta Komersial untuk membeli sil'ah secara tunai dalam mata uang yang diserahkan;\ni. Berdasarkan akad wakalah di atas, Peserta Komersial mewakili Konsumen Komoditi membeli sil'ah secara tunai dari sejumlah Peserta Pedagang Komoditi dalam mata uang yang diserahkan;\nj. Konsumen Komoditi menerima dokumen kepemilikan yang berupa Surat Penguasaan Atas Komoditi Tersetujui (SPAKT) yang diterbitkan Bursa Komoditi Syariah sebagai bukti pembelian komoditi;\nk. Peserta Komersial membeli sil'ah dari Konsumen Komoditi dengan akad jual-beli murabahah dalam mata uang yang diterima, yang pembayarannya dilakukan secara tunai, bertahap, atau tangguh sesuai kesepakatan, dan diikuti dengan serah terima dokumen kepemilikan;\nl. Peserta Komersial menjual sil'ah secara tunai kepada Peserta Pedagang Komoditi dalam mata uang yang diserahkan;\nm. Konsumen Komoditi menerima mata uang yang diterima dari Peserta Komersial dalam rangka menunaikan kewajibannya kepada pihak lain dan menyerahkan mata uang yang diserahkan kepada Peserta Komersial.\nn. Bursa Komoditi Syariah memfasilitasi pelaku transaksi lindung nilai syariah atas nilai tukar untuk melakukan transaksi atas sil'ah di Bursa Komoditi Syariah;\no. Para pihak melakukan dua transaksi sil'ah secara berurutan:\np. Konsumen Komoditi yang memiliki kewajiban mata uang asing melakukan pemesanan sil'ah dan berjanji (wa'd) untuk membeli sil'ah tersebut secara tunai, bertahap, atau tangguh kepada Peserta Komersial dalam mata uang yang diserahkan;\nq. Berdasarkan pemesanan sebagaimana dimaksud pada angka 1) di atas, Peserta Komersial membeli sil'ah secara tunai dari sejumlah Peserta Pedagang Komoditi dalam mata uang yang diserahkan;\nr. Peserta Komersial menerima dokumen kepemilikan yang berupa Surat Penguasaan Atas Komoditi Tersetujui (SPAKT) yang diterbitkan Bursa Komoditi Syariah sebagai bukti pembelian komoditi;\ns. Konsumen Komoditi membeli sil'ah dari Peserta Komersial dengan akad jual-beli murabahah dalam mata uang yang diserahkan, yang pembayarannya dilakukan secara tunai, bertahap, atau tangguh sesuai kesepakatan, dan diikuti dengan serah terima dokumen kepemilikan;\nt. Konsumen Komoditi menjual sil'ah secara tunai kepada Peserta Pedagang Komoditi dalam mata uang yang diserahkan;\nu. Konsumen Komoditi (LKS atau Nasabah) memberikan kuasa (akad wakalah) kepada Peserta Komersial untuk membeli sil'ah secara tunai dalam mata uang yang diterima;\nv. Berdasarkan akad wakalah di atas, Peserta Komersial mewakili Konsumen Komoditi membeli sil'ah secara tunai dari sejumlah Peserta Pedagang Komoditi dalam mata uang yang diterima;\nw. Konsumen Komoditi menerima dokumen kepemilikan yang berupa Surat Penguasaan Atas Komoditi Tersetujui (SPAKT) yang diterbitkan Bursa Komoditi Syariah sebagai bukti pembelian komoditi;\nx. Peserta Komersial membeli sil'ah dari Konsumen Komoditi dengan akad jual-beli murabahah dalam mata uang yang diterima, yang pembayarannya dilakukan secara tunai, bertahap, atau tangguh sesuai kesepakatan, dan diikuti dengan serah terima dokumen kepemilikan;\ny. Peserta Komersial menjual sil'ah secara tunai kepada Peserta Pedagang Komoditi dalam mata uang yang diterima;\nz. Konsumen Komoditi menerima mata uang yang diterima dari Peserta Komersial dalam rangka menunaikan kewajibannya kepada pihak lain dan menyerahkan mata uang yang diserahkan kepada Peserta Komersial."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Batasan dan Ketentuan Dalam Transaksi Lindung Nilai Syariah atas Nilai Tukar berlaku batasan dan ketentuan sebagai berikut",
+      "pengantar": null,
+      "butir": [
+        "Transaksi Lindung Nilai Syariah atas Nilai Tukar tidak boleh dilakukan untuk tujuan yang bersifat spekulatif (untung-untungan);",
+        "Transaksi Lindung Nilai Syariah atas Nilai Tukar hanya boleh dilakukan apabila terdapat kebutuhan nyata untuk mengurangi risiko nilai tukar pada masa yang akan datang terhadap mata uang asing yang tidak dapat dihindarkan.",
+        "Hak pelaksanaan muwa’adah dalam mekanisme lindung nilai tidak boleh diperjualbelikan;",
+        "Transaksi Lindung Nilai Syariah atas Nilai Tukar hanya dapat dilakukan untuk mengurangi risiko atas:",
+        "Pelaku transaksi Lindung Nilai syariah atas Nilai Tukar adalah antara lain:\na. Lembaga Keuangan Syariah (LKS);\nb. Lembaga Keuangan Konvensional (LKK) hanya sebagai penerima lindung nilai dari LKS;\nc. Bank Indonesia;\nd. Lembaga bisnis yang tidak bertentangan dengan prinsip syariah;\ne. Pihak lainnya yang kegiatannya sesuai dengan peraturan perundang-undangan yang berlaku;",
+        "Nilai tukar atau perhitungan nilai tukar harus disepakati pada saat saling berjanji (muwa‘adah);",
+        "Penyelesaian transaksi lindung nilai, berupa serah terima mata uang pada saat jatuh tempo dilakukan secara penuh (full commitment). Penyelesaian transaksi dengan cara muqashshah (netting) hanya diperbolehkan dalam hal terjadi perpanjangan transaksi (roll-over), percepatan transaksi (roll-back), atau pembatalan transaksi yang disebabkan oleh perubahan obyek lindung nilai."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian Perselisihan Penyelesaian sengketa di antara para pihak dapat dilakukan melalui musyawarah mufakat. Apabila musyawarah mufakat tidak tercapai, maka penyelesaian sengketa dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Penutup Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Penyelesaian sengketa di antara para pihak dapat dilakukan melalui musyawarah mufakat. Apabila musyawarah mufakat tidak tercapai, maka penyelesaian sengketa dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzbS1QR0hHdFBZZzQ/view?usp=sharing&#038;resourcekey=0-PHhfdzdYUK2Kn2vh1S6Yxg",
+    "sha256": "080e672f176c471bcd18f9eabda2b4175eb8d7cc50b320203199191257f1ca05",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/transaksi-lindung-nilai-syariah-al-tahawwuth-al-islami-islamic-hedging-atas-nilai-tukar"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 31,
+      "butir_sesudah": 29,
+      "sub_butir_terpisah": 31,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

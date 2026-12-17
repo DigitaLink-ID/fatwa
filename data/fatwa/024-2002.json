@@ -1,0 +1,108 @@
+{
+  "lembaga": "DSN",
+  "id": "024-2002",
+  "nomor": "24/DSN-MUI/III/2002",
+  "tema": null,
+  "judul": "Safe Deposit Box",
+  "tanggal_masehi": "2002-03-28",
+  "tanggal_hijriah": "14 Muharram 1423 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "ijarah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu jasa perbankan yang menjadi kebutuhan masyarakat adalah menyediakan tempat penyimpanan barang berharga atau dikenal dengan istilah safe deposit box (SDB);",
+    "bahwa untuk itu, Bank Syariah dipandang perlu menyediakan jasa penyimpanan dan/atau penitipan barang berharga tersebut;",
+    "bahwa agar transaksi tentang SDB dapat dilakukan sesuai dengan prinsip Syariah, DSN memandang perlu menetapkan fatwa tentang hal itu untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Baqarah [2]: 233:",
+      "arab": "... وَإِنْ أَرَدْتُمْ أَنْ تَسْتَرْضِعُوْا أَوْلاَدَكُمْ فَلاَ جُنَاحَ عَلَيْكُمْ إِذَا سَلَّمْتُمْ مَا آتَيْتُمْ بِالْمَعْرُوْفِ، وَاتَّقُوا اللهَ، وَاعْلَمُوْا أَنَّ اللهَ بِمَاتَعْمَلُوْنَ بَصِيْرٌ.",
+      "terjemah": "\"… Dan jika kamu ingin anakmu disusukan oleh orang lain, tidak dosa bagimu apabila kamu memberikan pembayaran menurut yang patut. Bertaqwalah kamu kepada Allah dan ketahuilah bahwa Allah Maha Melihat apa yang kamu kerjakan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Qashash [28]: 26:",
+      "arab": "قَالَتْ إِحْدَاهُمَا يَاأَبَتِ اسْتَأْجِرْهُ إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِينُ.",
+      "terjemah": "Salah seorang dari kedua wanita itu berkata: \"Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibn Majah dari Ibnu Umar, bahwa Nabi bersabda:",
+      "arab": "أَعْطُوا اْلأَجِيْرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ (رواه ابن ماجه)",
+      "terjemah": "\"Berikanlah upah pekerja sebelum keringatnya kering.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari, dari 'Aisyah r.a. ia berkata:",
+      "arab": "وَاسْتَأْجَرَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَبُو بَكْرٍ رَجُلاً مِنْ بَنِي الدِّيْلِ هَادِيًا خِرِّيتًا. والْخِرِّيتُ الْمَاهِرُ بِالْهِدَايَةِ. وَهُوَ عَلَى دِيْنِ كُفَّارِ قُرَيْشٍ، فَأَمِنَاهُ فَدَفَعَا إِلَيْهِ رَاحِلَتَيْهِمَا، وَوَاعَدَاهُ غَارَ ثَوْرٍ بَعْدَ ثَلاَثِ لَيَالٍ، فَأَتَاهُمَا بِرَاحِلَتَيْهِمَا صَبِيحَةَ لَيَالٍ ثَلاَثٍ، فَارْتَحَلاَ ...",
+      "terjemah": "Nabi SAW bersama Abu Bakar mengupah seorang laki-laki dari Bani Diil sebagai penunjuk jalan yang mahir, sedang laik-laki itu masih berpegang pada agama kaum kafir Quraisy. Nabi SAW dan Abu Bakar mempercayai orang itu, lalu menyerahkan kedua kendaraan mereka kepadanya dan mereka berjanji kepadannya untuk bertemu di gua Tsur sesudah tiga malam. Laki-laki itu kemudian datang kepada mereka dengan membawa kedua kendaraan tersebut di pagi hari pada malam ketiga. Lalu keduanya pergi (menuju Madinah)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ahmad, Abu Daud, dan Nasa'i dari Sa`d Ibn Abi Waqqash, dengan teks Abu Daud, ia berkata:",
+      "arab": "كُنَّا نُكْرِي اْلأَرْضَ بِمَا عَلَى السَّوَاقِي مِنْ الزَّرْعِ وَمَا سَعِدَ بِالْمَاءِ مِنْهَا فَنَهَانَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ ذَلِكَ وَأَمَرَنَا أَنْ نُكْرِيَهَا بِذَهَبٍ أَوْ فِضَّةٍ.",
+      "terjemah": "\"Kami pernah menyewakan tanah dengan (bayaran) hasil tanaman yang tumbuh pada parit dan tempat yang teraliri air; maka Rasulullah melarang kami melakukan hal tersebut dan memerintahkan agar kami menyewakan tanah itu dengan emas atau perak (uang).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat 'Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Surat Direksi Bank Syariah Mandiri No 3/37/DPP tanggal 31 Agustus 2001 tentang Permohonan Fatwa untuk Layanan Safe Deposit Box BSM.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Kamis, tanggal 14 Muharram 1423 H./ 28 Maret 2002"
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "butir": [
+        "Berdasarkan sifat dan karakternya, Safe Deposit Box (SDB) dilakukan dengan menggunakan akad Ijarah (sewa).",
+        "Rukun dan syarat Ijarah dalam praktek SDB merujuk pada fatwa DSN No.9/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah.",
+        "Barang-barang yang dapat disimpan dalam SDB adalah barang yang berharga yang tidak diharamkan dan tidak dilarang oleh negara.",
+        "Besar biaya sewa ditetapkan berdasarkan kesepakatan.",
+        "Hak dan kewajiban pemberi sewa dan penyewa ditentukan berdasarkan kesepakatan sepanjang tidak bertentangan dengan rukun dan syarat Ijarah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzVmI4VXk1YUZwbDQ/view?usp=sharing&#038;resourcekey=0-BYP5VJQSUnkG4-0jLLzBdw",
+    "sha256": "d423fe1a7c910756214ea33a96a6d7a61f505eda886c24c24e13a648626adb1b",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/safe-deposit-box"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

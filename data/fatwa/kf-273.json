@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-273",
+  "nomor": "Fatwa MUI Tahun 1996",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Prosedur Pernikahan",
+  "tanggal_masehi": "1996-09-07",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/273/16.-Prosedur-Pernikahan.pdf",
+    "sha256": "76d11e7e765d24e02476ce8903e681edad2d36bb59d32840f0421d8de7098ab2",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                16\n                PROSEDUR PERNIKAHAN\n\n\n\n\n       Sehubungan telah terjadi sejumlah ksus perkawinan/pernikahan\ndi masyarakat yang dinilai tidak lazim dan dilakukan oleh umat\nIslam Indonesia, yang sebagian telah diberitakan oleh media massa,\nsehingga menimbulkan tanda Tanya, prasangka buruk, kerisauan dan\nkeresahan di kalangan masyarakat, Majelis Ulama Indonesia (MUI)\ndalam beberapa hari ini telah menerima pengaduan, pertanyaan, dan\npermintaan fatwa yang disampaikan secara langsung, tertulis, maupun\nlewat telepon dari masyarakat sekitar masalah tersebut.\n       Oleh karena itu, dalam Rapat Dewan Pimpinan Harian MUI yang\nberlangsung pada 16 April 1996 masalah tersebut telah dibahas secara\nhati-hati, seksama, dan penuh keprihatinan, dengan mempertimbangkan\nhasil tabayyun, ketentuan hukum, dan kepentingan umum.\n      Atas dasar itu, dengan memohon taufiq dan hidayah Allah\nSWT Majelis Ulama Indonesia menyampaikan pernyataan dan ajakan\nsebagai berikut :\n1.    Pernikahan dalam pandangan agama Islam adalah sesuatu yang\n      luhur dan sakral, bermakna ibadah kepada Allah, mengikuti sunah\n      Rasulullah, dan dilaksanakan atas dasar keikhlasan, tanggung\n      jawab, dan mengikuti ketentuan-ketentuan hukum yang harus\n      diindahkan\n2.    Ketentuan Umum mengenai syarat sah pernikahan menurut ajaran\n      Islam adalah adanya calon mempelai pria dan wanita, adanya dua\n      orang saksi, wali, ijab kabul,serta mahar (mas kawin).\n3.    Ketentuan pernikahan bagi warganegara Indonesia (termasuk\n      umat Islam Indonesia) harus mengacu pada Undang-Undang\n      perkawinan (UU No. 1 Tahun 1974) yang merupakan ketentuan\n      hukum Negara yang berlaku umum, mengikat, dan meniadakan\n      perbedaan pendapat, sesuai kaidah hukum Islam :\n\n\n\n332\n\f                                  HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n\n                                           ‫ﻠﹶﺎﻑ‬‫ﺍﻟﹾﺨ‬‫ﻓﹶﻊ‬‫ﺮ‬‫ﻳ‬‫ﻭ‬‫ﺍﻡ‬‫ﺇﹺﻟﹾﺰ‬‫ﻢﹺ‬‫ﺎﻛ‬‫ﺍﻟﹾﺤ‬‫ﻜﹾﻢ‬‫ﺣ‬\n      “Keputusan pemerintah itu mengikat untuk dilaksanakan dan\n      menghilangkan perbedaan pendapat.”\n4.    Umat Islam Indonesia menganut paham Ahlus sunnah wal jama’ah\n      dan mayoritas bermadzhab Syafi’i, sehingga seseorang tidak boleh\n      mencari-cari dalil yang menguntungkan diri sendiri.\n5.    Menganjurkan kepda umat Islam Indonesia, khususnya generasi\n      muda, agar dalam melaksanakan pernikahan tetap berpedoman\n      pada ketentuan-ketentuan hukum tersebut diatas.\n6.    Kepada para ulama, muballigh, da’i, petugas-petugas penyelenggara\n      perkawinan/pernikahan agar memberikan penjelasan kepada\n      masyarakat supaya tidak terombang-ambing oleh berbagai macam\n      pendapat dan memiliki kepastian hukum dalam melaksanakan\n      pernikahan dengan mempedomani ketentuan di atas.\n\n\n                             Ditetapkan : Jakarta, 30 Zulqaidah 1416 H\n                                                   7 September 1996 M\n\n\n\n                          DEWAN PIMPINAN\n                    MAJELIS ULAMA INDONESIA\n\n\n\n        Ketua Umum                         Sekretaris Umum\n\n\n\n     K.H. HASAN BASRI               DRS. H.A. NAZRIADLANI\n\n\n                          Ketua Komisi Fatwa\n\n\n\n               PROF. K.H. IBRAHIM HOSEN, LML\n\n\n\n\n                                                                                       333\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

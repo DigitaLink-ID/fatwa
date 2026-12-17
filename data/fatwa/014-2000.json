@@ -1,0 +1,105 @@
+{
+  "lembaga": "DSN",
+  "id": "014-2000",
+  "nomor": "14/DSN-MUI/IX/2000",
+  "tema": null,
+  "judul": "Sistem Distribusi Hasil Usaha dalam Lembaga Keuangan Syari’ah",
+  "tanggal_masehi": "2000-09-16",
+  "tanggal_hijriah": "17 Jumadil Akhir 1421 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam sistem pencatatan dan pelaporan (akuntansi) keuangan dikenal ada dua sistem, yaitu Cash Basis, yakni “prinsip akuntansi yang mengharuskan pengakuan biaya dan pendapatan pada saat terjadinya” dan Accrual Basis, yakni “prinsip akuntansi yang membolehkan pengakuan biaya dan pendapatan didistribusikan pada beberapa periode”; dan masing-masing memiliki kelebihan dan kekurangan;",
+    "bahwa kedua sistem tersebut pada dasarnya dapat digunakan untuk keperluan distribusi hasil usaha dalam Lembaga Keuangan Syari'ah (LKS);",
+    "bahwa agar para pihak yang berkepentingan memperoleh kepastian tentang sistem mana yang akan digunakan dalam LKS, sesuai dengan prinsip ajaran Islam, DSN memandang perlu menetapkan fatwa tentang sistem pencatatan dan pelaporan keuangan dalam LKSuntuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 282:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوْا إِذَا تَدَايَنْتُمْ بِدَيْنٍ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوْهُ …",
+      "terjemah": "\"Hai orang yang beriman! Jika kamu melakukan transaksi utang-piutang untuk jangka waktu yang ditentukan, tuliskanlah ….\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 1:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan Malik dari Yahya:",
+      "arab": "لاَ ضَرَرَ وَلاَضِرَارَ.",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri dan tidak boleh pula membahayakan orang lain.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.\nأَيْنَمَا وُجِدَتِ الْمَصْلَحَةُ فَثَمَّ حُكْمُ اللهِ.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”\n\"Di mana terdapat kemaslahatan, di sana terdapat hukum Allah.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional bersama dengan Dewan Standar Akuntansi Keuangan Ikatan Akuntan Indonesia pada hari Sabtu, tanggal 7 Rabi'ul Awwal 1421 H./10 Juni 2000.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Sabtu, 17 Jumadil Akhir 1421 H./16 September 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Pada prinsipnya, LKS boleh menggunakan sistem Accrual Basis maupun Cash Basis dalam administrasi keuangan.",
+        "Dilihat dari segi kemaslahatan (al-ashlah), dalam pencatatan sebaiknya digunakan sistem Accrual Basis; akan tetapi, dalam distribusi hasil usaha hendaknya ditentukan atas dasar penerimaan yang benar-benar terjadi (Cash Basis).",
+        "Penetapan sistem yang dipilih harus disepakati dalam akad."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyele-saiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyele-saiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzMTdOV1BVZjZUX1U/view?usp=sharing&#038;resourcekey=0-9mpd1BK8EnjGfHUP7JGU6A",
+    "sha256": "f18b818635eebb802a3e11e871a84bf58f3947e5dc9a6093d8d6f03fd75868c7",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/sistem-distribusi-hasil-usaha-dalam-lembaga-keuangan-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "lembaga": "DSN",
+  "id": "145-2021",
+  "nomor": "145/DSN-MUI/XII/2021",
+  "tema": null,
+  "judul": "Dropship Berdasarkan Prinsip Syariah",
+  "tanggal_masehi": "2021-12-22",
+  "tanggal_hijriah": "17 Jumadil Awwal 1443 H",
+  "industri": [
+    "perbankan",
+    "fintech"
+  ],
+  "akad": [
+    "salam",
+    "ijarah",
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa jual beli melalui teknologi informasi telah berkembang di masyarakat termasuk dengan cara Dropship,",
+    "bahwa praktik jual beli Dropship sebagaimana dimaksud pada huruf a belum terdapat ketentuan (dhawabith) dan batasan (hudud) dari aspek syariah,",
+    "bahwa berdasarkan pertimbangan pada huruf a dan huruf b, DSN-MUI memandang perlu untuk menetapkan fatwa tentang Dropship Berdasarkan Prinsip Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Tunaikanlah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra? (17): 34:",
+      "arab": "",
+      "terjemah": "Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang. yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa . perdagangan yang dilandasi atas sukarela di antara kalian...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 282: :",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Jika kamu bermuamalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "al-Nisa' (4): 58: ABI Id 19833 ST Gt Adil SJ",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 283:",
+      "arab": "",
+      "terjemah": "“..Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! Jadikanlah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang engkau ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya'.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Baihagi, Imam ath-Thabarani dan Imam Ahmad: Dari Rafi' bin Khadij berkata, “Rasulullah s.a.w. pernah ditanya, pekerjaan apakah yang paling mulia? Lalu Rasul s.a.w. menjawab: Pekerjaan seseorang dengan tangannya dan setiap jual beli yang mabrur (benar dan baik).”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Abbas dalam Kitab Shahih al-Bukhari: Ibnu Abbas berkata: “Nabi Shallallaahu 'alaihi wa Sallam datang ke Madinah dan penduduknya biasa melakukan akad salam atas kurma untuk masa setahun dan dua tahun. Lalu beliau bersabda:",
+      "arab": "",
+      "terjemah": "“Barangsiapa melakukan akad salam atas suatu barang maka hendaknya ia melakukannya dalam takaran/timbangan tertentu : dan masa tertentu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari “Amr bin “Auf al-Muzani, dan ' riwayat al-Hakim dari Katsir bin Abdillah bin “Amr bin “Auf al- Muzani r.a., dari ayahnya, dari kakeknya, Rasulullah s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari Ibnu Umar:",
+      "arab": "",
+      "terjemah": "“Rasulullah s.a.w. bersabda: “Berikanlah upah pekerja sebelum keringatnya kering.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Baihagi dalam al-Sunan al-Kubra, dari Abu Hurairah:",
+      "arab": "",
+      "terjemah": "“Siapa yang mempekerjakan pekerja, hendaklah ia memberitahukan kepadanya upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari:",
+      "arab": "",
+      "terjemah": "“Dari Abu Hurairah r.a. bahwa Rasulullah shallallahu 'alaihi wasallam bersabda: Janganlah kalian mencegat rombongan pedagang (sebelum sampai di pasar) dan jangan pula sebagian kalian menjual barang atas pembelian orang lain (sedang ditawar) dan janganlah melebihkan harga tawaran barang (yang sedang ditawar orang lain, dengan maksud menipu Pembeli) dan janganlah orang kota menjual buat orang desa. Janganlah kalian menahan (tidak memerah) susu dari kambing (yang kurus fagar terlihat gemuk) dengan maksud menipu calon Pembeli). Maka 0 siapa yang membelinya setelah itu maka dia punya hak pilih, bila dia rela maka diambilnya dan bila dia tidak suka dikembalikannya dengan menambah satu sha' kurma.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Hurairah: Diriwayatkan dari Abu Hurairah r.a, ia berkata, “Rasulullah s.a.w. melarang jual beli hashah dan jual beli yang mengandung gharar.”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari “Ubadah bin Shamit, riwayat Ahmad dari Ibnu “Abbas, dan riwayat Malik dari Yahya:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/fmerugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Hurairah r.a.:",
+      "arab": "",
+      "terjemah": "“Barang siapa menipu kami, maka ia tidak termasuk golongan kami”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Sesuatu yang dekat dengan hukumnya dihukumi sama.”"
+    }
+  ],
+  "memperhatikan": [
+    "Muhyiddin Yahya bin Syaraf al-Nawawi, Raudhah al-Thalibin, Riyadh: Dar “Alam al-Kutub, 1423 H/2003 M Juz V, h. 687: “Yang dimaksud dengan majelis yang disyaratkan adanya penyerahan di dalamnya adalah majelis tawajub (menyepakati), yaitu majelis yang menghasilkan keterkaitan antara ijab dan gabul, dan tanpa mempertimbangkan tempat berlangsungnya akad.”",
+    "Muhyiddin Yahya bin Syaraf al-Nawawi, Raudhah al-Thalibin, Riyadh: Dar “Alam al-Kutub, 1423 H/2003 M Juz V, h. 687: “Syarat keempat dari ijab gabul akad adalah shighat terdengar oleh kedua pihak yang melakukan akad, Maka masing-masing pihak yang melakukan akad harus mendengar pernyataan pihak yang lainnya. Adakalanya mendengar secara nyata, seperti ketika keduanya hadir, atau mendengar secara hukum, seperti tulisan dari pihak yang tidak menghadiri majelis akad. Sebab membaca tulisannya tersebut dalam hal ini bisa menggantikan dialog secara langsung.”",
+    "Wahbah al-Zuhaili, al-Figh al-Islami wa Adillatuh, Damaskus-Dar al- Fikr, 1989 M, Juz IV, h. 106: “Yang dimaksud dengan satu majelis dalam setiap akad seperti yang telah kami jelaskan bukanlah keberadaan kedua pihak yang bertransaksi dalam satu tempat. Sebab terkadang tempat kedua pihak itu berbeda ketika ada perantara yang menghubungkan keduanya. Seperti transaksi via telepon, radiogram atau via surat. Maksud satu majelis adalah satu zaman atau waktu yang di dalamnya kedua belah pihak melakukan transaksi. Maka majelis akad adalah kondisi yang di dalamnya kedua belah pihak melakukan transaksi. Dari hal ini para ahli figh berkesimpulan: “Sungguh majelis itu mengumpulkan beberapa hal yang terpisah.” Berdasarkan keterangan ini, maka majelis akad dalam perbincangan via telepon atau radiogram adalah waktu tersambungnya kedua belah pihak selama pembicaraan masih terkait akad. Oleh sebab itu, bila pembicaraan kedua belah sudah beralih ke hal lain, maka majelis akad berakhir.”",
+    "Wahbah al-Zuhaili, al-Figh al-Islami wa Adillatuh, Damaskus-Dar al- Fikr, 1989 M, Juz IV, h. 106: al-Kasani, Badai' ash-Shanai ' fi Tartib asy-Syarai' Bairut: Dar al-Kitab al-“Arabi, 1982 M, juz, V, h. 235 alat! Tato 3S A3 AE peta NI OLS Ae Call La R5 33 NG Si Sg AI Unleiot die 3 lil Tatt38 miadl 135 3 553 31 Tg Ok (33 FeweialI3 akta! Lal IS S5 Ad La joki V 5) Uie9 adal daa “el indla c) 2EB Lap al ISA Isa Gadai R5 AT VI ai 33 all 2 G3 4 ba dal “Tidak boleh menjual barang yang tidak dimiliki seseorang kecuali jual-beli salam, dan tidak menyebutkan syarat-syarat salam. Jika dalam jual-beli ini seseorang menyebutkan syarat-syarat salam maka boleh (sah) menurut tiga ulama dari kalangan kami (Abu Hanifah, Abu Yusuf dan Muhammad Hasan asy-Syaibani, pent), meskipun tidak menggunakan kata salam. Sementara menurut Zufar tidak boleh (tidak sah), selama tidak menggunakan kata salam. Pendapat yang sahih adalah pendapat kami dengan alasan yang telah kami kemukakan, bahwa salam adalah jenis dari jual-beli (bai”) hanya saja salam adalah jual-beli yang dikhususkan dengan syarat-syarat tertentu. Karenanya, ketika syarat-syarat tersebut dipenuhi maka terpenuhilah akad salam, meskipun redaksi salam tidak digunakan.”",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI ke-55 pada hari Rabu tanggal 17 Jumadil Awwal 1443 H/22 Desember 2021 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Dropship adalah perdagangan secara online yang Pedagangnya belum memiliki barang yang ditawarkan, pihak yang melakukan penawaran disebut Dropshipper (Pedagang).",
+        "Marketplace (lokapasar) adalah Platform yang digunakan sebagai sarana komunikasi untuk transaksi usaha perdagangan secara elektronik. 3.١ Platform (wadah elektronik) adalah wadah berupa aplikasi, situs web, dan/atau layanan konten lainnya berbasis teknologi informasi yang digunakan untuk transaksi dan/atau fasilitasi perdagangan melalui sistem elektronik (e-commerce).",
+        "Pedagang adalah pihak yang melakukan kegiatan usaha - perdagangan/memperjualbelikan barang dan/atau jasa untuk memperoleh",
+        "Pelanggan adalah pihak yang biasa membeli barang dan/atau jasa yang ditawarkan oleh Pedagang.",
+        "Penjual adalah pihak yang menjual barang kepada Pembeli dengan menggunakan Platform Market Place.",
+        "Pembeli adalah pihak yang membeli barang dari Penjual dengan menggunakan Platform Marketplace.",
+        "Penyedia Jasa Ekspedisi adalah pihak yang menyediakan layanan jasa pengiriman, dan dapat menjadi kuasa (wakil) Dropshipper atau Pembeli dalam transaksi yang menggunakan cara pembayaran COD.",
+        "Akad secara elektronik/online adalah akad yang dilakukan pihak- pihak melalui sistem elektronik dengan menggunakan teknologi informasi. 10.Akad jual-beli adalah akad antara Penjual dan Pembeli yang mengakibatkan berpindahnya kepemilikan obyek yang dipertukarkan.",
+        "Akad jual-beli Salam adalah akad antara Penjual dan Pembeli dengan cara pemesanan barang dan pembayaran harga lebih dahulu dengan syarat-syarat tertentu.",
+        "Mabi \"adalah barang yang dibeli.",
+        "Majelis Akad adalah kondisi di mana para pihak terfokus melakukan akad baik pihak-pihak hadir secara fisik (majlis akad hagigi) atau dihadiri secara hukum (majlis akad hukmi), pihak-pihak menerima dan memahami persetujuan melalui tulisan (antara lain short message service ISMS|, WhatsApp (WAI, dan Surat Elektronik (email)) dalam jaringan.",
+        "Escrow Account adalah rekening giro di Bank atas nama Penyedia Marketplace yang merupakan akun sebagai wadah yang digunakan untuk menerima dan mengeluarkan dana dari dan kepada pengguna jasa Marketplace.",
+        "Uang elektronik (electronic money) adalah alat pembayaran yang: a) diterbitkan atas dasar nominal uang yang disetor terlebih dahulu kepada penerbit, b) nominal uang disimpan secara elektronik dalam suatu media yang teregistrasi: c) nominal uang elektronik yang dikelola oleh penerbit bukan merupakan simpanan sebagaimana dimaksud dalam undang-undang yang mengatur mengenai perbankan, dan d) digunakan sebagai alat pembayaran kepada pedagang yang bukan merupakan penerbit uang elektronik tersebut. 16.",
+        "Gerai Retail adalah penyedia fasilitas elektronik untuk melakukan pembayaran harga (tsaman).",
+        "Hak khiyar adalah hak Pembeli untuk meneruskan atau tidak meneruskan akad jual beli dalam hal mabi' yang diterimanya tidak sesuai dengan penjelasan sebelumnya.",
+        "Tadlis adalah tindakan menyembunyikan kecacatan obyek akad yang dilakukan pedagang untuk mengelabui Pembeli seolah-olah obyek akad tersebut tidak cacat.",
+        "Ghisysy adalah salah satu bentuk tadlis, yaitu pedagang menjelaskan/memaparkan keunggulan/keistimewaan barang yang dijual serta menyembunyikan kecacatannya.",
+        "Najsy/Tanajusy adalah menawar barang dengan harga lebih tinggi oleh pihak yang tidak bermaksud membelinya, untuk menimbulkan kesan kesan banyak pihak yang berminat membelinya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Dropship boleh dilaksanakan dengan syarat mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Karakteristik Dropship",
+      "pengantar": null,
+      "butir": [
+        "Dropshipper memasarkan dan menjual barang yang belum dimiliki dengan menggunakan sarana teknologi informasi berikut penawaran harganya,",
+        "Setelah dilakukan akad jual beli antara Dropshipper dan Pembeli, maka Dropshipper membeli barang tersebut kepada Supplier dengan membayar dan menyerahkan harganya,",
+        "Supplier mengirim Mabi' kepada Pembeli atas nama Dropshipper."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Sighat al-“Agd",
+      "pengantar": null,
+      "butir": [
+        "Sighat al-“Agd dalam Dropship harus dinyatakan secara tegas dan jelas serta dipahami oleh para pihak,",
+        "Ijab terjadi pada saat Dropshipper menawarkan dan memasarkan barang,",
+        "Oabul terjadi pada saat Pembeli menyatakan pembelian barang:",
+        "Pelaksanaan ijab dan gabul tersebut dilakukan melalui sarana yang disediakan oleh Platform,",
+        "Dropshipper dalam menawarkan barang kepada Pelanggan tidak boleh melakukan tindakan yang menyalahi syariah, di antaranya dilarang melakukan tadlis, tanajusy/najsy, dan ghisysy, 6.",
+        "Ketika menawarkan barang, Dropshipper harus menjelaskan: a. Kriteria Mabi' dengan jelas, b. Harga (tsaman) dengan jelas, c. Biaya pengiriman (jika ada), dan d. Waktu penyerahan barang. Dewan Syariah"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Para Pihak dan Akad",
+      "pengantar": null,
+      "butir": [
+        "Pihak-pihak yang terlibat dalam transaksi Dropship adalah: a. Pedagang/Penjual/Dropshipper: b. Pelanggan, c. Pembeli: d. Supplier (Penyedia barang), e. Penyedia Jasa Ekspedisi",
+        "Akad antara Dropshipper dan Pembeli adalah akad bai\" al-salam,",
+        "Dalam hal jual beli salam, sighat al-'agd-nya tidak harus menggunakan kata bai al-salam.",
+        "Dropshipper harus memiliki kemampuan untuk menyerahkan barang yang dijual sesuai dengan spesifikasi dan waktu penyerahan yang disampaikan Dropshipper dalam penawaran, 5. Pembeli harus melakukan pembayaran harga secara tunai: 6.",
+        "Akad antara Dropshipper dan Supplier adalah akad jual beli, Dropshipper sebagai Pembeli, dan Supplier sebagai penjual,",
+        "Setelah akad jual beli dilakukan sebagaimana angka 5, Supplier atas nama Dropshipper, menyerahkan barang kepada Pembeli baik secara langsung maupun tidak langsung melalui jasa Penyedia Ekspedisi."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Kriteria Mabi', Pembayaran, dan Serah-Terima",
+      "pengantar": null,
+      "butir": [
+        "Barang yang ditawarkan harus: a. dapat dijelaskan spesifikasinya (washf zhahir), b. terukur kriterianya (washf mundhabith), c. memungkinkan didapatkan oleh Dropshipper, baik melalui kerjasama dengan Supplier, maupun melalui pembelian kepada Supplier, dan d. barang yang boleh dijadikan objek akad (ma'gud “alaih), berdasarkan ketentuan peraturan perundang-undangan yang berlaku.",
+        "Waktu serah-terima Mabi' harus disepakati dalam akad, 3. Harga dalam jual beli Salam harus: a. diketahui (ma'lum) jumlahnya dan disepakati oleh penjual dan Pembeli: b. dibayarkan secara tunai (mu ajjalfnagd/hal), — dengan menggunakan uang elektronik, melalui Gerai Retail atau metode pembayaran lainnya, dan c. Pembayaran yang telah dilakukan oleh Pembeli melalui Escrow Account meskipun dananya belum diterima oleh Penjual, dihukumi sebagai pembayaran harga secara tunai. Dewan"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Mekanisme Dropship dan Pengiriman Barang (Mabi)",
+      "pengantar": null,
+      "butir": [
+        "Dropshipper/Pedagang melakukan penawaran barang berikut nominal harganya melalui media elektronik,",
+        "Pelanggan menyatakan sepakat dan setuju untuk membeli barang yang ditawarkan Dropshipper dengan prinsip salam melalui sarana yang disediakan oleh Platform,",
+        "Atas dasar akad jual-beli salam sebagaimana angka 1 dan 2, Dropshipper membeli barang kepada Supplier untuk diserahkan kepada Pembeli,",
+        "Supplier mengirim barang atas nama Dropshipper kepada Pembeli secara langsung atau menggunakan jasa Penyedia Jasa Ekspedisi,",
+        "Dalam hal pengiriman dan serah-terima mabi' menggunakan jasa Penyedia Ekspedisi, dilakukan akad ijarah antara Penyedia Ekspedisi dengan Supplier,",
+        "Dalam hal Mabi' yang diterima Pembeli tidak sesuai dengan deskripsi yang disampaikan pada saat akad, Pembeli memiliki hak khiyar untuk melanjutkan jual beli atau tidak,",
+        "Dalam hal Mabi' rusak pada saat pengiriman oleh Penyedia Jasa Ekspedisi yang dikarenakan kelalaian (al-tagshir) atau melampaui batas (al-ta “addi), Penyedia Jasa Ekspedisi wajib bertanggung jawab atas kerusakan mabi ' tersebut."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Mekanisme Transaksi dalam Dropship dengan Pembayaran secara",
+      "pengantar": null,
+      "butir": [
+        "COD Dalam hal pembayaran harga dilakukan secara Cash on Delivery (COD), maka transaksi jual-beli dilakukan dengan proses berikut:",
+        "Dropshipper menawarkan barang dan/atau jasa kepada Pelanggan,",
+        "Pelanggan menerima tawaran tersebut dan berjanji (wa'd) untuk membelinya pada waktu yang disepakati (di masa yang akan datang), dan Dropshipper berjanji untuk menjual barang yang ditawarkannya,",
+        "Atas dasar pesanan dari Pelanggan, Dropshipper melakukan pengadaan barang, 4.",
+        "Dalam hal Dropshipper menyerahkan barang dan/atau bukti hak atas manfaat/jasa secara langsung, akad jual-beli dilakukan pada saat serah terima barang dan/atau bukti manfaat/jasa, dan harga dibayar pada saat serah-terima,",
+        "Dalam hal penyerahan barang dilakukan oleh Penyedia Jasa ' Ekspedisi atas nama Dropshipper, maka:\na. Dropshipper memberi kuasa (akad wakalah) kepada Penyedia Jasa Ekspedisi untuk melakukan akad jual-beli, menyerahkan barang, dan menerima pembayaran harga dari Pembeli: dan\nb. Penyedia Jasa Ekspedisi atas nama Dropshipper, melakukan akad jual-beli dengan Pembeli, menyerahkan barang kepada Pembeli, dan menerima pembayaran harga dari Pembeli."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesembilan",
+      "judul": "Pemberlakuan Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Dalam hal Dropshipper dan Pembeli melakukan akad bai al-salam, berlaku ketentuan Fatwa DSN-MUI No: 05/DSN-MUI/IV/2000 tentang Jual-Beli Salam,",
+        "Dalam hal Dropshipper dan Supplier melakukan akad jual-beli, berlaku ketentuan Fatwa DSN-MUI No: 110/DSN-MUI/IX/2017 tentang Akad Jual-Beli.",
+        "Dalam hal Dropshipper dan Penyedia Ekspedisi melakukan akad ijarah, berlaku ketentuan Fatwa DSN-MUI No: 112/DSN- MUI/IX/2017 tentang Akad",
+        "Dalam hal Dropshipper dan Penyedia Ekspedisi melakukan akad wakalah, berlaku ketentuan Fatwa DSN-MUI No: 10/DSN-MUN/IV/2000 tentang Wakalah, dan Fatwa DSN-MUI No: 113/DSN-MUI/IX/2017 tentang Akad Wakalah bi Al-Ujrah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesepuluh",
+      "judul": "Penyelesaian Perselisihan",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan yang berlaku:\na. melalui musyawarah mufakat:\nb. melalui lembaga penyelesaian sengketa, antara lain Badan Arbitrase Syariah Nasional (Basyarnas) Majelis Ulama Indonesia atau Pengadilan Agama."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesebelas",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika dikemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan yang berlaku:\na. melalui musyawarah mufakat:\nb. melalui lembaga penyelesaian sengketa, antara lain Badan Arbitrase Syariah Nasional (Basyarnas) Majelis Ulama Indonesia atau Pengadilan Agama.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/17JIGotthSA3WokIDk3dWAigk_rgtMG5S/view?usp=sharing",
+    "sha256": "e05d679e3bb069345cf9194dbea0680b0aa5e5defcfda2902fd40702b28b09da",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 53,
+      "butir_dipertahankan_teks_lama": 3,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

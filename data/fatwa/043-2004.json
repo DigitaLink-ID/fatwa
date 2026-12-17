@@ -1,0 +1,149 @@
+{
+  "lembaga": "DSN",
+  "id": "043-2004",
+  "nomor": "43/DSN-MUI/VIII/2004",
+  "tema": null,
+  "judul": "Ganti Rugi (Ta’widh)",
+  "tanggal_masehi": "2004-08-11",
+  "tanggal_hijriah": "24 Jumadil Akhir 1425 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa lembaga keuangan syari'ah (LKS) beroperasi berdasarkan prinsip syari'ah untuk menghindarkan praktik riba atau praktik yang menjurus kepada riba, termasuk masalah denda finansial yang biasa dilakukan oleh lembaga keuangan konvensional;",
+    "bahwa para pihak yang melakukan transaksi dalam LKS terkadang mengalami risiko kerugian akibat wanprestasi atau kelalaian dengan menunda-nunda pembayaran oleh pihak lain yang melanggar perjanjian;",
+    "bahwa syari'ah Islam melindungi kepentingan semua pihak yang bertransaksi, baik nasabah maupun LKS, sehingga tidak boleh ada satu pihak pun yang dirugikan hak-haknya;",
+    "bahwa kerugian yang benar-benar dialami secara riil oleh para pihak dalam transaksi wajib diganti oleh pihak yang menimbulkan kerugian tersebut;",
+    "bahwa masyarakat, dalam hal ini para pihak yang bertransaksi dalam LKS meminta fatwa kepada DSN tentang ganti rugi akibat penunda-nundaan pembayaran dalam kondisi mampu;",
+    "bahwa dalam upaya melindungi para pihak yang bertransaksi, DSN memandang perlu menetapkan fatwa tentang ganti rugi (ta'widh) untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]:1:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Isra' [17]: 34:",
+      "arab": "… وَأَوْفُوْا بِالْعَهْدِ، إِنَّ الْعَهْدَ كَانَ مَسْئُوْلاً.",
+      "terjemah": "\"…Dan penuhilah janji; sesungguhnya janji itu pasti diminta pertanggunganjawabannya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 194:",
+      "arab": "… فَمَنِ اعْتَدَى عَلَيْكُمْ فَاعْتَدُوْا عَلَيْهِ بِمِثْلِ مَا اعْتَدَى عَلَيْكُمْ، وَاتَّقُوا اللَّهَ، وَاعْلَمُوْا أَنَّ اللَّهَ مَعَ الْمُتَّقِيْنَ.",
+      "terjemah": "\"… maka, barang siapa melakukan aniaya (kerugian) kepadamu, balaslah ia, seimbang dengan kerugian yang telah ia timpakan kepadamu. Bertakwalah kepada Allah dan ketahuilah, bahwa Allah beserta orang-orang yang bertakwa.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 279-280:",
+      "arab": "…لاَ تَظْلِمُونَ وَلاَ تُظْلَمُونَ؛ وَإِنْ كَانَ ذُو عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ وَأَنْ تَصَدَّقُوْا خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ.",
+      "terjemah": "\"... Kamu tidak menganiaya dan tidak (pula) dianiaya. Dan jika (orang berutang itu) dalam kesukaran, maka berilah tangguh sampai dia berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu, lebih baik bagimu, jika kamu mengetahui.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmizi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat jama'ah (Bukhari dari Abu Hurairah, Muslim dari Abu Hurairah, Tirmizi dari Abu Hurairah dan Ibn Umar, Nasa'i dari Abu Hurairah, Abu Daud dari Abu Hurairah, Ibn Majah dari Abu Hurairah dan Ibn Umar, Ahmad dari Abu Hurairah dan Ibn Umar, Malik dari Abu Hurairah, dan Darami dari Abu Hurairah):",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ …",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Nasa'i dari Syuraid bin Suwaid, Abu Dawud dari Syuraid bin Suwaid, Ibu Majah dari Syuraid bin Suwaid, dan Ahmad dari Syuraid bin Suwaid:",
+      "arab": "لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ.",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan pemberian sanksi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "d. Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan Malik dari Yahya:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ.",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri dan tidak boleh pula membahayakan orang lain.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh, antara lain:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.\nالضَّرَرُ يُزَالُ.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\"\n\"Bahaya (beban berat) harus dihilangkan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Ibnu Qudamah dalam al-Mughni, juz IV, hlm 342, bahwa penundaan pembayaran kewajiban dapat menimbulkan kerugian (dharar) dan karenanya harus dihindarkan; ia menyatakan: مَنْ عَلَيْهِ الدَّيْنُ إِذَا أَرَادَ السَّفَرَ أَوْ أَرَادَ غَرِيْمُهُ مَنْعَهُ نَظَرْنَا: فَإِنْ كَانَ مَحِلُّ الدَّيْنِ قَبْلَ مَحِلِّ قُدُوْمِهِ مِنَ السَّفَرِ مِثْلُ أَنْ يَكُوْنَ سَفَرُهُ إِلَى الْحَجِّ لاَيَقُوْمُ إِلاَّ فِيْ سَفَرٍ وَدَيْنُهُ يَحِلُّ فِي الْمُحَرَّمِ أَوْ ذِي الْحِجَّةِ، فَلَهُ مَنْعُهُ مِنَ السَّفَرِ، لأَنَّ عَلَيْهِ ضَرَرًا فِيْ تَأْخِيْرِ حَقِّهِ عِنْدَ مَحِلِّهِ؛ فَإِنْ أَقَامَ ضَمِيْنًا أَوْ دَفَعَ رَهْنًا يَفِي بِالدَّيْنِ عِنْدَ الْمَحِلِّ، فَلَهُ السَّفَرُ، لأَنَّ الضَّرَرَ يَزُوْلُ بِذَلِكَ. \"Jika orang berutang (debitur) bermaksud melakukan perjalanan, atau jika pihak berpiutang (kreditur) bermaksud melarang debitur (melakukan perjalanan), perlu kita perhatikan sebagai berikut. Apabila jatuh tempo utang ternyata sebelum masa kedatangannya dari perjalanan --misalnya, perjalanan untuk berhaji di mana debitur masih dalam perjalanan haji sedangkan jatuh tempo utang pada bulan Muharram atau Dzulhijjah-- maka kreditur boleh melarangnya melakukan perjalanan. Hal ini karena ia (kreditur) akan menderita kerugian (dharar) akibat keterlambatan (memperoleh) haknya pada saat jatuh tempo. Akan tetapi, apabila debitur menunjuk penjamin atau menyerahkan jaminan (qadai) yang cukup untuk membayar utangnya pada saat jatuh tempo, ia boleh melakukan perjalanan tersebut, karena dengan demikian, kerugian kreditur dapat dihindarkan.\"",
+    "Pendapat beberapa ulama kontemporer tentang dhaman atau ta'widh; antara lain sebagai berikut:\na. Pendapat Wahbah al-Zuhaili, Nazariyah al-Dhaman, Dimasyq: Dar al-Fikr, 1998: التَّعْوِيْضُ: هُوَ تَغْطِيَةُ الضَّرَرِ الْوَاقِعِ بِالتَّعَدِّيْ أَوِ الْخَطَأِ (87) اَلأَصْلُ الْعَامُّ فِي الضَّمَانِ أَوِ التَّعْوِيْضِ: هُوَ إِزَالَةُ الضَّرَرِ عَيْنًا، كَإِصْلاَحِ الْحَائِطِ ... أَوْ جَبْرُ الْمُتْلَفِ وَإِعَادَتُهُ صَحِيْحًا كَمَا كَانَ عِنْدَ اْلإِمْكَانِ كَإِعَادَةِ الْمَكْسُوْرِ صَحِيْحًا، فَإِنْ تَعَذَّرَ ذَلِكَ وَجَبَ التَّعْوِيْضُ الْمِثْلِيُّ أَوِ النَّقْدِيُّ (94) وَأَمَّا ضِيَاعُ الْمَصَالِحِ وَالْخَسَارَةُ الْمُنْتَظِرَةُ غَيْرُ الْمُؤَكَّدَةِ (أَيِ الْمُسْتَقْبَلَةُ) أَوِ اْلأَضْرَارُ اْلأَدَبِيَّةُ أَوِ الْمَعْنَوِيَّةُ فَلاَ يُعَوَّضُ عَنْهَا فِيْ أَصْلِ الْحُكْمِ الْفِقْهِيِّ , لأنَّ مَحَلّ التَّعْوِيْضِ هُوَ الْمَالُ الْمَوْجُوْدُ الْمُحَقَّقُ فِعْلاً وَالْمُتَقَوِّمُ شَرْعًا (96) (وهبة الزحيلي، نظرية الضمان، دار الفكر، دمشق، 1998) \"Ta'widh (ganti rugi) adalah menutup kerugian yang terjadi akibat pelanggaran atau kekeliruan\" (h. 87). \"Ketentuan umum yang berlaku pada ganti rugi dapat berupa: (a) menutup kerugian dalam bentuk benda (dharar, bahaya), seperti memperbaiki dinding... (b) memperbaiki benda yang dirusak menjadi utuh kembali seperti semula selama dimungkinkan, seperti mengembalikan benda yang dipecahkan menjadi utuh kembali. Apabila hal tersebut sulit dilakukan, maka wajib menggantinya dengan benda yang sama (sejenis) atau dengan uang\" (h. 93). Sementara itu, hilangnya keuntungan dan terjadinya kerugian yang belum pasti di masa akan datang atau kerugian immateriil, maka menurut ketentuan hukum fiqh hal tersebut tidak dapat diganti (dimintakan ganti rugi). Hal itu karena obyek ganti rugi adalah harta yang ada dan konkret serta berharga (diijinkan syariat untuk memanfaatkannya.\" (h. 96).\nb. Pendapat `Abd al-Hamid Mahmud al-Ba'li, Mafahim Asasiyyah fi al-Bunuk al-Islamiyah, al-Qahirah: al-Ma'had al-'Alami li-al-Fikr al-Islami, 1996: ضَمَانُ الْمَطْلِ مَدَارُهُ عَلَى الضَّرَرِ الْحَاصِلِ فِعْلاً مِنْ جَرَاءِ التَّأخِيْرِ فِي السَّدَادِ، وَكَانَ الضَّرَرُ نَتِيْجَةً طَبِيْعِيَّةً لِعَدَمِ السَّدَادِ (115) \"Ganti rugi karena penundaan pembayaran oleh orang yang mampu didasarkan pada kerugian yang terjadi secara riil akibat penundaan pembayaran dan kerugian itu merupakan akibat logis dari keterlambatan pembayaran tersebut.\"\nc. Pendapat ulama yang membolehkan ta'widh sebagaimana dikutip oleh `Isham Anas al-Zaftawi, Hukm al-Gharamah al-Maliyah fi al-Fiqh al-Islami,al-Qahirah: al-Ma'had al-'Alami li-al-Fikr al-Islami, 1997: الضَّرَرُ يُزَالُ حَسَبَ قَوَاعِدِ الشَّريْعَةِ، وَلاَ إِزَالَةَ إِلاَّ بِالتَّعْوِيْضِ، وَمُعَاقَبَةُ الْمَدِيْنِ الْمُمَاطِلِ لاَ تُفِيْدُ الدَّائِنَ الْمَضْرُوْرَ. تَأْخِيْرُ أَدَاءِ الْحَقِّ يُشْبِهُ الْغَصْبَ، وَيَنْبَغِي أَنْ يَأخُذَ حُكْمَهُ، وَهُوَ أَنَّ الْغَاصِبَ يَضْمَنُ مَنَافِعَ الْمَغْصُوْبِ مُدَّةَ الْغَصْبِ عِنْدَ الْجُمْهُوْرِ، إِلَى جَنْبِ ضَمَانِهِ قِيْمَةَ الْمَغْصُوْبِ لَوْ هَلَكَ (15-16) \"Kerugian harus dihilangkan berdasarkan kaidah syari'ah dan kerugian itu tidak akan hilang kecuali jika diganti; sedangkan penjatuhan sanksi atas debitur mampu yang menunda-nunda pembayaran tidak akan memberikan manfaaat bagi kreditur yang dirugikan. Penundaan pembayaran hak sama dengan ghashab; karena itu, seyogyanya stastus hukumnya pun sama, yaitu bahwa pelaku ghashab bertanggung jawab atas manfaat benda yang di-ghasab selama masa ghashab, menurut mayoritas ulama, di samping ia pun harus menanggung harga (nilai) barang tersebut bila rusak.\"",
+    "Fatwa DSN No.17/DSN-MUI/IX/2000 tentang Sanksi Atas Nasabah Mampu Yang Menunda-nunda Pembayaran.",
+    "Fatwa DSN No 18/DSN-MUI/IX/2000 tentang Pencadangan Penghapusan Aktiva Produktif dalam LKS",
+    "Rapat BPH DSN MUI – BI – Perbankan Syari'ah, 18 Juli 2004 di Lippo Karawaci-Tangerang.",
+    "Rapat Pleno DSN-MUI, hari Rabu, 24 Jumadil Akhir 1325 H/11 Agustus 2004."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Ganti rugi (ta`widh) hanya boleh dikenakan atas pihak yang dengan sengaja atau karena kelalaian melakukan sesuatu yang menyimpang dari ketentuan akad dan menimbulkan kerugian pada pihak lain.",
+        "Kerugian yang dapat dikenakan ta'widh sebagaimana dimaksud dalam ayat 1 adalah kerugian riil yang dapat diperhitungkan dengan jelas.",
+        "Kerugian riil sebagaimana dimaksud ayat 2 adalah biaya-biaya riil yg dikeluarkan dalam rangka penagihan hak yang seharusnya dibayarkan.",
+        "Besar ganti rugi (ta`widh) adalah sesuai dengan nilai kerugian riil (real loss) yang pasti dialami (fixed cost) dalam transaksi tersebut dan bukan kerugian yang diperkirakan akan terjadi (potential loss) karena adanya peluang yang hilang (opportunity loss atau al-furshah al-dha-i'ah).",
+        "Ganti rugi (ta`widh) hanya boleh dikenakan pada transaksi (akad) yang menimbulkan utang piutang (dain), seperti salam, istishna' serta murabahah dan ijarah.",
+        "Dalam akad Mudharabah dan Musyarakah, ganti rugi hanya boleh dikenakan oleh shahibul mal atau salah satu pihak dalam musyarakah apabila bagian keuntungannya sudah jelas tetapi tidak dibayarkan."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Khusus",
+      "butir": [
+        "Ganti rugi yang diterima dalam transaksi di LKS dapat diakui sebagai hak (pendapatan) bagi pihak yang menerimanya.",
+        "Jumlah ganti rugi besarnya harus tetap sesuai dengan kerugian riil dan tata cara pembayarannya tergantung kesepakatan para pihak.",
+        "Besarnya ganti rugi ini tidak boleh dicantumkan dalam akad.",
+        "Pihak yang cedera janji bertanggungjawab atas biaya perkara dan biaya lainnya yang timbul akibat proses penyelesaian perkara."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau terjadi perselisihan di antara kedua belah pihak, maka penyelesaiaannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "butir": [
+        "Ketentuan Penutup Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan, jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau terjadi perselisihan di antara kedua belah pihak, maka penyelesaiaannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzWDFxQVdPQmxfRU0/view?usp=sharing&#038;resourcekey=0-8_8Q63KG8-N11RAuSGDnbA",
+    "sha256": "ee103c06d1c36189909b76fa4d504afba1203916b24b1614885c716d19782afb",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/ganti-rugi-tawidh"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

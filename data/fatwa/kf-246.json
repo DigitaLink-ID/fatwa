@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-246",
+  "nomor": "FATWA MUI TAHUN 1996",
+  "tema": "Ibadah",
+  "judul": "Miqat Makani",
+  "tanggal_masehi": "1996-05-04",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/246/20.-Miqat-Makani.pdf",
+    "sha256": "5ff78144a45c9ba1d4d666bc52283b9abc14c70ff68ddd5e9d316d6627615afa",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "MIOAT MAKANI\n\n2S\n\nKomisi Fatwa Majelis Ulama Indonesia (MUI) dalam sidangnya\nhari Sabtu, 4 Mei 1996, setelah :\n\nMembaca : 1. Surat dari Ditjen Bimas Islam dan Urusan\nHaji Departemen Agama RI No.D/\nHj.oo/2246/1996, tanggal 26 April 1996\ntentang usul perbaikan Fatwa MUI tentang\nketentuan Migat Makani bagi Jama'ah Haji\nIndonesia.\n\n2. Surat dari H.H. Syukron Makmun tentang\npendapat tertulis kepada Sidang Komisi yang\nberkenaan dengan masalah Migat Makani\ntersebut.\n\n3. Pendapat Al-Marhum Syekh Yasin Al-\nFadani.\n\nMemperhatikan : Pendapat, saran dan uraian yang disampaikan\noleh para peserta sidang dalam pembahasan\nmasalah tersebut.\n\nBerpendapat: 1. Karena Jama'ah Haji Indonesia yang akan\nlangsung ke Mekkah tidak melalui salah satu\ndari Migat Makani yang telah ditentukan\nRasulullah, Komisi berpendapat bahwa\nmasalah Migat bagi mereka termasuk\nmasalah ijtihadiyah.\n\n2.  Mengukuhkan Fatwa Komisi Fatwa tanggal\n12 Jumadil Ula 1400 H/29 Maret 1980\ntentang Migat Makani bagi Jama'ah Haji\n\n183\n\nBIDANG IBADAH\n\nIndonesia, yaitu Bandara Jeddah (King\n\nAbdul Aziz) bagi yang langsung ke Mekkah\n\ndan Bir Ali bagi yang lebih dahulu ke\n\nMadinah.\n\n3. Dengan Fatwa tersebut di atas tidak berarti\nmenambah migat baru selain dari yang telah\nditentukan Rasulullah SAW. Sebenarnya\nberihram dari Jeddah (Bandara King Abdul\nAziz) dengan alasan-alasan, antara lain,\nsebagai berikut:\n\na. Jarak antara Bandara King Abdul\nAziz Jeddah dengan Mekkah telah\nmelampaui 2 (dua)  marhalah.\nKebolehan berihram dari jarak seperti\nitu termasuk hal yang telah disepakati\noleh para ulama.\n\nb. Penggunaan mawagit  mansusah\n) ‏المنصوصة‎ csi )dengan teori mu-\nhazah ‏اغاذاة)‎ ( menunjukkan bahwa\npelaksanaan penggunaan migat adalah\nmasalah ijtihadi.\n\nDitetapkan : Jakarta, 16 Zulhijah 1416 H\n4 Mei 1996 M\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris Umum\nttd ttd\n\nK.H. Hasan Basri Drs. H.A. Nazri Adlani\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua\nttd\n\nProf. K.H. Ibrahim Hosen, LML\n\n184\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

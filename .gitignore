@@ -1,0 +1,34 @@
+# Dependensi & hasil build
+node_modules/
+web/.next/
+web/out/
+web/public/data/
+web/public/llms.txt
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+*.tgz
+
+# Perkakas kerja lokal (scrape, OCR, catatan) -- tidak dibutuhkan untuk menjalankan situs
+.cache/
+*.pdf
+*.md
+!/README.md
+!/.github/*.md
+.ccr-ca.crt
+.env*
+data/_failed*/
+data/laporan-ceksilang.json
+pipeline/*
+!pipeline/validate.ts
+!pipeline/lib/
+pipeline/lib/*
+!pipeline/lib/common.ts
+kodifikasi/*
+!kodifikasi/work/
+kodifikasi/work/*
+!kodifikasi/work/kodifikasi.json
+!kodifikasi/work/konkordansi.json
+!kodifikasi/work/matriks-industri.json
+!kodifikasi/work/pemetaan.json
+!kodifikasi/work/relasi.json
+!kodifikasi/work/susun-stats.json

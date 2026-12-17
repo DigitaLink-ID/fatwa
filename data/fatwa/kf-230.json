@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-230",
+  "nomor": "Fatwa MUI Tahun 1979",
+  "tema": "Ibadah",
+  "judul": "Istitha`ah dalam Melaksanakan Ibadah Haji",
+  "tanggal_masehi": "1979-02-02",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/230/04.-Istitha'ah-Dalam-Melaksanakan-Ibadah-Haji.pdf",
+    "sha256": "32d469bf531cbf629058be7b92527e5cbe0d28e9fe19e6b429dc8d68a843a045",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "ISTITHA AH DALAM MELAKSANAKAN\nBADAH HAJI\n\n23\n\nKomisi Fatwa Majelis Ulama Indonesia dalam sidangnya pada\ntanggal 2 Februari 1979, setelah :\n\nMembaca : Surat Direktur Jenderal Bimbingan Masyarakat\nIslam dan Urusan Haji Departemen Agama RI,\ntanggal 17 Januari 1979, No. H/115/1979, hal\npermohonan fatwa tentang istitha'ah dalam\nmelakukan ibadah haji.\n\nMEMUTUSKAN\n\nMemfatwakan :\n1. Bahwa Keputusan Musyawarah Alim Ulama yang akan diadakan\npada tahun 1975 tentang Istitha'ah yang selengkapnya berbunyi :\n\n“Orang Islam dianggap mampu (Istitha'ah) melaksanakan\nibadah haji, apabila jasmaniah, ruhaniah, dan pembekalan\nmemungkinkan ia untuk menuaikan tanpa menelantarkan\nkewajiban terhadap keluarga,” dianggap telah cukup memadai.\n\n2. Jika terdapat calon jemaah haji yang dalam pelaksanaan Istitha'ah\nmengalami kejanggalan-kejanggalan, adalah dikarenakan yang\nbersangkutan kurang memperhatikan bunyi dan isi (arti) istitha'ah\nitu.\n\n3. Perlu adanya penerangan yang seksama, guna menjelaskan\npelaksanaan Istitha'ah, kesehatan, pokok-pokok manasik haji dan\nlain-lain yang dianggap sangat perlu bagi calon jemaah haji.\n\n4. Jika calon jemaah haji diharuskan berusia, menguasai bahasa Arab\n\n138\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\ndan menguasai sepenuhnya manasik haji, akan timbul anggapan\nbahwa Pemerintah mempersukar pelaksanaan haji.\n\nBanyak jemaah haji Indonesia setiap tahun meskipun belum\nseimbang dengan jumlah penduduk (140 juta jiwa) berarti\nmenunjukkan besarnya umat Islam Indonesia.\n\nMemang jemaah haji Indonesia sebagian besar terdiri dari\nmasyarakat kampung dan pedesaan yang sangat kurang/buta\npengalaman. Jika di antara mereka terdapat sekedar ketidak\nwajaran, kejanggalan adalah merupakan hal yang lumrah dan\ntidak perlu dibesar-besarkan, malah hendaknya ditingkatkan\nbimbingannnya.\n\nMasyarakat kampung dan pedesaan jika mempunyai kelebihan\nkekayaan tidak membiasakan menyimpannya berupa uang, akan\ntetapi berupa barang (sawah, kebun, rumah) yang oleh karena setiap\nada keperluan dan kebutuhan yang besar, mereka menjual barang-\nbarang itu. Yang sangat penting, asal mereka tidak mengabaikan\nkewajiban yang lebih utama semisal nafkah keluarga.\n\nSiapa yang akan menilai tentang baik tidaknya pelaksanaannya\nhaji Indonesia harus mengingat segala pertimbangan sebagaimana\ntersebut di atas.\n\nBagaimanapun keadaannya, masyarakat bangsa Indonesia perlu\nditingkatkan dalam segala hal.\n\nDitetapkan : Jakarta, 4 Rabiul Awwal 1399 H\n2 Februari 1979 M\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris\nttd ttd\nProf. Dr. HAMKA K.H. M. Syukri Ghozali\n\n139\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-340",
+  "nomor": "FATWA MUI TAHUN 1979",
+  "tema": "POM Iptek",
+  "judul": "Wasiat Menghibahkan Kornea Mata",
+  "tanggal_masehi": "1979-06-13",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Fatwa",
+      "pengantar": null,
+      "butir": [
+        "Memfatwakan : Seseorang yang semasa hidupnya berwasiat akan menghidupkan kornea matanya sesudah wafatnya dengan diketahui dan disetujui dan disaksikan oleh ahli warisnya, wasiat itu dapat dilaksanakan, dan harus dilakukan oleh ahli bedah."
+      ],
+      "flags": [
+        "struktur-baru-dari-ocr-ulang-generik"
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/340/04.-Wasiat-menghibahkan-Kornea-Mata.pdf",
+    "sha256": "63cc98a8a4f96cae9def21728d3a844f11264c9159edae6a326847fa5cade85c",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n\n\n                                4\n    WASIAT MENGHIBAHKAN KORNEA MATA\n\n\n\n\n      Komisi Fatwa Majelis Ulama Indonesia dalam rapatnya tanggal\n13 Juni 1970, setelah :\n\n\nMembaca :           pertanyaan tertulis PMI Jawa Tengah No. : 799/\n                    Sekr/79 tentang donor mata.\n\nMengingat :         1.   Hadis yang terdapat dalam kitab Subul as-\n                         Salam, Jilid II hal. 182 yaitu : “Memecah\n                         tulang orang mati dianggap seperti\n                         memecahkan tulang orang hidup dalam\n                         hal dosanya. “\n                    2.   Bunyi kitab Rahmah al-Ummah fi Ikhtilaf\n                         al-A’imamah, hal 67, yang berbunyi :\n                         “Orang hamil yang meninggal, sedang\n                         dalam kandungannya ada bayi yang\n                         masih hidup, harus dibedah perutnya\n                         (untuk menyelamatkan bayinya) menurut\n                         Imam Abu Hanifah dan Syafi’i. Menurut\n                         Imam Malik, boleh dibedah, boleh tidak,\n                         sedangkan menurut Imam Ahmad bin\n                         Hanbal tidak boleh dibedah.” (Wanita\n                         hamil yang meninggal harus dibedah\n                         untuk menyelamatkan bayinya yang masih\n                         diharapkan hidup).\n                    3.   Bunyi kitab al -Muhazzab, j ilid I hal. 138\n                         (tentang seseorang yang meninggal dan\n                         menelan barang berharga milik orang lain,\n                         wajib dibedah untuk mengeluarkan barang\n                         itu j ika pemiliknya tidak merelakan).\n                         “Mayat yang semasa hidupnya menelan\n\n\n                                                                  557\n\fBIDANG POM DAN IPTEK\n\n\n                            permata milik orang lain, dan pemiliknya\n                            meminta permata itu, harus dibedah\n                            perutnya dan dikembalikan permata itu\n                            kepada pemiliknya. Dan jika permata itu\n                            miliksi mayat sendiri, boleh dibedah dan\n                            boleh tidak, karena permata itu adalah\n                            milik ahli waris “.\n\nMenimbang :             Kepentingan orang hidup yang tak dapat\n                        dilaksanakan kecuali melanggar kehormatan\n                        mayat, maka kepentingan orang hidup lebih\n                        diutamakan.\n\n                           MEMUTUSKAN\n\nMemfatwakan :\nSeseorang yang semasa hidupnya berwasiat akan menghidupkan\nkornea matanya sesudah wafatnya dengan diketahui dan disetujui dan\ndisaksikan oleh ahli warisnya, wasiat itu dapat dilaksanakan, dan harus\ndilakukan oleh ahli bedah.\n\n                                                 Jakarta, 13 Juni 1979\n\n\n                      KOMISI FATWA\n                 MAJELIS ULAMA INDONESIA\n\n\n\n                 Ketua                           Sekretaris\n\n                  ttd                               ttd\n\n      K.H. M. Syukri Ghozali               Musytari Yusuf, LA\n\n\n\n\n558\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "jumlah_butir_terdeteksi": 1,
+      "grup": "C_komisi_struktur_baru",
+      "catatan": "Ekstraksi generik (cari 'Memfatwakan/MEMUTUSKAN' lalu daftar bernomor). Menimbang/mengingat tidak diekstrak granular — lihat teks mentah di ekstraksi.catatan."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

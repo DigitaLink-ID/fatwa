@@ -1,0 +1,148 @@
+{
+  "lembaga": "DSN",
+  "id": "045-2005",
+  "nomor": "45/DSN-MUI/II/2005",
+  "tema": null,
+  "judul": "Line facility (at-Tas-hilat as-Saqfiyah)",
+  "tanggal_masehi": "2005-02-17",
+  "tanggal_hijriah": "08 Muharram 1426 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk jasa pelayanan keuangan yang menjadi kebutuhan masyarakat adalah line facility (at-tas-hilat as-saqfiyah), yaitu fasilitas plafon pembiayaan bergulir dalam jangka waktu tertentu dengan ketentuan yang disepakati dan mengikat secara moral;",
+    "bahwa lembaga keuangan syari’ah (LKS) perlu merespon kebutuhan masyarakat tersebut dalam berbagai produknya;",
+    "bahwa agar fasilitas tersebut dilaksanakan sesuai dengan Syari’ah Islam, Dewan Syari’ah Nasional memandang perlu menetapkan fatwa mengenai hal tersebut untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Maidah [5]:1:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Isra' [17]: 34:",
+      "arab": "… وَأَوْفُوْا بِالْعَهْدِ، إِنَّ الْعَهْدَ كَانَ مَسْئُوْلاً.",
+      "terjemah": "\"… Dan penuhilah janji. Sesungguhnya janji itu pasti diminta pertanggunganjawabannya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Baqarah [2]: 275:",
+      "arab": "… وَأَحَلَّ اللهُ البَيْعَ وَحَرَّمَ الرَّبَا …",
+      "terjemah": "\"... dan Allah telah menghalalkan jual beli dan meng-haramkan riba…\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Baqarah [2]: 275:",
+      "arab": "الَّذِيْنَ يَأْكُلُونَ الرِّبَا لاَ يَقُومُونَ إِلاَّ كَمَا يَقُومُ الَّذِي يَتَخَبَّطُهُ الشَّيْطَانُ مِنَ الْمَسِّ، ذَلِكَ بِأَنَّهُمْ قَالُوا إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا، وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا، فَمَنْ جَاءَهُ مَوْعِظَةٌ مِنْ رَبِّهِ فَانْتَهَى فَلَهُ مَا سَلَفَ، وَأَمْرُهُ إِلَى اللَّهِ، وَمَنْ عَادَ فَأُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُوْنَ.",
+      "terjemah": "\"Orang yang makan (mengambil) riba tidak dapat berdiri melainkan seperti berdirinya orang yang kemasukan syaitan lantaran (tekanan) penyakit gila. Keadaan mereka yang demikian itu adalah disebabkan mereka berkata (berpendapat), sesungguhnya jual beli itu sama dengan riba, padahal Allah telah menghalalkan jual beli dan mengharamkan riba. Orang yang telah sampai kepadanya larangan dari Tuhannya, lalu terus berhenti (dari mengambil riba), maka baginya apa yang telah diambilnya dahulu (sebelum datang larangan); dan urusannya (terserah) kepada Allah. Orang yang mengulangi (mengambil riba), maka orang itu adalah penghuni-penghuni neraka; mereka kekal di dalamnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Imam al-Tirmidzi dari 'Amr bin 'Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Imam Ibnu Majah, al-Daraquthni, dan yang lain, dari Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ .",
+      "terjemah": "\"Tidak boleh membahayakan (merugikan) diri sendiri maupun orang lain.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi Riwayat Bukhari & Muslim dari Abu Hurairah:",
+      "arab": "آيَاتُ الْمُنَافِقِ ثَلاَثٌ، إِذَا حَدَثَ كَذَبَ، وَإِذَا وَعَدَ أَخْلَفَ، وَإِذَا اؤْتُمِنَ خَانَ (رواه مسلم)",
+      "terjemah": "\"Tanda orang munafik ada tiga; jika berkata, ia dusta; apabila berjanji, ia ingkari; dan apabila diberi amanat, ia khianat.\" (HR. Muslim)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "المَشَقَّةُ تَجْلِبُ التَّيْسِيْرَ.",
+      "terjemah": "\"Kesulitan dapat menarik kemudahan.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ.",
+      "terjemah": "\"Keperluan dapat menduduki posisi darurat.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الثَّابِتُ بِالْعُرْفِ كَالثَّابِتِ بِالشَّرْعِ.",
+      "terjemah": "\"Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syari'at).\""
+    }
+  ],
+  "memperhatikan": [
+    "Keputusan Majma’ Al-Fiqh Al Islami Organisasi Konferensi Islam (OKI), Nomor: 40 & 41 tahun 1988 tentang al-wafa’ bi al-wa’d wa al-murabahah li al-amir bi al-syira’.",
+    "Hasil workshop BPH DSN, 9-10 Dzulqa'dah 1425/21-22 Desember 2004.",
+    "Surat Direksi Bank Syariah Mandiri No. 6/55/DIR tertanggal 21 September 2004 perihal permohonan fatrwa.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Kamis, 08 Muharram 1426 H. / 17 Februari 2005."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini, yang dimaksud dengan",
+      "butir": [
+        "Line Facility adalah suatu bentuk fasilitas plafon pembiayaan bergulir dalam jangka waktu tertentu yang dijalankan berdasarkan prinsip syari’ah.",
+        "Wa’d (الوعد) adalah kesepakatan atau janji dari satu pihak (LKS) kepada pihak lain (nasabah) untuk melaksanakan sesuatu yang dituangkan ke dalam suatu dokumen Memorandum of Understanding.",
+        "Akad adalah transaksi atau perjanjian syar’i yang menimbulkan hak dan kewajiban serta merupakan bagian yang tak terpisahkan dari Line Facility."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Akad",
+      "butir": [
+        "Line facility boleh dilakukan berdasarkan wa’d dan dapat digunakan untuk pembiayaan-pembiayaan tertentu sesuai prinsip syariah.",
+        "Akad yang digunakan dalam pembiayaan tersebut di atas dapat berbentuk akad Murabahah, Istishna’, Mudharabah, Musyarakah dan Ijarah.",
+        "Penetapan margin, nisbah bagi hasil dan/atau fee yang diminta oleh LKS harus mengacu kepada ketentuan-ketentuan masing-masing akad dan ditetapkan pada saat akad tersebut dibuat.",
+        "LKS hanya boleh mengambil margin, bagi hasil dan/atau fee atas akad-akad yang direalisasikan dari Line Facility.",
+        "Fatwa DSN nomor: 04/DSN-MUI/IV/2000 tentang Murabahah,, Fatwa DSN nomor: 06/DSN-MUI/IV/2000 tentang Jual Beli Istishna’, Fatwa DSN nomor: 07/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah (Qiradh), Fatwa DSN nomor: 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah, Fatwa DSN nomor 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah berlaku pula dalam pelaksanaan akad-akad Pembiayaan yang mengikuti Line Facility."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah Nasional setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah Nasional setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzdUlmc2NDWEV5d2M/view?usp=sharing&#038;resourcekey=0-yCNH6-zsHQx1ok6jOKjasw",
+    "sha256": "3719c3e828f438b6c4cd0674a898e3907d06ba27d53fb965f6f265723c07e9fb",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/line-facility-at-tas-hilat-as-saqfiyah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

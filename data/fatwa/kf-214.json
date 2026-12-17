@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-214",
+  "nomor": "FATWA MUI TAHUN 1980",
+  "tema": "Aqidah dan Aliran Keagamaan",
+  "judul": "Ahmadiyah Qadiyan",
+  "tanggal_masehi": "1980-06-01",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/214/03.-Ahmadiyah-Qadiyan.pdf",
+    "sha256": "c6272bb40d8e702d300174384ec0ed3fca5c987c920ae82b9d39fc6971f30e4c",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "AHMADIYAH OADIYAN\n\nAL\n\nMajelis Ulama Indonesia dalam Musyawarah Nasional II tanggal\n11-17 Rajab 1400 H/ 26 Mei — 1 Juni 1980 M di Jakarta memfatwakan\ntentang jama'ah Ahmadiyah sebagai berikut :\n\n1. Sesuai dengan data dan fakta yang diketemukan dalam 9 (sembilan)\nbuah buku tentang Ahmadiyah, Majelis Ulama Indonesia\nmemfatwakan bahwa Ahmadiyah adalah jama'ah di luar Islam,\nsesat dan menyesatkan.\n\n2. Dalam menghadapi persoalan Ahmadiyah hendaknya Majelis\nUlama Indonesia selalu berhubungan dengan Pernerintah.\n\nKemudian Rapat Kerja Nasional bulan 1- 4 Jumadil Akhir 1404\nH/4 — 7 Maret 1984 M, merekomendasikan tentangjama'ah Ahmadiyah\ntersebut sebagai berikut :\n\n1. Bahwa Jemaat Ahmadiyah di wilayah Negara Republik Indonesia\nberstatus sebagai badan hukum berdasarkan Surat Keputusan\nMenteri Kehakiman RI No. JA/23/13 tanggal 13-3-1953 (Tambahan\nBerita Negara: tanggai31-3-1953 No. 26), bagi umat Islam\nmenimbulkan :\n\na. keresahan karena isi ajarannya bertentangan dengan ajaran\nagama Islam\n\nb. perpecahan, khususnya dalam hal ubudivah (shalat), bidang\nmunakahat dan lain-lain.\n\nc. bahaya bagi ketertiban dan keamanan negara.\n\nMaka dengan alasan-alasan tersebut dimohon kepada pihak yang\nberwenang untuk meninjau kembali Surat Keputusan Menteri\nKehakiman RI JA/22/ 13, tanggal 31-3-1953 (Tambahan Berita\n\n41\n\nBIDANG AOIDAH DAN ALIRAN KEAGAMAAN\nNegara No. 26, tanggal 31-3- 1953).\n\n2. Menyerukan :\na. Agar Majelis Ulama Indonesia, Majelis Ulama Daerah Tingkat\nI, Daerah Tingkat II, para ulama, dan da'i di seluruh Indonesia,\nmenjelaskan kepada masyarakat tentang sesatnya Jema'at\nAhmadiyah Oadiyah yang berada di luar Islam.\n\nb. Bagi mereka yang telah terlanjur mengikuti Jema'at Ahmadiyah\nOadiyah supaya segera kembali kepada ajaran Islam yang\nbenar.\n\nc. Kepala seluruh umat Islam supaya mempertinggi\nkewaspadaannya, sehingga tidak akan terpengaruh dengan\nfaham yang sesat itu.\n\nJakarta, 17 Rajab 1400 H\n1 Juni 1980 M\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris\n\nttd ttd\n\nProf. Dr. HAMKA Drs. H. Kafrawi\n\n42\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

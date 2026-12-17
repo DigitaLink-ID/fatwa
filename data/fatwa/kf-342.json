@@ -1,0 +1,62 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-342",
+  "nomor": "2 TAHUN 1980",
+  "tema": "POM Iptek",
+  "judul": "Operasi Perubahan/ Penyempurnaan Kelamin",
+  "tanggal_masehi": "1980-06-01",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Fatwa",
+      "pengantar": null,
+      "butir": [
+        "Merubah jenis kelamin laki-laki menjadi perempuan atau sebaliknya hukumnya haram, karena bertentangan dengan al- Our'an surat an-Nisa' ayat 19 dan bertentangan pula dengan jiwa Syara'. Ayat al-Our'an dimaksud adalah : “...Mungkin kamu tidak menyukai sesuatu padahal Allah menjadikan padanya kebaikan yang banyak”. (OS. An-Nisa'14J: 10).",
+        "Orang yang kelaminnya diganti kedudukan hukum jenis kelaminnya sama dengan jenis kelamin semula sebelum dirobah.",
+        "Seorang khuntsa (banci) yang kelaki-lakiannya lebih jelas boleh disempurnakan kelaki-lakiannya. Demikian pula sebaliknya dan hukumnya menjadi positif (laki-laki)."
+      ],
+      "flags": [
+        "struktur-baru-dari-ocr-ulang-generik"
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/342/06.-Operasi-Perubahan-atau-Penyempurnaan-Kelamin.pdf",
+    "sha256": "ed4b5f1d1c8d3e23dc853577e64203d38636b4254e661dc1e6d162d9e1a15428",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "OPERASI PERUBAHAN/PENYEMPURNAAN\nKELAMIN\n\nAL\n\nDewan Pimpinan Majelis Ulama Indonesia dalam Musyawarah\nNasional II tahun 1980,\n\nMEMUTUSKAN\n\nMemfatwakan :\n\n1. Merubah jenis kelamin laki-laki menjadi perempuan atau\nsebaliknya hukumnya haram, karena bertentangan dengan al-\nOur'an surat an-Nisa' ayat 19 dan bertentangan pula dengan jiwa\nSyara'. Ayat al-Our'an dimaksud adalah : “...Mungkin kamu tidak\nmenyukai sesuatu padahal Allah menjadikan padanya kebaikan\nyang banyak”. (OS. An-Nisa'14J: 10).\n\n2. Orang yang kelaminnya diganti kedudukan hukum jenis\nkelaminnya sama dengan jenis kelamin semula sebelum dirobah.\n\n3. Seorang khuntsa (banci) yang kelaki-lakiannya lebih jelas boleh\ndisempurnakan kelaki-lakiannya. Demikian pula sebaliknya dan\nhukumnya menjadi positif (laki-laki).\n\nJakarta, 12 Rajab 1400 H\n1 Juni 1980 M\n\nDEWAN PIMPINAN / MUSYAWARAH NASIONAL II\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris Umum\nttd ttd\nProf.Dr. HAMKA Drs. H. Kafrawi\n\n561\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "jumlah_butir_terdeteksi": 3,
+      "grup": "C_komisi_struktur_baru",
+      "catatan": "Ekstraksi generik (cari 'Memfatwakan/MEMUTUSKAN' lalu daftar bernomor). Menimbang/mengingat tidak diekstrak granular — lihat teks mentah di ekstraksi.catatan."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

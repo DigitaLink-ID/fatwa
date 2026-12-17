@@ -1,0 +1,21 @@
+[
+  {"id": "murabahah", "nama": "Murabahah"},
+  {"id": "salam", "nama": "Salam"},
+  {"id": "istishna", "nama": "Istishna"},
+  {"id": "ijarah", "nama": "Ijarah"},
+  {"id": "imbt", "nama": "IMBT"},
+  {"id": "mudharabah", "nama": "Mudharabah"},
+  {"id": "musyarakah", "nama": "Musyarakah"},
+  {"id": "musyarakah-mutanaqishah", "nama": "Musyarakah mutanaqishah"},
+  {"id": "wadiah", "nama": "Wadiah"},
+  {"id": "qardh", "nama": "Qardh"},
+  {"id": "wakalah", "nama": "Wakalah"},
+  {"id": "wakalah-bil-ujrah", "nama": "Wakalah bil ujrah"},
+  {"id": "kafalah", "nama": "Kafalah"},
+  {"id": "hawalah", "nama": "Hawalah"},
+  {"id": "rahn", "nama": "Rahn"},
+  {"id": "jualah", "nama": "Ju'alah"},
+  {"id": "sharf", "nama": "Sharf"},
+  {"id": "hibah", "nama": "Hibah"},
+  {"id": "wakaf", "nama": "Wakaf"}
+]

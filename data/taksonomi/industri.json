@@ -1,0 +1,13 @@
+[
+  {"id": "perbankan", "nama": "Perbankan", "isi": "Tabungan, giro, deposito, pembiayaan bank syariah"},
+  {"id": "asuransi", "nama": "Asuransi", "isi": "Asuransi dan reasuransi syariah"},
+  {"id": "pasar-modal", "nama": "Pasar modal", "isi": "Saham, sukuk, reksa dana, efek syariah"},
+  {"id": "pegadaian", "nama": "Pegadaian", "isi": "Rahn, rahn emas, gadai syariah"},
+  {"id": "pembiayaan", "nama": "Pembiayaan", "isi": "Multifinance, anjak piutang"},
+  {"id": "fintech", "nama": "Fintech", "isi": "Layanan keuangan berbasis teknologi informasi"},
+  {"id": "dana-pensiun", "nama": "Dana pensiun", "isi": "Dana pensiun dan anuitas syariah"},
+  {"id": "penjaminan", "nama": "Penjaminan", "isi": "Kafalah, penjaminan dan penjamin simpanan"},
+  {"id": "bisnis-riil", "nama": "Bisnis riil", "isi": "MLM, pariwisata, hotel, rumah sakit, emas"},
+  {"id": "filantropi", "nama": "Filantropi", "isi": "Wakaf, zakat, infak, sedekah"},
+  {"id": "umum", "nama": "Umum", "isi": "Akad dasar lintas industri"}
+]

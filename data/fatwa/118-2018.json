@@ -1,0 +1,322 @@
+{
+  "lembaga": "DSN",
+  "id": "118-2018",
+  "nomor": "118/DSN-MUI/II/2018",
+  "tema": null,
+  "judul": "Pedoman Penjaminan Simpanan Nasabah Bank Syariah",
+  "tanggal_masehi": "2018-02-22",
+  "tanggal_hijriah": null,
+  "industri": [
+    "perbankan",
+    "penjaminan"
+  ],
+  "akad": [
+    "mudharabah",
+    "wadiah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Lembaga Penjamin Simpanan berdasarkan undang-undang berfungsi menjamin simpanan nasabah bank dan turut aktif dalam memelihara stabilitas sistem perbankan,",
+    "bahwa simpanan nasabah bank yang dijamin oleh Lembaga Penjamin Simpanan meliputi simpanan nasabah bank yang dikelola secara konvensional dan secara prinsip syariah:",
+    "bahwa penjaminan simpanan nasabah bank yang menggunakan prinsip syariah perlu diselenggarakan sesuai dengan ketentuan (dhawabith) dan batasan (hudud) prinsip syariah,",
+    "bahwa atas dasar pertimbangan pada huruf a, huruf b, dan huruf c, DSN-MUI memandang perlu menetapkan fatwa tentang Pedoman Penjaminan Simpanan Nasabah Bank Syariah,"
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang-orang yang beriman, janganlah kamu saling memakan harta sesamamu dengan jalan yang bathil, kecuali dengan jalan perniagaan yang berlaku dengan suka sama-suka di antara kamu.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. An-Nisa (4): 59:",
+      "arab": "",
+      "terjemah": "“Hai orang-orang yang beriman taatilah Allah dan tatatilah Rasul (Muhammad) dan ulil amri di antara kalian”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang orang yang beriman! Penuhilah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hukum-hukum menurut yang dikehendaki- Nya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 72:",
+      "arab": "",
+      "terjemah": "“Penyeru-penyeru) itu berseru: \"Kami kehilangan piala Raja, dan barang siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya. '"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 2:",
+      "arab": "",
+      "terjemah": "“..Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya. ”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 2:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang paling baik yang engkau pekerjakan (pada kita) adalah orang yang kuat lagi dapat dipercaya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 282:",
+      "arab": "",
+      "terjemah": "“Hai orang orang yang beriman! Jika kamu bermu'amalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis... ”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 280:",
+      "arab": "",
+      "terjemah": "“Dan jika (orang yang berutang itu) dalam kesukaran, maka berilah tangguh sampai dia berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu, lebih baik bagimu, jika kamu mengetahui.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat al-Tirmidzi dari “Amr bin “Auf al- Muzani, Nabi saw. bersabda:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin, kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat Ibnu Majah, al-Daraguthni, dan yang lain, dari Abu Sa'id al-Khudri, Nabi saw. bersabda:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/merugikan (orang lain) dan tidak boleh membalas bahaya dengan bahaya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. Riwayat Al-Bukhari, Muslim, Nasai, Ibnu Majah dari Ibnu Umar, Rasulullah saw. bersabda:",
+      "arab": "",
+      "terjemah": "“wajib atas seorang Muslim untuk mendengarkan dan taat (kepada ulil amri) pada apa-apa yang ia cintai atau ia benci, kecuali jika ia disuruh untuk berbuat kemaksiatan. Jika ia disuruh untuk berbuat kemaksiatan, maka tidak boleh mendengar dan tidak boleh taat.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat Al-Bukhari dari Salamah bin al-Akwa':",
+      "arab": "",
+      "terjemah": "“Telah dihadapkan kepada Rasulullah s.a.w. jenazah seorang laki-laki untuk dishalatkan. Rasulullah bertanya, “Apakah ia mempunyai hutang? Sahabat menjawab, “Tidak'. Maka, beliau menshalatkannya. Kemudian dihadapkan lagi jenazah lain, Rasulullah pun bertanya, “Apakah ia mempunyai hutang? Mereka menjawab, “Ya'. Rasulullah berkata, “Shalatkanlah temanmu itu' (beliau sendiri tidak mau menshalatkannya-red). Abu Oatadah berkata, \"Saya menjamin utangnya, ya Rasulullah '"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Maka Rasulullah pun menshalatkan jenazah tersebut. ”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat Abu Daud, Tirmizi dan Ibn Hibban dari Abu Umamah al-Bahili, Anas bin Malik, dan Abdullah bin Abbas, Nabi saw. bersabda: Za'im (penjamin) adalah gharim (orang yang menanggung utang). £ Hadis Nabi saw. riwayat al-Baihagi dan Ibn Majah dari Abu Hurairah, Nabi saw. bersabda:",
+      "arab": "",
+      "terjemah": "Barang siapa mempekerjakan pekerja, beritahukanlah upahnya. ”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat Muslim dari Abu Hurairah, Rasulullah s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“Siapa saja orang yang melepaskan seorang muslim dari kesulitannya di dunia, maka Allah akan melepaskan kesulitannya di hari kiamat: Siapa saja orang yang memudahkan urusan orang lain, maka Allah akan memberi kemudahan di dunia dan akhirat, siapa saja orang yang menutup aib orang muslim, maka Allah akan menutup aibnya di dunia dan akhirat. Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. saw.riwayat Jama'ah, (Al-Bukhari, Muslim, Al- Tirmizi, Al-Nasa'i, Abu Daud, Ibn Majah, Ahmad, Malik, dan Ad-Darami dari Abu Hurairah), Nabi saw. bersabda:",
+      "arab": "",
+      "terjemah": "Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman...”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat Al-Nasa'i, Abu Daud, Ibn Majah, dan Ahmad dari Syuraid bin Suwaid, Nabi saw. bersabda:",
+      "arab": "",
+      "terjemah": "“Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan memberikan sanksi kepadanya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat al-Bukhari dari Abu Hurairah:",
+      "arab": "",
+      "terjemah": "“Orang yang terbaik di antara kamu adalah orang yang paling baik dalam pembayaran utangnya. k. Hadis Nabi saw. yang diriwayatkan At-Tirmidzi: Z| Ai Ne 6 - JUS con as 4 If clan 3 3s da la Si MORI HAN seling EK AN Span JUS NE JA 36 “Dari Aisyah r.a, bahwa seorang laki-laki membeli seorang hamba dan sudah memanfaatkannya. Kemudian pembeli tersebut mendapati kecaatan padanya, maka ia mengembalikannya. Kemuadian ia mengadu kepada Rasulullah s.a.w: “Wahai Rasulullah saw.: ia sudah memanfaatkan budakku. Rasulullah menjawab: manfaat (didapatkan oleh seseorang) disebabkan ia menanggung resiko.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Tindakan Imam (pemegang otoritas) terhadap rakyat harus mengacu kepada kemaslahatan. ”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Keperluan dapat menduduki posisi darurat.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Segala madharat (bahaya, kerugian) harus dihindarkan sedapat mungkin.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Segala madharat (bahaya, kerugian) harus dihilangkan. \""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Mencegah mafsadah (kerusakan) harus didahulukan dari mengambil kemaslahatan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syariat.)”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Adat kebiasaan dapat ditetapkan sebagai hukum",
+      "arab": "",
+      "terjemah": "“Setiap utang piutang yang mendatangkan manfaat (bagi yang berpiutang, mugridh) adalah riba. Sg Ra Bab si Je banya “Siapa saja yang membebankan sesuatu kepada dirinya secara sukarela tanpa paksaan, maka sesuatu itu menjadi kewajibannya.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Adat kebiasaan dapat ditetapkan sebagai hukum",
+      "arab": "",
+      "terjemah": "“Siapa yang berkomitmen melaksanakan suatu kebaikan, maka ia wajib menunaikannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Imam al-Dimyathi dalam kitab I'anah al-Thalibin, jilid HI, hal. 77-78: “(Tidak sah akad penjaminan (dhaman| terhadap sesuatu (hak) yang akan terjadi (muncul), seperti piutang dari akad gardh) yang akan dilakukan.... Misalnya ia berkata: “Berilah orang ini utang sebanyak seratus dan aku menjaminnya. ' Penjaminan tersebut tidak sah, karena piutang orang itu belum terjadi (muncul). Dalam pasal tentang gardh, pen-syarah telah menuturkan masalah ini --penjaminan terhadap suatu hak (piutang) yang belum terjadi -- dan menyatakan bahwa ia sah menjadi penjamin. Redaksi dalam pasal tersebut adalah sebagai berikut: “Seandainya seseorang berkata, Berilah orang ini utang sebanyak seratus... dan aku menjaminnya. Kemudian orang yang diajak bicara memberikan utang kepada orang dimaksud sebanyak seratus atau sebagiannya, maka orang (yang memerintahkan) tersebut adalah penjamin menurut pendapat yang paling kuat (awjah).' Dengan demikian, pernyataan pensyarah di sini (dalam pasal tentang dhaman) yang menyatakan dhaman (terhadap suatu hak yang akan muncul Iterjadi)) itu tidak sah bertentangan dengan pernyataannya sendiri dalam pasal tentang gardh di atas yang menegaskan bahwa yang paling kuat (awjah) adalah (sah sebagai) dhaman.”",
+    "Khatib Syarbaini dalam kitab Mughni al-Muhtaj, jilid NI, hal. 202: “(Hal yang dijamin) yaitu piutang (disyaratkan harus berupa hak yang telah terjadi) pada saat akad. Oleh karena itu, tidak sah menjamin piutang yang belum terjadi ... (Oaul gadim --Imam al- Syafi 'i-- menyatakan sah penjaminan terhadap piutang yang akan terjadi), seperti harga barang yang akan dijual atau sesuatu yang akan diutangkan. Hal itu karena hajat --kebutuhan orang-- terkadang mendorong adanya penjaminan tersebut. ”",
+    "Pendapat Imam Ahmad: “Dari Ahmad, ia (Ahmad) ditanya tentang syarat menjamin sesuatu yang tidak wajib menjaminnya, apakah syarat tersebut menjadikannya sebagai sesuatu yang wajib dijamin? Ahmad menjawab, “Umat Islam terikat dengan syarat-syarat yang mereka buat.' Jawaban ini menunjukkan bahwa tidak wajib menjamin karena ada syarat yang tidak mewajibkannya, dan wajib menjamin karena ada syarat yang mewajibkannya, karena Rasulullah Saw bersabda: 'umat Islam terikat dengan syarat-syarat yang mereka buat. ' Ibn Gudamah, al-Mughni (8/115)). 4. Pendapat Abu Yusuf: Je Ia MEN II 3 KA Op OM BB JUN IE Ia Ip Unas JL GL “Abu Yusuf dan Muhammad bin Hasan berpendapat bahwa pengelola (mudharib) bertanggung jawab terhadap modal mudharabah apabila mudharabah tersebut fasid (rusak), meskipun ia tidak melakukan perbuatan yang melampaui batas atau melakukan kelalaian atas modal. \"(Ahmad Hafizh Musa Musa, al- Dhaman fi Ugud al-Amanat fi al-Figh al-Islami wa Tathbigathuhu al-Mu ashirah (Yordania: Universitas Yordania. 2005: hal. 145: Ibn Abidin, Hasyiyah Ibn Abidin (8/316), dan al-Kasani, Bada'i al- Shana '1 (6/108). 5. Pendapat Asy-Syaukani tentang alasan kebolehan menjamin modal atas inisiatif sendiri: BEE 38 SBY AE WAN 3 IE MY 01 3 AJA IE Bg BEN ga BAG Hei NS “Mereka (mudharib dan pemegang amanah yang lain) tidak boleh diminta bertanggung jawab untuk menanggung risiko kecuali (risiko itu terjadi) akibat pelanggaran atau kelalaian: (namun) jika mereka menanggung risiko (atas kemauan sendiri), mereka wajib menanggung risiko, hal itu karena mereka dengan suka rela telah memilih pilihan (menanggung risiko) tersebut. Dan kerelaan (untuk menanggung risiko) menjadi sebab menghalalkan — harta hamba. \"(As-Sail al-Jarrar al -Mutadaffig “ala Hada'ig al-Azhar, Beirut : Dar al-Kutub al-Ilmiah, 1405 H, 3/217) 6. Ibnu Taimiyah menjelaskan: H6 DAN db H3 MAAN ge JL 3 Jia ie Dgn ub GEA EA 3 reel Sh AN AA “Adapun mensyaratkan kembalinya modal — (dalam — akad mudharabah), maka hal itu sama dengan mensyaratkan kembalinya pohon dan tanah (kepada pemiliknya dalam akad muzara'ah dan \"Ibnu Taimiyah, Majmu' Fatawa Ibn Taimiyah, 30/105) 7. Pendapat Nazih Hammad: an Ik Aiu . 5 k- £ La PSO 2 9g Star 3 eta Oa Ia Dll 3 2 sea Ss Ag UD 5 DEA HI IE ay BAL GA Ju eh mk AB ale Tg Kena EU F Ubah SG SIA adat Ia JII S3 ce AA gl Tha na IN Kb abah MORI 5 SS eh SS ASIN ga Klg (Sapa alis HB Sha DES il Ia KE AN IN 3d KU ab bs age Ipad Ia AA IE SR eh JB OI SAN WI jk SPAN Ia iba 3 333 Ng de GEN GAN asa JASA aa J3 3 5 Ia GA3 Abnh Mdal US Ng 0 IE A4 II Gb 3 ma ai IA Fil “Sudah jelas bagiku -setelah memaparkan perbedaan pendapat ulama berikut dalil-dalil yang digunakannya tentang hukum mensyaratkan pengelola (mudharib) agar menjamin pengembalian pokok modal mudharabah dalam seluruh kondisi, baik karena rusak, berkurang, rugi atau karena hal lain, kemudian mengujinya secara objektif berdasarkan kejujuran ilmiah, jauh dari sikap fanatik madzhab atau mengikuti hawa nafsu- bahwa pendapat yang kuat adalah pendapat yang menyatakan sahnya syarat agar pengelola (mudharib) menjamin modal: hal itu karena memperhatikan banyaknya bantahan yang ditujukan kepada dalil-dalil yang Ea ana disampaikan oleh ulama yang melarangnya/menolaknya, kuatnya argumen dan alasan yang disampaikan ulama yang membolehkannya, dan argumen-argumen tersebut terbebas dari kritikan-kritikan yang dapat diterima. Atas dasar demikian, bagi kami telah terbukti tidak terdapat dalil syar'i yang melarang adanya syarat penjaminan modal, pendapat yang membolehkannya ini tidak melanggar ketentuan syariah (dalam mudharabah) yang disepakati, Juga tidak menjerumuskan ke dalam perbuatan yang dilarang seperti riba, judi, atau jual-beli gharar, serta tidak mendatangkan kesulitan yang nyata (mafsadah rajihah). Tidak diragukan bahwa (pendapat yang membolehkan syarat menjamin modal) ini merupakan pendapat yang lebih baik dan lebih utama dari pada pendapat yang bersifat ketat (tasyaddud) melarangnya, kemudian mencari- cari celah untuk (membolehkan) pengelola agar menjamin modal dengan berbagai cara hilah ... Allah Maha Mengetahui.”",
+    "Standar Syariah AAOIFI: Penjaminan sah atas hutang yang belum diketahui secara definitif Jumlahnya, sebagaimana sahnya jaminan atas hutang yang akan terjadi di masa yang akan datang. Dalam hal yang demikian, diperbolehkan bagi penjamin untuk menarik penjaminannya sebelum terjadi secara nyata hutang tersebut di masa yang akan datang, yaitu dengan cara memberitahukan kepada pihak penerima jaminan (makful lah). Jaminan yang seperti ini dikenal dengan Jaminan pasar (bisnis) atau jaminan atas perjanjian/kontrak (guarantee of kepada pembeli jika telah tampak jelas bahwa barang yang menjadi obyek jual beli adalah milik orang lain, bukan milik penjual. Jaminan seperti ini dikenal dengan istilah “jaminan atas kesalahan Syar'iyyah, AAOIFI, Standar no. 5 tentang al-Dhamanat, Manama Bahrain, 2015, Pasal 3/2 hal. 132). Diperbolehkan adanya komitmen (jaminan) secara sukarela pihak ketiga selain mudharib, wakil (penerima kuasa) dalam akad wakalah bil istitsmar, atau salah satu mitra dalam akad musyarakah untuk mengganti kerugian, (dengan syarat) tanpa adanya ikatan antara pemberian komitmen tersebut dengan akad pembiayaan mudharabah atau akad wakalah bil istitsmar.(Al-Ma'ayir asy- Syar'iyyah, AAOIFI, Standar no. 5 tentang al-Dhamanat, Manama Bahrain, 2015, Pasal 6/7hal. 136).",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Kamis, 22 Februari 2018 M bertepatan dengan tanggal 6 Jumadil Akhir 1439 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Lembaga Penjamin Simpanan, yang selanjutnya disebut LPS, adalah badan hukum yang dibentuk berdasarkan undang-undang yang berfungsi untuk menjamin simpanan nasabah bank dan turut aktif dalam memelihara stabilitas sistem perbankan sesuai dengan kewenangannya.",
+        "Penjaminan Simpanan Nasabah Bank, yang selanjutnya disebut Penjaminan, adalah penjaminan yang dilaksanakan oleh LPS atas simpanan nasabah bank.",
+        "Penjaminan Simpanan Nasabah Bank Syariah, yang selanjutnya disebut Penjaminan Simpanan Syariah, adalah penjaminan yang dilaksanakan oleh LPS atas simpanan nasabah bank syariah.",
+        "Bank Syariah adalah Bank yang menjalankan kegiatan usahanya berdasarkan Prinsip Syariah sebagaimana diatur dalam peraturan perundang-undangan.",
+        "Prinsip Syariah adalah prinsip hukum Islam dalam kegiatan Penjaminan Simpanan Syariah berdasarkan fatwa yang dikeluarkan oleh Dewan Syariah Nasional Majelis Ulama Indonesia.",
+        "Simpanan adalah dana yang dipercayakan oleh Nasabah kepada Bank Syariah sesuai dengan peraturan perundangan yang berlaku baik dalam bentuk giro, tabungan, deposito, sertifikat deposito atau bentuk lainnya yang dipersamakan dengan itu.",
+        "Prinsip Kafalah adalah prinsip penjaminan yang diberikan oleh LPS (kafil) kepada nasabah penyimpan (makful lahu) untuk memenuhi kewajiban Bank Syariah (makful 'anhw/ashil) kepada nasabah penyimpan.",
+        "Wadiah adalah Simpanan nasabah dalam bentuk titipan yang boleh digunakan bank syariah dan harus dikembalikan setiap saat bila nasabah yang bersangkutan menghendaki.",
+        "Mudharabah adalah akad kerja sama suatu usaha antara pemilik modal (shahibul maal) yang menyediakan seluruh modal dengan pengelola ('amil/mudharib) dan keuntungan usaha dibagi di antara mereka sesuai nisbah yang disepakati dalam akad.",
+        "Mudharabah Madhmunah adalah simpanan berdasarkan akad mudharabah yang diterapkan di perbankan syariah (mudharabah mashrafiyyah) yang dijamin oleh LPS.",
+        "Oardh adalah dana talangan yang diberikan untuk menutup kekurangan dana penjaminan syariah yang akan diganti dengan premi penjaminan simpanan syariah yang diterima di masa yang akan datang.",
+        "Kontribusi adalah sejumlah uang yang diterima oleh LPS sebagai dana kepesertaan (rasm al-isytirak) bank syariah dalam program penjaminan simpanan.",
+        "Premi adalah sejumlah uang yang diterima oleh LPS berdasarkan undang-undang sebagai rasm al-idariyah atas program penjaminan simpanan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Pelaksanaan Penjaminan Simpanan Syariah wajib mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penjaminan Simpanan Syariah oleh LPS",
+      "pengantar": null,
+      "butir": [
+        "Penjaminan Simpanan Syariah oleh LPS dilaksanakan berdasarkan prinsip kafalah.",
+        "Unsur-unsur dalam Penjaminan a. LPS sebagai pihak penjamin (kafil): b. Bank Syariah sebagai pihak penerima simpanan nasabah (makful “anhu) yang wajib membayar kontribusi/premi kepada LPS: c. Nasabah penyimpan dana di bank syariah sebagai pihak terjamin (makful lahu ) d. Simpanan nasabah di bank syariah sebagai objek jaminan (makful 'alaih/Bihi).",
+        "Hak dan kewajiban Para Pihak a. Bank Syariah wajib membayar kontribusi dan premi sesuai dengan ketentuan peraturan perundang-undangan. b. LPS wajib membayar klaim simpanan nasabah sesuai dengan objek penjaminan simpanan syariah. c. LPS atas pertimbangan kemaslahatan boleh tidak membayarkan klaim Penjaminan Simpanan Syariah apabila simpanan nasabah memenuhi kriteria tidak layak dibayar."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Premi dan Obyek Jaminan (Makful bih)",
+      "pengantar": null,
+      "butir": [
+        "Premi wajib dibayarkan bank syariah sebagai rasm al-isytirak yang dibayarkan pada periode tertentu sesuai peraturan perundang-",
+        "Besaran premi yang wajib dibayar Bank Syariah ditetapkan berdasarkan peraturan perundang-undangan.",
+        "LPS dapat mempertimbangkan tingkat risiko dalam menetapkan besaran premi setiap bank syariah.",
+        "Simpanan nasabah bank syariah yang dapat dijamin LPS meliputi:\na. Simpanan berupa giro, tabungan, deposito, dan sertifikat deposito syariah sebagaimana fatwa DSN-MUI.\nb. Simpanan bank syariah lainnya yang ditetapkan oleh peraturan perundang-undangan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Ruang Lingkup Penjaminan",
+      "pengantar": null,
+      "butir": [
+        "Simpanan yang dijamin LPS pada Bank Syariah ditentukan sesuai dengan peraturan perundang-undangan.",
+        "Penjaminan Simpanan Syariah hanya boleh dilakukan pada: a. Modal (ra's al-mal) mudharabah madhmunah dan bagi hasil yang telah menjadi hak nasabah tetapi belum dibayarkan sampai dengan dicabut izin usaha, dan ‎Pokok wadiah (mablagh al-wadi'ah) dan bonus yang telah‏ .ا ‎ditetapkan bank menjadi hak nasabah tetapi belum dibayarkan‏ ‎sampai dengan dicabut izin usaha.‏"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Khusus Penjaminan Syariah",
+      "pengantar": null,
+      "butir": [
+        "Kontribusi dan premi yang berasal dari Bank Syariah wajib dikelola berdasarkan prinsip syariah.",
+        "Pencatatan dan pengelolaan premi dari Bank Syariah wajib dipisahkan dengan bank konvensional.",
+        "Kontribusi dan premi dari bank umum konvensional yang memiliki Unit Usaha Syariah (UUS) dihitung secara proporsional untuk dipisahkan rekening penyimpanannya.",
+        "Kegiatan investasi atas kekayaan LPS yang bersumber dari kontribusi dan premi Bank Syariah wajib ditempatkan pada instrumen keuangan syariah sesuai dengan peraturan perundang-",
+        "Dalam hal nasabah memiliki dana simpanan di UUS dan bank induknya (Bank Umum Konvensional) lebih besar dari batas maksimal penjaminan simpanan, LPS membayar klaim penjaminan secara proporsional.",
+        "Pembayaran klaim penjaminan syariah wajib dilakukan melalui Bank Syariah, kecuali untuk daerah yang belum terjangkau oleh layanan operasional Bank Syariah.",
+        "Dalam hal nasabah penyimpan pada saat bersamaan mempunyai kewajiban kepada bank, maka pembayaran klaim penjaminan dilakukan setelah kewajiban nasabah penyimpan kepada bank terlebih dahulu diperhitungkan.",
+        "Pada saat izin usaha bank dicabut, simpanan dalam mata uang asing dapat dibayarkan dalam bentuk ekuivalen rupiah sesuai kurs tengah Bank Indonesia.",
+        "Dalam hal terdapat kekurangan dana penjaminan syariah, LPS wajib menutup kekurangan tersebut untuk sementara waktu dengan menggunakan dana dari sumber lainnya, baik berupa talangan (Oardh) yang akan diganti dengan premi penjaminan simpanan yang diterima di masa yang akan datang, maupun berbentuk hibah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Pelaksanaan program penjaminan simpanan syariah wajib dicatat dan dilaporkan kepada publik secara periodik.",
+        "Penyelesaian sengketa terkait program penjaminan simpanan syariah dapat dilakukan melalui musyawarah mufakat. Apabila musyawarah mufakat tidak tercapai, maka penyelesaian sengketa dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa terkait program penjaminan simpanan syariah dapat dilakukan melalui musyawarah mufakat. Apabila musyawarah mufakat tidak tercapai, maka penyelesaian sengketa dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1KFS3kRIUGEuPSUstdOSg4tystTd1bwXD/view?usp=sharing",
+    "sha256": "56003982f5fc12d5c37675719f32689eceb6e11639e7e3d88a6ce351f39f52c5",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 0.9787,
+      "butir_diselaraskan": 35,
+      "butir_dipertahankan_teks_lama": 1,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

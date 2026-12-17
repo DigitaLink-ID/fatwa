@@ -1,0 +1,190 @@
+{
+  "lembaga": "DSN",
+  "id": "065-2008",
+  "nomor": "65/DSN-MUI/III/2008",
+  "tema": null,
+  "judul": "Hak Memesan Efek Terlebih Dahulu (HMETD) Syariah",
+  "tanggal_masehi": "2008-03-06",
+  "tanggal_hijriah": "28 Shafar 1428 H",
+  "industri": [
+    "pasar-modal"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Hak Memesan Efek Terlebih Dahulu (HMETD) merupakan produk pasar modal yang keberadaannya diperlukan guna mengembangkan industri pasar modal secara umum;",
+    "bahwa Fatwa No. 20/DSN-MUI/IV/2001 &40/DSN-MUI/X/2003 belum memuat secara khusus tentang HMETD;",
+    "bahwa oleh karena itu, DSN-MUI memandang perlu menetapkan fatwa tentang HMETD Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "… وَ أَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا … (البقرة : 275)",
+      "terjemah": "\"… dan Allah menghalalkan jual beli dan meng-haramkan riba ...\" (QS. al-Baqarah [2]: 275)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا اتَّقُوْا اللهَ وَذَرُوْا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُؤْمِنِيْنَ. فَإِنْ لَمْ تَفْعَلُوْا فَأْذَنُوْا بِحَرْبٍ مِنَ اللهِ وَرَسُوْلِهِ وَإِنْ تُبْتُمْ فَلَكُمْ رُءُوْسُ أَمْوَالِكُمْ لاَتَظْلِمُوْنَ وَلاَ تُظْلَمُوْنَ ( البقرة : 278- 279)",
+      "terjemah": "\"Hai orang yang beriman! Bertakwalah kepada Allah dan tinggalkan sisa riba (yang belum dipungut) jika kamu orang yang beriman. Maka jika kamu tidak mengerjakan (meninggalkan sisa riba, ketahuilah bahwa Allah dan Rasul-Nya akan memerangimu. Dan jika kamu bertaubat (dari pengambilan riba) maka bagimu pokok hartamu; kamu tidak (boleh) menganiaya dan tidak (pula) dianiaya\" (QS. al-Baqarah [2]: 278-279)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ … ( النساء : 29)",
+      "terjemah": "\"Hai orang yavng beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil, kecuali dengan dengan jalan perniagaan yang berlaku dengan suka sama suka di antara kamu, …\" (QS. al-Nisa' [4]: 29)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "فَإِذَا قُضِيَتِ الصَّلاَةُ فَانْتَشِرُوْا فِى اْلأَرْضِ وَابْتَغُوْا مِنْ فَضْلِ اللهِ ... )الجمعة : 10)",
+      "terjemah": "\"… Apabila telah ditunaikan shalat, maka bertebaranlah kamu di muka bumi dan carilah karunia Allah…\" (QS. al-Jumu'ah [62]: 10)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ … ( المائدة : 1)",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\" (QS. Al-Ma'idah [5]: 1)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجه عن عبادة بن الصامت وأحمد عن ابن عباس ومالك عن يحي)",
+      "terjemah": "\"Tidak boleh membahayakan/merugikan (orang lain) dan tidak boleh membalas bahaya dengan bahaya.\" (HR. Ibn Majah dari 'Ubadah bin Shamit, Ahmad dari Ibnu 'Abbas, dan Malik dari Yahya)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "لاَ تَبِعْ مَا لَيْسَ عِنْدَكَ (رواه الخمسة عن حكيم بن حزام)",
+      "terjemah": "\"Janganlah kamu menjual sesuatu yang tidak ada padamu.\" (HR. Alkhamsah dari Hakim bin Hizam)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "لاَ يَحِلُّ سَلَفٌ وَبَيْعٌ، وَلاَشَرْطَانِ فِيْ بَيْعٍ، وَلاَرِبْحُ مَا لَمْ يُضْمَنْ، وَلاَ بَيْعُ مَا لَيْسَ عِنْدَكَ (رواه الخمسة عن عمرو بن شعيب عن أبيه عن جده، وصححه الترمذي وابن خزيمة والحاكم)",
+      "terjemah": "\"Tidak halal (memberikan) pinjaman (utang) dan jual beli, tidak halal (menetapkan) dua syarat dalam suatu jual beli, tidak halal keuntungan sesuatu yang tidak ditanggung resikonya, dan tidak halal (melakukan) penjualan sesuatu yang tidak ada padamu.\" (HR. Al-khamsah dari 'Amr bin Syu'aib dari ayahnya dari kakeknya; hadis ini dinyatakan shahih oleh Tirmizi, Ibnu Khuzaimah, dan Hakim)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "نَهَى رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ (رواه مسلم والترمذي والنسائي عن ابن عمر)",
+      "terjemah": "\"Rasulullah SAW melarang jual beli (yang mengandung) gharar (letidakpastian)\" (HR. Muslim, Tirmizi, dan Nasa'i dari Ibnu Umar)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "إنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنِ النَّجْشِ (متفق عليه)",
+      "terjemah": "\"Rasulullah SAW melarang (untuk) melakukan penawaran palsu\" (Muttafaq 'alaih)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "إِنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَهَى عَنْ بَيْعَتَيْنِ فِيْ بَيْعَةٍ (رواه أبو داود والترمذي والنسـائي)",
+      "terjemah": "\"Nabi SAW melarang dua jual beli dalam satu jual beli.\" (HR. Abu Dawud, al-Tirmidzi, dan al-Nasa'i)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "لاَ تَبِيْعَنَّ شَيْئًا حَتَّى تَقْبِضَهُ (رواه البيهقى عن حكيم بن حزام)",
+      "terjemah": "\"Janganlah menjual sesuatu hingga kamu menguasainya.\" (HR. Baihaqi dari Hakim bin Hizam)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin, kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram,\" (HR. Tirmidzi dari 'Amr bin 'Auf)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "إنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ: يَقُوْلُ اللهُ تَعَالَى: أَنَا ثَالِثُ الشَّرِيْكَيْنِ مَا لَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ، فَإِذَا خَانَ أَحَدُهُمَا صَاحِبَهُ خَرَجْتُ مِنْ بَيْنِهِمَا (رواه أبو داود والدارقطني والحاكم والبيهقي)",
+      "terjemah": "\"Rasulullah SAW bersabda, Allah Ta'ala berfirman:\"Aku adalah Pihak Ketiga dari dua pihak yang berserikat selama salah satu pihak tidak mengkhianati yang lainnya. Maka, apabila salah satu pihak mengkhianati yang lain, Aku pun meninggalkan keduanya.\" (HR Abu Dawud, al-Daraquthni, al-Hakim, dan al-Baihaqi)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "عن معمر بن عبد الله عن رسول الله صلى الله عليه وسلم قال : لاَ يَحْتَكِرُ إِلاَّ خَاطِئٌ (رواه مسلم)",
+      "terjemah": "\"Dari Ma'mar bin Abdullah, dari Rasulullah SAW bersabda: \"Tidaklah melakukan ihtikar (penimbunan/monopoli) kecuali orang yang bersalah.\"\" (HR Muslim)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ الدَلِيْلُ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "التَّابِعُ تَابِعٌ",
+      "terjemah": "\"Yang mengikuti itu sama hukumnya dengan yang diikuti.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat ulama, antara lain:\na. Pendapat Ibnu Qudamah dalam Al-Mughni juz 5/173 [Beirut: Dar al-Fikr, tanpa tahun] : وَإِنِ اشْتَرَى أَحَدُ الشَّرِيْكَيْنِ حِصَّةَ شَرِيْكِهِ مِنْهُ جَازَ ِلأَنَّهُ يَشْتَرِيْ مِلْكَ غَيْرِهِ \"Jika salah seorang dari dua orang berserikat membeli porsi mitra serikatnya, hukumnya boleh karena ia membeli milik pihak lain.\"\nb. Pendapat Dr. Wahbah al-Zuhaili dalam Al-Fiqh Al-Islami wa Adillatuhujuz 3/1841: التَّعاَمُلُ بِاْلأَسْهُمِ جَائِزٌ شَرْعًا ِلأَنَّ أَصْحَابَ اْلأَسْهُمِ شُرَكَاءُ فِى الشِّرْكَةِ بِنِسْبَةِ مَا يَمْلِكُوْنَ مِنْ أَسْهُمٍ. \"Bermuamalah dengan (melakukan kegiatan transaksi atas) saham hukumnya boleh, karena pemilik saham adalah mitra dalam perseroan sesuai dengan saham yang dimilikinya.\"\nc. Pendapat para ulama yang menyatakan boleh jual beli saham pada perusahaan-perusahaan yang memiliki bisnis yang mubah, antara lain dikemukakan oleh Dr. Muhammad ‘Abdul Ghaffar al-Syarif (al-Syarif, Buhuts Fiqhiyyah Mu’ashirah, [Beirut: Dar Ibnu Hazm, 1999], h. 78-79); Dr. Muhammad Yusuf Musa (Musa, al-Islam wa Musykilatuna al-Hadhirah, [tanpa tempat: Silsilah al-Tsaqafah al-Islamiyah, 1958], h. 58); Dr. Muhammad Rawas Qal’ahji, (Qal’ahji, al-Mu’amalat al-Maliyah al-Mu’ashirah fi Dhaw’i al-Fiqhi wa al-Syari’ah, [Beirut: Dar al-Nafa’is, 1999], h. 56)\nd. Syaikh Dr. ‘Umar bin ‘Abdul ‘Aziz al-Matrak (Al-Matrak, al-Riba wa al-Mu’amalat al-Mashrafiyyah,[Riyadh: Dar al-‘Ashimah, 1417 H], h. 369-375) menyatakan: (الثاني) أَسْهُمٌ فِى مُؤَسَّسَاتٍ مُبَاحَةٍ كاَلشِّرْكَاتِ التِّجَارِيَّةِ الْمُبَاحَةِ أَوِ الْمُؤَسَّسَاتِ الصِّنَاعِيَّةِ الْمُبَاحَةِ فَهذِهِ: اَلْمُسَاهَمَةُ فِيْهَا وَالْمُشَارَكَةُ فِيْهَا وَبَيْعُ أَسْهُمِهَا، إِذَا كَانَتِ الشِّرْكَةُ مَعْرُوْفَةً أَوْ مَشْهُوْرَةً وَلَيْسَ فِيْهَا غَرَرٌ وَلاَ جَهَالَةٌ فَاحِشَةٌ جَائِزَةٌ، ِلأَنَّ السَّهْمَ جُزْءٌ مِنْ رَأْسِ الْمَالِ يَعُوْدُ عَلَى صَاحِبِهِ بِرِبْحٍ نَاشِىءٍ مِنْ كَسْبِ التِّجَارَةِ وَالصِّنَاعَةِ، وَهذِهِ حَلاَلٌ بِلاَ شَكٍّ. \"(Jenis kedua), adalah saham-saham yang terdapat dalam perseroan yang dibolehkan, seperti perusahaan dagang atau perusahaan manufaktur yang dibolehkan. Ber-musahamah (saling bersaham) dan ber-syarikah (berkongsi) dalam perusahaan tersebut serta menjual-belikan sahamnya, jika perusahaan itu dikenal serta tidak mengandung ketidakpastian dan ketidak-jelasan yang signifikan, hukumnya boleh. Hal itu karena saham adalah bagian dari modal yang dapat memberikan keuntungan kepada pemiliknya sebagai hasil dari usaha perniagaan dan manufaktur. Hal itu hukumnya halal, tanpa diragukan.\"\ne. Pendapat para ulama yang membolehkan pengalihan kepemilikan porsi (حِصَّة) suatu surat berharga selama disepakati dan diizinkan oleh pemilik porsi lain dari suatu surat berharga (bi-idzni syarikihi) Lihat: Al-Majmu’ Syarh al-Muhazdzab IX/265 dan Al-Fiqh Al-Islami wa Adillatuhu IV/881.\nf. Keputusan Muktamar ke-7 Majma' Fiqh Islami tahun 1992 di Jeddah: يَجُوْزُ بَيْعُ السَّهْمِ، أَوْ رَهْـنُهُ مَعَ مُرَاعَاةِ مَا يَقْتَضِى بِهِ نِظَامُ الشِّرْكَةِ. \"Boleh menjual atau menjaminkan saham dengan memperhatikan peraturan yang berlaku pada perseroan.\"\ng. Sharia Standards AAOIFI no. 12: يَجُوْزُ بَيْعُ اْلأَسْهُمِ مَعَ مُرَاعَاةِ مَا يَقْضِي بِهِ نِظَامُ الشَّرِكَةِ مِمَّا لاَ يُخَالِفُ أَحْكَامَ الشَّرِيْعَةِ، مِثْلُ أَوْلَوِيَّةِ الْمُسَاهِمِيْنَ فِي الشِّرَاءِ. \"Boleh menjual saham dengan memperhatikan peraturan yang ditetapkan oleh perseroan sepanjang tidak menyalahi hukum syariah, seperti aturan perseroan tentang Hak Prioritas Pemegang Saham untuk Membeli Saham Baru.\"\nh. Pendapat Wahbah al-Zuhaili dalam al-Mu'amalat al-Maliyah al-Mu'ashirah(Bairut: Dar al-Fikr, 2006, h. 511): إِنَّ إصْدَارَ هذَيْنَ اْلاِخْتِيَارَيْنِ جَائِزٌ شَرْعًا فِيْمَا أَعْلَمُ، إِذْ لاَ يَتَرَتَّبُ عَلَيْهِ ضَرَرٌ أَوْ تَصَادُمٌ مَعَ حُكْمٍ شَرْعِيٍ أَوْ قَاعِدَةٍ شَرْعِيَّة ٍ... لاَ يَجُوْزُ نَقْلُ هذَيْنِ الْحَقَّيْنِ إِلَى غَيْرِ مَنْ أُصْدِرَا لَهُ بِعِوَضٍ، لأَنَّ الْحَقَّ الْمُجَرَّدَ بِالشِّرَاءِ لاَ يَقْبَلُ الْمُعَاوَضَةَ كَمَا بَحَثْنَا فِيْ عُقُوْدِ اْلاِخْتِيَارَاتِ، وَإِنَّمَا يَجُوْزُ التَّنَازُلُ عَنْهُ مَجَاناً بِالتَّبَرُّعِ إِلَى آخَرِيْنَ. \"Menerbitkan dua opsi (Hak Prioritas Pemegang Saham untuk Membeli Saham Baru --HMETD-- dan Waran) ini hukumnya boleh menurut syariah sepanjang yang saya tahu, karena hal itu tidak menimbulkan bahaya (kerugian) atau pelanggaran terhadap hukum atau kaidah syara' ... \"Tidak boleh mengalihkan dua hak (opsi) ini kepada pihak ketiga dengan imbalan, karena hak semata (mujarrad) untuk membeli tidak dapat dipertukarkan dengan imbalan sebagaimana yang telah kami bahas pada masalah akad-akad opsi. Hak tersebut boleh dilepaskan secara cuma-cuma (gratis) kepada orang lain.\"\ni. Pendapat Taqi Usmani dalam Buhuts fi Qadhaya Fiqhiy-yah Mu'ashirah(Darul Qalam, Damaskus, h. 248): القَوْلُ الْمُخْتَارُ عِنْدَ الْمُتَأَخِّرِيْنَ مِنَ الْحَنَفِيَّةِ اِنَّ مَا كَانَ مِنْ هذِهِ الْحُقُوْقِ مُتَعَلِّقًا بِاْلأَعْيَانِ الثَّابِتَةِ فَهُوَ مَالٌ حُكْمًا يَجُوْزُ بَيْعُهُ وَشِرَاؤُهُ. إِنَّ لِلْعُرْفِ مَجَالاً فِيْ إِدْرَاجِ بَعْضِ الْحُقُوْقِ فِي اْلأَمْوَالِ، فَإِنَّ الْمَالِيَّةَ تَثْبُتُ بِتَمَوُّلِ النَّاسِ كَمَا يَقُوْلُ ابْنُ عَابِدِيْنَ. \"Pendapat yang dipilih di kalangan ulama muta'akhirin dari madzhab Hanafi menyatakan bahwa jika hak-hak ini berkaitan dengan aset tetap maka hal itu adalah harta secara hukum yang boleh dijual dan dibelikan. 'Urf (kebiasaan masyarakat) mempunyai peran untuk memasukkan sebagian hak ke dalam (kategori) harta, karena sesuatu dinyatakan harta bila masyarakat menganggapnya sebagai harta, sebagaimana pendapat Ibnu Abidin.\"\nj. Pendapat Jumhur Ulama sebagaimana dikutip oleh Wahbah Zuhaily dalam al-Fiqhul Islamy wa Adillatuh, cetakan IV, tahun 2004, juz IV, h. 2878: وَقَالَ جُمْهُوْرُ الْفُقَهَاءِ غَيْرُ الْحَنَفِيَّةِ: إِنَّهَا تُعْتَبَرُ مَالاً، لإِمْكَانِ حِيَازَتِهَا بِحِيَازَةِ أَصْلِهَا وَمَصْدَرِهَا، وَلأَنَّهَا هِيَ الْمَقْصُوْدَةُ مِنَ اْلأَعْيَانِ، وَلَوْ لاَهَا مَا طُلِبَتْ وَلاَ رَغِبَ النَّاسُ فِيْهَا. Jumhur fuqaha selain Hanafi berpendapat: bahwa ia (hak manfaat, hak yang berhubungan dengan harta dan hak semata) dipandang sebagai harta karena dapat dikuasai dengan menguasai pokok dan sumbernya, juga karena manfaat adalah tujuan yang dimaksudkan dari benda, dan kalau bukan karena manfaatnya, suatu benda tidak akan dicari dan diinginkan oleh manusia.",
+    "Keputusan dan Rekomendasi Lokakarya Alim Ulama tentang Reksa Dana Syariah tanggal 24-25 Rabi’ul Awal 1417 H/ 29-30 Juli 1997 M.",
+    "Fatwa DSN-MUI No.20 Tahun 2001 tentang Pedoman Pelaksanaan Investasi Reksa Dana Syariah dan No.40 Tahun 2003 tentang Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar Modal.",
+    "Nota Kesepahaman antara DSN-MUI dengan Bapepam tanggal 14 Maret 2003 M./ 11 Muharram 1424 H dan Pernyataan Bersama Bapepam, APEI, dan SRO tanggal 14 Maret 2003 tentang Kerjasama Pengembangan dan Implementasi Prinsip Syariah di Pasar Modal Indonesia.",
+    "Nota Kesepahaman antara DSN-MUI dengan SRO tanggal 10 Juli 2003 M/ 10 Jum. Awal 1424 H tentang Kerjasama Pengembangan dan Implementasi Prinsip Syariah di Pasar Modal Indonesia.",
+    "Hasil Keputusan Workshop Pasar Modal Syariah di Jakarta pada 14-15 Maret 2003 M/11-12 Muharram 1424 H.",
+    "Pendapat peserta Rapat Pleno Dewan Syariah Nasional MUI pada hari Kamis, tanggal 28 Shafar 1429 H/6 Maret 2008 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam Fatwa ini yang dimaksud dengan ",
+      "butir": [
+        "Emiten adalah Pihak yang melakukan Penawaran Umum.",
+        "Efek Syariah adalah efek sebagaimana dimaksud dalam peraturan perundang-undangan di bidang Pasar Modal yang akad, pengelolaan perusahaan, maupun cara penerbitannya memenuhi Prinsip-prinsip Syariah.",
+        "Prinsip-prinsip Syariah adalah prinsip-prinsip yang didasarkan atas ajaran Islam yang penetapannya dilakukan oleh DSN-MUI, baik ditetapkan dalam fatwa ini maupun dalam fatwa terkait lainnya.",
+        "Hak Memesan Efek Terlebih Dahulu (HMETD) Syariah adalah hak yang melekat pada saham yang termasuk dalam Daftar Efek Syariah (DES) yang memungkinkan para pemegang saham yang ada untuk membeli Efek baru; termasuk saham, efek yang dapat dikonversikan menjadi saham dan waran, sebelum ditawarkan kepada Pihak lain. Hak tersebut wajib dapat dialihkan.",
+        "Harga pelaksanaan HMETD Syariah adalah harga yang telah ditetapkan oleh Emiten bagi pemegang HMETD Syariah untuk membeli efek yang baru diterbitkan selama periode yang ditetapkan."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "butir": [
+        "Emiten boleh menerbitkan HMETD Syariah sebagaimana dimaksud dalam angka 4 Ketentuan Umum fatwa ini.",
+        "Pemegang HMETD Syariah boleh mengalihkan HMETD Syariah yang dimilikinya kepada pihak lain dengan memperoleh imbalan.",
+        "Pemegang HMETD Syariah hanya boleh melaksanakan (exercise) haknya, dengan ketentuan Efek hasil pelaksanaan tersebut merupakan Efek Syariah.",
+        "Harga pelaksanaan yang ditawarkan dalam HMETD Syariah didasarkan atas prinsip wa’d (janji) yang dinyatakan bersifat mengikat bagi emiten.",
+        "Harga pelaksanaan dari HMETD Syariah harus mencerminkan kondisi yang sesungguhnya dari aset yang menjadi dasar penerbitan Efek tersebut dan/atau sesuai dengan mekanisme pasar yang teratur, wajar dan efisien serta tidak direkayasa. (Ref. Bab V Pasal 6, Fatwa No. 40/DSN-MUI/X/2003 tentang Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar Modal)",
+        "Transaksi atas HMETD Syariah harus dilakukan menurut prinsip kehati-hatian serta tidak diperbolehkan untuk melakukan spekulasi dan manipulasi."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Prinsip-prinsip Syariah mengenai HMETD Syariah di Pasar Modal dan seluruh mekanisme kegiatan terkait di dalamnya yang belum diatur dalam fatwa ini akan ditetapkan lebih lanjut dalam fatwa atau keputusan DSN-MUI.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diperbaiki dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzZk5sSWV6aS1aX2s/view?usp=sharing&#038;resourcekey=0-Cf9x61fdlKJmxjMfFA71Iw",
+    "sha256": "15e3e9525fc0aa16e928aa69fa5756d7eae17f4e94c2ec8d036cb06f0fe3a939",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/hak-memesan-efek-terlebih-dahulu-hmetd-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

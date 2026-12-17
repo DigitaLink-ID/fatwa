@@ -1,0 +1,60 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-339",
+  "nomor": "FATWA MUI TAHUN 1979",
+  "tema": "POM Iptek",
+  "judul": "Vasectomi dan Tubectomi",
+  "tanggal_masehi": "1979-06-13",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Fatwa",
+      "pengantar": null,
+      "butir": [
+        "Vasectomi/Tubectomi hukumnya haram."
+      ],
+      "flags": [
+        "struktur-baru-dari-ocr-ulang-generik"
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/339/03.-Vasectomi-dan-Tubectomi.pdf",
+    "sha256": "c88aa79190ed6f4df6218ce15236ac2db7ef3e25d1b6070488a2cde61dcacfbc",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "VASECTOMI DAN TUBECTOMI\n\nAL\n\nSidang Komisi Fatwa Majelis Ulama Indonesia tanggal 13 Juli\n1977, setelah membahas beberapa kertas kerja tentang Vasectomi/\nTubectomi yang disusun masing-masing oleh :\n1. K.H. Rahmatullah Shiddig (Alm.)\n2. K.H. M. Syakir\n3. K.H. Syafi'i Al Hadzami\n\nserta pendapat-pendapat para peserta sidang, yang antara lain\n\nmengutarakan :\n\n1.  Pemandulan dilarang oleh agama\n\n2.  Vasectomi/Tubectomi adalah salah satu usaha pemandulan.\n\n3.  DiIndonesiabelum dapatdibuktikan bahwa Vasectomi/Tubectomi,\ndapat disambung kembali.\n\nMEMUTUSKAN\nVasectomi/Tubectomi hukumnya haram.\nJakarta, 13 Juni 1979\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua Sekretaris\nttd ttd\nK.H. M. Syukri Ghozali Musytari Yusuf, LA\n\n556\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "jumlah_butir_terdeteksi": 1,
+      "grup": "C_komisi_struktur_baru",
+      "catatan": "Ekstraksi generik (cari 'Memfatwakan/MEMUTUSKAN' lalu daftar bernomor). Menimbang/mengingat tidak diekstrak granular — lihat teks mentah di ekstraksi.catatan."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

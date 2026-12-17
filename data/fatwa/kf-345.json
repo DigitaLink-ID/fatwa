@@ -1,0 +1,60 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-345",
+  "nomor": "FATWA MUI TAHUN 1983",
+  "tema": "POM Iptek",
+  "judul": "Memakan Daging Kelinci",
+  "tanggal_masehi": "1983-03-02",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Fatwa",
+      "pengantar": null,
+      "butir": [
+        "hukum memakan daging kelinci. Menetapkan : Memakan daging kelinci hukumnya halal."
+      ],
+      "flags": [
+        "struktur-baru-dari-ocr-ulang-generik"
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/345/09.-Memakan-Daging-Kelinci.pdf",
+    "sha256": "b4faf6cc892b5478cbc9625c4a7607f0546fe8f6a7fc22b81857970529de4bee",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n\n\n                                9\n\n             MEMAKAN DAGING KELINCI\n\n\n\n\n    Komisi Fatwa Majelis Ulama Indonesia dalam sidangnya di Jakarta\npada tanggal 17 Jumadil Awal 1403 H, bertepatan dengan tanggal 12\nMaret 1983 M., setelah :\n\nMembaca :           1.   Surat permintaan Direktur Urusan Agama\n                         Islam Direktorat Jenderal Bimbingan\n                         Masyarakat Islam dan Urusan Haji\n                         Departemen Agama RI di Jakarta No : D\n                         11 / 5 / HK. 03. 1 / 3647 / 1982 tanggal 27\n                         November 1982 tentang daging kelinci.\n                    2.   Surat     Sekretaris   Direktur    Jenderal\n                         Peternakan Direktorat Jenderal Peternakan\n                         Departemen Pertanian RI. Di Jakarta No :\n                         512 NIIb / E, tanggal 8 Juli 1982.\n\nMemperhatikan : Hadis-hadis Nabi sebagai berikut :\n                “Dari Anas, is berkata: Melintas di depan kami\n                seekor kelinci di Marri Zahran, maka orang-\n                orang mengejar dan menangkapnya, dan aku\n                dapatinya, maka aku memberikan kepada Abu\n                Talhah lalu disembelihnya. Dan is mengirim\n                kepada Rasulullah kedua pahanya dan beliau\n                menerimanya.” (Diriwayatkan oleh Jamaah—\n                Nail al-Authar Juz 7 hal. 137).\n\n\nMenimbang :         Bahwa dalam upaya pemerintah untuk meratakan\n                    konsumsi protein hewani dan perbaikan gizi\n                    keluarga, serta menggalakkan pengembangan\n                    peternakan kelinci sedang sebagian terbesar\n                    masyarakat luas, khususnya masyarakat tani\n\n\n                                                                  567\n\fBIDANG POM DAN IPTEK\n\n\n                        di pedesaan adalah Umat Islam; Majelis Ulama\n                        Indonesia memandang perlu menetapkan hukum\n                        memakan daging kelinci.\n\n\nMenetapkan :            Memakan daging kelinci hukumnya halal.\n\n\n                                      Jakarta, 17 Jumadil Awal 1403 H\n                                                     02 Maret 1983 M\n\n\n\n                      KOMISI FATWA\n                 MAJELIS ULAMA INDONESIA\n\n\n                 Ketua                               Sekretaris\n\n                  ttd                                   ttd\n\n Prof. KH. Ibrahim Hosen, LML                    Drs. H. Kafrawi\n\n\n\n\n568\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "jumlah_butir_terdeteksi": 1,
+      "grup": "C_komisi_struktur_baru",
+      "catatan": "Ekstraksi generik (cari 'Memfatwakan/MEMUTUSKAN' lalu daftar bernomor). Menimbang/mengingat tidak diekstrak granular — lihat teks mentah di ekstraksi.catatan."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

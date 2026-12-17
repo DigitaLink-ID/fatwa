@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-235",
+  "nomor": "FATWA MUI TAHUN 1981",
+  "tema": "Ibadah",
+  "judul": "Miqat Haji dan Umrah (Ii)",
+  "tanggal_masehi": "1981-09-19",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/235/09.-Miqat-Haji-Dan-Umroh-II.pdf",
+    "sha256": "3d6a9e2886597e0985891bb79185cd027673cac204cefea32571bcb3f91069f3",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "MIOAT HAJI DAN UMROH )11(\n\n23\n\nKomisi Fatwa Majelis Ulama Indonesia dalam sidangnya di\nJakarta tanggal 17 dan 19 Zulga'idah 1401/16 September 1981, setelah:\n\nMembaca : 1. Surat Direktorat Pembinaan Haji, Direktorat\nJenderal Bimas Islam dan Urusan Haji,\nDepartemen AgamaRINo.D.V/2/4182/1981,\ntanggal 10 September 1981.\n\n2. Fatwa Majelis Ulama Indonesia tentang\nMigat Haji/Umrah tanggal 12 Jumadil Awal\n1400 H/29 Maret 1980 M.\n\nMemperhatikan : 1. Fotokopy teleks Atase Haji KBRI Jeddah\ntersebut, memberi penjelasan mengenai\nPelabuhan Udara “King Abdul Aziz” sebagai\nberikut :\nAA. LETAKNYA DI ARAH UTARA KE\nJALAN MADINAH KMA TIDAK\nDI ANTARA KOTA JEDDAH\n\nDENGAN MEKKAH TIK.\nBB. JARAKNYA 32 KM TIK.\nCC. TIDAK SEDIKIT PUN\n\nMENGURANGI JARAK ANTARA\nJEDDAH MEKKAH TIEKBHS.\n\n2. Pembicaraan telepon langsung tanggal 18\nSeptember 1981 antara Direktur Pembinaan\nHaji Indonesia (Drs. H. Husein Segaf, MA)\ndengan Staf Atase Haji Jeddah (Marlan)\nmenegaskan bahwa jarak antara Pelabuhan\nUdara “King Abdul Aziz” dengan Mekkah\n\n148\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nadalah Paling kurang 85 Km.\n\nMenimbang : 1. Digunakan Pelabuhan Udara “King Abdul\nAziz” oleh Jama'ah Haji dari Indonesia\nsebagai pengganti Pelabuhan Udara Jeddah\nmendorong untuk meninjau kembali fatwa\nMajelis Ulama Indonesia tersebut di atas.\n\n2. Pembicaraan telepon langsung tanggal 18\nSeptember 1981 antara direktur Pembinaan\nHaji Jeddah (Drs. H. Husein Segaf MA)\ndengan Staf Atase Haji Jeddah (Marlan)\nmenegaskan bahwa jarak antara pelabuhan\nUdara “King Abdul Aziz” dengan Mekkah\nadalah 85 km dapat dijadikan pegangan.\n\nMengingat : Bab II Pasal 4 Pedoman Dasar Majelis Ulama\nIndonesia tentang Tugas Pokok Majelis Ulama\nIndonesia.\n\nMEMUTUSKAN\n\n1. Tidak mengubah Fatwa Majelis Ulama Indonesia tanggal 12\nJumadil Awal 1400 H/29 Maret 1980 M tentang Sahnya Jeddah\nsebagai Migat.\n\n2. Atas dasar tersebut di atas Pelabuhan Udara “King Abdul Aziz”\njuga sah sebagai Migat.\n\n3. Boleh melakukan Ihram sebelum Migat. Bagi yang melakukan\nIhram dari Indonesia hendaknya memelihara kesehatan dan\nmenjauhi larangan-larangan Ihram.\n\nDitetapkan : Jakarta, 20 Zulgai'dah 1404 H\n19 September 1981 M\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua Sekretaris\nttd ttd\n\nProf. K.H. Ibrahim Hosen, LML H. Musytari Yusuf, LA\n\n149\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

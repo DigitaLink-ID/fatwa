@@ -1,0 +1,25 @@
+{
+  "name": "kodifikasi-fatwa-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prebuild": "node scripts/copy-data.mjs",
+    "build": "next build && node scripts/sitemap.mjs && pagefind --site out --output-subdir pagefind",
+    "dev": "node scripts/copy-data.mjs && next dev",
+    "serve": "npx serve out"
+  },
+  "dependencies": {
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "pagefind": "^1.6.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}

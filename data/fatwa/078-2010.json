@@ -1,0 +1,217 @@
+{
+  "lembaga": "DSN",
+  "id": "078-2010",
+  "nomor": "78/DSN-MUI/IX/2010",
+  "tema": null,
+  "judul": "Mekanisme dan Instrumen Pasar Uang Antarbank Berdasarkan Prinsip Syariah",
+  "tanggal_masehi": "2010-09-03",
+  "tanggal_hijriah": "24 Ramadhan 1431 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa bank syariah dapat mengalami kekurangan likuiditas disebabkan oleh perbedaan jangka waktu antara penerimaan dan penanaman dana, dan dapat pula mengalami kelebihan likuiditas disebabkan dana yang terhimpun belum dapat disalurkan kepada pihak yang memerlukan;",
+    "bahwa dalam rangka peningkatan pengelolaan likuiditas sebagaimana dimaksudkan dalam huruf a, bank yang melakukan kegiatan usaha berdasarkan prinsip syariah memerlukan adanya instrumen dan mekanisme pasar uang antarbank;",
+    "bahwa berdasarkan pertimbangan sebagaimana dikemukakan dalam huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang penerapan prinsip syariah dalam mekanisme dan instrumen pasar uang antarbank."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا اْلأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوْا بِالْعَدْلِ ...",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah dengan adil …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ...",
+      "terjemah": "\"… Allah telah menghalalkan jual beli dan mengharamkan riba ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 278:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوا اتَّقُوا اللهَ وَذَرُوْا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُؤْمِنِيْنَ",
+      "terjemah": "\"Hai orang yang beriman! Bertakwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4] : 29:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 2:",
+      "arab": "... وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى وَلاَ تَعَاوَنُوْا عَلَى اْلإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+      "terjemah": "\"… Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari Shuhaib:",
+      "arab": "أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ: ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ : اَلْبَيْعُ اِلَى أَجَلٍ، وَالْمُقَارَضَةُ، وَخَلْطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ (رواه ابن ماجه)",
+      "terjemah": "\"Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum halus dengan gandum kasar (jewawut) untuk keperluan rumah tangga, bukan untuk dijual.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Dawud dari Abu Hurairah:",
+      "arab": "أَناَ ثَالِثُ الشَرِيْكَيْنِ ما لَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ، فَإِذَا خَانَ أَحَدُهُمَا صَاحِبَهُ خَرَجْتُ مِنْ بَيْنِهِمَا (رواه أبو داود عن أبي هريرة)",
+      "terjemah": "\"Aku (Allah) adalah yang ketiga dari dua pihak yang berserikat selama salah satu pihak tidak mengkhianati pihak yang lain. Apabila salah satu pihak telah berkhianat, Aku keluar dari mereka.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "c. Hadis Nabi riwayat Muslim, al-Tirmizi, al-Nasa'i, Abu Daud, dan Ibnu Majah dari Abu Hurairah:",
+      "arab": "نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ (رواه مسلم والترمذي والنسائي وأبو داود وابن ماجة عن أَبِي هُرَيْرَةَ)",
+      "terjemah": "\"Rasulullah SAW melarang jual beli yang mengandung gharar.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Imam al-Bukhari dari Abu Sa'id al-Khudri:",
+      "arab": "عَنْ أَبِيْ سَعِيْدٍ الْخُدْرِيِّ رَضِيَ اللَّهُ عَنْهُ أَنَّ نَاسًا مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَتَوْا عَلَى حَيٍّ مِنْ أَحْيَاءِ الْعَرَبِ فَلَمْ يَقْرُوهُمْ فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ لُدِغَ سَيِّدُ أُولَئِكَ فَقَالُوا هَلْ مَعَكُمْ مِنْ دَوَاءٍ أَوْ رَاقٍ فَقَالُوْا إِنَّكُمْ لَمْ تَقْرُونَا وَلاَ نَفْعَلُ حَتَّى تَجْعَلُوْا لَنَا جُعْلاً فَجَعَلُوا لَهُمْ قَطِيْعًا مِنْ الشَّاءِ فَجَعَلَ يَقْرَأُ بِأُمِّ الْقُرْآنِ وَيَجْمَعُ بُزَاقَهُ وَيَتْفِلُ فَبَرَأَ فَأَتَوْا بِالشَّاءِ فَقَالُوْا لاَ نَأْخُذُهُ حَتَّى نَسْأَلَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَسَأَلُوْهُ فَضَحِكَ وَقَالَ وَمَا أَدْرَاكَ أَنَّهَا رُقْيَةٌ خُذُوْهَا وَاضْرِبُوْا لِيْ بِسَهْمٍ (رواه البخاري)",
+      "terjemah": "\"Sekelompok sahabat Nabi SAW melintasi salah satu kampung orang Arab. Penduduk kampung tersebut tidak menghidangkan makanan kepada mereka. Ketika itu, kepala kampung disengat kalajengking. Mereka lalu bertanya kepada para sahabat: 'Apakah kalian mempunyai obat, atau adakah yang dapat me-ruqyah (menjampi)?' Para sahabat menjawab: 'Kalian tidak menjamu kami; kami tidak mau mengobati kecuali kalian memberi imbalan kepada kami.' Kemudian para penduduk berjanji akan memberikan sejumlah ekor kambing. Seorang sahabat membacakan surat al-Fatihah dan mengumpulkan ludah, lalu ludah itu ia semprotkan ke kepala kampung tersebut; ia pun sembuh. Mereka kemudian menyerahkan kambing. Para sahabat berkata, \"Kita tidak boleh mengambil kambing ini sampai kita bertanya kepada Nabi SAW\" Selanjutnya mereka bertanya kepada beliau. Beliau tertawa dan bersabda, \"Bagaimana kalian tahu bahwa surat al-Fatihah adalah ruqyah! Ambillah kambing tersebut dan berilah saya bagian.\" (HR. Bukhari)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan riwayat Imam Malik dari Yahya:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجة عن عبادة بن الصامت، وأحمد عن ابن عباس، ومالك عن يحي)",
+      "terjemah": "\"Tidak boleh membahayakan/merugikan (orang lain) dan tidak boleh membalas bahaya dengan bahaya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\" (As-Suyuthi, Al-Asybah wan Nadzair, 60)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ",
+      "terjemah": "\"Segala madharat (bahaya) harus dihindarkan sedapat mungkin.\" (As-Suyuthi, Al-Asybah wan Nadzair, 62)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُزَالُ",
+      "terjemah": "\"Segala madharat (bahaya) harus dihilangkan.\" (As-Suyuthi, Al-Asybah wan Nazha`ir, 60)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلىَ الرَّعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ",
+      "terjemah": "\"Tindakan Imam [pemegang otoritas] terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, Al-Asybah wan Nadzair, 121)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ",
+      "terjemah": "\"Mencegah mafsadah (kerusakan) harus didahulukan daripada mengambil kemaslahatan.\" (As-Suyuthi, Al-Asybah wan Nadzair, 78, 105)"
+    }
+  ],
+  "memperhatikan": [
+    "Substansi fatwa DSN-MUI No. 07/DSN-MUI/IV/2000 tentang Mudharabah, fatwa DSN-MUI No. 08/DSN-MUI/IV/2000 tentang Musyarakah, fatwa DSN-MUI No. 19/DSN-MUI/IV/ 2001 tentang Qardh, substansi fatwa DSN-MUI No. 01/DSN-MUI/IV/2000, substansi fatwa DSN-MUI No. 02/DSN-MUI/IV/2000 mengenai akad Wadi'ah, fatwa DSN-MUI No. 28/DSN-MUI/III/2002 tentang Jual Beli Mata Uang (Al-Sharf) dan substansi fatwa No. 37/DSN-MUI/X/2002 tentang Pasar Uang AntarBank Berdasarkan Prinsip Syariah, serta fatwa No. 38/DSN-MUI/X/2002 tentang Sertifikat Investasi Mudharabah AntarBank (Sertifikat IMA)",
+    "Pendapat ulama mazhab Syafi'i tentang Ju'alah; antara lain al-Dimyathi al-Bakri dalam Hasyiyah 'I'anah al-Thalibin,juz III/256 (Tahqiq dan Takhrij hadits: 'Abd al-Hakim Muhammad 'Abd al-Hakim), Kairo: al-Maktabah al-Taufiqiyah, t.th.: وَيُسْتَأْنَسُ لِلْجُعَالَةِ بِقَوْلِهِ تَعَالَى { وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيرٍ } وَكَانَ الْحِمْلَ مَعْلُومًا عِنْدَهُمْ، كَالْوَسْقِ ، وَإِنَّمَا كَانَ هَذَا اسْتِئْنَاسًا، لاَ دَلِيْلاً، لأَنَّهُ فِيْ شَرْعِ مَنْ قَبْلَنَا، وَهُوَ لَيْسَ شَرْعًا لَنَا، وَإِنْ وَرَدَ فِي شَرْعِنَا مَا يُقَرِّرُهُ عَلَى الرَّاجِحِ. Untuk akad ju'alah dapat dijadikan isti'nas firman Allah: \"… dan siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta...\" (QS. Yusuf [12]: 72). \"Beban (himl) unta\" adalah bentuk takaran yang dikenal di kalangan umat nabi Yusuf, seperti halnya wasaq. Firman Allah ini hanya dipandang sebagai isti'nas, bukan dalil, karena ia berkenaan dengan syariah umat sebelum kita; dan itu –menurut pendapat rajih (kuat)-- tidak menjadi syariah kita (umat Nabi Muhammad), walaupun dalam syariah kita terdapat dalil (hadis) yang menetapkannya (sebagai syariat kita).\"",
+    "Pendapat Ibnu Qudamah dalam al-Mughni, juz V h. 56: وَإِنِ اشْتَرَى أَحَدُ الشَّرِيْكَيْنِ حِصَّةَ شَرِيْكِهِ جَائِزٌ لأَنَّهُ يَشْتَرِي مِلْكَ غَيْرِهِ \"Jika salah seorang dari yang bermitra membeli bagian mitranya dalam kemitraan tersebut, hukumnya boleh, karena ia membeli hak milik orang lain.\"",
+    "Pendapat Ibnu Qudamah dalam al-Mughni,VIII, h. 323 : ... أَنَّ الْحَاجَةَ تَدْعُوْ إِلَى ذلِكَ (الجُعَالَةِ)، فَإِنَّ الْعَمَلَ قَدْ يَكُوْنُ مَجْهُوْلاً كَرَدِّ اْلآبِقِ وَالضَّالَّةِ وَغَيْرِ ذلِكَ، وَلاَ تَنْعَقِدُ اِلإِجَارَةُ فِيْهِ وَالْحَاجَةُ دَاعِيَةٌ إِلَى رَدِّهِمَا وَقَدْ لاَ يَجِدُ مَنْ يَتَبَرَّعُ بِهِ، فَدَعَتِ الْحَاجَةُ إِلَى إِبَاحَةِ الْجُعْلِ فِيْهِ مَعَ جَهَالَةِ الْعَمَلِ. \"Kebutuhan masyarakat memerlukan adanya ju'alah; sebab pekerjaan (untuk mencapai suatu tujuan) terkadang tidak jelas (bentuk dan masa pelaksanaannya), seperti mengembalikan budak yang hilang, hewan hilang, dan sebagainya. Untuk pekerjaan seperti ini tidak sah dilakukan akad ijarah (sewa/pengupahan) padahal (orang/pemiliknya) perlu agar kedua barang yang hilang tersebut kembali, sementara itu, ia tidak menemukan orang yang mau membantu mengembalikannya secara suka rela (tanpa imbalan). Oleh karena itu, kebutuhan masyarakat mendorong agar akad ju'alah untuk keperluan seperti itu dibolehkan sekalipun (bentuk dan masa pelaksanaan) pekerjaan tersebut tidak jelas.\"",
+    "Surat dari Direktorat Pengelolaan Moneter Bank Indonesia No.12/125/DPM tertanggal 03 Juni 2010.",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI pada Jumat, 03 September 2010 M /24 Ramadhan 1431 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Pasar Uang Antarbank berdasarkan prinsip Syariah (PUAS) adalah kegiatan transaksi keuangan jangka pendek antarpeserta pasar berdasarkan prinsip-prinsip syariah.",
+        "Peserta PUAS dalam pasar primer adalah:\na. bank syariah sebagai penerima dana dalam kapasitasnya sebagai penerbit instrumen PUAS, atau pemilik dana, dan\nb. bank konvensional hanya sebagai pemilik dana.",
+        "Peserta PUAS dalam pasar sekunder adalah:\na. bank syariah sebagai penjual atau pembeli instrumen PUAS.\nb. bank konvensional sebagai penjual atau pembeli instumen PUAS.",
+        "Sertifikat PUAS adalah instrumen bukti kepemilikan investasi yang ditransaksikan dalam PUAS.",
+        "Pialang adalah perantara perdagangan sertifikat PUAS, yang mendapatkan izin dari Bank Indonesia."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Dalam pasar primer, penerbitan Sertifikat PUAS dapat dilakukan dengan menggunakan akad:\na. Mudharabah, atau\nb. Musyarakah",
+        "Bagi hasil Sertifikat PUAS yang diterbitkan berasal dari hasil aset yang menjadi dasar penerbitan, baik aset yang memiliki imbal hasil tetap maupun aset yang memiliki imbal hasil tidak tetap, sesuai dengan akad.",
+        "Sertifikat PUAS dapat dialihkan kepemilikannya sebelum jatuh tempo.",
+        "Dalam pasar sekunder, transaksi yang dilakukan untuk pengalihan Sertifikat PUAS dapat menggunakan akad jual beli (bai’) dengan harga yang disepakati.",
+        "Penjual Sertifikat PUAS dapat berjanji (wa’d) untuk membeli kembali Sertifikat tersebut pada harga yang disepakati di awal.",
+        "Dalam hal janji untuk membeli kembali tidak dipenuhi, penjual dapat dikenakan sanksi.",
+        "Transaksi PUAS dapat dilakukan secara bilateral, melalui pialang, lelang (bai’ muzayadah), atau melalui mekanisme lainnya sesuai dengan prinsip-prinsip syariah.",
+        "Transaksi antara peserta PUAS dengan pialang menggunakan akad ju’alah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian Perselisihan Jika terjadi terjadi perselisihan di antara para pihak, maka penyelesaiannya dapat dilakukan melalui mediasi, badan arbitrase syariah atau berdasarkan peraturan perundang-undangan yang berlaku, setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penutup Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Jika terjadi terjadi perselisihan di antara para pihak, maka penyelesaiannya dapat dilakukan melalui mediasi, badan arbitrase syariah atau berdasarkan peraturan perundang-undangan yang berlaku, setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzblBnME1kamRiUzQ/view?usp=sharing&#038;resourcekey=0-CY8KPBPY_v3Jw4iqdhsvjQ",
+    "sha256": "8b6da35c3506e99ea74604448203b953e2743dbb8d538c17f6978cdfdb29e9e2",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/mekanisme-dan-instrumen-pasar-uang-antarbank-berdasarkan-prinsip-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 15,
+      "butir_sesudah": 15,
+      "sub_butir_terpisah": 6,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

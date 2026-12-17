@@ -1,0 +1,301 @@
+{
+  "lembaga": "DSN",
+  "id": "155-2023",
+  "nomor": "155/DSN-MUI/V/2023",
+  "tema": null,
+  "judul": "Produk Asuransi Jiwa Dwiguna Murni (Pure Endowment) Syariah",
+  "tanggal_masehi": "2023-05-26",
+  "tanggal_hijriah": "6 Dzulga'dah 1444 H",
+  "industri": [
+    "asuransi"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "mudharabah",
+    "hibah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam kegiatan asuransi terdapat Produk Asuransi Jiwa Dwiguna, yaitu produk asuransi yang memberikan manfaat asuransi terhadap peserta yang mengalami risiko kematian dan sekaligus manfaat asuransi terhadap peserta masih hidup sampai dengan akhir masa asuransi yang sudah ditentukan:",
+    "bahwa asuransi jiwa yang memberi manfaat asuransi terhadap peserta yang mengalami risiko kematian, atau yang lebih dikenal dengan Produk Asuransi Jiwa Berjangka, telah diatur dalam sejumlah fatwa DSN-MUI, sementara asuransi jiwa yang memberikan manfaat asuransi kepada peserta yang masih hidup, dikenal dengan Produk Asuransi Jiwa Dwiguna Murni, belum ada dhawabith (ketentuan) dan hudud (batasan) berdasarkan prinsip syariah,",
+    "bahwa berdasarkan pertimbangan pada huruf a dan b di atas, DSN-MUI memandang perlu untuk menetapkan fatwa tentang Produk Asuransi Jiwa Dwiguna Murni (Pure Endowment) Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Ar-Rum (30): 54:",
+      "arab": "",
+      "terjemah": "“Allah-lah yang menciptakan kamu dari keadaan lemah, kemudian Dia menjadikan (kamu) setelah keadaan lemah itu menjadi kuat, kemudian Dia menjadikan (kamu) setelah kuat itu lemah (kembali) dan beruban. Dia menciptakan apa yang Dia kehendaki. Dan Dia Maha Mengetahui, Mahakuasa.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Al-Maidah (5): 2:",
+      "arab": "",
+      "terjemah": "“Dan tolong menolonglah kamu dalam kebajikan dan takwa, dan jangan tolong menolong dalam berbuat dosa dan pelanggaran... ”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Hasyr (59): 18:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Bertakwalah kepada Allah dan hendaklah setiap diri memperhatikan apa yang telah dibuat untuk hari esok (masa depan)...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Al Kahfi (18): 82:",
+      "arab": "",
+      "terjemah": "“Adapun dinding (rumah) itu adalah milik dua anak yatim di kota itu dan di bawahnya tersimpan harta milik mereka berdua, sedangkan ayah mereka adalah orang saleh...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Lugman (31): 34:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Allah, hanya di sisi-Nya sajalah ilmu tentang hari Kiamat, dan Dia yang menurunkan hujan, dan mengetahui apa yang ada dalam rahim. Dan tidak ada seorangpun yang dapat mengetahui (dengan pasti) apa yang akan dikerjakannya besok. Dan tidak ada seorangpun yang dapat mengetahui di bumi mana dia akan mati. Sungguh, Allah Maha Mengetahui dan Maha Mengenal.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil, kecuali berupa perdagangan yang dilandasi atas sukarela di antara kalian...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "“Orang-orang yang makan (mengambil) riba tidak dapat berdiri melainkan seperti berdirinya orang yang kemasukan setan lantaran (tekanan) penyakit gila. Keadaan mereka yang demikian itu, adalah disebabkan mereka berkata (berpendapat), sesungguhnya jual beli itu sama dengan riba, padahal Allah telah menghalalkan jual beli dan mengharamkan riba. Orang-orang yang telah sampai kepadanya larangan dari Tuhannya, lalu terus berhenti (dari mengambil riba), maka baginya apa yang telah diambilnya dahulu (sebelum datang larangan): dan urusannya (terserah) kepada Allah. Orang yang kembali (mengambil riba), maka orang itu adalah penghuni-penghuni neraka, mereka kekal di dalamnya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Ali-Imran (3): 130:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman, janganlah kamu memakan riba dengan berlipat ganda dan bertakwalah kamu kepada Allah supaya kamu mendapat keberuntungan.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman, penuhilah akad-akad itu....”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa” (4): 58:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya...”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim dari Abu Hurairah r.a.: PI IS Oa MS dia AI adi WA 55 Ga AS yah He bi Jd",
+      "arab": "",
+      "terjemah": "“Siapa saja yang melepaskan dari seorang muslim suatu kesulitan di dunia, Allah akan melepaskan kesulitan darinya pada hari kiamat, siapa saja yang memberikan kemudahan terhadap orang yang sedang kesulitan, Allah akan memberinya kemudahan di dunia dan akhirat, siapa saja yang menutup aib muslim yang lain, maka Allah akan menutup aibnya di dunia dan akhirat, dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim dari an-Nu'man bin Basyir r.a.:",
+      "arab": "",
+      "terjemah": "“Perumpamaan orang beriman dalam kasih sayang mereka, saling mengasihi dan saling mencintai bagaikan satu tubuh, Jikalau satu bagian menderita sakit, maka bagian lain akan turut merasakan susah tidur dan demam.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim dari Abu Musa al-Asy'ari r.a.:",
+      "arab": "",
+      "terjemah": "“Seorang mukmin dengan mukmin yang lain ibarat sebuah bangunan, satu bagian menguatkan bagian yang lain.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Tirmidzi dari kakeknya “Amr bin “Auf al-Muzani, dan riwayat al-Hakim dari kakeknya Katsir bin Abdillah bin amr bin “Aunr.a.:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat yang diberlakukan di antara mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Hakim dan al-Baihagi dari Ibnu Abbas r.a.:",
+      "arab": "",
+      "terjemah": "“Ambillah kesempatan dalam lima kondisi sebelum datang kondisi lainnya: mudamu sebelum tuamu, sehatmu sebelum sakitmu, kayamu sebelum miskinmu, waktu luangmu sebelum sibukmu, dan hidupmu sebelum matimu”."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari, Malik, Ibn Hibban, al- Baihagi, dan al-Nasai, semuanya dari Jabir Ibn Abdullah r.a.:",
+      "arab": "",
+      "terjemah": "“Rasulullah s.a.w. pernah mengirim pasukan menuju tepi laut. Rasulullah s.a.w. mengangkat Abu “Ubaydah bin al-Jarrah sebagai pemimpin pasukan yang jumlahnya 300 orang. Jabir berkata, “Aku termasuk di antara mereka”. Lalu Jabir melanjutkan, “Kami pun berangkat hingga ketika telah sampai di sebagian perjalanan, stok makanan menipis. Abu “Ubaydah memerintahkan agar seluruh stok makanan (zad) pasukan dikumpulkan semua. Hasilnya (setelah dikumpulkan) mencapai 2 (dua) wadah besar kurma. Abu “Ubaydah memberi makan kami dengan kurma-kurma itu setiap hari, sedikit demi sedikit hingga nyaris habis dan (hingga) kami hanya mendapatkan masing- masing satu buah kurma (untuk satu hari satu malam). Aku (Wahb bin Kaysan) bertanya (kepada Jabir), “Bagaimana satu buah kurma dapat mencukupi?” Jabir berkata, “Kami mendapati ketiadaan kurma amat berpengaruh saat habis”. Jabir melanjutkan, “Kemudian kami tiba di laut. Ternyata ada seekor ikan paus seperti gunung kecil (terdampar). Para pasukan memakannya selama 18 (delapan belas) malam. Kemudian Abu 'Ubaydah memerintahkan (untuk mengambil) 2 buah tulang rusuknya dan ditegakkan. Lalu ia memerintahkan agar seekor unta dijalankan di bawah kedua tulang rusuk (yang ditegakkan tersebut) dan (ternyata) tubuh unta tidak mengenainya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari dari Salamah r.a.:",
+      "arab": "",
+      "terjemah": "“Bekal makanan suatu kaum nyaris habis sementara mereka amat membutuhkan. Mereka mendatangi Nabi s.a.w. untuk (meminta izin) menyembelih unta mereka. Lalu Nabi s.a.w. mengizinkan mereka (menyembelihnya). Umar r.a. bertemu mereka. Mereka memberitahu Umar tentang (kondisi) mereka. Umar bertanya, “Lalu apa yang tersisa setelah unta kalian (disembelih)?” Umar (segera) menemui Nabi s.a.w dan berkata, “Wahai Rasulullah. Apa sisa mereka setelah unta mereka (disembelih)?”. Rasulullah bersabda, “Panggil mereka!”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim dari Abi Hurairah r.a.:",
+      "arab": "",
+      "terjemah": "para sahabat mengalami kelaparan berat. Mereka berkata, “Wahai Rasulullah! Kalau saja engkau mengizinkan kami menyembelih unta-unta kami, sehingga kami dapat memakannya dan kami dapat mengambil minyak dari lemaknya.” Rasulullah s.a.w. menjawab, “Lakukanlah!” Lalu Umar r.a. datang dan berkata, “Wahai Rasulullah! Jika engkau lakukan itu (mengizinkan mereka menyembelih unta) maka hewan tunggangan menjadi sedikit. Tetapi (sebaiknya) engkau memerintahkan mereka untuk mengumpulkan sisa bekal mereka, lalu berdoalah kepada Allah (memohon) keberkahan atas sisa bekal tersebut, agar Allah memberikan (keberkahan itu) padanya.” Rasulullah s.a.w. menjawab, “Baik.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim dari Abi Musa al-Asy'ariy r.a.:",
+      "arab": "",
+      "terjemah": "“Saat komunitas Asy'ariyyin kehabisan (makanan) dalam peperangan atau bekal keluarga mereka berkurang saat di Madinah, mereka mengumpulkan apa saja yang masih ada pada mereka dalam satu kain. Kemudian mereka membagi-bagikannya di antara mereka dalam (takaran) satu wadah secara merata. Mereka adalah bagian dari aku dan aku adalah bagian dari mereka.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Zaid bin Aslam r.a.: Dari Zaid bin Aslam ra dari ayahnya (Aslam Maula Umar r.a), ia berkata, aku mendengar Umar bin Al Khathab r.a. berkata, bahwa Rasulullah s.a.w. memerintahkan kami untuk bersedekah, Abu Bakr pada suatu hari maka hari ini aku akan mendahuluinya. Kemudian saya datang dengan membawa setengah hartaku, lalu Rasulullah s.a.w. bersabda, \"Apakah yang engkau tinggalkan untuk keluargamu?\" Saya katakan, harta yang sama seperti itu. la berkata, kemudian Abu Bakar datang dengan membawa seluruh yang ia miliki. Lalu Rasulullah s.a.w. bersabda, \"Wahai Abu Bakr, apakah yang engkau tinggalkan untuk keluargamu?\" Ia berkata, saya tinggalkan untuk mereka Allah dan Rasul-Nya. Maka saya katakan, saya tidak akan dapat mendahuluimu",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih, antara lain:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya”."
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih, antara lain:",
+      "arab": "",
+      "terjemah": "“Segala madharat (bahaya, hal-hal yang merugikan) harus dihilangkan.” (As-Suyuthi, Al-Asybah wan Nazha 'ir, 60) GE yi Ga Gia LT “Segala madharat (bahaya, hal-hal yang merugikan) harus dihindarkan sedapat mungkin.” (As-Suyuthi, Al-Asybah wan- Nazha 'r, 62) ASUS Tagia die Je alah! Lahyad “Tindakan atau kebijakan Imam (pemerintah) terhadap rakyat harus berorientasi pada mashlahat”."
+    }
+  ],
+  "memperhatikan": [
+    "Standar Syar'i (AAOIFI) No. 31: 4-1: “Gharar (yang merusak legalitas akad) adalah gharar yang terdapat dalam kontrak pertukaran (mu'awadhat) dan yang dipersamakan dengan itu antara lain berupa akad jual-beli, ijarah, dan syirkah. Sebaliknya, gharar tidak merusak legalitas akad tabarru' meski dominan, antara lain akad hibah dan wasiat.”",
+    "Keterangan Ibnu Oayyim al-Jauziyah dalam kitab Ahkam Ahli al- Dzimmah, (al-Dammam: Ramadi li al-Nashr, 1997) Jilid 1, h. 143, yang mengutip surat Umar bin Abdul Aziz kepada “Uday bin Arthah, amil yang ada di Bashrah: Sesungguhnya Allah yang Maha Suci (menetapkan ketentuan) memungut jizyah dari orang yang tidak suka masuk Islam dan (tetap) memilih jadi kafir, (bagi mereka tercela dan kerugian yang nyata), maka tetapkanlah jizyah bagi mereka yang mampu menanggungnya, dan biarkan mereka menggarap tanahnya, karena yang demikian ada kebaikan bagi umat Islam dan (memberi) kekuatan (untuk melawan) musuh mereka. Kemudian lihatlah ahli dzimmah yang sudah tua dan lemah serta tidak mampu bekerja, maka cukupilah biaya yang dibutuhkannya dari baitul mal. Maka seandainya seorang muslim mempunyai budak yang sudah tua, lemah dan tidak kuat bekerja maka wajib baginya untuk merawatnya hingga maut memisahkan antara mereka atau budak tersebut telah merdeka. Hal itu karena sampai kepadaku cerita bahwa Amiral Mukminin Umar r.a. bertemu dengan seorang ahli dzimmah tua yang meminta-minta di pintu-pintu rumah, kemudian beliau berkata: \"kami tidak adil jika memungut jizyah darimu sewaktu kamu kuat kemudian menyia-nyiakanmu ketika kamu tua,' beliau berkata: “kemudian beliau memberikan kepada orang tersebut kecukupan biaya yang dibutuhkannya dari baitul mal”.",
+    "Pendapat Ibn Gudamah dalam kitab al-Mughni (Kairo, Dar al-Hadis. 2004), vol. VI, h. 468: “Akad taukil (wakalah) boleh dilakukan baik dengan imbalan maupun tanpa imbalan. Hal itu karena Nabi s.a.w. pernah mewakilkan kepada Unais untuk melaksanakan hukuman, kepada Urwah untuk membeli kambing, kepada Abu Rafi dalam menerima pernikahan, beliau pun mengutus pegawai-pegawainya untuk menerima sedekah (Gakat) dan memberikan imbalan kepada mereka”.",
+    "Pendapat Abu Bakar al-Razi al-Jashshash dalam kitab Ahkam al- Our'an, (Beirut: Dar ihya al-Turats al-“Arabiy, 1992) Juz 2, h. 14, menjelaskan: “Dan jika kalian menggabungkan nafkah kalian dengan nafkah mereka maka mereka adalah saudara-saudaramu.” Dalam ayat ini terdapat izin untuk menggabungkan (mukhalathah) harta anak yatim dengan dan harta walinya, termasuk (mengizinkan walinya) memperniagakannya (dengan tujuan pengembangan'ishlah harta yatim). ... Jika ayat di atas mengizinkan wali untuk menggabungkan harta anak yatim dengan hartanya sendiri sebatas jumlah yang menurut perkiraannya sesuai dengan apa yang dimakannya —berdasarkan riwayat Ibn 'Abbas— maka izin ini juga) menunjukkan ke-mubah-an munahadah yang (biasa) dilakukan oleh beberapa orang (dalam satu kelompok safar) saat dalam perjalanan mereka, di mana setiap orang mengeluarkan bekal makanannya dalam kadar/bentuk tertentu, lalu menggabungkannya, dan (selanjutnya) memakan bersama makanan gabungan tersebut dan bisa jadi setiap orang makan dalam jumlah yang berbeda. Jika Allah membolehkan (penggabungan) pada harta anak yatim (yang notabenenya belum baligh dan belum dewasa dalam berpikir), maka (penggabungan) harta orang yang dewasa dan sudah baligh —dengan kerelaan mereka sendiri— tentu lebih dibolehkan. Ayat lain yang senada —dalam hal diperbolehkannya munahadah— adalah firman Allah tentang kisah ahl al-kahfi: “.. maka suruhlah salah seorang di antara kalian untuk pergi ke kota dengan membawa uang perak kalian ini, dan hendaklah dia lihat manakah makanan yang lebih baik. ...”",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syariah Nasional- Majelis Ulama Indonesia (DSN-MUI) pada hari Jumat tanggal 7 Dzulga' dah 1444 H/ 26 Mei 2023 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Produk Asuransi Jiwa Dwiguna Murni adalah jenis produk asuransi jiwa yang memberikan manfaat asuransi apabila peserta masih hidup sampai dengan akhir masa asuransi yang sudah ditentukan.",
+        "Produk Asuransi Jiwa Dwiguna Murni Syariah adalah Produk Asuransi Jiwa Dwiguna Murni berdasarkan prinsip syariah.",
+        "Peserta-Individu adalah setiap orang yang mengikatkan diri dalam Perjanjian Produk Asuransi Jiwa Dwiguna Murni Syariah yang dikelola oleh Pengelola dengan cara membayarkan Kontribusi Tanahud untuk tolong menolong sesama Peserta-Individu.",
+        "Peserta-Kolektif adalah kumpulan Peserta-Individu yang memiliki dana Hibah Tanahud yang penerimaan dan pengelolaannya diwakili oleh Pengelola.",
+        "Pengelola adalah Perusahaan Asuransi Jiwa Syariah atau Unit Syariah yang mengadakan, menyelenggarakan, dan mengelola Asuransi Syariah.",
+        "Akad Hibah Tanahud adalah akad hibah sejumlah dana dari Peserta- Individu kepada Peserta-Kolektif untuk membentuk Dana",
+        "Dana Tanahud adalah kumpulan dana hibah dari Peserta-Kolektif.",
+        "Kontribusi Tanahud adalah bagian Kontribusi yang dihibahkan oleh Peserta-Individu kepada Dana Tanahud.",
+        "Perusahaan Asuransi Jiwa Syariah adalah perusahaan asuransi jiwa yang seluruh kegiatan usahanya diselenggarakan berdasarkan Prinsip Syariah.",
+        "Unit Syariah adalah unit kerja di Kantor Pusat Perusahaan Asuransi Jiwa yang berfungsi sebagai kantor induk dari kantor cabang dan/atau kantor pemasaran yang menjalankan usahanya sesuai dengan Prinsip Syariah. 11.",
+        "Perjanjian Produk Asuransi Jiwa Dwiguna Murni Syariah adalah Polis yang mencakup akad berikut dokumen dan/atau perubahannya yang memuat hak dan kewajiban Peserta-Individu, Peserta-Kolektif, dan Pengelola.",
+        "Polis Asuransi Jiwa adalah akta perjanjian asuransi atau dokumen lain yang dipersamakan dengan akta perjanjian asuransi, serta dokumen lain yang merupakan satu kesatuan yang tidak terpisahkan dengan perjanjian asuransi, yang dibuat secara tertulis dan memuat perjanjian antara pihak perusahaan asuransi dan Peserta-Individu.",
+        "Akad Wakalah adalah akad antara Peserta-Kolektif sebagai muwakkil dengan Pengelola sebagai wakil untuk melakukan perbuatan hukum yang dikuasakan.",
+        "Akad Wakalah bil Ujrah adalah Akad Wakalah dengan imbalan upah (ujrah).",
+        "Akad Mudharabah adalah akad kerjasama antara Peserta-Kolektif sebagai shahib al-mal dengan Pengelola sebagai mudharib untuk melakukan investasi atau pengembangan Dana-Tanahud.",
+        "Akad Mudharabah Musytarakah adalah akad mudharabah di mana Pengelola sebagai Mudharib turut menyertakan modalnya dalam kerjasama investasi Dana-Tanahud.",
+        "Akad Oardh adalah akad pinjaman antara Pengelola dengan Peserta- Kolektif untuk menalangi kekurangan Dana-Tanahud. 18. Akad Hibah adalah",
+        "Akad Hibah adalah akad pemberian dari Pengelola kepada Peserta Kolektif untuk menutupi kekurangan Dana-Tanahud."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Produk Asuransi Jiwa Dwiguna Murni Syariah boleh dilakukan dengan berpedoman pada ketentuan-ketentuan yang terdapat dalam Fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Akad antara Peserta-Individu dengan Peserta-Kolektif adalah Akad Hibah-Tanahud,",
+        "Akad antara Peserta-Kolektif dengan Pengelola untuk pengelolaan Produk Asuransi Jiwa Dwiguna Murni Syariah adalah Akad Wakalah bil Ujrah,",
+        "Akad antara Peserta-Kolektif dengan Pengelola untuk pengelolaan Produk Asuransi Jiwa Dwiguna Murni Syariah adalah Akad Wakalah bil Ujrah, 3. Akad antara",
+        "Dalam Akad Hibah Tanahud harus disepakati pengaturan paling kurang: a) hak dan kewajiban masing-masing Peserta-Individu, Peserta- Kolektif, maupun Pengelola, b) kondisi, cara, dan waktu pembayaran Kontribusi Tanahud dan Manfaat Asuransi Jiwa Dwiguna Murni Syariah, dan Dewan Syariah Nasional-Majelis Ulama Indonesia ‏رار‎ 155 Produk Asuransi",
+        "Akad Wakalah bil Ujrah dalam pengelolaan Produk Asuransi Jiwa Dwiguna Murni Syariah harus memuat pengaturan hak dan kewajiban, antara lain atas dasar:\na) kegiatan administrasi,\nb) pengelolaan dana selain investasi,\nc) pembayaran manfaat:\nd) underwriting,\ne) pengelolaan portofolio risiko,\nf) pemasaran.",
+        "Pengelolaan investasi Dana Tanahud dapat menjadi bagian dari objek akad Wakalah bil Ujrah sebagaimana dimaksud angka 5, atau dapat juga dilakukan secara terpisah dengan akad sebagaimana dimaksud angka 3, dengan ketentuan sebagai berikut:\na) Dalam hal pengelolaan investasi Dana Tanahud menggunakan akad Wakalah bil-Ujrah, maka Pengelola hanya berhak memperoleh imbalan (ujrah/fee),\nb) Dalam hal pengelolaan investasi Dana Tanahud menggunakan akad mudharabah, atau Akad Mudharabah Musytarakah, maka Pengelola hanya berhak memperoleh bagi hasil,",
+        "Akad antara Pengelola dengan Peserta-Kolektif dalam hal terjadi kekurangan Dana Tanahud adalah Akad Oardh dan/atau Akad Hibah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Dana Tanahud",
+      "pengantar": null,
+      "butir": [
+        "Pembayaran manfaat Produk Asuransi Jiwa Dwiguna Murni Syariah bersumber hanya dari Dana Tanahud, bukan dari Dana Tabarru'.",
+        "Dana Tanahud hanya boleh berasal dari Kontribusi Tanahud, hasil investasi Dana Tanahud, Dana Oardh, Dana Hibah, dan/atau Dana Tanahud dari Reasuransi.",
+        "Dana Tanahud hanya boleh digunakan untuk pembayaran:\na) Manfaat Produk Asuransi Jiwa Dwiguna Murni Syariah kepada Peserta-Individu:\nb) Pengembalian Dana Tanahud:\nc) Reasuransi, dan/atau\nd) Utang (gardh).",
+        "Pengelola wajib menginvestasikan Dana Tanahud untuk pengembangan Dana Tanahud.",
+        "Pengelola wajib mengutangkan dana (gardh) atau menghibahkan dana untuk menanggulangi kekurangan Dana Tanahud."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Pengelolaan Investasi Dana Tanahud",
+      "pengantar": null,
+      "butir": [
+        "Pendapatan dari hasil investasi Dana Tanahud setelah dikurangi bagi hasil atau uvjrah Pengelola, menjadi hak Peserta-Kolektif dan dibukukan dalam akun Dana Tanahud,",
+        "Pengelola wajib melakukan pembukuan Dana-Tanahud secara terpisah dari dana lainnya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan terkait Pengembalian Dana Tanahud",
+      "pengantar": null,
+      "butir": [
+        "Dalam hal Peserta-Kolektif menyepakati adanya Pengembalian Dana-Tanahud sebelum masa perjanjian berakhir, maka Pengelola boleh mengembalikan Dana Tanahud sesuai dengan Perjanjian Asuransi (Polis)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Surplus Underwriting",
+      "pengantar": null,
+      "butir": [
+        "Jika terdapat Surplus Underwriting atas Dana Tanahud, maka seluruhnya sebagai dana cadangan dalam Dana Tanahud."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan. Ditetapkandi — : Jakarta Pada Tanggal : 6 Dzulga'dah 1444 H 26 Mei 2023 M DEWAN SYARIAH NASIONAL-MAJELIS ULAMA INDONESIA W/ Wakil Ketua, Sekretaris, ( Ga NAN & . S1 fo AG CU CE 7D AN 2/5 —- Ka Tara & DR. K.H. MARSUDI SYUHUD, M.M. DR. H. AMIRSYAH TAMBUNAN, M.A."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1aDfrUIri0Ky7UQ9ziqYqagMolR6EehEK/view?usp=sharing",
+    "sha256": "f30419be9e40a71334d46d24113b79cdc7a7a1d27890241a1cd442cd5fdedde8",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 0.9792,
+      "skor_glosarium_sesudah": 0.9821,
+      "butir_diselaraskan": 22,
+      "butir_dipertahankan_teks_lama": 16,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

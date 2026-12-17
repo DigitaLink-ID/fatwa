@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-229",
+  "nomor": "Fatwa MUI Tahun 1979",
+  "tema": "Ibadah",
+  "judul": "Pil Anti Haid",
+  "tanggal_masehi": "1979-01-12",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/229/03.-Pil-Anti-Haid-1.pdf",
+    "sha256": "eaa7068ce3becd59333cd2fb436c3bcf8470b4bcd5bd2d1e02e44dd41f5a493d",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                 HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n\n\n                                 3\n                         PIL ANTI HAID\n\n\n\n\n     Sidang Komisi Fatwa Majelis Ulama Indonesia tanggal 12 Januari\n1979 telah mengambil keputusan :\n1.    Penggunaan Pil Anti Haid untuk kesempatan ibadah haji hukumnya\n      mubah.\n2. Penggunaan Pil Anti Haid dengan maksud agar dapat mencukupi\n   puasa Ramadhan seblum penuh, hukumnya makruh. Akan tetapi,\n   bagi wanit yang sukar menqada puasanya pada hari lain, hukumnya\n   mubah.\n3. Penggunaan Pil Anti Haid selain dari dua hal tersebut di atas,\n   hukumnya tergantung pada niatnya. Bila untuk perbuatan yang\n   menjurus kepada pelanggaran hukum agama, hukumnya haram.\n\n\n                                             Jakarta, 12 Januari 1979\n\n                       KOMISI FATWA\n                  MAJELIS ULAMA INDONESIA\n\n\n\n              Ketua                             Sekretaris\n\n               ttd                                  ttd\n\n     K.H. M. Syukri Ghozali              H. Musytari Yusuf, LA\n\n\n\n\n                                                                   137\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

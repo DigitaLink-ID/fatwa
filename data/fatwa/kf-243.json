@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-243",
+  "nomor": "FATWA MUI TAHUN 1983",
+  "tema": "Ibadah",
+  "judul": "Shalat dalam Satu Masjid Bertingkat",
+  "tanggal_masehi": "1983-06-27",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/243/17.-Shalat-dalam-satu-masjid-bertingkat.pdf",
+    "sha256": "7cc474055259210668e6f6f381b3f32c5b1a60d3a5b4498cffe8bb677b201d8a",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "SHALAT DALAM SATU MASJID BERTINGKAT\n\n2S\n\nKomisi Fatwa Majelis Ulama Indonesia dalam sidangnya pada\ntanggal 16 Ramadhan 1403 H., bertepatan dengan tanggal 27 Juni\n1983, setelah :\n\nMembaca : Surat permintaan pengurus Masjid Mubasyirin\ntanggal 7 Ramadhan 1403 H/ 18 Juni 1983 M,\nyang berisi laporan tentang adanya pendapat\nsebagian jamaah dari masjid tersebut perihal\ntidak sahnya shalat ma'mum di tingkat atas\nmasjid tersebut sehingga terjadi shalat Tarawih\ndilakukan oleh dua imam, yaitu bagian atas\nmempunyai imam tersendiri dan bagian bawah\npun demikian.\n\nMemperhatikan: 1. Kitab Syarah wMuhadzab (al-Majmu),\nkarangan Imam Nawawi (Misr : Matba' al-\nImam, t.th) juz 4, halaman 197.\n\nللإمَام وَالْمَأمُوْم فِي الْمَكَانِ ‎SE‏ أَحْوَال (أَحَدُهَا) أن\nيكنا في ‎Res aman‏ الإقتداء» ‎LIA po‏\n‎HW MUA‏ بَعْدَتْ لكبّر الْمَسْحدِء ‎Hah‏\n‎KA‏ الْبنَاهِ ‎ah Am PS HA‏\nوَسِرْدَابِ 3 وير مَعّ ‎sah‏ وَسَاحَيه ‎AG‏\n‏هِيَّ مِنَّ ‎ah SS NA ae‏ الصُوّر\n\nم 3\n\nae ag Sh PEN ‏أَشْبَهَهًا إذا عَلِمّ صّلاة‎ Uh\n\n175\n\nBIDANG IBADAH\n\n‎gua‏ كان ‎SEL‏ مِنْهُ ‎Yg HA‏ حلاف في هَذا.\nوَنقَلَ ‎AKA‏ فِيْهِ ‎PUS‏ الْمُسْلِوينَ...\n\n‎2. Kitab Al-Umm, karangan Imam Syafi'i, Juz 1\nhalaman 152.\nSE 3 AA AA SK ‏اميا أذ‎\nYg LO Yg Do Kn ‏مِنْهُمَ أو أخفض لم‎\naa 0. 0 0 ses ‏رغ ع م5 عو ل م‎\n‏بأس أن يصلى المأموم من فوق المسجدٍ بصلاة‎\nSEN ‏صَوتَهُ‎ Kalah ‏كان‎ IP amal ‏الإمَام فِي‎\nKedua kitab tersebut menjelaskan tentang sahnya\nshalat ma'mum di atas menara masjid yang\nimamnya di masjid. Hal mana menunjukkan\nbahwa perbedaan ruang/tingkat di dalam masjid\ndianggap kesatuan selama gerak imam dapat\ndiketahui.\n\n‎Menimbang : 1. Bahwa perbedaan pendapat yang sering kali\nterjadi akan menimbulkan perpecahan di\nkalangan umat Islam.\n\n‎2. Bahwa membiarkan kejadian tersebut\nberlarut-larut dapat mengganggu keten-\ntraman masyarakat pada umumnya.\n\n‎3. Bahwa Majelis Ulama Indonesia perlu\n\n‎membuat keputusan mengenai hal yang\nberhubungan dengan masalah ini.\n\n‎MEMUTUSKAN\n\n‎Menfatwakan : Shalat dalam satu masjid yang bertingkat\ndilakukan dengan satu imam adalah boleh dan\nsah dengan syarat ada tangga dan gerak gerik\nimam dapat diketahui oleh ma'mum, baik dengan\nmata ataupun dengan pendengaran.\n\n‎Ditetapkan : Jakarta, 16 Ramadhan 1403 H\n27 Juni 1983 M\n\n‎176\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Sekretaris\nttd ttd\n\nProf. K.H. Ibrahim Hosen, LML H. Musytari Yusuf, LA\n\n177\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

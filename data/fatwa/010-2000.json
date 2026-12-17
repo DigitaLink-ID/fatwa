@@ -1,0 +1,140 @@
+{
+  "lembaga": "DSN",
+  "id": "010-2000",
+  "nomor": "10/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Wakalah",
+  "tanggal_masehi": "2000-04-13",
+  "tanggal_hijriah": "08 Muharram 1421 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam rangka mencapai suatu tujuan sering diperlukan pihak lain untuk mewakilinya melalui akad wakalah, yaitu pelimpahan kekuasaan oleh satu pihak kepada pihak lain dalam hal-hal yang boleh diwakilkan;",
+    "bahwa praktek wakalah pada LKS dilakukan sebagai salah satu bentuk pelayanan jasa perbankan kepada nasabah;",
+    "bahwa agar praktek wakalah tersebut dilakukan sesuai dengan ajaran Islam, DSN memandang perlu menetapkan fatwa tentang wakalah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Kahfi [18]: 19:",
+      "arab": "وَكَذلِكَ بَعَثْنَاهُمْ لِيَتَسَآءَلُوْا بَيْنَهُمْ، قَالَ قَائِلٌ مِنْهُمْ كَمْ لَبِثْتُمْ، قَالُوْا لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ، قَالُوْا رَبُّكُمْ أَعْلَمُ بِمَالَبِثْتُمْ فَابْعَثُوْا أَحَدَكُمْ بِوَرِقِكُمْ هَذِه إِلَى الْمَدِيْنَةِ فَلْيَنْظُرْ أَيُّهَا أَزْكَى طَعَامًا فَلْيَأْتِكُمْ بِرِزْقٍ مِنْهُ وَلْيَتَلَطَّفْ وَلاَ يُشْعِرَنَّ بِكُمْ أَحَدًا.",
+      "terjemah": "\"Dan demikianlah Kami bangkitkan mereka agar saling bertanya di antara mereka sendiri. Berkata salah seorang di antara mereka: \"Sudah berapa lamakah kamu berada (di sini)?\" Mereka menjawab: \"Kita sudah berada (di sini) satu atau setengah hari.\" Berkata (yang lain lagi): \"Tuhan kamu lebih mengetahui berapa lama kamu berada (di sini). Maka suruhlah salah seorang kamu pergi ke kota dengan membawa uang perakmu ini, dan hendaklah ia lihat manakah makanan yang lebih baik, maka hendaklah ia membawa makanan itu untukmu, dan hendaklah ia berlaku lemah lembut, dan janganlah sekali-kali menceritakan halmu kepada seseorang pun.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah dalam QS. Yusuf [12]: 55 tentang ucapan Yusuf kepada raja:",
+      "arab": "اِجْعَلْنِيْ عَلَى خَزَائِنِ اْلأَرْضِ، إِنِّيْ حَفِيْظٌ عَلَيْمٌ.",
+      "terjemah": "\"Jadikanlah aku bendaharawan negara (Mesir). Sesungguhnya aku adalah orang yang pandai menjaga lagi berpengalaman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 283:",
+      "arab": "... فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذِى اؤْتُمِنَ أَمَانَتَهُ، وَلْيَتَّقِ اللهَ رَبَّهُ ...",
+      "terjemah": "\"… Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma’idah [5]: 2:",
+      "arab": "وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى، وَلاَ تَعَاوَنُوْا عَلَى اْلإِثْمِ وَالْعُدْوَانِ.",
+      "terjemah": "\"Dan tolong-menolonglah dalam (mengerjakan) kebajikan dan taqwa, dan janganlah tolong-menolong dalam (mengerjakan) dosa dan pelanggaran.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis-hadis Nabi, antara lain:",
+      "arab": "إِنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ بَعَثَ أَبَا رَافِعٍ وَرَجُلاً مِنَ اْلأَنْصَارِ، فَزَوَّجَاهُ مَيْمُوْنَةَ بِنْتَ الْحَارِثِ (رواه مالك في الموطأ)\nأَنَّ رَجُلاً أَتَى النَّبِيَّ صَلَّى اللَّهم عَلَيْهِ وَسَلَّمَ يَتَقَاضَاهُ فَأَغْلَظَ فَهَمَّ بِهِ أَصْحَابُهُ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهم عَلَيْهِ وَآلِهِ وَسَلَّمَ: دَعُوْهُ، فَإِنَّ لِصَاحِبِ الْحَقِّ مَقَالاً، ثُمَّ قَالَ: أَعْطُوْهُ سِنًّا مِثْلَ سِنِّهِ. قَالُوا: يَا رَسُولَ اللَّهِ لاَنَجِدُ إِلاَّ أَمْثَلَ مِنْ سِنِّهِ. فَقَالَ أَعْطُوْهُ، فَإِنَّ مِنْ خَيْرِكُمْ أَحْسَنَكُمْ قَضَاءً (رواه البخاري عَنْ أَبِي هُرَيْرَةَ)",
+      "terjemah": "\"Rasulullah SAW mewakilkan kepada Abu Rafi' dan seorang Anshar untuk mengawinkan (qabul perkawinan Nabi dengan) Maimunah r.a.\" (HR. Malik dalam al-Muwaththa').\n\"Seorang laki-laki datang kepada Nabi SAW untuk menagih hutang kepada beliau dengan cara kasar, sehingga para sahabat berniat untuk \"menanganinya\". Beliau bersabda, 'Biarkan ia, sebab pemilik hak berhak untuk berbicara;' lalu sabdanya, 'Berikanlah (bayarkanlah) kepada orang ini unta umur setahun seperti untanya (yang dihutang itu)'. Mereka menjawab, 'Kami tidak mendapatkannya kecuali yang lebih tua.' Rasulullah kemudian bersabda: 'Berikanlah kepada-nya. Sesungguhnya orang yang paling baik di antara kalian adalah orang yang paling baik di dalam membayar.\" (HR. Bukhari dari Abu Hurairah)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Umat Islam ijma' atas kebolehkan wakalah, bahkan memandangnya sebagai sunnah, karena hal itu termasuk jenis ta'awun (tolong-menolong) atas dasar kebaikan dan taqwa, yang dianjurkan oleh al-Qur'an dan hadis.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Kamis, tanggal 8 Muharram 1421 H./13 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan tentang Wakalah",
+      "pengantar": null,
+      "butir": [
+        "Pernyataan ijab dan qabul harus dinyatakan oleh para pihak untuk menunjukkan kehendak mereka dalam mengadakan kontrak (akad).",
+        "Wakalah dengan imbalan bersifat mengikat dan tidak boleh dibatalkan secara sepihak."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Rukun dan Syarat Wakalah",
+      "pengantar": null,
+      "butir": [
+        "Syarat-syarat muwakkil (yang mewakilkan)\na. Pemilik sah yang dapat bertindak terhadap sesuatu yang diwakilkan.\nb. Orang mukallaf atau anak mumayyiz dalam batas-batas tertentu, yakni dalam hal-hal yang bermanfaat baginya seperti mewakilkan untuk menerima hibah, menerima sedekah dan sebagainya.",
+        "Syarat-syarat wakil (yang mewakili)\na. Cakap hukum,\nb. Dapat mengerjakan tugas yang diwakilkan kepadanya,\nc. Wakil adalah orang yang diberi amanat.",
+        "Hal-hal yang diwakilkan\na. Diketahui dengan jelas oleh orang yang mewakili,\nb. Tidak bertentangan dengan syari'ah Islam,\nc. Dapat diwakilkan menurut syari'ah Islam."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzdWhkNkpRLWd4Qms/view?usp=sharing&#038;resourcekey=0-h2oKAFkz4IEhfSzj6I28pg",
+    "sha256": "13aaaca2b83f9c307494ef9e9c7e9e3d086c56960dfe35881830c190b057a021",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/wakalah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 6,
+      "butir_sesudah": 6,
+      "sub_butir_terpisah": 8,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

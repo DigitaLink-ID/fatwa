@@ -1,0 +1,202 @@
+{
+  "lembaga": "DSN",
+  "id": "037-2002",
+  "nomor": "37/DSN-MUI/IX/2002",
+  "tema": null,
+  "judul": "Pasar Uang Antarbank Berdasarkan Prinsip Syari’ah",
+  "tanggal_masehi": "2002-10-23",
+  "tanggal_hijriah": "16 Sya’ban 1423 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa bank syariah dapat mengalami kekurangan likuiditas disebabkan oleh perbedaan jangka waktu antara penerimaan dan penanaman dana atau kelebihan likuiditas yang dapat terjadi karena dana yang terhimpun belum dapat disalurkan kepada pihak yang memerlukan;",
+    "bahwa dalam rangka peningkatan efisiensi pengelolaan dana, bank yang melakukan kegiatan usaha berdasarkan prinsip syariah memerlukan adanya pasar uang antarbank;",
+    "bahwa untuk memenuhi keperluan itu, maka dipandang perlu menetapkan fatwa tentang pasar uang antarbank berdasarkan prinsip syariah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Ma'idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah aqad-aqad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. An-Nisa' [4]: 58:",
+      "arab": "إِنَّ اللهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوْا اْلأَمَانَاتِ إِلىَ أَهْلِهَا ...",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ... (البقرة: 275)",
+      "terjemah": "\"… Allah menghalalkan jual-beli dan mengharamkan riba …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Baqarah [2]: 278:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا اتَّقُوْا اللهَ وَذَرُوْا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُؤْمِنِيْنَ",
+      "terjemah": "\"Hai orang yang beriman! Bertaqwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Baqarah [2]: 280:",
+      "arab": "وَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ، وَأَنْ تَصَدَّقُوْا خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُوْنَ",
+      "terjemah": "\"Dan jika (orang yang berhutang itu) dalam kesukaran, maka berilah tangguh sampai berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu lebih baik bagimu jika kamu mengetahui.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. An-Nisa [4]: 29:",
+      "arab": "يَا أَيُّهَا الَّذَيْنِ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman, janganlah kamu memakan harta saudaramu dengan cara yang bathil, kecuali dengan cara perniagaan yang saling rela di antara kalian … \""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Maidah [5]: 2:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا. (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghala-lkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari Shuhaib:",
+      "arab": "أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ: ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ : اَلْبَيْعُ اِلَى أَجَلٍ, وَالْمُقَارَضَةُ, وَخَلْطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ (رواه ابن ماجه)",
+      "terjemah": "\"Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum halus dengan gandum kasar (jewawut) untuk keperluan rumah tangga, bukan untuk dijual.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Dawud dari Abu Hurairah:",
+      "arab": "أَناَ ثَالِثُ الشَرِيْكَيْنِ ما لَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ، فَإِذَا خَانَ أَحَدُهُمَا صَاحِبَهُ خَرَجْتُ مِنْ بَيْنِهِمَا (رواه أبو داود عن أبي هريرة)",
+      "terjemah": "\"Aku (Allah) adalah yang ketiga dari dua pihak yang berserikat selama salah satu pihak tidak mengkhianati pihak yang lain. Apabila salah satu pihak telah berkhianat, Aku keluar dari mereka.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim, al-Tirmidzi, al-Nasa'i, Abu Daud, dan Ibnu Majah dari Abu Hurairah:",
+      "arab": "نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ (رواه مسلم والترمذي والنسائي وأبو داود وابن ماجة عن أَبِي هُرَيْرَةَ)",
+      "terjemah": "\"Rasulullah SAW melarang jual beli yang mengandung gharar.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan riwayat Imam Malik dari Yahya:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجة عن عبادة بن الصامت، وأحمد عن ابن عباس، ومالك عن يحي)",
+      "terjemah": "\"Tidak boleh membahayakan orang lain dan menolak bahaya dengan bahaya yang lain.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\" (As-Suyuthi, Al-Asybah wan Nadzair, 60)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ",
+      "terjemah": "\"Segala madharat (bahaya) harus dihindarkan sedapat mungkin.\" (As-Suyuthi, Al-Asybah wan Nadzair, 62)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الضَّرَرُ يُزَالُ",
+      "terjemah": "\"Segala madharat (bahaya) harus dihilangkan.\" (As-Suyuthi, Al-Asybah wan Nadzair, 60)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلىَ الرَّعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ",
+      "terjemah": "\"Tindakan Imam [pemegang otoritas] terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, Al-Asybah wan Nadzair, 121)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ",
+      "terjemah": "\"Mencegah mafsadah (kerusakan) harus didahulukan daripada mengambil kemaslahatan.\" (As-Suyuthi, Al-Asybah wan Nadzair, 78, 105)."
+    }
+  ],
+  "memperhatikan": [
+    "Substansi fatwa DSN-MUI No. 07/DSN-MUI/IV/2000 tentang Mudharabah, fatwa DSN-MUI No. 08/DSN-MUI/IV/2000 tentang Musyarakah, fatwa DSN-MUI No. 19/DSN-MUI/IV/ 2001 tentang Qardh, substansi fatwa DSN-MUI No. 01/DSN-MUI/IV/2000 dan 02/DSN-MUI/IV/2000 mengenai akad Wadi'ah, serta fatwa DSN-MUI No. 28/DSN-MUI/III/2002 tentang Jual Beli Mata Uang (Al-Sharf).",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syari'ah Nasional pada Rabu, 23 Oktober 2002 M./ 16 Sya'ban 1423 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": null,
+      "butir": [
+        "Pasar uang antarbank yang tidak dibenarkan menurut syariah yaitu pasar uang antarbank yang berdasarkan bunga.",
+        "Pasar uang antarbank yang dibenarkan menurut syariah yaitu pasar uang antarbank yang berdasarkan prinsip-prinsip syariah.",
+        "Pasar Uang Antarbank berdasarkan prinsip Syariah adalah kegiatan transaksi keuangan jangka pendek antarpeserta pasar berdasarkan prinsip-prinsip syariah.",
+        "Peserta pasar uang sebagaimana tersebut dalam butir 3 adalah:\na. bank syariah sebagai pemilik atau penerima dana\nb. bank konvensional hanya sebagai pemilik dana"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Akad yang dapat digunakan dalam Pasar Uang Antarbank berdasarkan prinsip Syariah adalah:\na. Mudharabah (Muqaradhah)/ Qiradh\nb. Musyarakah\nc. Qardh\nd. Wadi’ah\ne. Al-Sharf",
+        "Pemindahan kepemilikan instrumen pasar uang sebagaimana tersebut dalam butir 1 menggunakan akad-akad syariah yang digunakan dan hanya boleh dipindahtangankan sekali."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dapat dilakukan melalui Badan Arbitrasi Syari'ah yang berkedudukan di Indonesia, setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penutup Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dapat dilakukan melalui Badan Arbitrasi Syari'ah yang berkedudukan di Indonesia, setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzYVB5RW5KbGVoTFk/view?usp=sharing&#038;resourcekey=0-iBENrHoG1Iig0cGkYOy75w",
+    "sha256": "9fcef8ef7db98f5175494803067bf4559701cf5dc4cdfb7645c9773e6a4c8cc1",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pasar-uang-antarbank-berdasarkan-prinsip-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 8,
+      "butir_sesudah": 8,
+      "sub_butir_terpisah": 7,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

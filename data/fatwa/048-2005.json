@@ -1,0 +1,127 @@
+{
+  "lembaga": "DSN",
+  "id": "048-2005",
+  "nomor": "48/DSN-MUI/II/2005",
+  "tema": null,
+  "judul": "Penjadwalan Kembali Tagihan Murabahah",
+  "tanggal_masehi": "2005-02-25",
+  "tanggal_hijriah": "16 Muharram 1426 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "murabahah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa sistem pembayaran dalam akad murabahah pada Lembaga Keuangan Syari'ah (LKS) pada umumnya dilakukan secara cicilan dalam kurun waktu yang telah disepakati antara LKS dengan nasabah;",
+    "bahwa dalam hal nasabah mengalami penurunan kemampuan dalam pembayaran cicilan, maka ia dapat diberi keringanan;",
+    "bahwa keringanan sebagaimana dimaksud di atas dapat diwujudkan dengan cara yang tidak melanggar prinsip-prinsip ajaran Islam;",
+    "bahwa untuk kepastian hukum tentang masalah tersebut menurut ajaran Islam, Dewan Syari'ah Nasional memandang perlu menetapkan fatwa sebagai pedoman bagi LKS dan masyarakat secara umum."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 275:",
+      "arab": "… وَأَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا …",
+      "terjemah": "\"…Dan Allah telah menghalalkan jual beli dan mengharamkan riba….\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Nisa' [4]: 29:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian saling memakan (mengambil) harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan sukarela di antaramu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 2:",
+      "arab": "… وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى ولا وَتَعَاوَنُوْا عَلَى الإِثم وَالعُدْوَان",
+      "terjemah": "\"… dan tolong-menolonglah dalam (mengerjakan) kebajikan dan taqwa ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Baqarah [2]: 280:",
+      "arab": "... وَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ، وَأَنْ تَصَدَّقُوْا خَيْرٌ لَكُمْ ...",
+      "terjemah": "\"... Dan jika (orang berutang itu) dalam kesukaran, maka berilah tangguhan sampai dia berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu lebih bik bagimu, jika kamu mengetahui.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Baihaqi dan Ibnu Majah dan shahihkan oleh Ibnu Hibban:",
+      "arab": "عَنْ أَبِيْ سَعِيْدٍ الْخُدْرِيّ رضي الله عنه أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: إِنِّمَا الْبَيْعُ عَنْ تَرَاضٍ",
+      "terjemah": "\"Dari Abu Sa'id Al-Khudri bahwa Rasulullah SAW bersabda, \"Sesungguhnya jual beli itu hanya boleh dilakukan dengan kerelaan kedua belah pihak.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi Riwayat Muslim, beliau bersabda:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم).",
+      "terjemah": "\"Orang yang melepaskan seorang muslim dari kesulitannya di dunia, Allah akan melepaskan kesulitannya di hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf al-Muzani, beliau bersabda:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh, antara lain:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Hasil workshop BPH-DSN, 9-10 Dzulqa'dah 1425/21-22 Desember 2004.",
+    "Surat Direksi BSM No. 6/552/DIR tertanggal 21 September 2004 perihal Permohonan Fatwa.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Jum'at, 16 Muharram 1426/ 25 Februari 2005."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Penyelesaian LKS boleh melakukan penjadwalan kembali (rescheduling) tagihan murabahah bagi nasabah yang tidak bisa menyelesaikan/melunasi pembiayaannya sesuai jumlah dan waktu yang telah disepakati, dengan ketentuan",
+      "butir": [
+        "Tidak menambah jumlah tagihan yang tersisa;",
+        "Pembebanan biaya dalam proses penjadwalan kembali adalah biaya riil;",
+        "Perpanjangan masa pembayaran harus berdasarkan kesepakatan kedua belah pihak."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah Nasional setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah Nasional setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzSkRSLXExcVBRM00/view?usp=sharing&#038;resourcekey=0-eo9Ye7DVXvlpNXcCjU4xYg",
+    "sha256": "a3826206d9a224769893a0a78b79be1473ccc303430188b033dbd04ee6387702",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/penjadwalan-kembali-tagihan-murabahah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

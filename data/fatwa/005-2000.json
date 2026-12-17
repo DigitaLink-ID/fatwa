@@ -1,0 +1,179 @@
+{
+  "lembaga": "DSN",
+  "id": "005-2000",
+  "nomor": "05/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Jual Beli Salam",
+  "tanggal_masehi": "2000-04-04",
+  "tanggal_hijriah": "29 Dzulhijjah 1420 H",
+  "industri": [
+    "umum"
+  ],
+  "akad": [
+    "salam"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa jual beli barang dengan cara pemesanan dan pembayaran harga lebih dahulu dengan syarat-syarat tertentu, disebut dengan salam, kini telah melibatkan pihak perbankan;",
+    "bahwa agar cara tersebut dilakukan sesuai dengan ajaran Islam, DSN memandang perlu menetapkan fatwa tentang salam untuk dijadikan pedoman oleh lembaga keuangan syari'ah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Nisa' [4]: 29:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ...",
+      "terjemah": "“Hai orang yang beriman! Janganlah kalian saling memakan (mengambil) harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan sukarela di antaramu…”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma’idah [5]: 1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "“Hai orang yang beriman! Penuhilah akad-akad itu …”."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW.:",
+      "arab": "عَنْ أَبِيْ سَعِيْدٍ الْخُدْرِيْ رضي الله عنه أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: إِنِّمَا الْبَيْعُ عَنْ تَرَاضٍ، (رواه البيهقي وابن ماجه وصححه ابن حبان)",
+      "terjemah": "Dari Abu Sa'id Al-Khudri bahwa Rasulullah SAW bersabda, \"Sesungguhnya jual beli itu harus dilakukan suka sama suka.\" (HR. al-Baihaqi dan Ibnu Majah, dan dinilai shahih oleh Ibnu Hibban)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Bukhari dari Ibn 'Abbas, Nabi bersabda:",
+      "arab": "مَنْ أَسْلَفَ فِي شَيْءٍ فَفِيْ كَيْلٍ مَعْلُومٍ وَوَزْنٍ مَعْلُومٍ إِلَى أَجَلٍ مَعْلُومٍ.",
+      "terjemah": "\"Barang siapa melakukan salaf (salam), hendaknya ia melakukan dengan takaran yang jelas dan timbangan yang jelas, untuk jangka waktu yang diketahui\" (HR. Bukhari, Shahih al-Bukhari [Beirut: Dar al-Fikr, 1955], jilid 2, h. 36)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat jama'ah:",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ ...",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Nasa'i, Abu Dawud, Ibu Majah, dan Ahmad:",
+      "arab": "لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan pemberian sanksi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف).",
+      "terjemah": "“Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram” (HR. Tirmidzi dari ‘Amr bin ‘Auf)."
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma. Menurut Ibnul Munzir, ulama sepakat (ijma’) atas kebolehan jual beli dengan cara salam. Di samping itu, cara tersebut juga diperlukan oleh masyarakat (Wahbah, 4/598).",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Selasa, tanggal 29 Dzulhijjah 1420 H./4 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan tentang Pembayaran",
+      "pengantar": null,
+      "butir": [
+        "Alat bayar harus diketahui jumlah dan bentuknya, baik berupa uang, barang, atau manfaat.",
+        "Pembayaran harus dilakukan pada saat kontrak disepakati.",
+        "Pembayaran tidak boleh dalam bentuk pembebasan hutang."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan tentang Barang",
+      "pengantar": null,
+      "butir": [
+        "Harus jelas ciri-cirinya dan dapat diakui sebagai hutang.",
+        "Harus dapat dijelaskan spesifikasinya.",
+        "Penyerahannya dilakukan kemudian.",
+        "Waktu dan tempat penyerahan barang harus ditetapkan berdasarkan kesepakatan.",
+        "Pembeli tidak boleh menjual barang sebelum menerimanya.",
+        "Tidak boleh menukar barang, kecuali dengan barang sejenis sesuai kesepakatan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan tentang Salam Paralel (السلم الموازي): Dibolehkan melakukan salam paralel dengan syarat, akad kedua terpisah dari, dan tidak berkaitan dengan akad pertama."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Penyerahan Barang Sebelum atau pada waktunya",
+      "pengantar": null,
+      "butir": [
+        "Penjual harus menyerahkan barang tepat pada waktunya dengan kualitas dan jumlah yang telah disepakati.",
+        "Jika penjual menyerahkan barang dengan kualitas yang lebih tinggi, penjual tidak boleh meminta tambahan harga.",
+        "Jika penjual menyerahkan barang dengan kualitas yang lebih rendah, dan pembeli rela menerimanya, maka ia tidak boleh menuntut pengurangan harga (diskon).",
+        "Penjual dapat menyerahkan barang lebih cepat dari waktu yang disepakati dengan syarat kualitas dan jumlah barang sesuai dengan kesepakatan, dan ia tidak boleh menuntut tambahan harga.",
+        "Jika semua atau sebagian barang tidak tersedia pada waktu penyerahan, atau kualitasnya lebih rendah dan pembeli tidak rela menerimanya, maka ia memiliki dua pilihan:\na. membatalkan kontrak dan meminta kembali uangnya,\nb. menunggu sampai barang tersedia."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Pembatalan Kontrak: Pada dasarnya pembatalan salam boleh dilakukan, selama tidak merugikan kedua belah pihak."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Perselisihan: Jika terjadi perselisihan di antara kedua belah pihak, maka persoalannya diselesaikan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Perselisihan: Jika terjadi perselisihan di antara kedua belah pihak, maka persoalannya diselesaikan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzZ3JSZjFuRHN5MjA/view?usp=sharing&#038;resourcekey=0-GFms2sqm62qRmnyS9Qioeg",
+    "sha256": "6fc01e5770788c83d680a100f435fa3b6ed2a57854da6abab6ceef16d3b1406a",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/jual-beli-salam"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 17,
+      "butir_sesudah": 17,
+      "sub_butir_terpisah": 2,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "lembaga": "DSN",
+  "id": "106-2016",
+  "nomor": "106/DSN-MUI/X/2016",
+  "tema": null,
+  "judul": "Wakaf Manfaat Asuransi dan Manfaat Investasi pada Asuransi Jiwa Syariah",
+  "tanggal_masehi": "2016-10-01",
+  "tanggal_hijriah": "29 Dzulhijjah 1437 H",
+  "industri": [
+    "asuransi",
+    "filantropi"
+  ],
+  "akad": [
+    "wakaf"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa masyarakat, lembaga wakaf, dan Lembaga Keuangan Syariah (LKS) memerlukan penjelasan dari segi syariah tentang hukum mewakafkan manfaat asuransi dan manfaat investasi pada asuransi jiwa syariah;",
+    "bahwa ketentuan hukum mengenai mewakafkan manfaat asuransi dan manfaat investasi pada asuransi jiwa syariah belum diatur dalam fatwa DSN-MUI;",
+    "bahwa atas dasar pertimbangan huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang wakaf manfaat asuransi dan manfaat investasi pada asuransi jiwa syariah untuk dijadikan pedoman;"
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah (5): 1:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَوفوا بِالعُقودِ ...",
+      "terjemah": "“Hai orang yang beriman, penuhilah akad-akad itu ...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Isra` (17): 34",
+      "arab": "... وَأَوفوا بِالعَهدِ إِنَّ العَهدَ كانَ مَسـٔولًا",
+      "terjemah": "“… Dan penuhilah janji; sesungguhnya janji itu pasti diminta pertanggungjawabannya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Ali 'Imran (3): 92",
+      "arab": "لَن تَنالُوا البِرَّ حَتّىٰ تُنفِقوا مِمّا تُحِبّونَ وَما تُنفِقوا مِن شَيءٍ فَإِنَّ اللَّهَ بِهِ عَليمٌ",
+      "terjemah": "“Kalian sekali-kali tidak sampai kepada kebajikan (yang sempurna), sebelum kkalian menafkahkan sebagian harta yang kalian cintai. Dan apa saja yang kalian nafkahkan, maka sesungguhnya Allah mengetahuinya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Baqarah (2): 267",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَنفِقوا مِن طَيِّبٰتِ ما كَسَبتُم وَمِمّا أَخرَجنا لَكُم مِنَ الأَرضِ ...",
+      "terjemah": "“Hai orang-orang yang beriman, nafkahkanlah (di jalan Allah) sebagian dari hasil usaha kalian yang baik-baik dan sebagian dari apa yang Kami keluarkan dari bumi untuk kalian ...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Ma`idah (5): 2",
+      "arab": "... وَتَعاوَنوا عَلَى البِرِّ وَالتَّقوىٰ وَلا تَعاوَنوا عَلَى الإِثمِ وَالعُدوٰنِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَديدُ العِقابِ",
+      "terjemah": "“... Dan tolong-menolonglah kalian dalam (mengerjakan) kebajikan dan takwa dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kalian kepada Allah, sesungguhnya Allah amat berat siksa-Nya”."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Nasa`i:",
+      "arab": "عَنِ ابْنِ عُمَرَ قَالَ : قَالَ عُمَرُ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ : إنَّ الْمِائَةَ سَهْمٍ لِيْ بِخَيْبَرَ لَمْ أُصِبْ مَالًا قَطُّ أَعْجَبَ إِلَيَّ مِنْهَا، قَدْ أَرَدْتُ أَنْ أَتَصَدَّقَ بِهَا؛ فَقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ : اِحْبِسْ أَصْلَهَا وَسَبِّلْ ثَمَرَتَهَا .",
+      "terjemah": "“Diriwayatkan dari Ibn Umar RA, ia berkata, \"Umar RA berkata kepada Nabi SAW, \"Saya mempunyai seratus bagian (tanah/kebun) di Khaibar, belum pernah saya mendapatkan harta yang paling saya kagumi melebihi tanah itu. Saya bermaksud menyedekahkannya.\" Nabi SAW berkata, \"Tahanlah pokoknya dan sedekahkan hasilnya pada sabilillah.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi Riwayat Imam al-Bukhari:",
+      "arab": "عَنْ ابْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا أَنّ عُمَرَ بْنَ الْخَطَّابِ أَصَابَ أَرْضًا بِخَيْبَرَ فَأَتَى النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَسْتَأْمِرُهُ فِيهَا فَقَالَ يَا رَسُولَ اللَّهِ إِنِّي أَصَبْتُ أَرْضًا بِخَيْبَرَ لَمْ أُصِبْ مَالًا قَطُّ أَنْفَسَ عِنْدِي مِنْهُ فَمَا تَأْمُرُ بِهِ قَالَ إِنْ شِئْتَ حَبَسْتَ أَصْلَهَا وَتَصَدَّقْتَ بِهَا قَالَ فَتَصَدَّقَ بِهَا عُمَرُ أَنَّهُ لَا يُبَاعُ وَلَا يُوهَبُ وَلَا يُورَثُ وَتَصَدَّقَ بِهَا فِي الْفُقَرَاءِ وَفِي الْقُرْبَى وَفِي الرِّقَابِ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ وَالضَّيْفِ لَا جُنَاحَ عَلَى مَنْ وَلِيَهَا أَنْ يَأْكُلَ مِنْهَا بِالْمَعْرُوفِ وَيُطْعِمَ غَيْرَ مُتَمَوِّلٍ قَالَ فَحَدَّثْتُ بِهِ ابْنَ سِيرِينَ فَقَالَ غَيْرَ مُتَأَثِّلٍ مَالًا",
+      "terjemah": "Dari Ibnu Umar RA, bahwa Umar RA memperoleh sebidang tanah di Khaibar, kemudian menghadap kepada Rasulullah untuk mohon petunjuk. Umar berkata, \"Wahai Rasulullah! Saya mendapatkan sebidang tanah di Khaibar, saya belum pernah mendapatkan harta sebaik itu, maka apakah yang engkau perintahkan kepadaku?\" Rasulullah bersabda, \"Bila kau suka, kau tahan tanah itu dan engkau sedekahkan.\" Ibnu Umar berkata, \"Kemudian Umar menyedekahkan tanah tersebut, (disertai persyaratan) tidak dijual, tidak diwariskan dan tidak juga dihibahkan. selanjutnya Umar menyedekahkannya kepada orang fakir, kaum kerabat, hamba sahaya, sabilillah, ibnu sabil, dan tamu. Dan tidak dilarang bagi yang mengelola tanah wakaf itu (pengurusnya) makan dari hasilnya dengan cara yang baik dengan tidak bermaksud menumpuk harta.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi Riwayat Muslim:",
+      "arab": "عَنْ أَبِى هُرَيْرَةَ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ : إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلاَّ مِنْ ثَلاَثَةٍ إِلاَّ مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ .",
+      "terjemah": "“Dari Abu Hurairah RA, Rasulullah SAW bersabda, \"Apabila seorang manusia meninggal dunia, terputus darinya amalnya kecuali dari tiga hal (yaitu): dari sedekah jariyah, ilmu yang bermanfaat, atau anak saleh yang mendoakannya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Tirmidzi:",
+      "arab": "عَنْ عَمْرِو بْنِ عَوْفٍ الْمُزَنِيِّ رضي الله تعالى عنه أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ : الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إلَّا صُلْحًا حَرَّمَ حَلَالًا أَوْ أَحَلَّ حَرَامًا. وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ، إلَّا شَرْطًا حَرَّمَ حَلَالًا، أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "“Dari ‘Amr bin ‘Auf al-Muzanni, bahwa Rasulullah SAW bersabda, “Sulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali sulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلَاتِ الإِبَاحَةُ إِلاَّ أَنْ يَّدُلَّ دَلِيلٌ عَلَى تَحْرِيمِهَا .",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Penjelasan para fuqaha mengenai Mauquf bih.\na. Wakaf adalah menahan harta yang dapat dimanfaatkan dan/atau di-istitsmar-kan tanpa lenyap bendanya, dengan tidak menjual, menghibahkan, dan/atau mewariskannya, dan hasilnya disalurkan pada sesuatu yang mubah kepada penerima manfaat wakaf yang ada.\nb. Syarat-syarat obyek wakaf menurut pendapat ulama, antara lain adalah:\n1) harta yang diwakafkan harus harta yang berharga/bernilai secara syariah (mal mutaqawwam);\n2) harta yang diwakafkan harus harta yang sudah jelas dan terukur (ma'lum); dan\n3) harta yang diwakafkan harus harta yang sudah menjadi milik penuh (milk tam) bagi wakif pada saat akad wakaf dilakukan.",
+    "Surat-surat terkait, yaitu :\na. Surat dari Sun Life Financial Syariah No. 01/E/SHD/ 11/2015 tanggal 27 Februari 2015 perihal Surat Konfirmasi Program Manfaat Investasi Asuransi Jiwa Syariah untuk Wakaf.\nb. Surat dari Lembaga Wakaf Al-Azhar No.019/Dir-Wakaf/III/2014 tanggal 26 Maret 2014 perihal Permohonan Ketetapan Aspek Syariah atas Produk Wakaf Wasiat Polis Asuransi.\nc. Keputusan Rapat Kerja DSN-MUI tanggal 11-13 Februari 2016 yang dilaksanakan di Bogor.",
+    "Fatwa DSN-MUI:\na. Fatwa DSN-MUI Nomor: 21 /DSN-MUI/X/2001 tentang Pedoman Umum Asuransi Syariah;\nb. Fatwa DSN-MUI Nomor: 51 /DSN-MUI/III/2006 tentang Akad Mudharabah Musytarakah pada Asuransi Syariah (Ketentuan Kedua, Ketentuan Hukum, angka 2); dan\nc. Fatwa DSN-MUI NO: 85/DSN-MUI/XII/2012 Tentang Janji (Wa'd) Dalam Transaksi Keuangan Dan Bisnis Syariah",
+    "Fatwa MUI tentang Wakaf Uang tanggal 11 Mei 2002",
+    "Pendapat peserta Rapat Pleno DSN-MUI tanggal 01 Oktober 2016"
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Wakaf adalah menahan harta yang dapat dimanfaatkan dan/atau di-istitsmar-kan tanpa lenyap bendanya, dengan tidak menjual, menghibahkan, dan/atau mewariskannya, dan hasilnya disalurkan pada sesuatu yang mubah kepada penerima manfaat wakaf yang ada.",
+        "Manfaat Asuransi adalah sejumlah dana yang bersumber dari Dana Tabarru’ yang diserahkan kepada pihak yang mengalami musibah atau pihak yang ditunjuk untuk menerimanya.",
+        "Manfaat Investasi adalah sejumlah dana yang diserahkan kepada peserta program asuransi yang berasal dari kontribusi investasi peserta dan hasil investasinya."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Pada prinsipnya Manfaat Asuransi dimaksudkan untuk melakukan mitigasi risiko peserta atau pihak yang ditunjuk.",
+        "Mewakafkan Manfaat Asuransi dan Manfaat Investasi pada asuransi jiwa syariah hukumnya boleh dengan mengikuti ketentuan yang terdapat dalam Fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Wakaf Manfaat Asuransi\na. Pihak yang ditunjuk untuk menerima manfaat asuransi menyatakan janji yang mengikat (wa’d mulzim) untuk mewakafkan manfaat asuransi;\nb. Manfaat asuransi yang boleh diwakafkan paling banyak 45% dari total manfaat asuransi;\nc. Semua calon penerima manfaat asuransi yang ditunjuk atau penggantinya menyatakan persetujuan dan kesepakatannya; dan\nd. Ikrar wakaf dilaksanakan setelah manfaat asuransi secara prinsip sudah menjadi hak pihak yang ditunjuk atau penggantinya.",
+        "Ketentuan Wakaf Manfaat Investasi\na. Manfaat investasi boleh diwakafkan oleh peserta asuransi;\nb. Kadar jumlah manfaat investasi yang boleh diwakafkan paling banyak sepertiga (1/3) dari total kekayaan dan/atau tirkah, kecuali disepakati lain oleh semua ahli waris.",
+        "Ketentuan Ujrah terkait dengan produk wakaf\na. Ujrah tahun pertama paling banyak 45% dari kontribusi reguler;\nb. Akumulasi ujrah tahun berikutnya paling banyak 50% dari kontribusi reguler."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzV1FVdU5EMHZxblU/view?usp=sharing&#038;resourcekey=0-tJFsjyrS1hVzpfZJvuefTw",
+    "sha256": "dcfcac9f3319bcb6dbc89de900b6f06ed99db1de0deb4a6c3b5b474bc5b10c2f",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/wakaf-manfaat-asuransi-dan-manfaat-investasi-pada-asuransi-jiwa-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 10,
+      "butir_sesudah": 10,
+      "sub_butir_terpisah": 8,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

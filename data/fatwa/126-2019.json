@@ -1,0 +1,346 @@
+{
+  "lembaga": "DSN",
+  "id": "126-2019",
+  "nomor": "126/DSN-MUI/VII/2019",
+  "tema": null,
+  "judul": "Akad Wakalah bi al-Istitsmar",
+  "tanggal_masehi": "2019-07-03",
+  "tanggal_hijriah": null,
+  "industri": [
+    "pasar-modal",
+    "umum"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa pengembangan produk keuangan syariah berbasis Akad Wakalah bi al-Istitsmar diperlukan pelaku industri keuangan syariah:",
+    "bahwa dhawabith (ketentuan) dan hudud (batasan) terkait Akad Wakalah bi al-Istitsmar belum diatur dalam fatwa DSN-MUI:",
+    "bahwa berdasarkan pertimbangan sebagaimana pada huruf a dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang Akad Wakalah bi al-Istitsmar untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Penuhilah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra” (17): 34:",
+      "arab": "",
+      "terjemah": "“..dan penuhilah janji, sesungguhnya janji itu pasti dimintai pertanggungjawabannya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Kahfi (18): 19:",
+      "arab": "",
+      "terjemah": "“Dan demikianlah Kami bangkitkan mereka agar saling bertanya di antara mereka sendiri. Berkata salah seorang di antara mereka: Sudah berapa lamakah kamu berada (di sini)?” Mereka menjawab: “Kita sudah berada (di sini) satu atau setengah hari. Berkata (yang lain lagi): “Tuhan kamu lebih mengetahui berapa lama kamu berada (di sini). Maka suruhlah salah seorang kamu pergi ke kota dengan membawa uang perakmu ini, dan hendaklah ia lihat manakah makanan yang lebih baik, maka hendaklah ia membawa makanan itu untukmu, dan hendaklah ia berlaku lemah lembut, dan janganlah sekalikali menceritakan halmu kepada seseorang pun'.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "an-Nisa' (4): 29: Kan",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil (tidak benar), kecuali dalam perdagangan yang berlaku atas dasar suka sama suka di antara kamu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 283:",
+      "arab": "",
+      "terjemah": "“..Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 2:",
+      "arab": "",
+      "terjemah": "“...Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan janganlah kamu tolong-menolong dalam (mengerjakan) dosa dan pelanggaran...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 55:",
+      "arab": "",
+      "terjemah": "berkata: Jadikanlah aku bendaharawan negara (Mesir). Sesungguhnya aku adalah orang yang pandai menjaga lagi berpengetahuan.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Khamsah illa al-Nasa'i (hadis diriwayatkan oleh Imam Hadis yang lima selain Imam al-Nasa'i, yaitu Imam al-Bukhari, Imam Muslim, Imam Abu Daud, dan Imam al-Tirmidzi) dari “Urwah al-Barigi:",
+      "arab": "",
+      "terjemah": "“Bahwa Nabi Shallallaahu 'alaihi wa Sallam pernah memberinya (“Urwah) satu dinar agar dibelikan untuk beliau seekor kambing. Maka ia membeli untuk beliau (dengan uang tersebut) dua ekor kambing lalu menjual salah satunya dengan harga satu dinar. Dan ia datang kepada beliau dengan satu dinar dan seekor kambing. Maka beliau mendoakan keberkahan dalam jual-belinya, sehingga kalau membeli debu pun, ia akan memperoleh keuntungan.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari dari Abu Hurairah:",
+      "arab": "",
+      "terjemah": "“Seorang laki-laki datang kepada Nabi s.a.w. untuk menagih hutang kepada beliau dengan cara kasar, sehingga para sahabat berniat untuk “menanganinya”. Beliau bersabda, “Biarkan ia, sebab pemilik hak berhak untuk berbicara'. Lalu Nabi bersabda, “Berikanlah (bayarkanlah) kepada orang ini unta umur setahun seperti untanya (yang dihutang itu)'. Mereka menjawab, “Kami tidak mendapatkannya kecuali yang lebih tua.' Rasulullah kemudian bersabda: “Berikanlah kepadanya. Sesungguhnya orang yang paling baik di antara kalian adalah orang yang paling baik di dalam membayar.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Abu Dawud dari Jabir r.a.:",
+      "arab": "",
+      "terjemah": "“Dari Jabir bin Abdullah, ia berkata: Saya hendak berangkat ke Khaibar, maka saya mendatangi Nabi Shallallaahu 'alaihi wa Sallam lalu saya mengucapkan salam kepada beliau dan saya berkata: “Sesungguhnya saya hendak berangkat ke Khaibar ', maka beliau bersabda: Jika kamu telah sampai pada wakilku, maka ambillah darinya lima belas wasag (karung), jika ia meminta isyarat darimu, maka letakkanlah tanganmu pada pundaknya ”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim dari Busr bin Said r.a.: 126 Akad Wakalah bi al-Istitsmar",
+      "arab": "",
+      "terjemah": "“Diriwayatkan dari Busr bin Sa 'id bahwa Ibn Sa'diy al-Maliki, ia berkata: Umar bin Al-Khattab r.a. mempekerjakan saya untuk menghimpun sedekah — (zakat). Setelah saya selesai menjalankannya dan menyerahkan zakat kepadanya, Umar memerintahkan agar saya diberi imbalan (fee). Saya berkata: Saya bekerja hanya karena Allah dan upahku hanya dari Allah. '"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari Ibnu Umar r.a.:",
+      "arab": "",
+      "terjemah": "\"Dari Abdullah bin Umar Radhiyallahu 'anhuma ia berkata: Rasulullah s.a.w. bersabda: Berikanlah upah pekerja sebelum kering keringatnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari Amr bin Aufr.a.:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat yang diberlakukan di antara mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari dari Jabir bin Abdullah r.a.:",
+      "arab": "",
+      "terjemah": "“Dari Jabir bin 'Abdullah r.a. berkata, bahwa Nabi s.a.w. bersabda, “Seandainya tiba kepada kita harta dari negeri Bahrain aku pasti memberikan kepadamu sekian, sekian dan sekian'."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ahmad bin Hanbal dan Al-Baihagi dalam As-Sunan Al-Kubra, dari Ummi Kultsum binti Abu Salamah r.a.: kepadanya, \"Sesungguhnya aku telah memberikan hadiah aku tidak melihat Najasyi kecuali ia sudah meninggal, sementara hadiahku dikembalikan kepadaku. Jika benar hadiah tersebut kembali kepadaku, maka hadiah tersebut menjadi milikmu.\" Rawi",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Thabrani, dari Anas bin Malik r.a.:",
+      "arab": "",
+      "terjemah": "“Dari Anas bin Malik r.a. berkata: Rasulullah s.a.w. bersabda: Investasikanlah harta anak yatim sehingga tidak termakan oleh zakat.”"
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma' Ulama tentang dibolehkannya Akad Wakalah (Al-Mughni, Bab Wakalah, Jilid 5 hal. 74)",
+      "arab": "",
+      "terjemah": "“Ibnu Oudamah berkata: “dan Ummat (para ulama) telah berijma'"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Menghindarkan — mafsadat — (kerusakanfbahaya) — harus didahulukan atas mendatangkan kemaslahatan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah”."
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Setiap utang piutang yang mendatangkan manfaat (bagi yang berpiutang, mugridh) adalah riba, apabila dipersyaratkan (di awal) atau sudah menjadi kebiasaan.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Ibnu Gudamah dalam al-Mughni, juz 6, h. 468 dan 470: “Akad taukil (wakalah) boleh dilakukan, baik dengan imbalan maupun tanpa imbalan. Hal itu karena Nabi shallallahu “alaihi wa alihi wa sallam pernah mewakilkan kepada Unais untuk melaksanakan hukuman, kepada Urwah untuk membeli kambing, dan kepada Abu Rafi' untuk melakukan gabul nikah, (semuanya) tanpa memberikan imbalan. Nabi pernah juga mengutus para pegawainya untuk memungut sedekah (zakat) dan beliau memberikan imbalan kepada mereka.”",
+    "Pendapat Ibnu Gudamah dalam al-Mughni, juz 6, h. 468 dan 470: “(Jika) muwakkil mengizinkan wakil untuk mewakilkan (kepada orang lain), maka hal itu boleh, karena hal tersebut merupakan akad yang telah diizinkan kepada wakil: oleh karena itu, ia boleh melakukannya (mewakilkan kepada orang lain).”",
+    "Pendapat Imam al-Syaukani dalam Nail al-Authar, Juz. 4, h. 527, ketika menjelaskan hadis Busr bin Sa'id: “Hadis Busr bin Sa'id tersebut menunjukkan pula bahwa orang yang melakukan sesuatu dengan niat tabarru' (semata-mata mencari pahala, dalam hal ini menjadi wakil) boleh menerima imbalan.”",
+    "Pendapat Wahbah al-Zuhaili dalam al-Mu 'amalat al-Maliyyah al- Mu 'ashirah, h. 89 dan 4058: “Umat sepakat bahwa wakalah boleh dilakukan karena diperlukan. Wakalah sah dilakukan baik dengan imbalan maupun tanpa imbalan.”",
+    "Pendapat Wahbah al-Zuhaili dalam al-Mu 'amalat al-Maliyyah al- Mu 'ashirah, h. 89 dan 4058: “Wakalah sah dilakukan baik dengan imbalan maupun tanpa imbalan, hal itu karena Nabi shallallahu alaihi waalihi wasallam pernah mengutus para pegawainya untuk memungut sedekah (Gakat) dan beliau memberikan imbalan kepada mereka... Apabila wakalah dilakukan dengan memberikan imbalan maka hukumnya sama dengan hukum ijarah.”",
+    "Pendapat Ibnu Gayyim al-Jauziyyah dalam Ighatsah al-Lahafan min Masha 'id asy-Syaithan, Bairut-Dar al-Ma'rifah, cet ke-2, juz “Terdapat riwayat yang sahih dari Nabi s.a.w. yang menyatakan bahwa beliau mengaitkan (ta'lig) hibah dengan syarat. Hal ini dapat dilihat dalam hadis riwayat Jabir dimana Nabi s.a.w. mengatakan kepadanya: “Apabila harta jizyah dari Bahrain datang maka aku akan berikan kepadamu segini dan segini kemudian segini demikian sampai tiga kali raupan. Dan Abu Bakar ash-Shiddig melaksanakan pembagian tersebut setelah Rasulullah s.a.w. wafat. Jika dipertanyakan bahwa hal itu merupakan janji (wa 'd). Maka kami jawab, benar bahwa hibah yang dikaitkan dengan syarat adalah janji. Demikian juga dengan apa yang pernah dilakukan Nabi s.a.w. ketika mengirimkan hadiah kepada raja Najasyi berupa minyak misik, beliau berkata kepada Ummu Salamah ra: “Sungguh, aku telah memberikan hadiah kepada raja Najasyi berupa pakaian dan beberapa botol minyak misik. Namun sepertinya aku merasa raja Najasyi telah wafat dan aku juga merasa hadiahku akan dikembalikan. Maka jika hadiah itu dikembalikan kepadaku maka hadiah itu untukmu. Demikian hadis ini sebagaimana diriwayatkan Imam Ahmad. Maka pendapat yang benar adalah sahnya mengaitkan hibah dengan syarat berdasarkan dua hadis ini.”",
+    "Pendapat Jalaluddin as-Suyuthi dalam al-Asybah wa al-Nazha 'r, Bairut-Dar al-Kutub al-Ilmiyyah, h. 463: “Barang siapa yang sah melakukan sesuatu secara langsung maka sah mewakilkanya kepada pihak lain dan sah pula menjadi wakil dari pihak lain. Dan siapa saja yang tidak memenui kualifikasi ini maka ia tidak layak mewakilkan atau menjadi wakil”",
+    "Pendapat “Abd al-Malik al-Juwaini dalam Nihayah al-Mathlab fi Dirayah al-Madzhab, Jeddah-Dar al-Minhaj, cet ke-1, juz. VII, h. “Setiap orang yang mememiliki kewenangan melakukakan sesuatu secara langsung untuk dirinya dimana hal itu dapat digantikan maka dalam hal ini ia boleh mewakilkanya.”",
+    "Pendapat Ar-Rafi'i dalam Fath al- Aziz bi Syarh al-Wajiz, Bairut- Dar al-Fikr, juz XI, h. 15: “Disyaratkan pada muwakkil harus mampu melakukan secara langsung sesuatu yang diwakilkan, baik sesuatu itu menyangkut dengan hak kepemilikannya atau hak wilayah kepada pihak lain.”",
+    "Ketentuan AAOIFI dalam al-Ma'ayir al-Syar 'iyah (Shari'ah Standards), Mi 'yar (Standard) No. 46 tentang al-Wakalah bi al- Istitsmar, bagian pengertian al-wakalah bi al-istitsmar dan hukum syar inya: “Al-Wakalah bi al-Istitsmar hukumnya boleh dengan syarat sesuai dengan ketentuan-ketentuan syariah.”",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI pada hari Rabu, tanggal 03 Juli 2019 di Jakarta."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Wakalah adalah akad pemberian kuasa dari Muwakkil kepada Wakil untuk melakukan perbuatan hukum tertentu.",
+        "Wakalah bi al-Istitsmar adalah akad wakalah untuk menginvestasikan dan mengembangkan modal Muwakkil baik dengan imbalan (Wakalah bi al-Ujrah) maupun tanpa imbalan (Wakalah bi ghairi al-",
+        "Wakalah bi al-Ujrah adalah akad wakalah yang disertai dengan imbalan berupa ujrah (fee).",
+        "Wakalah bi al-Istitsmar al-Mugayyadah adalah akad Wakalah bi al- Istitsmar yang dibatasi jenis investasi, jangka waktu (waktu), tempat usaha dan/atau batasan",
+        "Wakalah bi al-Istitsmar al-Muthlagah adalah akad Wakalah bi al- Istitsmar yang tidak dibatasi jenis investasi, jangka waktu (waktu), tempat usaha dan/atau batasan lainnya, hanya dibatasi oleh kelaziman dan kebiasaan (urf) atau hal-hal lain yang mengandung kemaslahatan bagi",
+        "Muwakkil adalah pihak yang memberikan kuasa, baik berupa orang (Syakhshiyah thabi'iyah/natuurlijke persoon) maupun yang dipersamakan dengan orang, baik berbadan hukum maupun tidak berbadan hukum (Syakhshiyah i'tibariah/syakhshiyah hukmiyah/ rechtspersoon).",
+        "Wakil adalah pihak yang menerima kuasa, baik berupa orang (Syakhshiyah thabi'iyah/natuurlijke persoony maupun yang dipersamakan dengan orang, baik berbadan hukum maupun tidak berbadan hukum (Syakhshiyah i'tibariah/syakhshiyah hukmiyah/ rechtspersoon).",
+        "Ujrah adalah imbalan yang wajib dibayar atas jasa yang dilakukan oleh Wakil dalam Wakalah bi al-Ujrah.",
+        "Ra's Mal Wakalah bi al-Istitsmar adalah modal yang diinvestasikan dalam Wakalah bi al-Istitsmar.",
+        "Tagwim al-'Urudh adalah penaksiran barang yang menjadi Ra's Mal Wakalah bi al-Istitsmar untuk diketahui nilai atau harganya.",
+        "Profit Egualisation Reserve adalah dana cadangan yang dibentuk oleh Wakil yang berasal dari penyisihan selisih laba yang melebihi tingkat keuntungan yang diproyeksikan. :",
+        "Al-Ta'addi adalah melakukan suatu perbuatan yang tidak boleh/ seharusnya tidak dilakukan.",
+        "Al-Tagshir adalah tidak melakukan suatu perbuatan yang seharusnya dilakukan.",
+        "Mukhalafat al-Syuruth adalah menyalahi isi dan/atau substansi atau syarat-syarat yang disepakati dalam akad.",
+        "Wilayah Ashliyyah (Dzatiyah) adalah kewenangan yang timbul dari dirinya sendiri, tanpa adanya penunjukan dari pihak lain.",
+        "Wilayah Niyabiyyah (Muktasibah) adalah kewenangan yang timbul dari penunjukan pihak lain untuk mewakilinya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Akad Wakalah bi al-Istitsmar boleh dilakukan dengan syarat tunduk dan patuh pada ketentuan dan batasan yang terdapat dalam Fatwa ini dan Fatwa DSN-MUI No: 10/DSN-MUI/IV/2000 tentang Wakalah.",
+        "Akad Wakalah bi al-Istitsmar boleh dilakukan dengan syarat tunduk dan patuh",
+        "Dalam hal akad Wakalah bi al-Istitsmar dilakukan dengan Ujrah maka berlaku ketentuan akad Wakalah bi al-Ujrah sebagaimana diatur dalam Fatwa DSN-MUI No: 113/DSN-MUI/IX/2017 tentang Akad Wakalah bi Al-Ujrah.",
+        "Akad Wakalah bi al-Istitsmar, baik yang dilakukan dengan Ujrah maupun tanpa Ujrah, bersifat mengikat (lazim) jika disepakati adanya jangka waktu tertentu.",
+        "Dalam Akad Wakalah bi al-Istitsmar boleh disepakati bahwa apabila Wakil berhasil mendapatkan hasil investasi melebihi target keuntungan tertentu maka kelebihannya menjadi hak Wakil, baik sebagian atau seluruhnya.",
+        "Wakil tidak boleh mewakilkan kembali kepada pihak lain (tawkil al- wakil) kecuali mendapatkan izin dari"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Terkait Shighat",
+      "pengantar": null,
+      "butir": [
+        "Akad Wakalah bi al-Istitsmar harus dinyatakan secara tegas dan jelas serta dimengerti baik oleh Wakil maupun Muwakkil.",
+        "Akad Wakalah bi al-Istitsmar harus menunjuk pihak tertentu sebagai Wakil secara tegas dan jelas.",
+        "Akad Wakalah bi al-Istitsmar boleh dilakukan secara lisan, tertulis, dan perbuatan/tindakan, serta dapat dilakukan secara elektronik sesuai syariah dan peraturan perundang-undangan yang berlaku.",
+        "Akad Wakalah bi al-Istitsmar boleh dilakukan dengan mengkaitkan (ta 'lig) terhadap ketentuan tertentu maupun disandarkan pada waktu mendatang ataupun diberlakukan dengan syarat-syarat yang sesuai dengan prinsip syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Terkait Muwakhkil",
+      "pengantar": null,
+      "butir": [
+        "Muwakkil wajib memiliki kecakapan untuk melakukan perbuatan hukum dan tidak dilarang untuk melakukan investasi sesuai dengan syariah dan peraturan perundang-undangan yang berlaku.",
+        "Muwakkil wajib memiliki modal yang diserahterimakan kepada Wakil.",
+        "Muwakkil wajib memiliki kewenangan untuk memberikan kuasa kepada pihak lain dalam rangka melakukan investasi, baik kewenangan tersebut berbentuk Wilayah Ashliyyah maupun Wilayah Niyabiyyah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan Terkait Wakil",
+      "pengantar": null,
+      "butir": [
+        "Muwakkil wajib memiliki kecakapan untuk melakukan perbuatan hukum dan tidak dilarang untuk melakukan investasi sesuai dengan syariah dan peraturan perundang-undangan yang berlaku.",
+        "Wakil wajib memiliki kewenangan dan tidak dilarang untuk menerima kuasa dari pihak lain dalam rangka melakukan investasi sesuai dengan peraturan perundang-undangan yang berlaku.",
+        "Wakil wajib memiliki kemampuan untuk melakukan investasi."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Terkait Investasi (Istitsmar)",
+      "pengantar": null,
+      "butir": [
+        "Investasi yang dilakukan dalam Akad Wakalah bi al-Istitsmar harus sesuai dengan prinsip syariah.",
+        "Investasi dalam Akad Wakalah bi al-Istitsmar boleh dilakukan dengan Akad Mudharabah, Musyarakah, Ijarah, Bai ', atau akad lain yang sesuai dengan prinsip syariah.",
+        "Investasi dalam Akad Wakalah bi al-Istitsmar boleh dengan pembatasan (Wakalah bi al-Istitsmar Mugayyadah) maupun tanpa pembatasan (Wakalah bi al-Istitsmar Muthlagah).",
+        "Akad Wakalah bi al-Istitsmar Mugayyadah tidak dapat diubah batasan-batasannya secara sepihak."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Terkait Modal yang Diinvestasikan (Ra's Mal Wakalah",
+      "pengantar": null,
+      "butir": [
+        "bi al-Istitsmar)",
+        "Modal harus dapat diserahterimakan (al-taslim)y baik secara sekaligus (tunai) atau bertahap sesuai kesepakatan.",
+        "Modal pada dasarnya wajib dalam bentuk uang, namun boleh juga dalam bentuk barang atau kombinasi antara uang dan barang.",
+        "Dalam hal modal berbentuk barang, wajib dilakukan Tagwim al- 'Urudh pada saat",
+        "Modal wajib dijelaskan jumlah/nilai nominalnya.",
+        "Jenis mata uang yang digunakan sebagai modal wajib disepakati oleh para pihak (Muwakkil dan Wakil).",
+        "Jika Muwakkil menyertakan modal berupa mata uang yang berbeda, wajib dikonversi ke dalam mata uang yang disepakati sebagai modal pada saat akad.",
+        "Modal tidak boleh dalam bentuk piutang.",
+        "Wakil dapat memulai kegiatan investasi sebelum menerima modal dari Muwakkil apabila Muwakkil mengijinkannya, dengan cara: a. Berutang atas nama Muwakkil dalam hal investasi atau pembelian instrumen investasi dengan pembayaran secara tangguh. Dewan Syariah Nasional-Majelis Ulama Indonesia k 126 Akad Wakalah bi al-Istitsmar 13 b. Menalangi",
+        "Dalam hal Wakil memberikan talangan maka berlaku hukum gardh, yaitu tidak diperbolehkan adanya tambahan manfaat yang diperjanjikan untuk keuntungan Wakil karena pemberian talangan tersebut. Wakil hanya berhak atas imbalan karena posisinya sebagai Wakil yang tidak dikaitkan dengan besaran talangan.",
+        "Muwakkil bertanggung jawab atas segala biaya yang timbul terkait dengan kegiatan investasi yang diwakilkan, termasuk biaya pajak, pemeliharaan dan asuransi, jika ada. Muwakkil tidak boleh meminta Wakil untuk membayar biaya-biaya tersebut dari dananya sendiri, Muwakkil tidak boleh pula menunda pembayaran biaya-biaya tersebut dan membebankan biaya-biaya tersebut dari keuntungan investasi di masa mendatang.",
+        "Dalam hal Wakil berbentuk syakhshiyah i'tibariyah maka Wakil bertanggung jawab atas biaya-biaya operasional yang tidak terkait langsung dengan investasi, seperti biaya SDM dan fasilitas kantor.",
+        "Wakil wajib mengembalikan modal kepada Muwakkil pada saat Akad Wakalah Bi Al-Istitsmar berakhir dengan ketentuan sebagai berikut: a. Jika terdapat keuntungan maka Wakil wajib mengembalikan modal beserta keuntungannya, b. Jika terjadi kerugian maka Wakil wajib mengembalikan sisa modal."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Ketentuan Terkait Hasil dalam Akad Wakalah bi al-Istitsmar",
+      "pengantar": null,
+      "butir": [
+        "Hasil dalam Akad Wakalah bi al-Istitsmar dapat berupa pendapatan bagi hasil, margin ataupun fee/ujrah sesuai dengan akad yang digunakan dalam istitsmar (investasinya).",
+        "Seluruh hasil dalam Akad Wakalah bi al-Istitsmar baik berupa keuntungan maupun kerugian, menjadi hak/tanggungan Muwakkil, kecuali disepakati adanya batasan keuntungan untuk Muwakkil, di mana kelebihan dari keuntungan yang disepakati tersebut menjadi milik Wakil, baik sebagian maupun seluruhnya sebagai insentif (hafiz) atas kinerjanya.",
+        "Dengan izin dari Muwakkil, Wakil boleh membentuk cadangan (Profit Egualisation Reserve) dari sebagian keuntungan untuk memitigasi kemungkinan terjadinya risiko investasi.",
+        "Pada saat Akad Wakalah bi al-Istitsmar berakhir, saldo cadangan sebagaimana dimaksud pada angka 3 wajib dikembalikan ke Muwakkil tanpa mempengaruhi hak Wakil atas imbalan tetap dan/atau insentif atas kinerja yang menjadi haknya.",
+        "Dalam hal investasi dilakukan di Pasar Modal, maka berlaku ketentuan tentang Investasi di Pasar Modal yang tidak bertentangan dengan prinsip syariah sebagaimana tertuang dalam:\na. Fatwa DSN-MUI No: 20/DSN-MUI/IV/2001 tentang Pedoman Pelaksanaan Investasi Untuk Reksa Dana Syariah,\nb. Fatwa DSN-MUI No: 40/DSN-MUI/X/2003 tentang Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar Modal dan\nc. Fatwa DSN-MUI No: 80/DSN-MUI/II1/2011 tentang Penerapan Prinsip Syariah Dalam Mekanisme Perdagangan Efek Bersifat Ekuitas di Pasar Reguler Bursa Efek serta\nd. Fatwa-Fatwa DSN-MUI lainnya yang terkait dengan investasi."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesembilan",
+      "judul": "Ketentuan Terkait Jaminan Wakil dalam Investasi",
+      "pengantar": null,
+      "butir": [
+        "Wakil tidak wajib menanggung risiko atas kerugian investasi yang timbul karena perbuatan yang dilakukannya dalam rangka menjalankan Akad Wakalah bi al-Istitsmar, kecuali karena al-ta'addi, al-tagshir, dan/atau mukhalafat al-syuruth.",
+        "Muwakkil tidak boleh meminta Wakil untuk menjamin pengembalian modal.",
+        "Wakil boleh menjamin pengembalian modal atas kehendaknya sendiri tanpa permintaan dari Muwakkil.",
+        "Muwakkil boleh meminta pihak ketiga untuk menjamin pengembalian modal."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesepuluh",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) dan Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dan akan disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan. Ditetapkandi — : Jakarta Pada Tanggal — : 29 Syawwal 1440 H 03 Juli 2019 M DEWAN SYARIAH NASIONAL-MAJELIS ULAMA INDON Ketu ekretaris, 2 PROF. DR. K.H. MA'RUF AMIN DR. H.A ABBAS, MM, M.AG"
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) dan Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/open?id=1nRrj1lmJqUySMMu89dqQFbz7v142rpwD",
+    "sha256": "ddf0c33a905cfe20f99b0950081b8be2715ad7abd37c6ca839340a62692b09aa",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 0.9922,
+      "skor_glosarium_sesudah": 0.9954,
+      "butir_diselaraskan": 47,
+      "butir_dipertahankan_teks_lama": 14,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

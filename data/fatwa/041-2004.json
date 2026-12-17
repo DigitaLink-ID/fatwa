@@ -1,0 +1,155 @@
+{
+  "lembaga": "DSN",
+  "id": "041-2004",
+  "nomor": "41/DSN-MUI/III/2004",
+  "tema": null,
+  "judul": "Obligasi Syari’ah Ijarah",
+  "tanggal_masehi": "2004-03-04",
+  "tanggal_hijriah": "12 Muharram 1425 H",
+  "industri": [
+    "pasar-modal"
+  ],
+  "akad": [
+    "ijarah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Obligasi Syariah yang telah diterbitkan melalui fatwa DSN-MUI adalah Obligasi Syariah Mudharabah, sehingga belum dapat mengakomodasi kebutuhan masyarakat terhadap Obligasi Syariah yang lainnya;",
+    "bahwa dewasa ini dibutuhkan instrumen obligasi berdasarkan prinsip Syariah untuk membiayai transaksi sewa-menyewa, sehingga diperlukan fatwa tentang Obligasi Syariah Ijarah;",
+    "bahwa agar Obligasi Syariah Ijarah dapat diterbitkan, maka Dewan Syariah Nasional memandang perlu menetapkan fatwa mengenai hal tersebut untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]:1:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ … (المائدة: 1)",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\" (QS. al-Ma'idah [5]: 1)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 233:",
+      "arab": "... وَإِنْ أَرَدْتُمْ أَنْ تَسْتَرْضِعُوْا أَوْلاَدَكُمْ فَلاَ جُنَاحَ عَلَيْكُمْ إِذَا سَلَّمْتُمْ مَاآتَيْتُمْ بِالْمَعْرُوْفِ، وَاتَّقُوا اللهَ، وَاعْلَمُوْا أَنَّ اللهَ بِمَاتَعْمَلُوْنَ بَصِيْرٌ.",
+      "terjemah": "\"… Dan jika kamu ingin anakmu disusukan oleh orang lain, tidak dosa bagimu apabila kamu memberikan pembayaran menurut yang patut. Bertaqwalah kepada Allah; dan ketahuilah bahwa Allah Maha Melihat apa yang kamu kerjakan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Qashash [28]: 26:",
+      "arab": "قَالَتْ إِحْدَاهُمَا يَآأَبَتِ اسْتَأْجِرْهُ، إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِيْنُ.",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata, 'Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Qudsi riwayat Muslim dari Abu Hurairah:",
+      "arab": "قَالَ اللهُ عَزَّ وَجَلَّ: ثَلاَثَةٌ أَنَا خَصْمُهُمْ يَوْمَ الْقِيَامَةِ: رَجُلٌ أَعْطَى بِيْ (أي حَلَفَ بِاسْمِيْ) ثُمَّ غَدَرَ، وَرَجُلٌ بَاعَ حُرًّا فَأَكَلَ ثَمَنَهُ، وَرَجُلٌ اسْتَأْجَرَ أَجِيْرًا فَاسْتَوْفَى مِنْهُ وَلَمْ يُعْطِهِ أَجْرَهُ (رواه مسلم)",
+      "terjemah": "Allah Subhanahu wa Ta'ala berfirman: \"Ada tiga kelompok yang Aku menjadi musuh mereka pada Hari Kiamat nanti. Pertama, orang yang bersumpah atas nama-Ku lalu ia mengkhianatinya. Kedua, orang yang menjual orang merdeka (bukan budak belian), lalu ia memakan (mengambil) keuntungannya. Ketiga, orang yang memperkerjakan seseorang, lalu pekerja itu memenuhi kewajibannya, sedangkan orang itu tidak membayarkan upahnya.\" (HR. Muslim)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Riwayat Ibn Majah dari Ibnu Umar, bahwa Nabi bersabda:",
+      "arab": "أَعْطُوا اْلأَجِيْرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ .",
+      "terjemah": "\"Berikanlah upah pekerja sebelum keringatnya kering.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukan-lah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Abu Daud dari Sa`d Ibn Abi Waqqash, ia berkata:",
+      "arab": "كُنَّا نُكْرِي اْلأَرْضَ بِمَا عَلَى السَّوَاقِي مِنَ الزَّرْعِ وَمَا سَعِدَ بِالْمَاءِ مِنْهَا، فَنَهَانَا رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ عَنْ ذَلِكَ وَأَمَرَنَا أَنْ نُكْرِيَهَا بِذَهَبٍ أَوْ فِضَّةٍ.",
+      "terjemah": "\"Kami pernah menyewakan tanah dengan (bayaran) hasil pertaniannya; maka, Rasulullah melarang kami melakukan hal tersebut dan memerintahkan agar kami menyewakannya dengan emas atau perak.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma’ ulama tentang kebolehan melakukan akad sewa menyewa (Al-Fiqh al-Islami wa Adillatuh, Dr. Wahbah al-Zuhaili).",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا\nأَيْنَمَا وُجِدَتِ الْمَصْلَحَةُ فَثَمَّ حُكْمُ اللهِ.",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\"\n\"Di mana terdapat kemaslahatan, di sana terdapat hukum Allah.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama, antara lain:\na. Imam al-Syairazi, al-Muhadzdzab,juz I, Kitab al-Ijarah, hal. 394: يَجُوْزُ عَقْدُ اْلإِجَارَةِ عَلَى الْمَنَافِعِ الْمُبَاحَةِ ... وَلأَنَّ الْحَاجَةَ إِلَى الْمَنَافِعِ كَالْحَاجَةِ إِلَى اْلأَعْيَانِ، فَلَمَّا جَازَ عَقْدُ الْبَيْعِ عَلَى اْلأَعْيَانِ وَجَبَ أَنْ يَجُوْزَ عَقْدُ اْلإِجَارَةِ عَلَى الْمَنَافِعِ. \"Boleh melakukan akad ijarah (sewa menyewa) atas manfaat yang dibolehkan… karena keperluan terhadap manfaat sama dengan keperluan terhadap benda. Oleh karena akad jual beli atas benda dibolehkan, maka sudah seharusnya boleh pula akad ijarah atas manfaat.\"\nb. Ibnu Qudamah, al-Mughni, juz VIII, hal. 7: فَهِيَ (الإِجَارَةُ) بَيْعُ الْمَنَافِعِ، وَالْمَنَافِعُ بِمَنْزِلَةِ اْلأَعْيَانِ. \"Ijarah adalah jual beli manfaat; dan manfaat berkedudukan sama dengan benda.\"\nc. Ibnu Qudamah, al-Mughni, juz VIII, hal. 54: وَيَجُوْزُ لِلْمُسْتَأْجِرِ أَنْ يُؤَجِّرَ الْعَيْنَ الْمُسْتَأْجَرَةَ إِذَا قَبَضَهَا \"Penyewa boleh menyewakan benda yang disewa jika ia telah menerima benda tersebut.\"\nd. Imam al-Nawawi, al-Majmu’ Syarah al-Muhadzdzab, juz XV, hal. 308; al-Syarbini, Mughni al-Muhtaj, juz II, hal. 332; al-Dimyathi, I’anah al-Thalibin,juz III, hal. 108: ... وَأَنَّ الْحَاجَةَ إِلَيْهَا [الإجارة] دَاعِيَةٌ؛ فَلَيْسَ لِكُلِّ وَاحِدٍ مَرْكُوْبٌ وَمَسْكَنٌ وَخَادِمٌ فَجُوِّزَتْ لِذلِكَ كَمَا جُوِّزَتْ بَيْعُ اْلأَعْيَانِ. \"… kebutuhan orang mendorong adanya akad ijarah (sewa menyewa), sebab tidak setiap orang memiliki kendaraan, tempat tinggal dan pelayan (pekerja). Oleh karena itu, ijarah dibolehkan sebagaimana dibolehkan juga menjual benda.\"\ne. Imam al-Nawawi, al-Majmu’ Syarah al-Muhadzdzab, juz XV, hal. 383: أَمَّا إِذَا أَرَادَ الْمُسْتَأْجِرُ أَنْ يُؤَجِّرَهَا (الْعَيْنَ الْمُسْتَأْجَرَةَ) آخَرَ قَبْلَ الْقَبْضِ، فَفِيْ جَوَازِ اْلإِجَارَةِ ثَلاَثَةُ أَوْجُهٍ: (أَحَدُهَا) أَنَّهَا غَيْرُ جَائِزَةٍ، كَمَا فِي الْمَبِيْعِ، لاَيَجُوْزُ بَيْعُ الْمَبِيْعِ قَبْلَ الْقَبْضِ، وَاْلإِجَارَةُ كَمَا تَقَدَّمَ كَالْبَيْعِ، (وَالثَّانِيْ) أَنَّ اْلإِجَارَةَ جَائِزَةٌ، لأَنَّ الْمَعْقُوْدَ عَلَيْهِ هُوَ الْمَنْفَعَةُ، وَالْمَنْفَعَةُ لاَتَصِيْرُ مَقْبُوْضَةً بقَبْضِ الْمُؤَجِّرِ لِلْعَيْنِ، فَلَمْ يُؤَثِّرْ فِي الْمَنْفَعَةِ قَبْضُ الْعَيْنِ. (وَالثَّالِثُ) يَجُوْزُ إِجَارَتُهَا مِنَ الْمُؤَجِّرِ، لأنَّهَا فِيْ قَبْضَتِهِ، وَلاَ تَجُوْزُ فِيْ غَيْرِ الْمُؤَجِّرِ، لأنَّهَا لَيْسَتْ فِيْ قَبْضَتِهِ. \"Jika penyewa bermaksud menyewakan benda yang disewa kepada pihak lain sebelum benda itu diterima, maka mengenai kebolehan penyewaan (kedua) tersebut terdapat tiga pendapat. - Pertama, tidak boleh, sebagaimana halnya benda yang dibeli; artinya, tidak boleh menjual benda yang dibeli sebelum diterima; sedangkan ijarah (sewa menyewa) sama dengan jual beli (bai') sebagaimana keterangan terdahulu. - Kedua, penyewaan (kedua oleh penyewa) hukumnya boleh (sah), karena obyek ijarah adalah manfaat; sedangkan manfaat tidak dipandang telah diterima hanya dengan pemberi sewa telah menyerahkan benda yang disewakannya. Oleh karena itu, penyerahan benda tidak menimbulkan pengaruh hukum terhadap manfaat. - Ketiga, boleh hukumnya menyewakan benda yang disewa tersebut kepada pemberi sewa (pertama), karena benda itu berada pada tangannya; namun tidak boleh menyewakannya kepada selain pemberi sewa (orang lain), karena benda itu tidak berada pada tangannya.\"\nf. Ibnu Qudamah, Al-Mughni,juz VIII, hal. 56: وَيَجُوْزُ لِلْمُسْتَأْجِرِ إِجَارَةُ الْعَيْنِ بِمِثْلِ اْلأَجْرِ وَزِيَادَةٍ. نَصَّ عَلَيْهِ أَحْمَدُ. وَرُوِيَ ذلِكَ عَنْ عَطَاءٍ، وَالْحَسَنِ وَالزُّهْرِيِّ. وَبِهِ قَالَ الشَّافِعِيُّ، وَأَبُوْ ثَوْرٍ وَابْنُ الْمُنْذِرِ. \"Penyewa boleh menyewakan benda yang disewanya dengan sejumlah bayaran (sewa) yang sama atau lebih tinggi. Hal tersebut telah ditegaskan oleh Imam Ahmad. Pendapat yang sama dikemukakan pula 'Atha', al-Hasan, dan al-Zuhri; demikian juga dikemukakan oleh Iman Syafi'i, Abu Tsaur dan Ibn al-Munzir.\"\ng. Ibnu Qudamah, al-Mughni, juz VIII, hal. 113: وَالْعَيْنُ الْمُسْتَأْجَرَةٌ أَمَانَةٌ فِيْ يَدِ الْمُسْتَأْجِرِ، إِنْ تَلِفَتْ بِغَيْرِ تَفْرِيْطٍ لَمْ يَضْمَنْهَا. \"Benda yang disewa adalah amanah di tangan penyewa; jika rusak bukan disebabkan kelalaian, penyewa tidak diminta harus bertanggung jawab (mengganti).\"\nh. Al-Sayyid Sabiq dalam Fiqh al-Sunnah(Beirut: Dar al-Fikr, 1983), Juz 3, Cet. Ke-4, hal. 208, وَيَجُوْزُ لِلْمُسْتَأْجِرِ أَنْ يُؤَجِّرَ الْعَيْنَ الْمُسْتَأْجَرَةَ ... وَيَجُوْزُ لَهُ أَنَ يُؤَجِّرَ الْعَيْنَ الْمُسْتَأْجَرَةَ إِذَا قَبَضَهَا بِمِثْلِ مَا أَجَرَهَا بِهِ أَوْ أَزْيَدَ أَوْ أَقَلَّ. \"Penyewa (musta'jir) boleh menyewakan barang sewaan …. Ia (penyewa) boleh pula menyewakan kembali dengan harga yang sama pada saat ia menyewa, lebih banyak atau lebih sedikit.\"\ni. Wahbah al-Zuhaili, al-Fiqh al-Islami wa Adillatuhu,Cet.4 Juz 5; hal. 3842: إِذَا اسْتَأْجَرَ شَخْصٌ دَارًا أَوْ حَانُوْتًا أَوْنَحْوَهُمَا مِنَ الْمَنَازِلِ فَلَهُ اْلاِنْتِفَاعُ بِهَا حَيْثُ شَاءَ مِنَ السُّكْنَى بِنَفْسِهِ أَوْ إِسْكَانِ غَيْرِهِ بِاْلإِجَارَةِ أَمْ بِاْلإِعَارَةِ، وَلَهُ أَنْ يَضَعَ فِيْهِ مَتَاعَ غَيْرِهِ. \"Jika seseorang menyewa rumah, toko atau tempat lainnya, ia boleh memanfaatkannya sesuai dengan kehendaknya, baik ditempati sendiri atau dengan menempatkan orang lain ke dalamnya melalui akad sewa menyewa atau dengan cara meminjamkan; ia (penyewa) boleh juga menaruh (memasukkan) benda orang lain di dalam tempat tersebut.\"\nj. Dr. Ali Muhyiddin Ali al-Qarahdaghi, Buhuts fi al-Iqtishad al-Islami, hal. 352-353: وَيُمْكِنُ كَذلِكَ إِصْدَارُ صُكُوْكٍ لِلإِجَارَةِ الْعَادِيَةِ (أي غَيْرِ مُنْتَهِيَةٍ بِالتَّمْلِيْكِ)، سَوَاءٌ كَانَتْ إِجَارَةَ اْلأَعْيَانِ مَنْقُوْلَةً أَوْ غَيْرَ مَنْقُوْلَةٍ أَمْ إِجَارَةً عَلَى اْلأَعْمَالِ. \"Demikian pula dimungkinkan penerbitan Obligasi Ijarah biasa (bukan Ijarah Muntahiya bit Tamlik), baik ijarah atas barang (a'yan), bergerak maupun tidak bergerak, ataupun ijarah atas jasa tenaga kerja.\"\nk. Ibnu Qudamah, al-Mughni, juz V, hal. 173: وَإِنِ اشْتَرَى أَحَدُ الشَّرِيْكَيْنِ حِصَّةَ شَرِيْكِهِ مِنْهُ جَازَ، ِلأَنَّهُ يَشْتَرِيْ مِلْكَ غَيْرِهِ (المغني لابن قدامة، بيروت: دار الفكر، د س؛ ج 5، ص 173) \"Jika salah seorang dari dua orang berserikat membeli porsi mitra serikatnya, hukumnya boleh, karena ia membeli milik pihak lain.\"\nl. Al-Dimyathi, I’anah al-Thalibin, juz III, hal. 9: وَلاَ يَبِيْعُ الْوَكِيْلُ لِنَفْسِهِ وَمُوَلِّيهِ وَإِنْ أَذِنَ لَهُ فِيْ ذلِكَ وَقَدَّرَ لَهُ الثَّمَنَ، خَلاَفًا لاِبْنِ الرِّفْعَةِ ... (قوله خلافا لابن الرفعة) أي فِيْ تَجْوِيْزِهِ لِنَفْسِهِ وَمُوَلِّيْهِ ... وَكَتَبَ السَّيِّدُ عُمرُ الْبَصْرِيُّ مَا نَصُّهُ: قَوْلُهُ خَلاَفًا لاِبْنِ الرِّفْعَةِ إلخ كَلاَمُ ابْنِ الرِّفْعَةِ وَجِيْهٌ جِدًّا مِنْ حَيْثُ الْمَعْنَى، لكِنْ تَرْجِيْحُهُمْ مَنْعَ تَوْكِيْلِهِ لِلْهِبَةِ مِنْ نَفْسِه يَرُدُّه مِنْ حَيْثُ النَقْلُ (إعانة الطالبين، 3، ص 9) \"Wakil tidak boleh menjual kepada dirinya sendiri dan kepada orang yang ada di bawah pengampuannya, walaupun hal itu telah diizinkan dan telah pula ditentukan harganya. Hal ini berbeda dengan pendapat Ibnu Rif'ah; maksudnya, menurut Ibnu Rif'ah, wakil boleh menjual kepada dirinya sendiri dan kepada orang yang ada di bawah pengampuannya ... Sayyid Umar al-Bashri menulis sebagai berikut: \"Pendapat Ibnu Rif'ah tersebut adalah pendapat yang sangat berbobot dan mempunyai landasan hukum, dilihat dari sudut makna (semangat hukum). Hanya saja, dilihat dari sisi naql, pendapat jumhur --yang memandang kuat bahwa wakil (dalam hibah) tidak boleh memberikan (hibah) kepada diri sendiri-- menolak pendapat Ibnu Rif'ah tersebut.\"\"\nm. Wahbah al-Zuhaili, al-Fiqh al-Islami wa Adillatuhu, juz V, hal. 4094: وَرُوِيَ عَنِ اْلإِمَامِ مَالِكٍ أَنَّهُ يَجُوْزُ لِلْوَكِيْلِ أَنْ يَشْتَرِيَ الشَّيْءَ لِنَفْسِهِ ... وَبِهِ يَتَبَيَّنُ أنَّ الْحَنَفِيَّةَ لاَ يُجِيْزُوْنَ مُطْلَقًا بَيْعَ الْوَكِيْلِ لِنَفْسِهِ، وَأَمَّا الْجُمْهُوْرُ فَلاَ يُجِيْزُوْنَ هذَا الْبَيْعَ إلاّ إِنْ أَذِنَ لَهُ الْمُوَكِّلُ بِالْبَيْعِ (وهبة، ج 5، ص 4097) \"Diriwayatkan dari Imam Malik bahwa wakil tidak boleh membeli sesuatu untuk dirinya. Dengan demikian, nampak jelas bahwa ulama mazhab Hanafi secara mutlak tidak membolehklan wakil melakukan penjualan untuk (kepada) diri sendiri. Sementara itu, jumhur (mayoritas ulama) tidak membolehkan cara penjualan tersebut kecuali pihak yang mewakilkan mengizinkan penjualan kepada diri sendiri.\"\nn. Munzir Qahf, Mu’alajah al-‘Ajz fi al-Mizaniyyah al-‘Ammah fi al-Nizham al-Islami,h. 14 dan 16: وَيُمْكِنُ إِصْدارُ صُكُوْكِ إِجَارةٍ لِقَاءَ أصُوْلٍ ثَابِتَةٍ مَوْجُوْدَةٍ فِعْلاً، يَتِمُّ تَمْلِيْكُهَا لِحَامِلِي الصُّكُوْكِ، وَاسْتِئْجَارُهَا مِنْهُمْ، كَمَا يُمْكِنُ صُدُوْرُهَا لِقَاءَ أصُوْلٍ ثَابِتَةٍ، تَقُوْمُ الْحُكُوْمَةُ بِشِرَائِهَا وَكَالةً عَنْ حَمَلَةِ الصُّكُوْكِ، ثُمَّ اسْتِئْجَارِهَا بَعْدَ ذلِكَ مِنْهُمْ. (منذر قحف، معالجة العجز في الميزانية العامة في النظام الإسلامي، ص 14) أمَّا إِذَا كَانَ عَرْضُ صُكُوْكِ اْلإِجَارَةِ لِلْجُمْهُوْرِ مِنْ أَجْلِ حَدِيْقَةٍ عَامَّةٍ لَمْ تَكُنْ مَوْجُوْدَةً مِنْ قَبْلُ، فَإِنَّ الْحُكُوْمَةَ لاَ تَسْتَطِيْعُ أَنْ تَسْتَعْمِلَ الْحَصيْلَةَ فِيْ غَيْرِ بِنَاءِ الْحَدِيْقَةِ، لأَنَّهَا إِنَّمَا تَتَصَرَّفُ بِالْمَالِ تَصَرُّفَ الْوَكِيْلِ عَنْ مَالِكِهِ، (ص 16) \"Penerbitan shukuk (obligasi) ijarah dapat dilakukan terhadap (untuk) aktiva (asset) tetap yang telah ada. Kepemilikan aktiva tersebut beralih ke pemegang shukuk; dan (karena itu), penyewaan dilakukan dari mereka. Demikian juga, shukuk ijarah dapat diterbitkan terhadap (untuk) aktiva tetap di mana pemerintah membeli aktiva tersebut sebagai wakil dari pemegang shukuk, kemudian menyewanya dari mereka. Jika shukuk ijarah ditawarkan kepada publik untuk kepentingan taman umum yang belum ada (belum dibangun), maka pemerintah tidak dapat menggunakan dana terkumpul untuk selain pembangunan taman. Hal itu karena pemerintah hanya dalam penggunaan dana tersebut hanya berstatus sebagai wakil dari pemiliknya.\"",
+    "Fatwa DSN-MUI nomor 9/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah; Fatwa DSN-MUI nomor 10/DSN-MUI/IV/2000 tentang Wakalah; Fatwa DSN-MUI nomor 29/DSN-MUI/VI/2002 tentang PRKS; Fatwa DSN-MUI nomor 32/DSN-MUI/IX/2002 tentang Obligasi Syariah; Fatwa DSN-MUI nomor 40/DSN-MUI/X/2003 tentang Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar Modal;",
+    "Pendapat Rapat Pleno Dewan Syariah Nasional MUI tanggal 12 Muharram 1425/4 Maret 2004;",
+    "Surat dari PT. Mandiri Sekuritas No.062/MS/DIR/II/04 perihal permohonan Fatwa Obligasi Syariah Ijarah."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Obligasi Syariah adalah suatu surat berharga jangka panjang berdasarkan prinsip syariah yang dikeluarkan oleh Emiten kepada pemegang obligasi syariah yang mewajibkan emiten untuk membayar pendapatan kepada pemegang obligasi syariah berupa bagi hasil/marjin/fee serta membayar kembali dana obligasi pada saat jatuh tempo.",
+        "Obligasi Syariah Ijarah adalah Obligasi Syariah berdasarkan akad Ijarah dengan memperhatikan substansi Fatwa Dewan Syariah Nasional MUI No. 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah.",
+        "Pemegang Obligasi Syariah Ijarah (OSI) dapat bertindak sebagai Musta'jir (penyewa) dan dapat pula bertindak sebagai Mu'jir (pemberi sewa).",
+        "Emiten dalam kedudukannya sebagai wakil Pemegang OSI dapat menyewa ataupun menyewakan kepada pihak lain dan dapat pula bertindak sebagai penyewa."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Khusus",
+      "butir": [
+        "Akad yang digunakan dalam Obligasi Syariah Ijarah adalah Ijarah dengan memperhatikan substansi Fatwa DSN-MUI nomor 9/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah, terutama mengenai rukun dan syarat akad.",
+        "Obyek Ijarah harus berupa manfaat yang dibolehkan.",
+        "Jenis usaha yang dilakukan Emiten tidak boleh bertentangan dengan syariah dengan memperhatikan substansi Fatwa DSN-MUI nomor 20/DSN-MUI/IX/2000 tentang Pedoman Pelaksanaan Investasi untuk Reksadana Syariah dan nomor 40/DSN-MUI/X/2003 tentang Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar Modal.",
+        "Emiten dalam kedudukannya sebagai penerbit obligasi dapat mengeluarkan OSI, baik untuk asset yang telah ada maupun asset yang akan diadakan untuk disewakan.",
+        "Pemegang OSI sebagai pemilik aset (a’yan) atau manfaat (manafi’) dalam menyewakan (ijarah) asset atau manfaat yang menjadi haknya kepada pihak lain dilakukan melalui Emiten sebagai wakil.",
+        "Emiten yang bertindak sebagai wakil dari Pemegang OSI dapat menyewa untuk dirinya sendiri atau menyewakan kepada pihak lain.",
+        "Dalam hal Emiten bertindak sebagai penyewa untuk dirinya sendiri, maka Emiten wajib membayar sewa dalam jumlah dan waktu yang disepakati sebagai imbalan (‘iwadh ma’lum) sebagaimana jika penyewaan dilakukan kepada pihak lain.",
+        "Pengawasan aspek syariah dilakukan oleh Dewan Pengawas Syariah atau Tim Ahli Syariah yang ditunjuk oleh Dewan Syariah Nasional MUI, sejak proses emisi Obligasi Syariah Ijarah dimulai.",
+        "Kepemilikan Obligasi Syariah Ijarah dapat dialihkan kepada pihak lain, selama disepakati dalam akad."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiaannya dilakukan melalui Badan Arbitrasi Syariah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "butir": [
+        "Ketentuan Penutup Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan, jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiaannya dilakukan melalui Badan Arbitrasi Syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzc080SF85YzlkcTg/view?usp=sharing&#038;resourcekey=0-3Yq9oVfJOnvQO9geWKeNdA",
+    "sha256": "4e4769d203871bff0773452575899ef28c14407e4bd95cafbc20e3a9d96380b2",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/obligasi-syariah-ijarah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

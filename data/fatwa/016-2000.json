@@ -1,0 +1,98 @@
+{
+  "lembaga": "DSN",
+  "id": "016-2000",
+  "nomor": "16/DSN-MUI/IX/2000",
+  "tema": null,
+  "judul": "Diskon dalam Murabahah",
+  "tanggal_masehi": "2000-09-16",
+  "tanggal_hijriah": "17 Jumadil Akhir 1421 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "murabahah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu prinsip dasar dalam murabahah adalah penjualan suatu barang kepada pembeli dengan harga (tsaman) pembelian dan biaya yang diperlukan ditambah keuntungan sesuai dengan kesepakatan;",
+    "bahwa penjual (Lembaga Keuangan Syari'ah, LKS) terkadang memperoleh potongan harga (diskon) dari penjual pertama (supplier);",
+    "bahwa dengan adanya diskon timbul permasalahan: apakah diskon tersebut menjadi hak penjual (LKS) sehingga harga penjualan kepada pembeli (nasabah) menggunakan harga sebelum diskon, ataukah merupakan hak pembeli (nasabah) sehingga harga penjualan kepada pembeli (nasabah) menggunakan harga setelah diskon.",
+    "bahwa untuk mendapat kepastian hukum, sesuai dengan prinsip syari'ah Islam, tentang status diskon dalam transaksi murabahah tersebut, DSN memandang perlu menetapkan fatwa tentang potongan harga (diskon) dalam murabahah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu….\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.\nأَيْنَمَا وُجِدَتِ الْمَصْلَحَةُ فَثَمَّ حُكْمُ اللهِ.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”\n\"Di mana terdapat kemaslahatan, di sana terdapat hukum Allah.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional bersama dengan Dewan Standar Akuntansi Keuangan Ikatan Akuntan Indonesia pada hari Sabtu, tanggal 7 Rabi'ul Awwal 1421 H./10 Juni 2000.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Sabtu, 17 Jumadil Akhir 1421 H./16 September 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Harga (tsaman) dalam jual beli adalah suatu jumlah yang disepakati oleh kedua belah pihak, baik sama dengan nilai (qîmah) benda yang menjadi obyek jual beli, lebih tinggi maupun lebih rendah.",
+        "Harga dalam jual beli murabahah adalah harga beli dan biaya yang diperlukan ditambah keuntungan sesuai dengan kesepakatan.",
+        "Jika dalam jual beli murabahah LKS mendapat diskon dari supplier, harga sebenarnya adalah harga setelah diskon; karena itu, diskon adalah hak nasabah.",
+        "Jika pemberian diskon terjadi setelah akad, pembagian diskon tersebut dilakukan berdasarkan perjanjian (persetujuan) yang dimuat dalam akad.",
+        "Dalam akad, pembagian diskon setelah akad hendaklah diperjanjikan dan ditandatangani."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyele-saiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyele-saiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzMEhLMWVSaEkyb2s/view?usp=sharing&#038;resourcekey=0-2VtFq045KVQz0OFphowcig",
+    "sha256": "a220aaa638f755b8dd4a693c591fc6b60b57fbdc8809159a7b7b6c197179bc33",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/diskon-dalam-murabahah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

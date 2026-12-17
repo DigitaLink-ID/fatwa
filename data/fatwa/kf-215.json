@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-215",
+  "nomor": "FATWA MUI TAHUN 1980",
+  "tema": "Aqidah dan Aliran Keagamaan",
+  "judul": "Pendangkalan Agama dan Penyalahgunaan Dalil",
+  "tanggal_masehi": "1980-06-01",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/215/04.-Pendangkalan-Agama-dan-Penyalahgunaan-Dalil.pdf",
+    "sha256": "d37d19b5677cf79895168ac16498bd972b710d88fe3ddedadbc325a5d5a8b837",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n\n\n                                4\n            Pendangkalan Agama dan\n              Penyalahgunaan Dalil\n\n\n\n\n      Majelis Ulama Indonesia dalam Musyawarah Nasional II tanggal\n11 - 17 Rajab 1400 H. bertepatan dengan tanggal 26 Mei - 1 Juni 1980\nM.\n                         MEMUTUSKAN\n\nMemfatwakan:\n     Setiap usaha pendangkalan agama dan penyalahgunaan dalil-dalil\nadalah merusak kemurnian dan kemantapan hidup beragama. Oleh\nkarena itu, Majelis Ulama Indonesia bertekad menanganinya secara\nserius dan terus menerus.\n\n\n                               Ditetapkan : Jakarta, 17 Rajab 1400 H\n                                                       1 Juni 1980 M\n\n\n                      DEWAN PIMPINAN/\n                   MUSYAWARAH NASIONAL II\n                   MAJELIS ULAMA INDONESIA\n\n        Ketua Umum                                Sekretaris\n\n             ttd                                      ttd\n\n    Prof. Dr. HAMKA                           Drs. H. Kafrawi\n\n\n\n\n                                                                   43\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

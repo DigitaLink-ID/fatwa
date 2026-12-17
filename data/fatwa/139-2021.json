@@ -1,0 +1,276 @@
+{
+  "lembaga": "DSN",
+  "id": "139-2021",
+  "nomor": "139/DSN-MUI/VIII/2021",
+  "tema": null,
+  "judul": "Pemasaran Produk Asuransi Berdasarkan Prinsip Syariah",
+  "tanggal_masehi": "2021-08-24",
+  "tanggal_hijriah": "15 Muharram 1443 H",
+  "industri": [
+    "asuransi",
+    "bisnis-riil"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "ijarah",
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa saluran pemasaran produk asuransi semakin beragam dan kompleks yang memerlukan kejelasan hukumnya dari segi syariah,",
+    "bahwa berdasarkan pertimbangan sebagaimana dikemukakan dalam huruf a, DSN-MUI memandang perlu menetapkan fatwa tentang pemasaran produk asuransi berdasarkan prinsip syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Tunaikanlah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra” (17): 34:",
+      "arab": "",
+      "terjemah": "Dan tunaikanlah janji-janji itu, karena janji itu pasti diminta pertanggungjawabannya...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "Allah telah menghalalkan jual beli dan mengharamkan riba...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 27:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Bertakwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa” (4): 48:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya, dan (menyuruh kamu) apabila menetapkan hukum di antara manusia supaya kamu menetapkan dengan adil. Sesungguhnya Allah memberi pengajaran yang sebaik-baiknya kepadamu. Sesungguhnya Allah adalah Maha Mendengar lagi Maha Melihat.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 283:",
+      "arab": "",
+      "terjemah": "“...Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah, Tuhannya...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kamu saling memakan (mengambil) harta sesamamu dengan jalan yang batil (tidak benar), kecuali dengan jalan perniagaan yang berlaku atas dasar suka sama suka di antara kamu....”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! Jadikanlah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang engkau ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 72:",
+      "arab": "",
+      "terjemah": "“Penyeru-penyeru itu berkata: “Kami kehilangan piala raja, dan siapa yang dapat mengembalikannya, akan memperoleh (bahan makanan seberat) beban unta, dan aku menjamin itu'.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari “Amr bin “Auf al-Muzani, dan riwayat al-Hakim dari Katsir bin Abdillah bin “Amr bin “Auf al- Muzani r.a., dari ayahnya, dari kakeknya, Rasulullah s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari Ibnu Umar:",
+      "arab": "",
+      "terjemah": "“Rasulullah s.a.w. bersabda: “Berikanlah upah pekerja sebelum keringatnya kering'.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Nabi riwayat “Abdar-Razzag dari Abu Hurairah dan Abu Sa'id al-Khugdri:",
+      "arab": "",
+      "terjemah": "“Siapa mempekerjakan pekerja, beritahukanlah upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Riwayat Imam al-Bukhari dari Abu Sa'id al-Khudri:",
+      "arab": "",
+      "terjemah": "“Diriwayatkan dari Abu Sa'id al-Khudri r.a., sekelompok sahabat Nabi s.aw. mengunjungi salah satu kampung orang Arab. Penduduk kampung tersebut tidak menghidangkan makanan kepada mereka. Ketika itu, kepala kampung disengat kalajengking. Mereka lalu bertanya kepada para sahabat: 'Apakah kalian mempunyai obat, atau adakah yang dapat me-rugyah (menjampi)?' Para sahabat menjawab: “Kalian tidak menjamu kami, kami tidak mau mengobati kecuali kalian memberi imbalan kepada kami.' Kemudian para penduduk berjanji akan memberikan sejumlah ekor kambing. Seorang sahabat membacakan surat al-Fatihah dan mengumpulkan ludah, lalu ludah itu ia semprotkan ke kepala kampung tersebut: ia pun sembuh. Mereka kemudian menyerahkan kambing. Para sahabat berkata, 'Kita tidak boleh mengambil kambing ini sampai kita bertanya kepada Nabi s.a.w.' Kemudian mereka bertanya kepada Nabi s.a.w. Beliau tertawa dan bersabda, 'Bagaimana kalian tahu bahwa surat al-Fatihah adalah rugyah! Ambillah kambing tersebut dan berilah saya bagian.'”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Hurairah: Diriwayatkan dari Abu Hurairah r.a, ia berkata, “Rasulullah s.a.w melarang jual beli hashah dan jual beli yang mengandung gharar.”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari “Ubadah bin Shamit, riwayat Ahmad dari Ibnu “Abbas, dan riwayat Malik dari Yahya al-Mazini, riwayat Hakim dan al-Daraguthni dari Abu Sa'id al-Khudri:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya)”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Hurairah:",
+      "arab": "",
+      "terjemah": "“Siapa menipu kami, maka ia tidak termasuk golongan kami.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ahmad dan al-Tirmidzi:",
+      "arab": "",
+      "terjemah": "“Allah melaknat pemberi dan penerima risywah,”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Al-Syairazi, al-Muhadzdzab, Jilid-1, Kitab al-Ijarah, hlm. 394: “Boleh melakukan akad ijarah (sewa menyewa) atas manfaat yang dibolehkan... karena keperluan terhadap manfaat sama dengan keperluan terhadap benda. Oleh karena akad jual beli atas benda dibolehkan, maka sudah seharusnya boleh pula akad ijarah atas manfaat.”",
+    "Ibnu Oudamah, al-Mughni, Jilid-7, hlm. 7: “Ijarah adalah jual beli manfaat: dan manfaat berkedudukan sama dengan benda.”",
+    "Imam al-Nawawi, al-Majmu' Syarah al-Muhadzdzab, jilid-15, hlm.308: al-Syarbini, Mughni al-Muhtaj, jilid-2, hlm.332, al- Dimyathi, I 'anah al-Thalibin, jilid-3, hlm. 108: “kebutuhan orang mendorong adanya akad ijarah (sewa menyewa), sebab tidak setiap orang memiliki kendaraan, tempat tinggal, dan pelayan (pekerja). Oleh karena itu, ijarah dibolehkan sebagaimana dibolehkan juga menjual benda.”",
+    "Pendapat Ibnu Gudamah dalam al-Mughni, jilid-8, hlm. 323: “Kebutuhan masyarakat memerlukan adanya jwalah: sebab pekerjaan (untuk mencapai suatu tujuan) terkadang tidak jelas (bentuk dan masa pelaksanaannya), seperti mengembalikan budak yang hilang, hewan hilang, dan sebagainya. Untuk pekerjaan seperti ini tidak sah dilakukan akad ijarah (sewa/pengupahan) padahal (orang/pemiliknya) perlu agar kedua barang yang hilang tersebut kembali, sementara itu, ia tidak menemukan orang yang mau membantu mengembalikannya secara suka rela (tanpa imbalan). Oleh karena itu, kebutuhan masyarakat mendorong agar akad ju'alah untuk keperluan seperti itu dibolehkan sekalipun (bentuk dan masa pelaksanaan) pekerjaan tersebut tidak jelas.”",
+    "Pendapat Imam al-Nawawi dalam al-Majmu' Syarh al- Muhadzdzab, Jilid-15, hlm. 449: “Boleh melakukan akad Ju'alah, yaitu komitmen (seseorang) untuk memberikan imbalan tertentu atas pekerjaan tertentu atau tidak tertentu yang sulit diketahui.”",
+    "Pendapat para ulama dalam kitab Hasyiyah al-Bajuri, jilid-2, hlm. 24: 'alah adalah akad ja'iz (boleh dilakukan fasakh oleh salah satu pihak tanpa perlu persetujuan dari pihak lain) dari dua pihak (yang berakad), yakni pihak j”'il (pihak pertama yang menyatakan kesediaan memberikan imbalan atas suatu pekerjaan) dan pihak maj 'ul lah (pihak kedua yang bersedia melakukan pekerjaan yang diperlukan pihak pertama)..., (Ju'alah) adalah komitmen orang yang cakap hukum untuk memberikan imbalan tertentu atas Lini Haa dimana mamang pekerjaan tertentu atau tidak tertentu kepada orang tertentu atau tidak tertentu.”",
+    "Pendapat Peserta Rapat Koordinasi Pimpinan BPH DSN-MUI dan Pimpinan Badan Pengurus (Pleno) DSN-MUI pada tanggal 2 Mei",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI ke-53 pada hari Kamis Tanggal 10 Muharram 1443 H/19 Agustus 2021 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam Fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Perusahaan yang menyelenggarakan usaha Asuransi Syariah, selanjutnya disebut Perusahaan, adalah perusahaan asuransi umum syariah dan perusahaan asuransi jiwa syariah termasuk Unit Usaha Syariah sebagaimana dimaksud dalam Undang-Undang tentang Perasuransian.",
+        "Pemasaran Produk Asuransi Berdasarkan Prinsip Syariah atau selanjutnya disebut Pemasaran Produk Asuransi Syariah adalah kegiatan pemasaran produk asuransi syariah yang dilakukan oleh Perusahaan maupun melalui kerja sama Perusahaan dengan pihak lain sesuai dengan ketentuan peraturan perundang-undangan.",
+        "Produk Asuransi Syariah adalah produk asuransi berdasarkan prinsip syariah sesuai dengan ketentuan peraturan perundang-undangan.",
+        "Agen Asuransi adalah pihak yang memasarkan produk asuransi Syariah yang memenuhi syarat untuk mewakili Perusahaan.",
+        "Bancassurance adalah aktivitas kerja sama antara Perusahaan dengan bank dalam rangka memasarkan Produk Asuransi Syariah.",
+        "Badan Usaha Selain Bank yang selanjutnya disingkat BUSB adalah pihak yang bekerjasama dengan Perusahaan dalam rangka memasarkan Produk Asuransi Syariah. 7. Tenaga Pemasar Asuransi adalah seseorang yang bertindak untuk dan atas nama Perusahaan yang bertugas untuk memasarkan produk asuransi mikro berdasarkan prinsip syariah. 8.",
+        "Produk Asuransi Mikro Syariah adalah Produk Asuransi Syariah yang didesain untuk memberikan perlindungan atas risiko keuangan yang dihadapi masyarakat berpenghasilan rendah.",
+        "Peserta adalah pihak yang menghadapi risiko, baik perorangan ataupun badan hukum sebagaimana diatur dalam peraturan perundang-undangan.",
+        "Jasa Pemasaran adalah jasa yang diberikan oleh pihak yang melakukan pemasaran kepada Perusahaan untuk memasarkan produk asuransi syariah.",
+        "Kontribusi adalah sejumlah uang yang diserahkan peserta kepada Perusahaan untuk memperoleh manfaat dari dana tabarru' dan/atau dana investasi peserta dan untuk membayar biaya pengelolaan atau sejumlah uang yang ditetapkan berdasarkan ketentuan peraturan perundang-undangan yang mendasari program asuransi wajib untuk memperoleh manfaat.",
+        "Churning adalah tindakan pihak yang memasarkan Produk Asuransi yang membujuk dan/atau memengaruhi pemegang polis untuk mengubah atau mengganti Polis Asuransi yang ada dengan Polis Asuransi yang baru pada Perusahaan yang sama, dan/atau memproses Polis Asuransi baru dengan menggunakan dana yang berasal dari Polis Asuransi yang masih aktif dari Perusahaan yang sama tanpa penjelasan terlebih dahulu kepada pemegang polis mengenai kerugian yang dapat diderita oleh pemegang polis akibat perubahan/penggantian tersebut.",
+        "Pooling adalah tindakan mengalihkan pemasaran Produk Asuransi yang telah dilakukan oleh Agen Asuransi, atau pihak yang memasarkan Produk Asuransi kepada pihak lainnya.",
+        "Twisting adalah tindakan pihak yang memasarkan Produk Asuransi yang membujuk dan/atau memengaruhi pemegang polis untuk mengubah spesifikasi Polis Asuransi yang ada atau mengganti Polis Asuransi yang ada dengan Polis Asuransi yang baru pada Perusahaan lainnya, dan/atau memproses Polis Asuransi baru dengan menggunakan dana yang berasal dari Polis Asuransi yang masih aktif pada suatu Perusahaan lainnya dalam jangka waktu 6 (enam) bulan sebelum atau sesudah tanggal Polis Asuransi baru di Perusahaan lain diterbitkan.",
+        "Pelayanan (Entertainment) adalah upaya menjalin hubungan bisnis dengan memfasilitasi berbagai bentuk hiburan, baik terkait minat, hobi atau lainnya pada peserta, dan/atau pihak yang mewakili badan hukum peserta.",
+        "Akad ijarah adalah akad antara Musta'jir dan Ajir untuk mempertukarkan ujrah dan manfaat jasa pemasaran.",
+        "Akad Wakalah adalah akad pemberian kuasa dari Muwakkil kepada Wakil untuk melakukan perbuatan hukum tertentu.",
+        "Akad Wakalah bil Ujrah adalah Akad Wakalah untuk memasarkan produk asuransi Syariah yang disertai dengan imbalan berupa ujrah (fee).",
+        "Akad Ju'alah adalah janji atau komitmen (iltizam) untuk memberikan imbalan (reward/ 'iwadh//ju'l) tertentu atas pencapaian hasil (natijah) yang ditentukan dari suatu pekerjaan memasarkan produk asuransi syariah.",
+        "Riba adalah tambahan yang diberikan dalam pertukaran barang- barang ribawi (al-amwal al-ribawiyah) dan tambahan yang diberikan atas pokok utang dengan imbalan penangguhan pembayaran secara",
+        "Gharar adalah ketidakpastian dalam suatu akad, baik mengenai kualitas atau kuantitas obyek akad maupun mengenai penyerahannya.",
+        "Maysir adalah setiap akad yang dilakukan dengan tujuan yang tidak jelas, dan perhitungan yang tidak cermat, spekulasi, atau untung-",
+        "Tadlis adalah tindakan menyembunyikan kecacatan obyek akad yang dilakukan oleh penjual untuk mengelabui pembeli seolah-olah obyek akad tersebut tidak cacat.",
+        "Dharar adalah tindakan yang dapat menimbulkan bahaya atau kerugian pihak lain.",
+        "Zhulm adalah (penganiayaan) adalah sesuatu yang mengandung unsur ketidakadilan, ketidakseimbangan, dan merugikan pihak lain.",
+        "Ighra' adalah daya tarik luar biasa yang menyebabkan orang lalai terhadap kewajibannya demi melakukan hal-hal atau transaksi dalam rangka memperoleh hadiah yang dijanjikan.",
+        "Taghrir adalah upaya mempengaruhi orang lain, baik dengan ucapan maupun tindakan yang mengandung kebohongan, agar terdorong untuk melakukan transaksi.",
+        "Risywah adalah adalah pemberian yang diberikan oleh seseorang/pihak kepada orang/pihak lain dengan maksud meluluskan suatu perbuatan yang bathil (tidak benar menurut syariah)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        ", Pemasaran Produk Asuransi Syariah dibolehkan dengan syarat mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Saluran Pemasaran dan Subyek Hukum",
+      "pengantar": null,
+      "butir": [
+        "Produk Asuransi Syariah dapat ditawarkan dengan dua cara: yaitu: a. pemasaran secara langsung (direct marketing), dan b. pemasasan secara tidak langsung melalui Agen Asuransi, Bancassurance, dan/atau BUSB.",
+        "Pemasaran Produk Asuransi Mikro Syariah dapat dilakukan melalui saluran pemasaran sebagaimana dimaksud pada butir 1 dan/atau tenaga pemasar.",
+        "Subyek hukum (para pihak) dalam Pemasaran Produk Asuransi Syariah adalah: a. Perusahaan: b. Agen Asuransi: c. Bank, d. BUSB, dan e. Tenaga Pemasar."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Saluran Pemasaran Produk Asuransi Syariah",
+      "pengantar": null,
+      "butir": [
+        "Dalam kegiatan Pemasaran Produk Asuransi Syariah melalui berbagai saluran pemasaran, Perusahaan wajib:\na. menghindari hal-hal yang bertentangan dengan prinsip syariah, yaitu riba, gharar, maysir, tadlis, dharar, zhulm, ighra, taghrir, risywah dan unsur haram lainnya,\nb. memenuhi prinsip kerelaan, keseimbangan, keadilan, keterbukaan, dan kewajaran,\nc. menyampaikan informasi Produk Asuransi Syariah yang akurat, jelas, jujur, dan sesuai dengan isi polis asuransi syariah kepada calon peserta sebelum calon peserta memutuskan untuk melakukan penutupan asuransi dengan perusahaan,\nd. bertanggung jawab atas aktivitas pemasaran baik yang dilakukan secara langsung maupun tidak langsung:\ne. mengikuti ketentuan peraturan perundang-undangan yang berlaku serta tidak menyalahi prinsip dan ketentuan syariah.",
+        "Perusahaan wajib segera membayar imbalan kepada pihak yang melakukan Pemasaran Produk Asuransi Syariah sesuai dengan akad yang disepakati."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Kewajiban, Larangan dan Jenis Akad",
+      "pengantar": null,
+      "butir": [
+        "Pihak yang melakukan pemasaran Produk Asuransi Syariah wajib:\na. memiliki pengetahuan yang cukup tentang prinsip asuransi syariah dan memiliki reputasi yang baik,\nb. bertindak secara seimbang untuk kemaslahatan Perusahaan dan kemaslahatan peserta,\nc. menyampaikan Produk Asuransi Syariah dengan benar dan dapat dipahami oleh peserta serta membantu proses klaim manfaat asuransi dan/atau manfaat investasi: dan\nd. segera menyerahkan Kontribusi kepada Perusahaan.",
+        "Pihak yang melakukan pemasaran Produk Asuransi Syariah dilarang:\na. melakukan perbuatan yang merugikan Perusahaan dan Peserta, antara lain tidak segera menyerahkan Kontribusi,\nb. memberikan suap/risywah untuk mendapatkan bisnis,\nc. memberikan Pelayanan (Entertainment) di luar kewajaran dan bertentangan dengan prinsip syariah kepada calon peserta atau pihak yang berwenang menutup asuransi secara kolektif:\nd. memberikan bagian dari komisi yang diterima dari Perusahaan asuransi yang menyelenggarakan usaha asuransi syariah kepada peserta, dan/atau pihak yang mewakili badan hukum peserta,\ne. meminta fasilitas lain melebihi jumlah maksimal yang telah ditentukan dalam peraturan perundang-undangan,\nf. melakukan Churning, Pooling, dan Twisting.",
+        "Akad antara pihak yang melakukan pemasaran produk asuransi syariah dan Perusahaan adalah akad ijarah, wakalah bi al-ujrah, dan ju alah, a. Dalam hal pemasar sebagai pegawai perusahaan yang memperoleh gaji tetap (fixed income), akad yang digunakan adalah Akad Ijarah, b. Dalam hal pemasar sebagai wakil dari perusahaan dan mendapat ujrah (fee) tetap, akad yang digunakan adalah Akad Wakalah bi al-Ujrah, c. Dalam hal pemasar mendapat ujrah (fee) berdasarkan kinerja dan produktivitas, akad yang digunakan adalah Akad Ju 'alah, d. Dalam hal pemasar mendapat ujrah (fee) tetap dan ju'! berdasarkan kinerja dan produktivitas, akad yang digunakan adalah Akad Ijarah dan Akad Ju 'alah secara terpisah. Dewan Syariah Nasional-Majelis Ulama Indonesia hh 139 Pemasaran Produk",
+        "Dalam hal akad yang digunakan adalah akad ijarah, maka berlaku ketentuan fatwa DSN-MUI nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah dan Fatwa DSN-MUI nomor: 112/DSN- MUI/IX/2017 tentang Akad",
+        "Dalam hal akad yang digunakan adalah akad Wakalah bi al-Ujrah, maka berlaku ketentuan fatwa DSN-MUI nomor: 10/DSN-MUI/IV/2000 tentang Wakalah: dan ketentuan Fatwa DSN-MUI nomor: 113/DSN-MUI/IX/2017 tentang Akad Wakalah bi al-Ujrah.",
+        "Dalam hal akad yang digunakan adalah akad ijarah, maka berlaku ketentuan fatwa DSN-MUI nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah dan Fatwa"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Penyelesaian Perselisihan",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku, melalui: a. musyawarah mufakat, b. lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) dan Pengadilan Agama apabila musyawarah mufakat tidak tercapai."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku, melalui:\na. musyawarah mufakat,\nb. lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) dan Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1rS5l0HzreQrRhKUc62Ka8vUe7ZmO-ab9/view",
+    "sha256": "ba9edfd6b952a71af52abdc1251afd836e66135f9ee1aa7b60f1245b7f6ce6bf",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 36,
+      "butir_dipertahankan_teks_lama": 6,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

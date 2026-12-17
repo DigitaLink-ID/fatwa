@@ -1,0 +1,279 @@
+{
+  "lembaga": "DSN",
+  "id": "042-2004",
+  "nomor": "42/DSN-MUI/V/2004",
+  "tema": null,
+  "judul": "Syari’ah Charge Card",
+  "tanggal_masehi": "2004-05-27",
+  "tanggal_hijriah": "07 Rabi’ul Akhir 1425 H",
+  "industri": [
+    "umum"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa untuk memberikan kemudahan, keamanan, dan kenyamanan bagi nasabah dalam melakukan transaksi dan penarikan tunai diperlukan charge card;",
+    "bahwa fasilitas charge card yang ada dewasa ini masih belum sesuai dengan prinsip-prinsip syariah;",
+    "bahwa agar fasilitas tersebut dilaksanakan sesuai dengan Syari'ah, Dewan Syari'ah Nasional memandang perlu menetapkan fatwa mengenai hal tersebut untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]:1:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS.Yusuf [12]: 72:",
+      "arab": "قَالُوْا نَفْقِدُ صُوَاعَ الْمَلِكِ وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيْرٍ وَأَنَا بِهِ زَعِيْمٌ.",
+      "terjemah": "\"Penyeru-penyeru itu berseru, \"Kami kehilangan piala Raja; dan barang siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya.\"\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 2:",
+      "arab": "…وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى، وَلاَ تَعَاوَنُوْا عَلَى اْلإِثْمِ وَالْعُدْوَانِ …",
+      "terjemah": "\"… Dan tolong-menolonglah dalam (mengerjakan) kebajikan dan takwa, dan janganlah tolong-menolong dalam (mengerjakan) dosa dan pelanggaran …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Furqan [25]: 67:",
+      "arab": "وَالَّذِينَ إِذَا أَنْفَقُوا لَمْ يُسْرِفُوا وَلَمْ يَقْتُرُوا وَكَانَ بَيْنَ ذَلِكَ قَوَامًا.",
+      "terjemah": "\"Dan orang-orang yang apabila membelanjakan (harta), mereka tidak berlebih-lebihan, dan tidak (pula) kikir, dan adalah (pembelanjaan itu) di tengah-tengah antara yang demikian.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Isra' [17]: 26-27:",
+      "arab": "… وَلاَ تُبَذِّرْ تَبْذِيرًا، إِنَّ الْمُبَذِّرِينَ كَانُوا إِخْوَانَ الشَّيَاطِينِ وَكَانَ الشَّيْطَانُ لِرَبِّهِ كَفُورًا.",
+      "terjemah": "\"… dan janganlah kamu menghambur-hamburkan (hartamu) secara boros. Sesungguhnya pemboros-pemboros itu adalah saudara-saudara syaitan dan syaitan itu adalah sangat ingkar kepada Tuhannya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Isra' [17]: 34:",
+      "arab": "… وَأَوْفُوْا بِالْعَهْدِ، إِنَّ الْعَهْدَ كَانَ مَسْئُوْلاً.",
+      "terjemah": "\"…Dan penuhilah janji; sesungguhnya janji itu pasti diminta pertanggunganjawabannya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Qashash [28]: 26:",
+      "arab": "قَالَتْ إِحْدَاهُمَا يَآأَبَتِ اسْتَأْجِرْهُ، إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِيْنُ.",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata, \"Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.\"\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 275:",
+      "arab": "الَّذِيْنَ يَأْكُلُونَ الرِّبَا لاَ يَقُومُونَ إِلاَّ كَمَا يَقُومُ الَّذِي يَتَخَبَّطُهُ الشَّيْطَانُ مِنَ الْمَسِّ، ذَلِكَ بِأَنَّهُمْ قَالُوا إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا، وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا، فَمَنْ جَاءَهُ مَوْعِظَةٌ مِنْ رَبِّهِ فَانْتَهَى فَلَهُ مَا سَلَفَ، وَأَمْرُهُ إِلَى اللَّهِ، وَمَنْ عَادَ فَأُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُوْنَ.",
+      "terjemah": "\"Orang yang makan (mengambil) riba tidak dapat berdiri melainkan seperti berdirinya orang yang kemasukan syaitan lantaran (tekanan) penyakit gila. Keadaan mereka yang demikian itu adalah disebabkan mereka berkata (berpendapat), sesungguhnya jual beli itu sama dengan riba, padahal Allah telah menghalalkan jual beli dan mengharamkan riba. Orang yang telah sampai kepadanya larangan dari Tuhannya, lalu terus berhenti (dari mengambil riba), maka baginya apa yang telah diambilnya dahulu (sebelum datang larangan); dan urusannya (terserah) kepada Allah. Orang yang mengulangi (mengambil riba), maka orang itu adalah penghuni-penghuni neraka; mereka kekal di dalamnya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 282:",
+      "arab": "",
+      "terjemah": "يأَيُّهَا الَّذِيْنَ آمَنُوْا إِذَا تَدَايَنْتُمْ بِدَيْنِ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوْهُ ...\n\"Hai orang yang beriman! Jika kamu bermu'amalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 280:",
+      "arab": "وَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ …",
+      "terjemah": "\"Dan jika ia (orang yang berutang itu) dalam kesulitan, berilah tangguh sampai ia berkelapangan …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Tirmidzi dari 'Amr bin 'Auf al-Muzani, Nabi s.a.w. bersabda:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Ibnu Majah, al-Daraquthni, dan yang lain, dari Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ .",
+      "terjemah": "\"Tidak boleh membahayakan (merugikan) diri sendiri maupun orang lain.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Bukhari dari Salamah bin al-Akwa':",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ أُتِيَ بِجَنَازَةٍ لِيُصَلِّيَ عَلَيْهَا، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: لاَ، فَصَلَّى عَلَيْهِ، ثُمَّ أُتِيَ بِجَنَازَةٍ أُخْرَى، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: نَعَمْ، قَالَ: صَلُّوْا عَلَى صَاحِبِكُمْ، قَالَ أَبُوْ قَتَادَةَ: عَلَيَّ دَيْنُهُ يَارَسُوْلَ اللهِ، فَصَلَّى عَلَيْهِ.",
+      "terjemah": "\"Telah dihadapkan kepada Rasulullah s.a.w. jenazah seorang laki-laki untuk disalatkan. Rasulullah bertanya, 'Apakah ia mempunyai utang?' Sahabat menjawab, 'Tidak'. Maka, beliau mensalatkannya. Kemudian dihadapkan lagi jenazah lain, Rasulullah pun bertanya, 'Apakah ia mempunyai utang?' Mereka menjawab, 'Ya'. Rasulullah berkata, 'Salatkanlah temanmu itu' (beliau sendiri tidak mau mensalatkannya). Lalu Abu Qatadah berkata, 'Saya menjamin utangnya, ya Rasulullah'. Maka Rasulullah pun menshalatkan jenazah tersebut.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud, Tirmizi dan Ibn Hibban:",
+      "arab": "عَنْ أَبِيْ أُمَامَةَ الْبَاهِلِيِّ وَعَنْ أَنَسٍ بْنِ مَالِكٍ وَعَبْدِ اللهِ بْنِ عَبَّاسٍ قَالَ رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ: اَلزَّعِيْمُ غَارِمٌ.",
+      "terjemah": "\"Za'im (penjamin) adalah gharim (orang yang menanggung).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud dari Sa`d Ibn Abi Waqqash, ia berkata:",
+      "arab": "كُنَّا نُكْرِي اْلأَرْضَ بِمَا عَلَى السَّوَاقِي مِنَ الزَّرْعِ وَمَا سَعِدَ بِالْمَاءِ مِنْهَا، فَنَهَانَا رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ عَنْ ذَلِكَ وَأَمَرَنَا أَنْ نُكْرِيَهَا بِذَهَبٍ أَوْ فِضَّةٍ.",
+      "terjemah": "\"Kami pernah menyewankan tanah dengan (bayaran) hasil pertaniannya; maka, Rasulullah melarang kami melakukan hal tersebut dan memerintahkan agar kami menyewakannya dengan emas atau perak.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat 'Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim, Nabi bersabda:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ.",
+      "terjemah": "\"Orang yang melepaskan seorang muslim dari kesulitannya di dunia, Allah akan melepaskan kesulitannya di hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Jama'ah, Nabi bersabda:",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ …",
+      "terjemah": "\"Penundaan (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman…\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Nasa'i, Abu Daud, Ibn Majah, dan Ahmad, Nabi bersabda:",
+      "arab": "لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ.",
+      "terjemah": "\"Penundaan (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan memberikan sanksi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Bukhari, Nabi bersabda:",
+      "arab": "إِنَّ خَيْرَكُمْ أَحْسَنُكُمْ قَضَاءً .",
+      "terjemah": "\"Orang yang terbaik di antara kamu adalah orang yang paling baik dalam pembayaran utangnya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "المَشَقَّةُ تَجْلِبُ التَّيْسِيْرَ.",
+      "terjemah": "\"Kesulitan dapat menarik kemudahan.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ.",
+      "terjemah": "\"Keperluan dapat menduduki posisi darurat.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الثَّابِتُ بِالْعُرْفِ كَالثَّابِتِ بِالشَّرْعِ.",
+      "terjemah": "\"Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syari'at).\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ.",
+      "terjemah": "\"Menghindarkan kerusakan (kerugian) harus didahulukan (diprioritaskan) atas mendatangkan kemaslahatan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat fuqaha', antara lain dalam:\na. KitabI'anah al-Thalibin,jilid III/77-78: (لاَ بِمَا سَيَجِبُ كَدَيْنِ قَرْضٍ) سَيَقَعُ ... وَذلِكَ كَأَنْ قَالَ: أَقْرِضْ هذَا مِائَةً وَأَنَا ضَامِنُهَا، فَلاَ يَصِحُّ ضَمَانُهُ لأَنَّهُ غَيْرُ ثَابِتٍ. وَقَدْ تَقَدَّمَ لِلشَّارِحِ فِيْ فَصْلِ الْقَرْضِ ذِكْرُ هذِهِ الْمَسْأَلَةِ وَأَنَّهُ يَكُوْنُ ضَامِنًا فِيْهَا. وَعِبَارَتُهُ هُنَاكَ: وَلَوْ قَالَ : أَقْرِضْ هذَا مِائَةً... وَأَنَا لَهَا ضَامِنٌ فَأَقْرَضَهُ الْمِائَةَ أَوْ بَعْضَهَا كَانَ ضَامِنًا عَلَى اْلأَوْجَهِ. فَيَكُوْنُ مَا هُنَا مِنْ عَدَمِ صِحَّةِ الضَّمَانِ مُنَافِيًا لِمَا مَرَّ عَنْهُ مِنْ أَنَّ اْلأَوْجَهَ الضَّمَانُ. \"(Tidak sah akad penjaminan [dhaman] terhadap sesuatu yang akan menjadi kewajiban, seperti utang dari akad qardh) yang akan dilakukan … Misalnya ia berkata: 'Berilah orang ini utang sebanyak seratus dan aku menja-minnya.' Penjaminan tersebut tidak sah, karena utang orang itu belum terjadi. Dalam pasal tentang Qardh, pensyarah telah menuturkan masalah ini --penjaminan terhadap suatu kewajiban (utang) yang belum terjadi -- dan menyatakan bahwa ia sah menjadi penjamin. Redaksi dalam pasal tersebut adalah sebagai berikut: 'Seandainya seseorang berkata, Berilah orang ini utang sebanyak seratus … dan aku menjaminnya. Kemudian orang yang diajak bicara memberikan utang kepada orang dimaksud sebanyak seratus atau sebagiannya, maka orang tersebut menjadi penjamin menurut pendapat yang paling kuat (awjah).' Dengan demikian, per-nyataan pensyarah di sini (dalam pasal tentang dhaman) yang menyatakan dhaman (terhadap sesuatu yang akan menjadi kewajiban) itu tidak sah bertentangan dengan pernyataannya sendiri dalam pasal tentang qardh di atas yang menegaskan bahwa hal tersebut adalah (sah sebagai) dhaman.\"\nb. KitabMughni al-Muhtaj,jilid II: 201-202: (وَيُشْتَرَطُ فِى الْمَضْمُوْنِ) وَهُوَ الدَّيْنُ … (كَوْنُهُ) حَقًّا (ثَابِتًا) حَالَ الْعَقْدِ، فَلاَ يَصِحُّ ضَمَانُ مَالَمْ يَجِبْ … (وَصَحَّحَ الْقَدِيْمُ ضَمَانَ مَا سَيَجِبُ) كَثَمَنِ مَاسَيَبِيْعُهُ أَوْ مَاسَيُقْرِضُهُ، لأَنَّ الْحَاجَةَ قَدْ تَدْعُوْ إِلَيْهِ. \"(Hal yang dijamin) yaitu utang (disyaratkan harus berupa hak yang telah terjadi) pada saat akad. Oleh karena itu, tidak sah menjamin utang yang belum menjadi kewajiban… (Qaul qadim --Imam al-Syafi'i-- menyatakan sah pen-jaminan terhadap utang yang akan menjadi kewajiban), seperti harga barang yang akan dijual atau sesuatu yang akan diutangkan. Hal itu karena hajat --kebutuhan orang-- terkadang mendorong adanya penjaminan tersebut.\"\nc. Kitabal-Muhadzdzab, juz I Kitab al-Ijarah hal. 394: يَجُوْزُ عَقْدُ اْلإِجَارَةِ عَلَى الْمَنَافِعِ الْمُبَاحَةِ ... وَلأنَّ الْحَاجَةَ إِلَى الْمَنَافِعِ كَالْحَاجَةِ إِلَى اْلأعْيَانِ، فَلَمَّا جَازَ عَقْدُ الْبَيْعِ عَلَى اْلأعْيَانِ وَجَبَ أَنْ يَجُوْزَ عَقْدُ اْلإِجَارَةِ عَلَى الْمَنَافِعِ. \"Boleh melakukan akad ijarah (sewa menyewa) atas manfaat yang dibolehkan… karena keperluan terhadap manfaat sama dengan keperluan terhadap benda. Manakala akad jual beli atas benda dibolehkan, maka sudah seharusnya dibolehkan pula akad ijarah atas manfaat.\"\nd. KitabFiqh al-Sunnah, Sayyid Sabiq: وَاْلكَفَالَةُ باِلمْاَلِ هِيَ الَّتيِ يَلْتَزِمُ فِيْهَا اْلكَفِيْلُ اِلتِزَامًا مَالِيًّا \"Kafalah (jaminan) harta yaitu kafil (penjamin) berkewajiban memberikan jaminan dalam bentuk harta.\"\ne. Hai'ah al-Muhasabah wa al-Muraja'ah li-al-Mu'assasah al-Maliyah al-Islamiyah, Bahrain,al-Ma'ayir al-Syar'iyah,Mei 2001:al-Mi'yar al-Syar'iy,nomor 2 tentangBithaqah al-Hasm wa Bithaqah al-I'timan.",
+    "Substansi Fatwa DSN No. 9/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah; Substansi Fatwa DSN No.11/DSN-MUI/IV/2000 tentang Kafalah; Substansi Fatwa DSN No.19/DSN-MUI/IV/2001 tentang Qardh.",
+    "Surat-surat masuk dari BII Syariah, BNI Syariah, Bank Danamon Syariah, perihal permohonan fatwa kartu syariah (Islamic Card).",
+    "Pendapat Rapat Pleno Dewan Syari'ah Nasional pada hari Kamis, 07 Rabi'ul Akhir 1425 H. / 27 Mei 2004."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Hukum Penggunaan charge card secara syariah dibolehkan, dengan ketentuan-ketentuan sebagai berikut"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Umum Dalam fatwa ini, yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Syariah Charge Card adalah fasilitas kartu talangan yang dipergunakan oleh pemegang kartu (hamil al-bithaqah) sebagai alat bayar atau pengambilan uang tunai pada tempat-tempat tertentu yang harus dibayar lunas kepada pihak yang memberikan talangan (mushdir al-bithaqah) pada waktu yang telah ditetapkan.",
+        "Membership fee (rusum al-'udhwiyah) adalah iuran keanggotaan, termasuk perpanjangan masa keanggotaan dari pemegang kartu sebagai imbalan izin menggunakan fasilitas kartu;",
+        "Merchant fee adalahfee yang diambil dari harga objek transaksi atau pelayanan sebagai upah/imbalan (ujrah samsarah), pemasaran (taswiq) dan penagihan (tahsil al-dayn);",
+        "Fee Penarikan Uang Tunai adalahfee atas penggunaan fasilitas untuk penarikan uang tunai (rusum sahb al-nuqud).",
+        "Denda keterlambatan (late charge) adalah denda akibat keterlambatan pembayaran yang akan diakui sebagai dana sosial.",
+        "Denda karena melampaui pagu (overlimit charge) adalah denda yang dikenakan karena melampaui pagu yang diberikan (overlimit charge) tanpa persetujuan penerbit kartu dan akan diakui sebagai dana sosial."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad Akad yang dapat digunakan untuk Syariah Charge Card adalah",
+      "pengantar": null,
+      "butir": [
+        "Untuk transaksi pemegang kartu (hamil al-bithaqah) melalui merchant (qabil al-bithaqah/penerima kartu), akad yang digunakan adalah akad Kafalah wal ijarah.",
+        "Untuk transaksi pengambilan uang tunai digunakan akad al-Qardh wal ijarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan dan batasan (dhawabith wa hudud) Syariah Charge Card :\na. Tidak boleh menimbulkan riba.\nb. Tidak digunakan untuk transaksi objek yang haram atau maksiat.\nc. Tidak mendorongisraf (pengeluaran yang berlebihan) antara lain dengan cara menetapkan pagu.\nd. Tidak mengakibatkan utang yang tidak pernah lunas (ghalabah al-dayn).\ne. Pemegang kartu utama harus memiliki kemampuan finansial untuk melunasi pada waktunya.",
+        "Ketentuan Fee:\na. Iuran keanggotaan (Membership fee) Penerbit kartu boleh menerima iuran keanggotaan (rusum al-’udhwiyah) termasuk perpanjangan masa keanggotaan dari pemegang kartu sebagai imbalan izinpenggunaan fasilitas kartu.\nb. Merchant Fee (ujrah) Penerbit kartu boleh menerima fee yang diambil dari harga objek transaksi atau pelayanan sebagai upah/imbalan (ujrah samsarah), pemasaran (taswiq) dan penagihan (tahshil al-dayn).\nc. Fee Penarikan Uang Tunai Penerbit kartu boleh menerima fee penarikan uang tunai (rusum sahb al-nuqud) sebagai fee atas pelayanan dan penggunaan fasilitas yang besarnya tidak dikaitkan dengan jumlah penarikan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Denda-denda",
+      "pengantar": null,
+      "butir": [
+        "Denda Keterlambatan (Late Charge) Penerbit kartu boleh mengenakan denda keterlambatan pembayaran yang akan diakui sebagai dana sosial.",
+        "Denda karena melampaui pagu (Overlimit Charge) Penerbit kartu boleh mengenakan denda karena pemegang kartu melampaui pagu yang diberikan (overlimitcharge) tanpa persetujuan penerbit kartu dan akan diakui sebagai dana sosial."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzWmhybVRMYjFyb1E/view?usp=sharing&#038;resourcekey=0-NPJVKm-GRo2doQVmHMAS2Q",
+    "sha256": "cabc0540b1538d12e2908042232bee227b32b2b22dbcbdd0b6ea902e5e3a8187",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/syariah-charge-card"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 15,
+      "butir_sesudah": 15,
+      "sub_butir_terpisah": 8,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

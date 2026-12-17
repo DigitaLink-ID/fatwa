@@ -1,0 +1,157 @@
+{
+  "lembaga": "DSN",
+  "id": "062-2007",
+  "nomor": "62/DSN-MUI/XII/2007",
+  "tema": null,
+  "judul": "Akad Ju’alah",
+  "tanggal_masehi": "2007-12-06",
+  "tanggal_hijriah": "26 Dzul Qa’dah 1428 H",
+  "industri": [
+    "umum"
+  ],
+  "akad": [
+    "jualah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk pelayanan jasa, baik dalam sektor keuangan, bisnis maupun sektor lainnya, yang menjadi kebutuhan masyarakat adalah pelayanan jasa yang pembayaran imbalannya (reward/’iwadh/ju’l) bergantung pada pencapaian hasil (natijah) yang telah ditentukan;",
+    "bahwa agar pelaksanaan pelayanan jasa di atas sesuai dengan prinsip syariah, DSN-MUI memandang perlu menetapkan fatwa tentang akad Ju’alah sebagai dasar transaksi untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ اْلأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّي الصَّيْدِ وَأَنْتُمْ حُرُمٌ، إِنَّ اللهَ يَحْكُمُ مَا يُرِيْدُ (المائدة: 1)",
+      "terjemah": "\"Hai orang yang beriman! Ttunaikanlah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hukum menurut yang dikehendaki-Nya.\" (QS. al-Mai`dah [5]: 1)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ إِنَّ اللهَ نِعِمَّا يَعِظُكُمْ بِهِ، إِنَّ اللهَ كَانَ سَمِيْعًا بَصِيْرًا (النساء: 58)",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah dengan adil. Sesungguhnya Allah memberi pengajaran yang sebaik-baiknya kepadamu. Sesungguhnya Allah adalah Maha Mendengar lagi Maha Melihat\" (QS. al-Nisa [4]: 58)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "... وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ... (البقرة: 275)",
+      "terjemah": "\"... Dan Allah menghalalkan jual beli dan mengharamkan riba ...\" (QS. al-Baqarah [2]: 275)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ وَلاَ تَقْتُلُوْا أَنْفُسَكُمْ إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا (النساء: 29)",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. Dan janganlah kamu membunuh dirimu; sesungguhnya Allah adalah Maha Penyayang kepadamu.\" (QS. al-Nisa' [4] : 29)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang perintah untuk saling tolong menolong dalam perbuatan positif, antara lain :",
+      "arab": "وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى وَلاَ تَعَاوَنُوْا عَلَى اْلإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (المائدة: 2)",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya\" (QS. al-Maidah [5]: 2)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang Ju'alah:",
+      "arab": "قَالُوْا نَفْقِدُ صُوَاعَ الْمَلِكِ وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيْرٍ وَأَنَا بِهِ زَعِيْمٌ (يوسف: 72)",
+      "terjemah": "Penyeru-penyeru itu berkata: \"Kami kehilangan piala raja; dan siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya\" (QS. Yusuf: 72)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم).",
+      "terjemah": "\"Barang siapa melepaskan dari seorang muslim suatu kesulitan di dunia, Allah akan melepaskan kesulitan darinya pada hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya\" (HR. Muslim dari Abu Hurairah)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا. (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (HR. Tirmidzi dari 'Amr bin 'Auf)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "",
+      "arab": "إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى (رواه البخاري ومسلم عن عُمَرَ بْنِ الْخَطَّابِ)",
+      "terjemah": "\"Setiap amalan itu hanyalah tergantung pada niatnya. Dan seseorang akan mendapat ganjaran sesuai dengan apa yang diniatkannya.\" (HR. Bukhari & Muslim dari Umar bin Khattab)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Imam al-Bukhari dari Abu Sa'id al-Khudri:",
+      "arab": "عَنْ أَبِيْ سَعِيْدٍ الْخُدْرِيِّ رَضِيَ اللَّهُ عَنْهُ أَنَّ نَاسًا مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَتَوْا عَلَى حَيٍّ مِنْ أَحْيَاءِ الْعَرَبِ فَلَمْ يَقْرُوهُمْ فَبَيْنَمَا هُمْ كَذَلِكَ إِذْ لُدِغَ سَيِّدُ أُولَئِكَ فَقَالُوا هَلْ مَعَكُمْ مِنْ دَوَاءٍ أَوْ رَاقٍ فَقَالُوْا إِنَّكُمْ لَمْ تَقْرُونَا وَلاَ نَفْعَلُ حَتَّى تَجْعَلُوْا لَنَا جُعْلاً فَجَعَلُوا لَهُمْ قَطِيْعًا مِنْ الشَّاءِ فَجَعَلَ يَقْرَأُ بِأُمِّ الْقُرْآنِ وَيَجْمَعُ بُزَاقَهُ وَيَتْفِلُ فَبَرَأَ فَأَتَوْا بِالشَّاءِ فَقَالُوْا لاَ نَأْخُذُهُ حَتَّى نَسْأَلَ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَسَأَلُوْهُ فَضَحِكَ وَقَالَ وَمَا أَدْرَاكَ أَنَّهَا رُقْيَةٌ خُذُوْهَا وَاضْرِبُوْا لِيْ بِسَهْمٍ (رواه البخاري)",
+      "terjemah": "\"Sekelompok sahabat Nabi s.a.w. melintasi salah satu kampung orang Arab. Penduduk kampung tersebut tidak menghidangkan makanan kepada mereka. Ketika itu, kepala kampung disengat kalajengking. Mereka lalu bertanya kepada para sahabat: 'Apakah kalian mempunyai obat, atau adakah yang dapat me-ruqyah (menjampi)?' Para sahabat menjawab: 'Kalian tidak menjamu kami; kami tidak mau mengobati kecuali kalian memberi imbalan kepada kami.' Kemudian para penduduk berjanji akan memberikan sejumlah ekor kambing. Seorang sahabat membacakan surat al-Fatihah dan mengumpulkan ludah, lalu ludah itu ia semprotkan ke kepala kampung tersebut; ia pun sembuh. Mereka kemudian menyerahkan kambing. Para sahabat berkata, 'Kita tidak boleh mengambil kambing ini sampai kita bertanya kepada Nabi s.a.w. Beliau tertawa dan bersabda, \"Bagaimana kalian tahu bahwa surat al-Fatihah adalah ruqyah! Ambillah kambing tersebut dan berilah saya bagian.\" (HR. Bukhari)."
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih yang menegaskan:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, segala bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Ibnu Qudamah dalam al-Mughni, VIII/323 : ... أَنَّ الْحَاجَةَ تَدْعُوْ إِلَى ذلِكَ (الجُعَالَةِ)، فَإِنَّ الْعَمَلَ قَدْ يَكُوْنُ مَجْهُوْلاً كَرَدِّ اْلآبِقِ وَالضَّالَّةِ وَغَيْرِ ذلِكَ، وَلاَ تَنْعَقِدُ اِلإِجَارَةُ فِيْهِ وَالْحَاجَةُ دَاعِيَةٌ إِلَى رَدِّهِمَا وَقَدْ لاَ يَجِدُ مَنْ يَتَبَرَّعُ بِهِ، فَدَعَتِ الْحَاجَةُ إِلَى إِبَاحَةِ الْجُعْلِ فِيْهِ مَعَ جَهَالَةِ الْعَمَلِ. \"Kebutuhan masyarakat memerlukan adanya ju'alah; sebab pekerjaan (untuk mencapai suatu tujuan) terkadang tidak jelas (bentuk dan masa pelaksanaannya), seperti mengembalikan budak yang hilang, hewan hilang, dan sebagainya. Untuk pekerjaan seperti ini tidak sah dilakukan akad ijarah (sewa/pengupahan) padahal (orang/pemiliknya) perlu agar kedua barang yang hilang tersebut kembali, sementara itu, ia tidak menemukan orang yang mau membantu mengembalikannya secara suka rela (tanpa imbalan). Oleh karena itu, kebutuhan masyarakat mendorong agar akad ju'alah untuk keperluan seperti itu dibolehkan sekalipun (bentuk dan masa pelaksanaan) pekerjaan tersebut tidak jelas.\"",
+    "Pendapat Imam al-Nawawi dalam al-Majmu' Syarh al-Muhadzdzab, XV/449 : يَجُوْزُ عَقْدُ الْجُعَالَةِ، وَهُوَ... اِلْتِزَامُ عِوَضٍ مَعْلُوْمٍ عَلَى عَمَلٍ مُعَيَّنٍ أَوْ مَجْهُوْلٍ عَسُرَ عِلْمُهُ. \"Boleh melakukan akad Ju'alah, yaitu komitmen (seseorang) untuk memberikan imbalan tertentu atas pekerjaan tertentu atau tidak tertentu yang sulit diketahui.\"",
+    "Pendapat para ulama dalam kitab Hasyiyah al-Bajuri, II/24 : وَالْجُعَالَةُ جَائِزَةٌ مِنَ الطَّرَفَيْنِ: طَرَفُ الْجَاعِلِ وَطَرَفُ الْمَجْعُوْلِ لَهُ... وَهِيَ اِلْتِزَامُ مُطْلَقِ التَّصَرُّفِ عِوَضًا مَعْلُوْمًا عَلَى عَمَلٍ مُعَيَّنٍ أَوْ مَجْهُوْلٍ لِمُعَيَّنٍ أَوْ غَيْرِهِ. \"Ju'alah boleh dilakukan oleh dua pihak, pihak ja'il (pihak pertama yang menyatakan kesediaan memberikan imbalan atas suatu pekerjaan) dan pihak maj'ul lah (pihak kedua yang bersedia melakukan pekerjaan yang diperlukan pihak pertama)…, (Ju'alah) adalah komitmen orang yang cakap hukum untuk memberikan imbalan tertentu atas pekerjaan tertentu atau tidak tertentu kepada orang tertentu atau tidak tertentu.\"",
+    "Pendapat Rapat Pleno DSN-MUI pada Kamis, 26 Dzul Qa'dah 1428 H/06 Desember 2007 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "butir": [
+        "Ju’alah adalah janji atau komitmen (iltizam) untuk memberikan imbalan (reward/’iwadh//ju’l) tertentu atas pencapaian hasil (natijah) yang ditentukan dari suatu pekerjaan.",
+        "Ja’il adalah pihak yang berjanji akan memberikan imbalan tertentu atas pencapaian hasil pekerjaan (natijah) yang ditentukan.",
+        "Maj’ul lah adalah pihak yang melaksanakan Ju’alah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Akad Akad Ju’alahboleh dilakukan untuk memenuhi kebutuhan pelayanan jasa sebagaimana dimaksud dalam konsideran di atas dengan ketentuan sebagai berikut",
+      "butir": [
+        "Pihak Ja’il harus memiliki kecakapan hukum dan kewenangan (muthlaq al-tasharruf) untuk melakukan akad;",
+        "Objek Ju’alah (mahal al-‘aqd/maj’ul ‘alaih) harus berupa pekerjaan yang tidak dilarang oleh syariah, serta tidak menimbulkan akibat yang dilarang;",
+        "Hasil pekerjaan (natijah) sebagaimana dimaksud harus jelas dan diketahui oleh para pihak pada saat penawaran;",
+        "Imbalan Ju’alah (reward/’iwadh//ju’l) harus ditentukan besarannya oleh Ja’il dan diketahui oleh para pihak pada saat penawaran; dan",
+        "Tidak boleh ada syarat imbalan diberikan di muka (sebelum pelaksanaan objek Ju’alah);"
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Hukum",
+      "butir": [
+        "Imbalan Ju’alah hanya berhak diterima oleh pihak maj’ul lahu apabila hasil dari pekerjaan tersebut terpenuhi;",
+        "Pihak Ja’il harus memenuhi imbalan yang diperjanjikannya jika pihak maj’ullah menyelesaikan (memenuhi) prestasi (hasil pekerjaan/natijah) yang ditawarkan."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika terjadi perselisihan (persengketaan) di antara para pihak, dan tidak tercapai kesepakatan di antara mereka maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah Nasional atau melalui Pengadilan Agama",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika terjadi perselisihan (persengketaan) di antara para pihak, dan tidak tercapai kesepakatan di antara mereka maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah Nasional atau melalui Pengadilan Agama\nFatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzWldubkhCeGlicTQ/view?usp=sharing&#038;resourcekey=0-R46tJ77yE40nEvuEBCCehw",
+    "sha256": "3c15ec120bbc8c9d6405e9439bda09eab503f7cc4fbf00d89d8d2626f52d2567",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/akad-jualah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

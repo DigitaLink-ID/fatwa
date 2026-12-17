@@ -1,0 +1,172 @@
+{
+  "lembaga": "DSN",
+  "id": "095-2014",
+  "nomor": "95/DSN-MUI/VII/2014",
+  "tema": null,
+  "judul": "Surat Berharga Syariah Negara (SBSN) Wakalah",
+  "tanggal_masehi": "2014-07-15",
+  "tanggal_hijriah": "17 Ramadhan 1435 H",
+  "industri": [
+    "pasar-modal"
+  ],
+  "akad": [
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam rangka merespon secara sungguh-sungguh mengenai pengembangan dan fleksibilitas penerbitan dan pengelolaan SBSN oleh Pemerintah, diperlukan instrumen SBSN yang menggunakan struktur akad Wakalah;",
+    "bahwa Pemerintah meminta penjelasan kepada DSN-MUI mengenai SBSN Wakalah untuk pengembangan dan fleksibilitas penerbitan dan pengelolaan SBSN;",
+    "bahwa fatwa DSN-MUI terkait SBSN dan Wakalah belum menjelaskan SBSN Wakalah;",
+    "bahwa berdasarkan pertimbangan huruf a, b, dan c tersebut, DSN-MUI memandang perlu menetapkan fatwa tentang SBSN Wakalah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Kahfi [18]: 19:",
+      "arab": "ٰٓوَكَذَٰلِكَ بَعَثْنَٰهُمْ لِيَتَسَآءَلُوا۟ بَيْنَهُمْ ۚ قَالَ قَآئِلٌۭ مِّنْهُمْ كَمْ لَبِثْتُمْ ۖ قَالُوا۟ لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍۢ ۚ قَالُوا۟ رَبُّكُمْ أَعْلَمُ بِمَا لَبِثْتُمْ فَٱبْعَثُوٓا۟ أَحَدَكُم بِوَرِقِكُمْ هَٰذِهِۦٓ إِلَى ٱلْمَدِينَةِ فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًۭا فَلْيَأْتِكُم بِرِزْقٍۢ مِّنْهُ وَلْيَتَلَطَّفْ وَلَا يُشْعِرَنَّ بِكُمْ أَحَدًا",
+      "terjemah": "\"Dan demikianlah Kami bangkitkan mereka agar saling bertanya di antara mereka sendiri. Berkata salah seorang di antara mereka: 'Sudah berapa lamakah kalian berada (di sini)?' Mereka menjawab: 'Kita sudah berada (di sini) satu atau setengah hari.' Berkata (yang lain lagi): 'Tuhan kalian lebih mengetahui berapa lama kalian berada (di sini). Maka suruhlah salah seorang dari kalian pergi ke kota dengan membawa uang perakmu ini, dan hendaklah ia lihat manakah makanan yang lebih baik, maka hendaklah ia membawa makanan itu untuk kalian, dan hendaklah ia berlaku lemah lembut, dan janganlah sekali-kali menceritakan halmu kepada seseorang pun.'\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Yusuf [12]: 55 tentang ucapan Nabi Yusuf a.s. kepada Raja:",
+      "arab": "وَقَالَ ٱلْمَلِكُ ٱئْتُونِى بِهِۦٓ أَسْتَخْلِصْهُ لِنَفْسِى ۖ فَلَمَّا كَلَّمَهُۥ قَالَ إِنَّكَ ٱلْيَوْمَ لَدَيْنَا مَكِينٌ أَمِينٌۭ",
+      "terjemah": "\"Jadikanlah aku bendaharawan Negara (Mesir). Sesungguhnya aku adalah orang yang pandai menjaga lagi berpengalaman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 283:",
+      "arab": "... فَإِنْ أَمِنَ بَعْضُكُم بَعْضًۭا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَٰنَتَهُۥ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ ۗ ...",
+      "terjemah": "\"… Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 2:",
+      "arab": "... وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ ۖ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ ۚ ...",
+      "terjemah": "\"... Dan tolong-menolonglah dalam (mengerjakan) kebajikan dan takwa, dan janganlah tolong-menolong dalam (mengerjakan) dosa dan pelanggaran ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ ...",
+      "terjemah": "\"Hai orang yang beriman, penuhilah akad-akad itu ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa` [4]: 29:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍۢ مِّنكُمْ ۚ وَلَا تَقْتُلُوٓا۟ أَنفُسَكُمْ ۚ إِنَّ ٱللَّهَ كَانَ بِكُمْ رَحِيمًۭا",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian saling memakan harta sesama kalian dengan jalan yang batil (tidak benar), kecuali dalam perniagaan yang berlaku atas dasar suka sama suka di antara kalian. Dan janganlah kalian membunuh diri kalian. Sungguh Allah Maha Penyayang kepada kalian.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi Riwayat al-Khamsah illa al-Nasa`i (Imam Hadis yang lima selain Nasa`i, yaitu al-Bukhari, Muslim, Abu Daud, dan al-Tirmidzi) dari 'Urwah al-Bariqi:",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَعْطَاهُ دِيْنَارًا لِيَشْتَرِيَ بِه أُضْحِيَّةً أَوْ شَاةً فَاشْتَرَى بِه شَاتَيْنِ، فَبَاعَ إِحْدَاهُمَا بِدِيْنَارٍ، فَأَتَاهُ بِشَاةٍ وَدِيْنَارٍ فَدَعَا لَهُ بِالْبَرَكَةِ فِيْ بَيْعِهِ، فَكَانَ لَوِ اشْتَرَى تُرَابًا لَرَبِحَ فِيْهِ (رواه الخمسة إلاَ النسائيَّ).",
+      "terjemah": "\"Nabi s.a.w. memberikan satu dinar kepadanya ('Urwah) untuk dibelikan seekor hewan kurban atau seekor kambing; dengan satu dinar itu ia membeli dua ekor kambing, lalu ia jual salah satu dari dua ekor kambing tersebut; selanjutnya ia datang kepada Nabi, menyerahkan satu ekor kambing dan satu dinar. Nabi mendoakan agar 'Urwah memperoleh barakah dalam jual belinya. Oleh karena itu, seandainya 'Urwah membeli debu pun, tentu ia memperoleh keuntungan.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Imam al-Bukhari dari Abu Hurairah:",
+      "arab": "أَنَّ رَجُلاً أَتَى النَّبِيَّ صَلَّى اللَّهم عَلَيْهِ وَسَلَّمَ يَتَقَاضَاهُ فَأَغْلَظَ فَهَمَّ بِهِ أَصْحَابُهُ فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهم عَلَيْهِ وَسَلَّمَ: دَعُوْهُ، فَإِنَّ لِصَاحِبِ الْحَقِّ مَقَالاً، ثُمَّ قَالَ: أَعْطُوْهُ سِنًّا مِثْلَ سِنِّهِ. قَالُوا: يَا رَسُولَ اللَّهِ لاَنَجِدُ إِلاَّ أَمْثَلَ مِنْ سِنِّهِ. فَقَالَ أَعْطُوْهُ، فَإِنَّ مِنْ خَيْرِكُمْ أَحْسَنَكُمْ قَضَاءً (رواه البخاري)",
+      "terjemah": "\"Seorang laki-laki datang kepada Nabi s.a.w. untuk menagih hutang kepada beliau dengan cara kasar, sehingga para sahabat berniat untuk \"menanganinya\". Beliau bersabda, 'Biarkan ia, sebab pemilik hak berhak untuk berbicara; Lalu Nabi bersabda, 'Berikanlah (bayarkanlah) kepada orang ini unta umur setahun seperti untanya (yang dihutang itu)'. Mereka menjawab, 'Kami tidak mendapatkannya kecuali yang lebih tua.' Rasulullah kemudian bersabda: 'Berikanlah kepadanya. Sesungguhnya orang yang paling baik di antara kalian adalah orang yang paling baik di dalam membayar.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari dari Abi Humaid:",
+      "arab": "عَنْ أَبِيْ حُمَيْدٍ السَّاعِدِيِّ رَضِيَ اللهُ عَنْهُ، قَالَ: اِسْتَعْمَلَ رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَجُلاً مِنَ اْلأَسْدِ عَلَى صَدَقَاتِ بَنِيْ سُلَيْمٍ يُدْعَى ابْنَ اللُّتْبِيَّةِ، فَلَمَّا جَاءَ حَاسَبَهُ (رواه البخاري(",
+      "terjemah": "\"Diriwayatkan dari Abu Humaid al-Sa'idi r.a., ia berkata: Rasulullah s.a.w. mengangkat seorang laki-laki dari suku Asd bernama Ibn Lutbiyah sebagai amil (petugas) untuk menghimpun zakat dari Bani Sulaim; ketika pulang (dari tugas tersebut), Rasulullah memeriksanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari dan Muslim dari Busr bin Sa'id:",
+      "arab": "عَنْ بُسْرِ بْنِ سَعِيْدٍ أَنَّ ابْنَ السَّعْدِيِّ الْمَالِكِيِّ قَالَ : اسْتَعْمَلَنِيْ عُمَرُ عَلَى الصَّدَقَةِ، فَلَمَّا فَرَغْتُ مِنْهَا وَأَدَّيْتُ إِلَيْهِ أَمَرَ لِيْ بِعُمَالَةٍ، فَقُلْتُ: إِنَّمَا عَمِلْتُ للهِ، فَقَالَ: خُذْ مَا أُعْطِيْتَ، فَإِنِّيْ عَمِلْتُ عَلَى عَهْدِ رَسُوْلِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَعَمَّلَنِيْ، فَقُلْتُ مِثْلَ قَوْلِكَ، فَقَالَ لِيْ رَسوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ : إِذَا أُعْطِيْتَ شَيْئًا مِنْ غَيْرِ أَنْتَسْألَ فَكُلْ وَتَصَدَّقْ (متفق عليه).",
+      "terjemah": "\"Diriwayatkan dari Busr bin Sa'id bahwa Ibn Sa'diy al-Maliki berkata: Umar mempekerjakan saya untuk menghimpun sedekah (zakat). Setelah selesai dan sesudah saya menyerahkan zakat kepadanya, Umar memerintahkan agar saya diberi imbalan (fee). Saya berkata: saya bekerja hanya karena Allah. Umar menjawab: Ambillah apa yang kamu beri; saya pernah bekerja (seperti kamu) pada masa Rasul, lalu beliau memberiku imbalan; saya pun berkata seperti apa yang kamu katakan. Kemudian Rasul bersabda kepada saya: Apabila kamu diberi sesuatu tanpa kamu minta, makanlah (terimalah) dan bersedekahlah.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma' ulama tentang dibolehkannya wakalah.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada prinsipnya dalam setiap muamalah adalah diperbolehkan kecuali dalil menunjukkan pelarangannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ",
+      "terjemah": "\"Menghindarkan mafsadah (kerusakan/bahaya) harus didahulukan atas mendatangkan kemaslahatan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Fatwa DSN No: 10/DSN-MUI/IV/2000 tentang Wakalah;",
+    "Fatwa DSN No: 52/DSN-MUI/III/2016 tentang Akad Wakalah bil Ujrah pada Asuransi Syariah dan Reasuransi Syariah;",
+    "Fatwa DSN No: 69/DSN-MUI/VI/2008 tentang Surat Berharga Syariah Negara;",
+    "Surat dari Direktorat Jenderal Pengelolaan Utang Kementerian Keuangan RI No. S-771/PU/2013 tertanggal 07 November 2013;",
+    "Pendapat peserta Rapat Pleno Dewan Syariah Nasional pada hari Selasa, tanggal 17 Ramadhan 1435 H/15 Juli 2014."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "butir": [
+        "Surat Berharga Syariah Negara Wakalah (SBSN Wakalah) adalah SBSN wakalah bil istitsmar; yaitu SBSN yang diterbitkan berdasarkan prinsip syariah, sebagai bukti kepemilikan atas bagian (حصة dari aset dalam kegiatan investasi yang dikelola oleh Perusahaan Penerbit SBSN selaku Wakil dari pemegang SBSN;",
+        "Aset SBSN Wakalah adalah aset yang berupa barang, jasa, proyek, atau asset lainnya yang sesuai dengan prinsip syariah sebagai dasar (underlying) penerbitan SBSN Wakalah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Hukum Penerbitan Surat Berharga Syariah Negara (SBSN) Wakalah boleh dilakukan dengan mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Ketentuan Khusus"
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "butir": [
+        "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan perundang-undangan yang berlaku yang sesuai prinsip syariah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan perundang-undangan yang berlaku yang sesuai prinsip syariah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzaU5LUGZvNDM1VHM/view?usp=sharing&#038;resourcekey=0-pFybXvdUUKmgWNoj_xVTBw",
+    "sha256": "afedaec04f7b435b300717091e4ea100faea3faf0e019600419f6830c9c8106c",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/surat-berharga-syariah-negara-sbsn-wakalah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

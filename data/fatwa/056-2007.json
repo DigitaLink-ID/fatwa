@@ -1,0 +1,164 @@
+{
+  "lembaga": "DSN",
+  "id": "056-2007",
+  "nomor": "56/DSN-MUI/V/2007",
+  "tema": null,
+  "judul": "Ketentuan Review Ujrah pada Lembaga Keuangan Syariah",
+  "tanggal_masehi": "2007-05-30",
+  "tanggal_hijriah": "13 Jumadil Awal 1428 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "ijarah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk jasa pelayanan keuangan yang menjadi kebutuhan masyarakat adalah fasilitas pembiayaan rekening koran, yaitu fasilitas pinjaman atau pembiayaan dari rekening koran dengan ketentuan yang disepakati;",
+    "bahwa lembaga keuangan syariah (LKS) perlu merespon kebutuhan masyarakat tersebut dalam berbagai produknya;",
+    "bahwa fatwa yang telah diterbitkan mengenai pembiayaan rekening koran syariah belum meliputi akad Musyarakah;",
+    "bahwa oleh karena itu, DSN-MUI memandang perlu menetapkan fatwa tentang pembiayaan rekening koran syariah berdasarkan akad Musyarakah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Zukhruf [43]: 32:",
+      "arab": "أَهُمْ يَقْسِمُوْنَ رَحْمَتَ رَبِّكَ، نَحْنُ قَسَمْنَا بَيْنَهُمْ مَعِيْشَتَهُمْ فِي الْحَيَاةِ الدُّنْيَا، وَرَفَعْنَا بَعْضَهُمْ فَوْقَ بَعْضٍ دَرَجَاتٍ لِيَتَّخِذَ بَعْضُهُمْ بَعْضًا سُخْرِيًّا، وَرَحْمَتُ رَبِّكَ خَيْرٌ مِمَّا يَجْمَعُوْنَ.",
+      "terjemah": "\"Apakah mereka yang membagi-bagikan rahmat Tuhanmu? Kami telah menentukan antara mereka penghidupan mereka dalam kehidupan dunia, dan Kami telah meninggikan sebagian mereka atas sebagian yang lain beberapa derajat, agar seba-gian mereka dapat mempergunakan sebagian yang lain. Dan rahmat Tuhanmu lebih baik dari apa yang mereka kumpulkan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 233:",
+      "arab": "... وَإِنْ أَرَدْتُمْ أَنْ تَسْتَرْضِعُوْا أَوْلاَدَكُمْ فَلاَ جُنَاحَ عَلَيْكُمْ إِذَا سَلَّمْتُمْ مَاآتَيْتُمْ بِالْمَعْرُوْفِ، وَاتَّقُوا اللهَ، وَاعْلَمُوْا أَنَّ اللهَ بِمَاتَعْمَلُوْنَ بَصِيْرٌ.",
+      "terjemah": "\"…Dan jika kamu ingin anakmu disusukan oleh orang lain, tidak dosa bagimu apabila kamu memberikan pembayaran menurut yang patut. Bertakwalah kepada Allah; dan ketahuilah bahwa Allah Maha Melihat apa yang kamu kerjakan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Qashash [28]: 26:",
+      "arab": "قَالَتْ إِحْدَاهُمَا يَآأَبَتِ اسْتَأْجِرْهُ، إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِيْنُ.",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata, \"Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.\"\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibn Majah dari Ibnu Umar, bahwa Nabi bersabda:",
+      "arab": "أَعْطُوا اْلأَجِيْرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+      "terjemah": "\"Berikanlah upah pekerja sebelum keringatnya kering.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Baihaqi dari Abu Hurairah serta 'Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi SAW bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari, Muslim, Nasa'i, dan Ibnu Majah dari Rafi' bin Khadij; serta Abu Dawud Sa'id bin al-Musayyab dari Sa`d Ibn Abi Waqqash, ia berkata:",
+      "arab": "كُنَّا نُكْرِي اْلأَرْضَ بِمَا عَلَى السَّوَاقِيْ مِنَ الزَّرْعِ وَمَاسَعِدَ بِالْمَاءِ مِنْهَا، فَنَهَانَا رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ عَنْ ذَلِكَ وَأَمَرَنَا أَنْ نُكْرِيَهَا بِذَهَبٍ أَوْ فِضَّةٍ.",
+      "terjemah": "\"Dulu kami menyewakan tanah dengan (bayaran) hasil pertanian yang tumbuh di pinggir selokan dan yang tumbuh di bagian yang dialiri air; maka, Rasulullah melarang kami melakukan hal tersebut dan memerintahkan agar kami menyewakannya dengan emas atau perak.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Tirmidzi dan Ibn Majah dari 'Amr bin 'Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Ibnu Majah dari 'Ubadah bin al-Shamit, Ahmad dari Ibn 'Abbas, Malik dari 'Amr bin Yahya al-Mazini, al-Daraquthni, dan yang lain, dari Abu Sa'id al-Khudri, Nabi SAW bersabda:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ .",
+      "terjemah": "\"Tidak boleh membahayakan/merugikan (orang lain) dan tidak boleh membalas bahaya dengan bahaya.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma ulama tentang kebolehan melakukan akad sewa menyewa.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ مَا لَمْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, segala bentuk mu'amalah boleh dilakukan sepanjang tidak ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ",
+      "terjemah": "\"Menghindarkan mafsadat (kerusakan, bahaya) harus didahulukan atas mendatangkan kemaslahatan.\""
+    }
+  ],
+  "memperhatikan": [
+    "AAOIFI, al-Ma’ayir al-Syar’iyah, Standar no. 9, paragraf 5.2.",
+    "Pendapat peserta Rapat DSN-MUI - Bank Indonesia pada hari Senin-Rabu tanggal 12-14 Februari 2007 di Karawaci.",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Rabu, 13 Jumadil Awal 1428 H. / 30 Mei 2007."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini, yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Ijarah adalah akad pemindahan hak guna (manfaat) atas suatu barang dalam waktu tertentu dengan pembayaran sewa (ujrah), tanpa diikuti dengan pemindahan kepemilikan barang itu sendiri.",
+        "Review Ujrah adalah peninjauan kembali terhadap besarnya ujrah dalam akad Ijarah antara LKS dengan nasabah setelah periode tertentu."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Review Ujrah boleh dilakukan antara para pihak yang melakukan akad Ijarahapabila memenuhi syarat-syarat sebagai berikut :\na. Terjadi perubahan periode akad Ijarah;\nb. Ada indikasi sangat kuat bahwa bila tidak dilakukan review, maka akan timbul kerugian bagi salah satu pihak;\nc. Disepakati oleh kedua belah pihak.",
+        "Review atas besaran ujrahsetelah periode tertentu :\na. Ujrah yang telah disepakati untuk suatu periode akad Ijarah yang telah berlalu tidak boleh dinaikkan;\nb. ujrah boleh ditinjau ulang untuk periode berikutnya dengan cara yang diketahui dengan jelas (formula tertentu) oleh kedua belah pihak;\nc. Peninjauan kembali besaran ujrah setelah jangka waktu tertentu harus disepakati kedua pihak sebelumnya dan disebutkan dalam akad.\nd. Dalam keadaan sewa yang berubah-ubah, sewa untuk periode akad pertama harus dijelaskan jumlahnya. Untuk periode akad berikutnya boleh berdasarkan rumusan yang jelas dengan ketentuan tidak menimbulkan perselisihan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzZGJuU1I2ZVJWaEE/view?usp=sharing&#038;resourcekey=0-NEwSs99Fo-tr3Ad6Vt5XOA",
+    "sha256": "20b8cb90ab8848f24e7603b393ba23cd6c66149551820d6afedfdfaca940242e",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/ketentuan-review-ujrah-pada-lembaga-keuangan-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 6,
+      "butir_sesudah": 6,
+      "sub_butir_terpisah": 7,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

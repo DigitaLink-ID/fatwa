@@ -1,0 +1,85 @@
+{
+ "total_pasal": 4312,
+ "per_buku": [
+  [
+   "I",
+   "KETENTUAN UMUM",
+   17,
+   631
+  ],
+  [
+   "II",
+   "PERBANKAN",
+   15,
+   806
+  ],
+  [
+   "III",
+   "ASURANSI",
+   6,
+   294
+  ],
+  [
+   "IV",
+   "PASAR MODAL",
+   9,
+   943
+  ],
+  [
+   "V",
+   "PEGADAIAN",
+   1,
+   62
+  ],
+  [
+   "VI",
+   "PEMBIAYAAN",
+   1,
+   10
+  ],
+  [
+   "VII",
+   "FINTECH",
+   4,
+   284
+  ],
+  [
+   "VIII",
+   "DANA PENSIUN",
+   2,
+   94
+  ],
+  [
+   "IX",
+   "PENJAMINAN",
+   5,
+   208
+  ],
+  [
+   "X",
+   "BISNIS RIIL",
+   5,
+   289
+  ],
+  [
+   "XI",
+   "FILANTROPI",
+   1,
+   49
+  ],
+  [
+   "XII",
+   "INDUSTRI HALAL",
+   1,
+   596
+  ],
+  [
+   "XIII",
+   "PENYELESAIAN SENGKETA",
+   1,
+   46
+  ]
+ ],
+ "dedup_groups": 216,
+ "dedup_entries": 673
+}

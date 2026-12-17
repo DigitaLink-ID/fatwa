@@ -1,0 +1,373 @@
+{
+  "lembaga": "DSN",
+  "id": "135-2020",
+  "nomor": "135/DSN-MUI/V/2020",
+  "tema": null,
+  "judul": "Saham",
+  "tanggal_masehi": "2020-05-20",
+  "tanggal_hijriah": "27 Ramadhan 1441 H",
+  "industri": [
+    "pasar-modal",
+    "filantropi"
+  ],
+  "akad": [
+    "ijarah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa masyarakat memerlukan penjelasan lebih lanjut terkait dhawabith (ketentuan) dan hudud (batasan) tentang Saham Perusahaan dari aspek syariah,",
+    "bahwa ketentuan-ketentuan yang terdapat dalam Fatwa DSN-MUI Nomor: 40/DSN-MUI/X/2003 tentang Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar Modal dan Fatwa DSN-MUI Nomor: 80/DSN-MUTI/III/2011 tentang Penerapan Prinsip Syariah dalam Mekanisme Perdagangan Efek Bersifat Ekuitas di Pasar Reguler Bursa Efek, belum mengatur kriteria, penerbitan, dan pengalihan saham,",
+    "bahwa berdasarkan pertimbangan sebagaimana pada huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang Saham untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Shad (38): 24: Dia (Dawud) berkata, “Sungguh, dia telah berbuat zalim kepadamu dengan meminta kambingmu itu untuk (ditambahkan) kepada kambingnya. Memang banyak di antara orang-orang yang bersekutu itu berbuat zalim kepada yang lain, kecuali orang-orang yang beriman dan mengerjakan kebajikan: dan hanya sedikitlah mereka yang begitu...”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman, penuhilah akad-akad itu ...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Ali Imran (3): 159:",
+      "arab": "",
+      "terjemah": "“..Karena itu maafkanlah mereka dan mohonkanlah ampunan untuk mereka, dan bermusyawarahlah dengan mereka dalam urusan itu. Kemudian, apabila engkau telah membulatkan tekad, maka bertawakallah kepada Allah. Sungguh, Allah mencintai orang yang bertawakal.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa” (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil (tidak benar, melanggar ketentuan agama), tetapi (hendaklah) dengan perniagaan yang berdasar kerelaan di antara kamu....”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 283:",
+      "arab": "",
+      "terjemah": "“...Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya...”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "“Orang-orang yang makan (bertransaksi) riba tidak dapat berdiri melainkan seperti berdirinya orang yang kemasukan setan karena gila. Yang demikian itu karena mereka berkata (berpendapat): Sesungguhnya jual beli sama dengan riba,\" padahal Allah telah menghalalkan jual beli dan mengharamkan riba. Maka, barang siapa telah sampai kepadanya peringatan dari Tuhannya, lalu dia berhenti (dari praktik riba), maka baginya apa yang telah diperolehnya dahulu (sebelum datang larangan), dan urusannya (kembali) kepada Allah. Dan barang siapa mengulangi (bertransaksi riba), maka mereka itu adalah penghuni neraka, mereka kekal di dalamnya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 278:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Bertakwalah kepada Allah dan tinggalkan apa yang tersisa dari riba (yang belum dipungut) jika kamu orang beriman.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Maidah (5): 90-91:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Sesungguhnya khamr (minuman keras), Judi, (berkurban untuk) berhala, dan panah-panah (yang digunakan untuk mengundi nasib) adalah perbuatan keji yang termasuk perbuatan setan. Maka jauhilah (perbuatan-perbuatan) itu agar kamu beruntung. Sesungguhnya setan hanya bermaksud menimbulkan permusuhan dan kebencian di antara kamu melalui khamr dan judi, dan menghalang-halangi kamu dari mengingat Allah dan (melaksanakan) salat: maka apakah kamu akan berhenti?”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya'.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Dawud, al-Daraguthni, al-Hakim, dan al- Dari Abu Hurairah r.a., ia berkata: “Rasulullah s.a.w. bersabda, Allah Ta'ala berfirman: \"Aku adalah pihak ketiga dari dua pihak yang berserikat selama salah satu pihak tidak mengkhianati yang lainnya. Maka, apabila salah satu pihak mengkhianati yang lain, Aku pun meninggalkan keduanya.\"",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari “Ubadah bin Shamit, riwayat Ahmad dari Ibnu “Abbas, dan riwayat Imam Malik dari Yahya:",
+      "arab": "",
+      "terjemah": "“Rasulullah s.a.w. menetapkan: Tidak boleh membahaya- kan/merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari Hakim bin Hizam: Diriwayatkan dari Hakim bin Hizam, ia berkata: Saya menemui Rasulullah s.a.w., lalu berkata: Seorang laki-laki datang kepadaku meminta agar saya menjual suatu barang yang tidak ada pada saya, saya akan membelikan untuknya di pasar kemudian saya menjualnya kepada orang tersebut. Rasulullah s.a.w. menjawab:",
+      "arab": "",
+      "terjemah": "“Janganlah kamu menjual sesuatu yang tidak ada padamu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Thabrani dari Ibnu Abbas, ia berkata:",
+      "arab": "",
+      "terjemah": "“Abbas bin Abdul Muththalib jika menyerahkan harta sebagai mudharabah, ia mensyaratkan kepada mudharib-nya agar harta (modal) tersebut tidak dibawa mengarungi lautan dan tidak menuruni lembah, serta tidak (digunakan untuk) membeli hewan ternak. Jika persyaratan itu dilanggar, ia (mudharib) harus menanggung risikonya. Ketika persyaratan yang ditetapkan Abbas itu didengar Rasulullah s.a.w., beliau membolehkannya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari: Diriwayatkan dari Ibnu Umar r.a. bahwa Rasulullah s.a.w. h melarang (untuk) melakukan najsy (penawaran palsu).”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari: Diriwayatkan dari Ibnu Abbas r.a., ia berkata: Rasulullah s.a.w. bersabda: “Jangan kamu sekalian menyongsong para pengendara (pembawa barang dagangan, pen.) dan jangan melakukan bai? hadhir li-bad (orang kota menjual kepada orang desa).” Ia (periwayat) berkata: Aku bertanya kepada Ibnu Abbas: Apa arti:",
+      "arab": "",
+      "terjemah": "“Jangan melakukan bai” hadhir li-bad.?” Ia menjawab: Orang kota tidak boleh menjadi perantara (calo) bagi orang desa. g. Hadis Nabi riwayat al-Tirmidzi dari Anas bin Malik: TEE Al EV dg EN Ia Sei TN at yf F7 ae 3 (naa 0 P2 AA Me Pc TANI o ratna 2... A1 3 HI Ju SU LS ASI Jeda Cd II Gila Gp LAS AP PES bS pp IE ay EP IE Ly IA dag ads Diriwayatkan dari Anas bin Malik r.a., bahwa Rasulullah s.a.w. menjual sehelai hils (alas yang biasanya digelarkan di rumah) dan ' sebuah gadah (gelas). Beliau menawarkan: \"Siapakah yang mau membeli hils dan gadah ini?” Seseorang berkata: \"Saya siap membeli keduanya dengan harga 1 (satu) dirham.” Nabi menawarkan lagi, hingga dua kali “Man yazid 'ala dirhamin (siapakah yang mau menambahkan pada satu dirham?)” Lalu seseorang menyerahkan dua dirham kepada Rasulullah.” Beliau pun menjual kedua benda itu kepadanya. h. Hadis Nabi yang riwayat al-Khamsah (Imam Ahmad bin Hanbal, Imam Abu Dawud, Imam al-Nasa'i, Imam al-Tirmidzi dan Imam Ibnu Majah): BI SE JE LES N nj ola 3S il Is HK 0g gp JUN Ie OLI Iki Ha JSI pang EA 3 Sa JS ENG Diriwayatkan dari dari Amr bin Syu'aib, dari ayahnya, dari kakeknya, dia berkata: Rasulullah s.a.w. bersabda: “Tidak halal (memberikan) pinjaman dan penjualan, tidak halal (menetapkan) dua syarat dalam suatu jual beli, tidak halal keuntungan sesuatu yang tidak ditanggung risikonya, dan tidak halal (melakukan) penjualan sesuatu yang tidak ada padamu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Al-Baihagi dari Hakim bin Hizam:",
+      "arab": "",
+      "terjemah": "“Tidak boleh menjual sesuatu hingga kamu menerimanya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim:",
+      "arab": "",
+      "terjemah": "“Diriwayatkan dari dari Ma 'mar bin Abdullah, bahwa Rasulullah saw. bersabda: Tidaklah melakukan ihtikar (penimbunan/ monopoli) kecuali orang yang bersalah.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari “Amr bin “Auf: Diriwayatkan dari 'Amr bin “Auf al-Muzani, dari ayahnya, dari kakeknya, Rasulullah s.a.w. bersabda: “Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di | antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat (yang mereka sepakati) kecuali syarat (yang disepakati) itu mengharamkan yang halal atau menghalalkan yang haram.”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Tidak boleh bagi seseorang melakukan perbuatan hukum atas milik orang lain tanpa izin.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Segala madharat (bahaya, kerugian) harus dihindarkan sedapat mungkin.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Segala madharat (bahaya, kerugian) harus dihilangkan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Tindakan atau kebijakan imam (pemegang otoritas) terhadap rakyat harus berorientasi pada mashlahat.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Mencegah mafsadah (kerusakan) harus didahulukan daripada mengambil kemaslahatan.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "BAJU -— “Apa saja yang menjadi perantara (media) terhadap perbuatan haram, haram pula hukumnya.”",
+      "arab": "",
+      "terjemah": "“Hukum yang dominan dihukumi seperti keseluruhannya.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "BAJU -— “Apa saja yang menjadi perantara (media) terhadap perbuatan haram, haram pula hukumnya.”",
+      "arab": "",
+      "terjemah": "“Sesuatu yang diketahui (berlaku) secara kebiasaan, status hukumnya sama dengan sesuatu yang ditetapkan sebagai syarat.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Ban — “Sesuatu yang diketahui (berlaku) secara kebiasaan di antara para pedagang, status hukumnya sama dengan sesuatu yang ditetapkan sebagai syarat di antara mereka.”",
+      "arab": "",
+      "terjemah": "“Keuntungan (dibagi) sesuai dengan kesepakatan dua belah pihak dan kerugian dibagi sesuai dengan porsi modal masing- masing.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Ban — “Sesuatu yang diketahui (berlaku) secara kebiasaan di antara para pedagang, status hukumnya sama dengan sesuatu yang ditetapkan sebagai syarat di antara mereka.”",
+      "arab": "",
+      "terjemah": "“Keuntungan sebanding dengan risiko.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Ban — “Sesuatu yang diketahui (berlaku) secara kebiasaan di antara para pedagang, status hukumnya sama dengan sesuatu yang ditetapkan sebagai syarat di antara mereka.”",
+      "arab": "",
+      "terjemah": "“Keuntungan diiringi dengan kesanggupan untuk menanggung kerugian.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Ban — “Sesuatu yang diketahui (berlaku) secara kebiasaan di antara para pedagang, status hukumnya sama dengan sesuatu yang ditetapkan sebagai syarat di antara mereka.”",
+      "arab": "",
+      "terjemah": "“Yang mengikuti itu sama hukumnya dengan yang diikuti.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Ibnu Gudamah dalam Al-Mughni, Beirut: Dar al-Fikr, juz 5, h. 173: “Jika salah seorang dari dua orang berserikat membeli porsi : mitra serikatnya, hukumnya boleh karena ia membeli milik pihak lain.”",
+    "Pendapat Ibnu Gudamah dalam al-Mughni, Juz 5, h. 147: “Bahwa kerugian itu sebatas porsi modal'. Maksudnya adalah bahwa kerugian yang terjadi di dalam syirkah itu ditanggung oleh setiap mitra dari keduanya sesuai dengan porsi modal (yang disertakannya). Jika modal keduanya adalah sama porsinya, maka kerugian dibagi di antara keduanya masing-masing setengah, dan jika (modalnya) sepertiga maka kerugian pun dibagi masing-masing sepertiga. Kami tidak mengetahui dalam hal ini terjadi perbedaan pendapat di antara para ulama. Pandangan ini dikemukakan oleh Imam Abu Hanifah, Imam Syafi'i dan ulama selain keduanya.”",
+    "Pendapat Ibnu Abidin, Radd al-Muhtar 'ala al-Durr al-Mukhtar, Bairut-Dar al-Fikr, 1421 H/2000 M, juz, IV, h. 501: “Sesuatu dinyatakan sebagai harta (maliyyah) apabila masyarakat luas menganggapnya sebagai harta atau dianggap berharga (tagawwum) oleh sebagian masyarakat. Sesuatu dinyatakan berharga (tagawwum, sehingga disebut dengan mal mutagawwim) apabila dianggap (oleh masyarakat) sebagai harta dan boleh dimanfaatkan menurut syara'.”",
+    "Pendapat Wahbah al-Zuhaili dalam Al-Figh Al-Islami wa Adillatuhu, juz 3, h. 1841: “Bermuamalah dengan (melakukan kegiatan transaksi atas) saham hukumnya boleh, karena pemilik saham adalah mitra (kongsi) dalam perseroan (perusahaan) sesuai dengan saham yang dimilikinya.”",
+    "Pendapat Madzhab Hanbali dalam Ibnu Gudamah, al-Syarh al- Kabir, Beirut: Dar al-Fikr, juz 5, h. 69 dan Manshur Idris al- “an Matn al-Igna ', Bairut: Dar al-Fikr, 1402, juz 3, h. 512, yang membolehkan adanya syarat yang mengkaitkan (ta 'lig) dengan kejadian di masa mendatang dalam akad mudharabah: SAS 3 ON M3 MS Ok de) 3.) SES Jas ny JP HL jai “(.-. Adapun ketika seseorang mengatakan kepada pihak lain: “Apabila orang yang berhaji telah kembali maka investasikanlah harta ini dengan skema mudharabah', maka pernyataan itu adalah sah), karena pernyataan tersebut merupakan bentuk izin (dari pihak pertama kepada pihak lain) untuk mentransaksikan (mentasharufkan) hartanya. Berpijak dari sini maka boleh mengkaitkan (ta'lig) akad mudharabah dengan suatu syarat yang akan datang sebagaimana (diperbolehkan ta'lig) dalam akad wakalah.”",
+    "Pendapat Madzhab Hanbali dalam Ibnu Gudamah, al-Syarh al- Kabir, Beirut: Dar al-Fikr, juz 5, h. 69 dan Manshur Idris al- “(dan pernyataannya itu sah), yakni pernyataan pemilik barang titipan dan sejenisnya: (“Apabila orang yang berhaji telah kembali, maka investasikanlah (kelolalah) barang titipinku atau sejenisnya dengan skema mudharabah”), sebab, ta'lig dalam akad mudharabah adalah sah sebagaimana telah dijelaskan di awal.”",
+    "Pendapat Muhammad al-Khathib asy-Syarbini di dalam kitab ' Mughni al-Muhtaj, sebagai berikut: “(Dan disyaratkan dalam syirkah) yakni syirkah “inan adanya shighat, yaitu (pernyataan yang menujukkan izin) dari setiap pihak, satu pihak kepada pihak lainnya (untuk mengelola harta syirkah) --yakni izin-- untuk mengelola harta syirkah kepada masing-masing kedua belah pihak atau salah satunya, karena salah satu pihak dalam syirkah tidak boleh mengelola (melakukan transaksi) atas harta syirkah kecuali setelah mendapatkan izin dari mitranya. Izin tidak bisa diketahui kecuali dengan pernyataan jelas (Sshighat) yang menunjukkan izin dimaksud.”",
+    "Pendapat Muhammad al-Khathib asy-Syarbini di dalam kitab ' Mughni al-Muhtaj, sebagai berikut: “(Apabila kedua belah pihak hanya mengatakan:) maksudnya setiap pihak dari keduanya (“Kami telah bersyirkah', maka hal itu belum memadai) untuk dianggap sebagai izin yang telah dijelaskan sebelumnya (hal ini menurut pendapat yang lebih sahih/al-ashshahh)) dan setiap pihak dari kedua belah pihak tidak boleh megelola harta syirkah kecuali pada harta yang menjadi porsinya, sebab pernyataan tersebut (Kami telah bersyirkah) boleh jadi hanya merupakan informasi tentang terjadinya syirkah dalam harta. Terjadinya syirkah dalam harta tidak mesti menimbulkan hukum boleh mengelola harta syirkah, dengan alasan bahwa harta yang diterima (oleh dua orang ahli waris atau lebih) sebagai warisan menjadi harta syirkah (harta bersama, syirkah al-milk—namun tidak serta merta setiap pihak boleh mengelola harta bersama tersebut melainkan harus mendapat izin terlebih dahulu dari ahli waris yang lain). Pendapat kedua, menyatakan bahwa pernyataan “Kami telah bersyirkah' sudah dianggap memadai sebagai izin kepada pihak yang terlibat di dalam syirkah untuk mengelola harta syirkah, sebagaimana dipahami menurut kebiasaan (ut). Betul (demikian) menurut pendapat pertama, namun jika kedua belah pihak dengan pernyataan tersebut (Kami telah bersyirkah) berniat memberikan izin untuk mengelelola hartanya maka hal itu sudah memadai dianggap sebagai bentuk izin sebagaimana ditegaskan oleh Imam as-Subki.”",
+    "Pendapat Dhiya' al-Din Abu 'Amr al-Marani, dalam Kitab Takmilah al-Majmu ' Syarh al-Muhadzdzab, tahgih: \"Adil Ahmad Abdul Maujud dkk, (Bairut: Dar al-Kutub al-“Ilmiyyah, 2002), juz, XV, h. 156-157, sebagai berikut: “Dari aspek lain, kami mendapati beberapa ketentuan hukum yang didasarkan pada prinsip independensi (keterpisahan), seperti kebolehan pemilik modal membeli harta syirkah mudharabah, di mana kebolehan tersebut didasarkan pada prinsip bahwa pemilik modal dipandang sebagai pihak lain dilihat dari sisi hak untuk mentransaksikan (hagg al-tasharruf) atas harta syirkah tersebut sebagaimana pendapat madzhab Hanafi, hanya saja prinsip ini —menurut saya-- masih memerlukan prinsip lain yang dijadikan rujukan/landasan. Sebab, akad syirkah mudharabah yang mengharuskan independensi mudharib dalam mentransaksikan harta syirkah tersebut tidaklah mengubah kenyataan sesungguhnya bahwa pemilik modal adalah pemilik harta mudharabah. Namun demikian, pemilik modal, dilihat dari sisi hagg al-tasharruf atas harta syirkah mudharabah, dipandang sebagai pihak lain, ketentuan ini merupakan salah satu hal yang menguatkan penjelasan terhadap konsep al-dzimmah al-maliyyah al- mustagillah (tanggung jawab keuangan yang terpisah) ini.”",
+    "Pendapat “Ala' al-din al-Kasani, dalam Kitab Badai' al-Shana'i' fi Tartib al-Syara'f, al-Oahirah: Dar al-Kitab al-Hadits, 2005, juz, VIII, h. 62 sebagai berikut: “Dan menurut kami (madzhab Hanafi), bahwa status hubungan pemilik modal terhadap harta mudharabah adalah milk ragabah (kepemilikan atas zat atau fisik harta), bukan milk tasharruf (kepemilikan untuk mengelola). Sehingga status kepemilikannya dalam hagg al-tasharruf (hak untuk mengelola/mentransaksikan) adalah sama dengan status kepemilikan pihak lain. Sedangkan pengelola harta mudharabah memiliki hagg al-tasharruf, bukan milk al-ragabah (hak milik atas zat harta itu sendiri): karenanya, hubungan kepemilikan pengelola atas zat harta itu seperti hubungan kepemilikan pihak lain, sehingga —dengan demikian-- pemilik modal tidak memiliki hak melarang pengelola untuk mengelola/melakukan transaksi atas harta atau modal syirkah. Atas dasar itu, status harta syirkah Mudharabah bagi masing- masing pihak adalah seperti harta milik pihak lain, oleh karenanya, boleh dilakukan jual beli di antara kedua belah pihak tersebut.”",
+    "Pendapat Ahmad bin Abdullah al-Oari, Majallah al-Ahkam asy- Syar 'iyyah, Jeddah: Tihamah, Cetakan ke-1, 1401 H/1981 M, h. 287 sebagai berikut: “Bagi Nazhir boleh berutang atas nama wakaf tanpa seizin hakim dengan alasan kemaslahatan, sebagaimana ia boleh membeli sesuatu untuk kepentingan wakaf dengan cara tempo atau dengan uang yang tidak ditentukan. Oleh karena itu, tidak ada kewajiban bagi yang berutang (Nazhir) melunasi (utang tersebut) dari hartanya sendiri, tetapi pelunasannya diambil dari hasil wakaf.”",
+    "Pendapat dan saran para peserta Rapat Pleno DSN-MUI pada hari Rabu tanggal 27 Ramadhan 1441 H/20 Mei 2020 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Saham adalah bukti kepemilikan atas suatu Perusahaan yang batas bagian kepemilikannya (hishshah sya'i'ah) tidak bisa dipastikan, dan bernilai sama. 2. Saham",
+        "Saham Syariah adalah Saham yang memenuhi ketentuan dan kriteria berdasarkan prinsip syariah.",
+        "Saham Biasa (al-Ashum al- Adiyah/Common Share) adalah Saham yang mempunyai hak suara untuk mengambil keputusan dalam RUPS mengenai segala hal yang berkaitan dengan pengurusan perseroan, mempunyai hak untuk menerima dividen yang dibagikan, dan menerima sisa kekayaan hasil likuidasi.",
+        "Saham Preferen (al-Ashum al-Mumtazah/Preferred Share) adalah Saham yang mempunyai hak istimewa melebihi Saham Biasa dalam hal mendapatkan hak menerima dividen lebih dahulu dan/atau dividen secara tetap (fixed dividend) dan/atau hak atas klaim pembagian sisa aset Perusahaan lebih dahulu pada saat dilikuidasi.",
+        "Perusahaan adalah Perseroan Terbatas berbentuk badan hukum yang merupakan persekutuan modal, didirikan berdasarkan perjanjian, melakukan kegiatan usaha dengan modal dasar yang seluruhnya terbagi dalam Saham dan memenuhi persyaratan yang ditetapkan.",
+        "Emiten adalah pihak yang melakukan Penawaran Umum.",
+        "Penawaran Umum Saham adalah kegiatan penawaran yang dilakukan oleh Emiten untuk menjual Saham kepada masyarakat berdasarkan tata cara yang diatur dalam Undang-Undang dan peraturan pelaksanaannya.",
+        "Modal Dasar (authorized capital) adalah seluruh nilai nominal Saham Perseroan Terbatas yang disebut dalam Anggaran Dasar.",
+        "Modal Ditempatkan (issued/subscribed capital) adalah modal yang disanggupi pendiri atau pemegang Saham untuk dilunasinya, dan Saham itu telah diserahkan kepadanya untuk dimiliki. .",
+        "Modal Disetor (paid-up capital) adalah modal yang sudah dimasukkan pemegang Saham sebagai pelunasan pembayaran Saham yang diambilnya sebagai modal yang ditempatkan dari Modal Dasar Perusahaan.",
+        "Modal Portepel atau Saham Portepel (unissued shares) adalah Saham/modal yang belum dikeluarkan atau belum ditempatkan.",
+        "Pasar Perdana Saham adalah kegiatan penawaran atau penjualan Saham untuk pertama kali oleh penerbit Saham baik yang dilakukan melalui Penawaran Umum maupun tidak melalui Penawaran Umum.",
+        "Pasar Sekunder Saham adalah kegiatan untuk mengalihkan Saham dan hak atas Saham yang telah diterbitkan di Pasar Perdana Saham.",
+        "Akad Syirkah adalah akad kerja sama antara dua pihak atau lebih untuk suatu usaha tertentu di mana setiap pihak memberikan kontribusi harta/modal usaha (ra's al-mal) dengan ketentuan bahwa keuntungan dibagi sesuai nisbah yang disepakati atau secara proporsional, sedangkan kerugian ditanggung oleh para pihak secara proporsional terhadap modal usaha. Syirkah ini merupakan salah satu bentuk Syirkah Amwal dan dikenal dengan nama Syirkah Inan.",
+        "Akad Syirkah Musahamah (Syirkah al-Musahamah Dzat al- Mas uliyyah al-Mahdudah) adalah Akad Syirkah yang kepemilikan porsi (hishshah) modal para mitra atau pemodal berdasarkan Modal Disetor yang dibuktikan dengan",
+        "Syirkah Musahamah adalah Perusahaan yang pendiriannya menggunakan Akad Syirkah Musahamah.",
+        "Akad Wakalah adalah akad pemberian kuasa dari Muwakkil kepada Wakil untuk melakukan perbuatan hukum tertentu.",
+        "Akad Wakalah bi al-istitsmar adalah Akad Wakalah untuk menginvestasikan dan mengembangkan modal Muwakkil baik dengan imbalan (Wakalah bi al-Ujrah) maupun tanpa imbalan (Wakalah bi ghairi al-Ujrah).",
+        "Muwakkil adalah pihak yang memberikan kuasa, baik berupa orang (Syakhshiyah thabi'iyah/natuurlijke persoon) maupun badan hukum (Syakhshiyah i'tibariah/syakhshiyah hukmiyah/ rechtspersoon).",
+        "Wakil adalah pihak yang menerima kuasa, baik berupa orang (Syakhshiyah thabi'iyah/natuurlijke persoon) maupun badan hukum (Syakhshiyah i'tibariah/syakhshiyah hukmiyah/ rechtspersoon).",
+        "Akad Mudharabah adalah akad kerja sama suatu usaha antara pemilik modal (malik/shahib al-mal) yang menyediakan seluruh modal dengan pengelola ('amil/mudharib) dan keuntungan usaha dibagi di antara mereka sesuai nisbah yang disepakati dalam akad.",
+        "Akad Ijarah adalah akad sewa antara mu'jir dengan musta'jir atau antara musta'jir dengan ajir untuk mempertukarkan manfaat dan ujrah, baik manfaat barang maupun jasa.",
+        "Akad Bai' adalah akad pertukaran harta yang bertujuan mengalihkan kepemilikan harta tersebut.",
+        "Riba adalah tambahan yang diberikan dalam pertukaran barang-barang ribawi (al-amwal al-ribawiyah) dan tambahan yang diberikan atas pokok utang secara mutlak.",
+        "Gharar adalah ketidakpastian dalam suatu akad, baik mengenai kualitas dan/atau kuantitas obyek akad maupun mengenai penyerahannya.",
+        "Maysir (Perjudian) adalah segala bentuk permainan atau transaksi yang disyaratkan adanya suatu harta/materi yang diambil dari pihak yang kalah untuk diberikan kepada pihak yang menang.",
+        "Tadlis adalah tindakan menyembunyikan kecacatan obyek akad yang dilakukan oleh penjual untuk mengelabui pembeli seolah-olah obyek akad tersebut tidak cacat.",
+        "Risywah (Suap) adalah pemberian yang diberikan oleh suatu pihak kepada pihak lain (pejabat) dengan maksud meluluskan suatu perbuatan yang batil (tidak benar menurut syariah) atau membatalkan perbuatan yang hag (benar menurut syariah).",
+        "Al-Ta'addi adalah melakukan suatu perbuatan yang tidak boleh/ seharusnya tidak dilakukan.",
+        "Al-Tagshir adalah tidak melakukan suatu perbuatan yang seharusnya dilakukan.",
+        "Mukhalafat al-syuruth adalah menyalahi isi dan/atau substansi atau syarat-syarat yang disepakati dalam akad.",
+        "Rapat Umum Pemegang Saham adalah organ peseroan yang mempunyai wewenang yang tidak diberikan kepada direksi atau dewan komisaris dalam batas yang ditentukan peraturan perundang-undangan dan/atau anggaran dasar."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Penerbitan dan pengalihan Saham Syirkah Musahamah boleh dilakukan dengan mengikuti ketentuan yang terdapat dalam fatwa ini"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan dan Kriteria Syirkah Musahamah",
+      "pengantar": null,
+      "butir": [
+        "Persekutuan modal dalam Perseroan Terbatas menggunakan Akad Syirkah Musahamah yang merupakan salah satu pengembangan dari Syirkah “Inan yang memiliki tanggung jawab secara terbatas dan larangan pembatalan (faskh) dari salah satu mitra (syarik) sampai dengan pembubaran Syirkah.",
+        "Ra's al-mal (modal usaha) yang disertakan para mitra (syarikipemegang Saham) menjadi milik Perusahaan, dan Perusahaan menjadi milik para mitra yang ber-syirkah.",
+        "Hak a'mal masing-masing mitra ditentukan dan dilimpahkan kepada direksi Perusahaan melalui mekanisme musyawarah (Rapat Umum Pemegang Saham) yang hak suaranya ditentukan berdasarkan jumlah porsi kepemilikan (hishshah) atas Perusahaan (jumlah Saham yang dimiliki).",
+        "Akad antara Perusahaan dengan pengurus Perusahaan yang ditentukan melalui mekanisme Rapat Umum Pemegang Saham, adalah Akad Ijarah, Akad Wakalah bi al-Istitsmar atau Akad Mudharabah.",
+        "Pengurus Perusahaan harus amanah dan memegang prinsip kehati-hatian dalam mengelola Perusahaan.",
+        "Akad antara Perusahaan dengan pegawai/karyawan adalah Akad Ijarah.",
+        "Bagi hasil untuk pemegang Saham dalam Syirkah Musahamah harus berasal dari laba usaha Perusahaan.",
+        "Perusahaan wajib membagikan laba usaha (jika ada) kepada pemegang Saham berupa bagi hasil/dividen berdasarkan:\na. jumlah porsi modal (hishshah) atau Saham yang dimiliki, atau\nb. nisbah yang disepakati di awal, kecuali ada keputusan lain berdasarkan Rapat Umum Pemegang Saham (mekanisme musyawarah untuk mufakat).",
+        "Kekayaan Perusahaan merupakan kekayaan yang terpisah dari kekayaan pribadi pemegang Saham.",
+        "Pemegang Saham tidak bertanggung jawab secara pribadi atas perikatan yang dibuat atas nama Perusahaan dan tidak bertanggung jawab atas kerugian dan utang Perusahaan yang melebihi jumlah Saham yang dimilikinya, kecuali apabila kerugian disebabkan oleh tindakan pemegang Saham.",
+        "Perusahaan harus menyatakan bahwa Pemegang Saham memiliki tanggung jawab yang terbatas (dzimmah mustagillah) baik melalui penyataannya sendiri atau berdasarkan peraturan perundang-undangan yang menyatakan hal tersebut.",
+        "Pemegang Saham tidak bisa mengakhiri (faskh) keikutsertaan dalam Perusahaan, kecuali atas dasar kesepakatan sebagian besar pemegang Saham lainnya melalui mekanisme Rapat Umum Pemegang Saham atau karena peraturan perundang-undangan yang berlaku."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan tentang Saham Syariah dan Penerbitannya",
+      "pengantar": null,
+      "butir": [
+        "Setiap unit Saham Syariah memiliki nilai kepemilikan yang sama (mutasawiyah al-gimah).",
+        "Modal Dasar dalam bentuk Modal Ditempatkan dapat disetor secara bertahap.",
+        "Saham Portepel (Modal Portepel) dan Modal Ditempatkan yang belum disetor merupakan bagian dari struktur Modal Dasar Perusahaan, tetapi belum boleh diakui sebagai Saham Syariah dan tidak memiliki hak yang melekat pada Saham Syariah.",
+        "Perusahaan dapat menerbitkan Saham Syariah baru untuk menambah modal Perusahaan dengan syarat menggunakan nilai wajar Saham.",
+        "Dalam hal Perusahaan menerbitkan Saham Syariah baru sebagaimana yang dimaksud pada angka 4, pemegang Saham lama memiliki hak untuk membeli Saham Syariah baru tersebut terlebih dahulu (hag al-awlawiyah/Hak Membeli Efek Terlebih Dahulu/HMETD).",
+        "Penerbitan Saham Syariah boleh dilakukan dalam jenis Saham Biasa (al-Ashum al- Adiyah/Common Share) dan tidak boleh dilakukan dalam jenis Saham Preferen (al-Ashum al-Mumtazah/Preferred Share). '",
+        "Penerbitan Saham Syariah harus terhindar dari unsur-unsur yang bertentangan dengan prinsip syariah antara lain: Riba, Gharar, Maysir, Tadlis, Dharar (membahayakan/merugikan), Risywah, haram, zhulm (penganiayaan) dan maksiat.",
+        "Dalam proses penerbitan Saham Syariah diperbolehkan adanya biaya-biaya penerbitan secara wajar.",
+        "Penjaminan emisi (dhaman al-ishdar/underwriting) dalam penerbitan Saham Syariah diperbolehkan baik dengan imbalan maupun tanpa imbalan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Transaksi Saham Syariah di Pasar Perdana Saham dan Pasar",
+      "pengantar": null,
+      "butir": [
+        "Sekunder Saham",
+        "Transaksi Saham Syariah di Pasar Perdana Saham menggunakan Akad Syirkah Musahamah jika Saham Syariah yang ditawarkan ke publik berasal dari Saham Portepel.",
+        "Transaksi Saham Syariah di Pasar Perdana Saham menggunakan akad jual beli (Akad Bai”) jika Saham Syariah yang ditawarkan ke publik berasal dari Saham Syariah yang dimiliki pemegang Saham sebelumnya. , 3. Mekanisme pengalihan kepemilikan Saham Syariah dan hak yang memiliki nilai ekonomis atas Saham Syariah, yaitu Waran dan HMETD dapat dilakukan antara lain dengan cara jual beli (Akad Bai”), hibah, wakaf, infak, zakat, hadiah dan/atau cara-cara lain yang tidak bertentangan dengan syariah.",
+        "Dividen yang diterima atas Saham Syariah dapat dialihkan dengan cara hibah, wakaf, infak, zakat, hadiah dan/atau cara-cara lain yang tidak bertentangan dengan syariah.",
+        "Pada prinsipnya jual beli Saham suatu perusahaan wajib terbebas dari unsur riba dan unsur-unsur haram lainnya, antara lain utang berbasis riba dan/atau pendapatan yang haram.",
+        "Jika prinsip pada angka 5 di atas tidak dapat diwujudkan, dengan pertimbangan kaidah umum al-balwa dan kaidah al-katsrah wa al-gillah wa al-ghalabah, maka boleh melakukan transaksi jual-beli Saham Perusahaan dimaksud dengan syarat-syarat sebagai berikut:\na. Kegiatan usaha Perusahaan tidak bertentangan dengan prinsip Syariah:\nb. Total utang yang berbasis bunga dibandingkan dengan total aset tidak lebih dari 45Yo (empat puluh lima persen),\nc. Total pendapatan tidak halal dibandingkan dengan total pendapatan usaha dan pendapatan lain-lain tidak lebih dari 10Yo (sepuluh persen): dan\nd. Pemegang Saham yang menerapkan prinsip Syariah harus memiliki mekanisme pembersihan kekayaan dari unsur-unsur yang tidak sesuai dengan prinsip Syariah.",
+        "Mekanisme transaksi Saham pada pasar regular Bursa Efek harus mengikuti ketentuan (dhawabit) dan batasan (hudud) sebagaimana terdapat dalam fatwa Nomor: 80/DSN-MUI/III/2011 tentang Penerapan Prinsip Syariah dalam Mekanisme Perdagangan Efek Bersifat Ekuitas di Pasar Reguler Bursa Efek."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Penyelesaian Perselisihan",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Penutup",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1d-ujf_uCXRB5fdJLq27sXPEg-VjE8pF9/view?usp=sharing",
+    "sha256": "b156d0722b1bc9a34c296838025b798b2a17b2d0732d21fd544a0ec54410f853",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 22,
+      "butir_dipertahankan_teks_lama": 42,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

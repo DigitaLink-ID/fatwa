@@ -1,0 +1,240 @@
+{
+  "lembaga": "DSN",
+  "id": "087-2012",
+  "nomor": "87/DSN-MUI/XII/2012",
+  "tema": null,
+  "judul": "Metode Perataan Penghasilan (Income Smoothing) Dana Pihak Ketiga",
+  "tanggal_masehi": "2012-12-21",
+  "tanggal_hijriah": "07 Shafar 1434 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "mudharabah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam kondisi tertentu yang diduga kuat akan menimbulkan risiko pengalihan/penarikan dana nasabah dari Lembaga Keuangan Syariah (LKS) akibat tingkat imbalan yang tidak kompetitif dan wajar (displaced commercial risk), LKS membuat kebijakan yang dikenal dengan metode perataan pendapatan yang antara lain berupa: 1) perataan pendapatan tanpa membentuk cadangan penyesuaian keuntungan, dan 2) perataan pendapatan dengan membentuk cadangan penyesuaian keuntungan (Profit Equalization Reserve/PER);",
+    "bahwa praktik perataan pendapatan dengan atau tanpa pembentukan cadangan penyesuaian keuntungan dalam bagi hasil dana pihak ketiga yang dilakukan oleh LKS memerlukan ketentuan syariah yang dapat dijadikan acuan dalam kegiatan operasionalnya;",
+    "bahwa berdasarkan pertimbangan huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang Metode Perataan Pendapatan (Income Smoothing) Dana Pihak Ketiga untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Isra' [17]: 34:",
+      "arab": "... وَأَوْفُوْا بِالْعَهْدِإِنَّ الْعَهْدَ كَانَ مَسْئُوْلاً ...",
+      "terjemah": "\"… Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggung jawaban …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ...",
+      "terjemah": "\"… Dan Allah telah menghalalkan jual beli dan mengharamkan riba ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 278:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوا اتَّقُوا اللهَ وَذَرُوْا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُؤْمِنِيْنَ",
+      "terjemah": "\"Hai orang yang beriman! Bertakwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 29:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 283:",
+      "arab": "... فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذِى اؤْتُمِنَ أَمَانَتَهُ، وَلْيَتَّقِ اللهَ رَبَّهُ ...",
+      "terjemah": "\"… Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 58:",
+      "arab": "إِنَّ الهَ. يَأْمُرُكُمْ أَنْ تُؤَدُّوا اْلأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوْا بِالْعَدْلِ ...",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah kamu menetapkan hukum dengan adil …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan riwayat Imam Malik dari Yahya:",
+      "arab": "أَنَّ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَضَى أَنْ لاَ ضَرَرَ وَلاَ ضِرَارَ (أخرجه ابن ماجه عن عبادة بن الصامت في سننه، الكتاب: الأحكام، الباب : من بنى في حقه مايضر بجاره، رقم الحديث : 2331، ورواه أحمد عن ابن عباس، ومالك عن يحي)",
+      "terjemah": "\"Rasulullah SAW menetapkan: tidak boleh membahayakan/ merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).\" (HR. Ibnu Majah)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat ath Thabarani dari Ibnu Abbas::",
+      "arab": "كَانَ سَيِّدُنَا الْعَبَّاسُ بْنُ عَبْدِ الْمُطَلِّبِ إِذَا دَفَعَ الْمَالَ مُضَارَبَةً اِشْتَرَطَ عَلَى صَاحِبِهِ أَنْ لاَ يَسْلُكَ بِهِ بَحْرًا، وَلاَ يَنْزِلَ بِهِ وَادِيًا، وَلاَ يَشْتَرِيَ بِهِ دَابَّةً ذَاتَ كَبِدٍ رَطْبَةٍ، فَإِنْ فَعَلَ ذَلِكَ ضَمِنَ، فَبَلَغَ شَرْطُهُ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ فَأَجَازَهُ (رواه الطبراني فى الأوسط عن ابن عباس)",
+      "terjemah": "\"Abbas bin Abdul Muthallib jika menyerahkan harta sebagai mudharabah, ia mensyaratkan kepada mudharib-nya agar tidak mengarungi lautan dan tidak menuruni lembah, serta tidak membeli hewan ternak. Jika persyaratan itu dilanggar, ia (mudharib) harus menanggung risikonya. Ketika persyaratan yang ditetapkan Abbas itu sampai pada Rasulullah, beliau membolehkannya.\" (HR. Thabarani dari Ibnu Abbas)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari Shuhaib::",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ: البَيْعُ إِلَى أَجَلٍ، وَالْمُقَارَضَةُ، وَخَلْطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ (رواه ابن ماجه عن صهيب)",
+      "terjemah": "\"Nabi bersabda, 'Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum dengan jewawut untuk keperluan rumah tangga, bukan untuk dijual.\" (HR. Ibnu Majah dari Shuhaib)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Imam Tirmidzi, Sunan Tirmidzi, Kitab Ahkam, bab: \"ma dzukira 'an Rasulillah\", No: 1272:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "atsar",
+      "rujukan": "Atsar dari Sayyidina 'Ali karramallahu wajhah (al-Mushannaf, Abdurrazzaq, 8/238, al-Maktab al-Islami 1403 H cet. II):",
+      "arab": "الرِّبْحُ عَلى مَا اصْطَلَحُوْا عَلَيْهِ وَالْوَضِيْعَةُ عَلى رَبِّ اْلماَلِ",
+      "terjemah": "\"Keuntungan ditentukan sesuai dengan kesepakatan, dan kerugian ditanggung pemilik modal.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, segala bentuk muamalat boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "أَيْنَمَا وُجِدَتِ الْمَصْلَحَةُ فَثَمَّ حُكْمُ اللهِ",
+      "terjemah": "\"Di mana terdapat kemaslahatan, di sana terdapat hukum Allah.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "المـُتَبَرِّعُ لَا يُجْبَرُ",
+      "terjemah": "\"Orang yang berderma tidak boleh dipaksa.\" (Durar al-Hukkam fi Syarh al-Majallah al-Ahkam, pasal 761, hlm. 216)"
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "\"Kebijakan pemimpin terhadap rakyat harus mempertimbangkan mashlahat.\" (al-Asybah wa al-Nazha`ir 'ala Madzhab Abi Hanifah al-Nu'man, Zain al-Abidin Ibnu Ibrahim Ibn Nujaim, Kairo: Mu`assasah al-Halabi wa Syirkah. 1968, hlm. 123;dan al-Asybah wa al-Nazha`ir fi Qawa'id wa Furu' Fiqh al-Syafi'iyyah, Jalal al-Din 'Abd al-Rahman Ibnu Abi Bakr al-Suyuthi, Beirut: Dar al-Kitab al-'Arabi. 1987, hlm. 233)",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلَى الرَّعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ (الأشباه والنظائر على مذهب أبي حنيفة النعمان لزين العابدين بن ابراهيم بن نجيم، القاهرة: مؤسسة الحلبي وشركاه، 1968، ص. 123؛ الأشباه والنظائر فى قواعد وفروع فقه الشافعية لجلال الدين عبد الرحمن بن أبي بكر السيوطي، بيروت: دار الكتاب العربي، 1987، ص. 233)",
+      "terjemah": ""
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "\"Hajat menempati tempat darurat.\" (Dalam pengertian, hajat dapat berstatus sama dengan darurat).(al-Asybah wa al-Nazha`ir ala Madzhab Abi Hanifah al-Nu`man, Zain al-Abidin Ibnu Ibrahim Ibnu Nujaim, Kairo: Mu`assasah al-Halabi wa Syirkah. 1968, hlm. 91; al-Asybah wa al-Nazha`ir fi Qawa'id wa Furu` Fiqh al-Syafi`iyah, Jalal al-Din Abd al-Rahman Ibnu Bakr al-Suyuthi, Beirut: Dar al-Kitab al-Arabi, 1987, hlm. 179)",
+      "arab": "الحَاجَةُ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ (الأشباه والنظائر على مذهب أبي حنيفة النعمان لزين العابدين بن إبراهيم بن نجيم، القاهرة: مؤسسة الحلبي وشركاه، 1968، ص. 91؛ الأشباه والنظائر فى قواعد وفروع فقه الشافعية لجلال الدين عبد الرحمن بن أبي بكر السيوطي، بيروت: دار الكتاب العربي، 1987، ص. 179)",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "\"Hajat tidak menyebabkan bagi seseorang boleh mengambil harta milik pihak lain.\"(al-Qawa'id al-Fiqhiyyah ..., 'Ali Ahmad al-Nadwi, Damaskus: Dar al-Qalam. 1994, hlm. 102)",
+      "arab": "الحَاجَةُ لاَ تُحِقُّ لِأَحَدٍ أَنْ يَأْخُذَ مَالَ غَيْرِهِ (القواعد الفقهية مفهومها، نشأتها، تطورها، دراسة مؤلفاتها، أدلتها، مهمتها، تطبيقاتها، علي أحمد الندوي، دمشق: دار القلم، 1994، ص. 102)",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "\"Seseorang/pihak tidak boleh mengambil harta milik pihak lain tanpa sebab yang sah menurut syara'.\" (Syarh al-Qawa'id al-Fiqhiyyah, Syekh Ahmad Ibn Syekh Muhammad al-Zarqa, Damaskus: Dar al-Qalam. 1989, hlm. 465).",
+      "arab": "لاَ يَجُوْزُ لِأَحَدٍ أَنْ يَأْخُذَ مَالَ أَحَدٍ بِلاَ سَبَبٍ شَرْعِيٍّ (شرح القواعد الفقهية، للشيخ أحمد بن الشيخ محمد الزرقا، دمشق: دار القلم، 1989، ص. 465)",
+      "terjemah": ""
+    }
+  ],
+  "memperhatikan": [
+    "Keputusan AAOIFI dalam Mi'yar Syar'i, nomor: 12 (angka 3/1/5/14) yang menyatakan bahwa: يَجُوْزُ النَّصُّ بِاْلاِسْتِنَادِ إِلَى نِظَامِ الشِّرْكَةِ أَوْ إِلَى قَرَارٍ مِنَ الشُّرَكَاءِ عَلَى اْلاِحْتِفَاظِ بِأَرْبَاحِ الشِّرْكَةِ دُوْنَ تَوْزِيْعٍ، أَوْ حَسْمِ نِسْبَةٍ مُعَيَّنَةٍ مِنَ اْلأَرْبَاحِ بِشَكْلٍ دَوْرِيٍّ تَقْوِيَةً لِمَلاَءَةِ الشِّرْكَةِ، أَوْ لِتَكْوِيْنِ احْتِيَاطِيٍّ خَاصٍّ لِمُوَاجَهَةِ مَخَاطِرِ خَسَارَةِ رَأْسِ الْمَالِ، أَوْ لِلْمُحَافَظَةِ عَلَى مُعَدَّلِ تَوْزِيْعِ اْلأَرْبَاحِ. \"Berdasarkan anggaran dasar perusahaan atau keputusan dari para pemegang saham, perusahaan boleh menahan keuntungan perusahaan tanpa dibagikan, atau menyisihkan keuntungan dalam jumlah tertentu secara periodik untuk memperkuat kinerja perusahaan (solvency reserve), atau membentuk cadangan khusus untuk menanggulangi risiko kerugian modal (investment risk reserve), atau untuk menjaga kestabilan pembagian keuntungan (profit equalization reserve).\"",
+    "Pendapat Wahbah al-Zuhaili dalam kitab al-Fiqh al-Islami wa Adillatuhu(juz V, hlm. 3939): وَيَجُوْزُ عِنْدَ الْحَنَفِيَّةِ أَنْ يُشْتَرَطَ لِأَحَدِ الْعَاقِدَيْنِ دَرَاهِمُ مَعْدُوْدَةٌ مَعْلُوْمَةٌ إِنْ زَادَ الرِّبْحُ عَلَى مِقْدَارِ كَذَا مِنَ الدَّرَاهِمِ، فَذلِكَ شَرْطٌ صَحِيْحٌ لاَ يُؤَثِّرُ فِيْ صِحَّةِ الْمُضَارَبَةِ، لأَنَّهُ لاَ يُؤَدِّى إِلَى جَهَالَةِ الرِّبْحِ. \"Ulama Hanafiah membolehkan untuk membuat syarat bahwa salah satu pihak yang berakad memperoleh dinar dengan jumlah tertentu yang diketahui dalam hal keuntungan usaha melebihi nilai tertentu; syarat tersebut dipandang sah dan tidak berdampak pada sahnya akad mudharabah, karena hal tersebut tidak menyebabkan ketidakjelasan (bagian) keuntungan.\"",
+    "Kesimpulan dan Rekomendasi Working Group Perbankan Syariah (Bank Indonesia, Dewan Syariah Nasional - Majelis Ulama Indonesia, dan Ikatan Akuntan Indonesia) tentang Pengaturan Pendapatan danPembentukan Cadangan dalam Rangka Penyesuaian Keuntungan (Profit Equalization Reserve), tanggal 20 Desember 2012;",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Jumat, tanggal 21 Desember 2012."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Metode Perataan Penghasilan/Laba (Income Smoothing Method) adalah pengaturan pengakuan dan pelaporan laba atau penghasilan dari waktu ke waktu dengan cara menahan sebagian laba/penghasilan dalam satu periode dan dialihkan pada periode lain dengan tujuan mengurangi fluktuasi yang berlebihan atas bagi hasil antara Lembaga Keuangan Syariah (LKS) dan Nasabah penyimpan dana (Dana Pihak Ketiga/DPK);",
+        "Metode Perataan Penghasilan dengan Membentuk Dana Cadangan adalah pengaturan distribusi keuntungan dari waktu ke waktu atas bagi hasil antara LKS dan Nasabah Penyimpan Dana dengan cara membentuk cadangan perataan laba/penghasilan (Profit Equalization Reserve);",
+        "Profit Equalization Reserve (PER) adalah dana cadangan yang dibentuk oleh LKS yang berasal dari penyisihan selisih laba LKS yang melebihi tingkat imbalan/hasil yang diproyeksikan untuk penyesuaian bagi hasil dana mudharabah (muthlaqah); dan dalam hal simpanan dana Nasabah menggunakan akad mudharabah muqayyadah, jika disepakati para pihak, pembentukan cadangan penyesuaian bagi hasil dapat pula berasal dari penyisihan keuntungan Nasabah yang melebihi tingkat bagi hasil yang diproyeksikan;",
+        "Metode Perataan Penghasilan Tanpa Membentuk Cadangan adalah pengaturan pengakuan dan pelaporan laba dari waktu ke waktu untuk tujuan pengaturan bagi hasil antara LKS dan Nasabah tanpa pembentukan cadangan."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Hukum Metode Perataan Penghasilan dengan atau tanpa membentuk cadangan boleh dilakukan dalam Bagi Hasil Dana Pihak Ketiga (DPK) dengan mengikuti ketentuan-ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan terkait Pembentukan Dana Cadangan",
+      "pengantar": null,
+      "butir": [
+        "LKS boleh membentuk Dana Cadangan (PER) untuk mengantisipasi kemungkinan terjadinya realisasi bagi hasil untuk Nasabah penyimpan dana di bawah tingkat imbalan yang diproyeksikan;",
+        "Dana Cadangan (PER) secara prinsip boleh dibentuk melalui penyisihan keuntungan sebelum dibagihasilkan dengan syarat:\na. bagi hasil aktual melebihi tingkat imbalan yang diproyeksikan, dan\nb. dengan izin Nasabah DPK;",
+        "Dana Cadangan (PER) tidak boleh dibentuk dengan mengurangi bagi hasil yang merupakan hak nasabah DPK apabila bagi hasil aktual lebih kecil dari tingkat imbalan yang diproyeksikan;",
+        "Dalam hal akad Mudharabah Muqayyadah, Dana Cadangan (PER) boleh juga dibentuk melalui penyisihan keuntungan hak Nasabah yang melebihi tingkat imbalan yang diproyeksikan setelah dibagihasilkan dengan izin Nasabah DPK;",
+        "Dana Cadangan (PER) yang dibentuk LKS dari penyisihan keuntungan sebelum dibagihasilkan yang melebihi tingkat imbalan yang diproyeksikan merupakan hak Nasabah DPK secara kolektif yang harus dikelola secara terpisah oleh LKS untuk proses pengaturan pendapatan dan tingkat imbalan bagi Nasabah DPK;",
+        "Pengaturan dan pengawasan lebih lanjut terhadap kebijakan dan pelaksanaan LKS dalam Pembentukan Dana Cadangan (PER) dan penggunaannya merupakan kewenangan pihak otoritas."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Perataan Penghasilan dengan atau tanpa Pembentukan Cadangan",
+      "pengantar": null,
+      "butir": [
+        "Metode Perataan Penghasilan yang dibolehkan adalah: dengan membentuk cadangan atau tanpa membentuk cadangan;",
+        "Perataan Penghasilanhanya boleh digunakan LKS dalam kondisi yang diduga kuat berpotensi menimbulkan risiko penarikan dana nasabah akibat tingkat imbalan dari LKS yang tidak kompetitif (displaced commercial risk);",
+        "Kondisi sebagai dimaksud pada angka 2 di atas harus ditentukan oleh pengurus LKS berdasarkan pedoman operasional/standard operating prosedure (SOP) LKS dengan memperhatikan opini Dewan Pengawas Syariah;",
+        "Kebijakan Perataan Penghasilan hanya boleh diberlakukan terhadap Dana Pihak Ketiga (DPK) yang menggunakan akad mudharabah;",
+        "Kebijakan Metode Perataan Penghasilan tidak boleh dilakukan apabila dalam implementasinya menimbulkan kecenderungan praktik ribawi terselubung di mana imbalan diberikan tanpa memperhatikan hasil nyata; dan",
+        "Dalam penggunaan Metode Perataan Penghasilan Tanpa Cadangan yang dilakukan dalam hasil usaha yang dibagihasilkan lebih rendah dari proyeksi, LKS boleh melepaskan haknya (isqath al-haqq / at-tanazul 'an al-haqq) untuk menyesuaikan imbalan bagi nasabah DPK agar kompetitif dan dapat diberitahukan kepada nasabah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzSEtBc0ljX1ExWjQ/view?usp=sharing&#038;resourcekey=0-cFl7t1vq8vvcLuhvgqReig",
+    "sha256": "cbcdfb7978f869e385f731037039101a418ea0bf2f90dfa303d0de6c5a34e668",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/metode-perataan-penghasilan-income-smoothing-dana-pihak-ketiga"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 18,
+      "butir_sesudah": 18,
+      "sub_butir_terpisah": 2,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

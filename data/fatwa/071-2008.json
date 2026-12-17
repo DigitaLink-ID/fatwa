@@ -1,0 +1,161 @@
+{
+  "lembaga": "DSN",
+  "id": "071-2008",
+  "nomor": "71/DSN-MUI/VI/2008",
+  "tema": null,
+  "judul": "Sale and Lease Back",
+  "tanggal_masehi": "2008-06-26",
+  "tanggal_hijriah": "22 Jumadil Akhir 1429 H",
+  "industri": [
+    "umum"
+  ],
+  "akad": [
+    "ijarah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam masyarakat berkembang suatu kebutuhan jual beli suatu aset untuk kemudian pembeli menyewakan kembali aset kepada penjual, yang disebut dengan Sale and Lease Back;",
+    "bahwa dalam rangka memenuhi kebutuhan masyarakat tersebut, diperlukan aturan Sale and Lease Back yang sesuai dengan prinsip syariah;",
+    "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang Sale and Lease Back untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 1:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ أمَنُوْا أَوْفُوْا بِالْعُقُوْدِ ...",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Qashash [28]: 26:",
+      "arab": "قَالَتْ إِحْدَاهُمَا يَآأَبَتِ اسْتَأْجِرْهُ، إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِيْنُ.",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata, \"Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.\"\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Kahfi [18]: 77:",
+      "arab": "قَالَ لَوْ شِئْتَ لَاتَّخَذْتَ عَلَيْهِ أَجْراً.",
+      "terjemah": "Musa berkata: \"Jikalau kamu mau, niscaya kamu mengambil upah untuk itu.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 275:",
+      "arab": "وَأَحَلَّ اللّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا",
+      "terjemah": "\"Dan Allah telah menghalalkan jual beli dan mengharamkan riba.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 29:",
+      "arab": "يَا أَيُّهَا الَّذِينَ آمَنُواْ لاَ تَأْكُلُواْ أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَن تَكُونَ تِجَارَةً عَن تَرَاضٍ مِّنكُمْ",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan suka sama-suka di antara kamu.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Qudsi riwayat Imam al-Bukhari, Ahmad, Ibnu Majah dari Abu Hurairah (teks al-Bukhari), Nabi bersabda:",
+      "arab": "قَالَ اللهُ عَزَّ وَجَلَّ: ثَلاَثَةٌ أَنَا خَصْمُهُمْ يَوْمَ الْقِيامة: رَجُلٌ أَعْطَى بِى (أي حَلَفَ بِاسْمِى) ثُمَّ غَدَرَ، ورَجُلٌ بَاعَ حُرًّا فَأَكَلَ ثَمَنَهُ، ورَجُلٌ اِسْتَأْجَرَ أَجِيْرًا فَاسْتَوْفَى مِنْهُ ولَمْ يُعْطِهِ أَجْرَهُ (رواه البخاري)",
+      "terjemah": "\"Allah Subhanahu wa Ta'ala berfirman, \"Ada tiga kelompok yang Aku memusuhi mereka pada Hari Kiamat nanti. Pertama, orang yang bersumpah atas nama-Ku lalu ia mengkhianatinya. Kedua, orang yang menjual orang merdeka (bukan budak belian), lalu ia memakan (mengambil) keuntungannya. Ketiga, orang yang memperkerjakan seseorang, lalu ia meminta pekerja itu memenuhi kewajibannya, sedangkan ia tidak membayarkan upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Riwayat Ibnu Majah dari Ibnu Umar, bahwa Nabi bersabda:",
+      "arab": "أَعْطُوا اْلأَجِيْرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+      "terjemah": "\"Berikanlah upah pekerja sebelum keringatnya kering.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Abd ar-Razzaq dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi SAW bersabda:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Ahmad, Abu Dawud, dan Ad-Daruquthni dari Sa`d Ibn Abi Waqqash (teks Abu Dawud), ia berkata:",
+      "arab": "كُنَّا نُكْرِي اْلأَرْضَ بِمَا عَلَى السَّوَاقِيْ مِنَ الزَّرْعِ وَمَاسَعِدَ بِالْمَاءِ مِنْهَا، فَنَهَانَا رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ عَنْ ذَلِكَ وَأَمَرَنَا أَنْ نُكْرِيَهَا بِذَهَبٍ أَوْ فِضَّةٍ.",
+      "terjemah": "\"Dulu kami menyewakan tanah dengan (bayaran) hasil pertanian yang tumbuh di pinggir selokan dan yang tumbuh di bagian yang dialiri air; maka, Rasulullah melarang kami melakukan hal tersebut dan memerintahkan agar kami menyewakannya dengan emas atau perak.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin, kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma' ulama tentang kebolehan melakukan akad sewa menyewa.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ الدَلِيْلُ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama; antara lain:\na. Al-Syairazi, al-Muhadzdzab, juz I Kitab al-Ijarah h. 394: يَجُوْزُ عَقْدُ اْلإِجَارَةِ عَلَى الْمَنَافِعِ الْمُبَاحَةِ ... وَلأَنَّ الْحَاجَةَ إِلَى الْمَنَافِعِ كَالْحَاجَةِ إِلَى اْلأَعْيَانِ، فَلَمَّا جَازَ عَقْدُ الْبَيْعِ عَلَى اْلأَعْيَانِ وَجَبَ أَنْ يَجُوْزَ عَقْدُ اْلإِجَارَةِ عَلَى الْمَنَافِعِ. \"Boleh melakukan akad ijarah (sewa menyewa) atas manfaat yang dibolehkan… karena keperluan terhadap manfaat sama dengan keperluan terhadap benda. Oleh karena akad jual beli atas benda dibolehkan, maka sudah seharusnya boleh pula akad ijarah atas manfaat.\"\nb. Ibnu Qudamah, al-Mughni, VIII /7: فَهِيَ (الإِجَارَةُ) بَيْعُ الْمَنَافِعِ، وَالْمَنَافِعُ بِمَنْزِلَةِ اْلأَعْيَانِ. \"Ijarah adalah jual beli manfaat; dan manfaat berkedudukan sama dengan benda.\"\nc. Imam al-Nawawi, al-Majmu' Syarah al-Muhadzdzab, XV/308; al-Syirbini, Mughni al-Muhtaj, II/332; al-Dimyathi, I'anah al-Thalibin, III/108: ... وَأَنَّ الْحَاجَةَ إِلَيْهَا [الإِجَارَةِ] دَاعِيَةٌ؛ فَلَيْسَ لِكُلِّ وَاحِدٍ مَرْكُوْبٌ وَمَسْكَنٌ وَخَادِمٌ فَجُوِّزَتْ لَذلِكَ كَمَا جُوِّزَتْ بَيْعُ اْلأَعْيَانِ. \"… Kebutuhan orang mendorong adanya akad ijarah (sewa menyewa), sebab tidak setiap orang memiliki kendaraan, tempat tinggal dan pelayan (pekerja). Oleh karena itu, ijarah dibolehkan sebagaimana dibolehkan juga menjual benda.\"\nd. Ibnu Qudamah, al-Mughni, VIII, 113: وَالْعَيْنُ الْمُسْتَأْجَرَةُ أَمَانَةٌ فِيْ يَدِ الْمُسْتَأْجِرِ، إِنْ تَلِفَتْ بِغَيْرِ تَفْرِيْطٍ لَمْ يَضْمَنْهَا. \"Benda yang disewa adalah amanah di tangan penyewa; jika rusak bukan disebabkan kelalaian, penyewa tidak diminta harus bertanggung jawab (mengganti).\"",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Kamis, 22 Jumadil Akhir 1429 H / 26 Juni 2008."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "butir": [
+        "Ketentuan Umum Sale and Lease Back adalah jual beli suatu aset yang kemudian pembeli menyewakan aset tersebut kepada penjual."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Hukum Sale and Lease Back hukumnya boleh."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Khusus",
+      "butir": [
+        "Akad yang digunakan adalah Bai' dan Ijarah yang dilaksanakan secara terpisah.",
+        "Dalam akad Bai', pembeli boleh berjanji kepada penjual untuk menjual kembali kepadanya aset yang dibelinya sesuai dengan kesepakatan.",
+        "Akad Ijarah baru dapat dilakukan setelah terjadi jual beli atas aset yang akan dijadikan sebagai obyek Ijarah.",
+        "Obyek Ijarah adalah barang yang memiliki manfaat dan nilai ekonomis.",
+        "Rukun dan syarat Ijarah dalam fatwa Sale and Lease Back ini harus memperhatikan substansi ketentuan terkait dalam fatwa DSN-MUI Nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah.",
+        "Hak dan kewajiban setiap pihak harus dijelaskan dalam akad.",
+        "Biaya-biaya yang timbul dalam pemeliharaan Obyek Sale and Lease Back diatur dalam akad."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Penutup",
+      "butir": [
+        "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan perundang-undangan yang berlaku dan sesuai prinsip syariah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan perundang-undangan yang berlaku dan sesuai prinsip syariah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzeElvSkI2SU0zcFU/view?usp=sharing&#038;resourcekey=0-cqSkSjSOkvrGO05INZ7Tsg",
+    "sha256": "39ab6aa6e9ff2f9683e6d03c336ce3ded8e9d6232bcf8742be5a9aab06db6060",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/sale-and-lease-back"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

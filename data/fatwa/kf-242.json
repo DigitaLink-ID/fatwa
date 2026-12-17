@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-242",
+  "nomor": "FATWA MUI TAHUN 1983",
+  "tema": "Ibadah",
+  "judul": "Qira'At Sab`ah",
+  "tanggal_masehi": "1983-03-02",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/242/16.-Qira%60at-Sab%60ah.pdf",
+    "sha256": "e02324e2f8cac2872814947f80f304d14cb65ed70af0355d04a3fdeda13461a1",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "OIRA AT SAB AH\n\n2S\n\nKomisi Fatwa Majelis Ulama Indonesia dalam sidangnya di\nJakarta, tanggal 17 Jumadil Awal 1403 H, bertepatan dengan tanggal 2\nMaret 1983, setelah :\n\nMembaca : Surat dari Lembaga Pengembangan Tilawatil\nOur'an (LPTO) Tingkat Nasional No. 53/LPTO-\nNAS/IU'83 tanggal 5 Februari 1983 tentang\nOira'at Sab'ah.\n\nMemperhatikan : 1. Pendapat-pendapat yang berkembang dari\npeserta siding.\n2. Keputusan Muktamar Majma'ul Buhus yang\nberlansung di Kairo (terlampir).\n\nMenimbang : 1. Bahwa Oira'at Sab'ah adalah suatu ilmu\nsebagai halnya Ilmu Tajwid yang oleh\nkarenanya perlu dikembangkan di Indonesia\nini karena termasuk dalam tujuan dari\npengembangan Tilawatil COuran yang\nmenjadi tugas LPTO.\n\n2. Bahwa LPTO selaku lembaga pendorong\npemuda-pemudi Islam dalam meningkatkan\nilmu pengetahuan tentang pembacaan\nAl-Ouran dipandang perlu menyambut\ndan melaksanakan keputusan Muktamar\nMajma'ul Buhus tersebut.\n\n173\n\nBIDANG IBADAH\nMEMUTUSKAN\n\nMenetapkan 1. Oira'at Sab'ah adalah sebagian ilmu dari\nUlum al-Our'an yang wajib diperkembangkan\ndan dipertahankan eksistensinya.\n\n2. Membaca Oira'at Sab'ah dilakukan pada\ntempat-tempat yang wajar oleh pembaca\nyang berijazah (yang berlajar dari ahli\nOira'at).\n\nDitetapkan : Jakarta, 17 Jumadil Awal 1403 H\n\n2 Maret 1983 M\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\nKetua Sekretaris\nttd ttd\n\nProf. K.H. Ibrahim Hosen, LML H. Musytari Yusuf, LA\n\n174\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

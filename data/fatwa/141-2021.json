@@ -1,0 +1,402 @@
+{
+  "lembaga": "DSN",
+  "id": "141-2021",
+  "nomor": "141/DSN-MUI/VIII/2021",
+  "tema": null,
+  "judul": "Pedoman Pendirian dan Operasional Koperasi Syariah",
+  "tanggal_masehi": "2021-08-24",
+  "tanggal_hijriah": "15 Muharram 1443 H",
+  "industri": [
+    "perbankan",
+    "pegadaian",
+    "fintech",
+    "penjaminan",
+    "bisnis-riil",
+    "filantropi"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "murabahah",
+    "salam",
+    "istishna",
+    "ijarah",
+    "mudharabah",
+    "musyarakah",
+    "wakalah",
+    "kafalah",
+    "hawalah",
+    "rahn",
+    "hibah",
+    "wakaf"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa pendirian dan operasional Koperasi Syariah yang semakin beragam dan kompleks memerlukan kejelasan hukumnya dari segi Syariah,",
+    "bahwa berdasarkan pertimbangan sebagaimana dikemukakan pada huruf a, DSN-MUI memandang perlu menetapkan fatwa tentang Pedoman Pendirian dan Operasional Koperasi Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "“dan Allah menghalalkan jual beli dan mengharamkan riba...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Penuhilah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Shaad (38): 24:",
+      "arab": "",
+      "terjemah": "Memang banyak di antara orang-orang yang bersekutu itu berbuat zalim kepada yang lain, kecuali orang-orang yang beriman dan mengerjakan kebajikan: dan hanya sedikitlah mereka yang begitu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra” (17): 34:",
+      "arab": "",
+      "terjemah": "Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian....”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 282:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Jika kamu bermuamalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis... ”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "al-Nisa” (4): 58: adil",
+      "arab": "",
+      "terjemah": "“Sungguh, Allah menyuruhmu menyampaikan amanat kepada yang berhak menerimanya, dan apabila kamu menetapkan hukum di antara manusia hendaknya kamu menetapkannya dengan adil....”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Ali Imran (3): 159:",
+      "arab": "",
+      "terjemah": "“..Karena itu ma'afkanlah mereka, mohonkanlah ampun bagi mereka, dan bermusyawaratlah dengan mereka dalam urusan itu. Kemudian apabila kamu telah membulatkan tekad, maka bertawakkallah kepada Allah. Sesungguhnya Allah menyukai orang-orang yang bertawakkal kepada-Nya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Al-Syuraa (53): 38:",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud dari Abu Hurairah:",
+      "arab": "",
+      "terjemah": "“Allah SWT berfirman, “Aku adalah pihak ketiga dari dua orang yang berserikat selama salah satu pihak tidak mengkhianati pihak yang lain. Jika salah satu pihak telah berkhianat, Aku keluar dari mereka.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud dan al-Tirmidzi dari Abu Hurairah, dan riwayat al-Thabrani dan al-Daraguthni dari Anas bin Malik:",
+      "arab": "",
+      "terjemah": "amanah (titipan) kepada yang berhak menerimanya dan janganlah membalas khianat orang yang mengkhianatimu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari “Ubadah bin al-Shamit r.a., riwayat Ahmad dari Ibnu “Abbas r.a., riwayat Malik dari bapaknya Yahya al-Mazini r.a., dan riwayat al-Hakim dan al-Daraguthni dari Abu Sa'id al-Khudri r.a.:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari kakeknya “Amr bin “Auf al- Muzani, dan riwayat al-Hakim dari Katsir bin Abdillah bin “Amr bin “Auf al-Muzani r.a., dari ayahnya, dari kakeknya, Rasulullah s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat “Abdar-Razzag dari Abu Hurairah dan Abu Sa'id al-Khudri:",
+      "arab": "",
+      "terjemah": "“Siapa mempekerjakan pekerja, beritahukanlah upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibn Majah dari Ibnu Umar:",
+      "arab": "",
+      "terjemah": "“Berikanlah upah pekerja sebelum keringatnya kering.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim, dari “Aisyah dan dari Tsabit dari Anas:",
+      "arab": "",
+      "terjemah": "“Kalian lebih mengetahui urusan dunia kalian”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat diperbolehkan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Segala dharar (bahaya/kerugian) harus dihilangkan.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "ISA ji SI Ha “Segala dharar (bahaya/kerugian) harus dicegah sebisa mungkin.” “Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara?” (selama tidak bertentangan dengan syariat).”",
+      "arab": "",
+      "terjemah": "“Adat kebiasaan dapat dipertimbangkan dalam menetapkan hukum.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "ISA ji SI Ha “Segala dharar (bahaya/kerugian) harus dicegah sebisa mungkin.” “Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara?” (selama tidak bertentangan dengan syariat).”",
+      "arab": "",
+      "terjemah": "“Ketetapan hukum tergantung pada ada tidaknya 'illah.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "ISA ji SI Ha “Segala dharar (bahaya/kerugian) harus dicegah sebisa mungkin.” “Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara?” (selama tidak bertentangan dengan syariat).”",
+      "arab": "",
+      "terjemah": "“Kebijakan pemimpin terhadap rakyat harus mengikuti (mengacu/berpihak ) kepada kemaslahatan (masyarakat).”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "ISA ji SI Ha “Segala dharar (bahaya/kerugian) harus dicegah sebisa mungkin.” “Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara?” (selama tidak bertentangan dengan syariat).”",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "ISA ji SI Ha “Segala dharar (bahaya/kerugian) harus dicegah sebisa mungkin.” “Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara?” (selama tidak bertentangan dengan syariat).”",
+      "arab": "",
+      "terjemah": "“Keuntungan dibagi berdasarkan apa yang disyaratkan (disepakati) oleh kedua pihak dan kerugian ditanggung berdasar modal masing-masing.”"
+    }
+  ],
+  "memperhatikan": [
+    "Al-Imam Asy-Syafi'i dalam 4l-Umm, (Beirut: Dar al-Marrifah, cet. 2, 1393 H), juz 3, h. 231: “Ar-Rabi' berkata: Al-Imam Asy-Syafi'i menjelaskan, bahwa syirkah Mufawadhah adalah batal, sekiranya tidak batal, apa lagi di dunia ini yang dianggap batal? Lain halnya jika ada dua orang memaksudkan Mufawadhah dengan cara menggabungkan harta dan mengusahakannya bersama serta menetapkan pembagian keuntungannya, ini tidak apa-apa, dan bentuk inilah yang oleh sebagian orang masyrig (kawasan timur Arab) disebut dengan Syirkah “Inan. Jika dua orang berserikat secara mufawadhah dan saling menyepakati bahwa syirkah Mufawadhah bagi mereka berdasarkan pengertian ini, maka syirkahnya sah.”",
+    "Imam al-Bukhari dalam Shahih-nya: Bab: firman Allah SWT: “Dan urusan mereka (orang-orang yang beriman) diputuskan dengan musyawarah antara mereka.' dan firman-Nya: “Dan bermusyawarahlah dengan mereka dalam urusan itu.” Dan sesungguhnya musyawarah (dilakukan) sebelum membulatkan tekad dan (ada) kejelasan, sebagaimana firman Allah (artinya): “Kemudian apabila kamu telah membulatkan tekad, maka bertawakkallah kepada Allah.' Apabila Rasul s.a.w. telah membulatkan tekad, tidak boleh bagi seorangpun untuk mendahului Allah dan Rasul-Nya. Nabi Uhud, tentang (apakah) tetap tinggal di dalam Madinah atau keluar (menghadapi musuh), maka para sahabat berpendapat untuk keluar. Tatkala Beliau s.a.w. telah memakai baju perangnya dan telah membulatkan tekad, para sahabat berkata: Tetaplah (di Madinah, wahai Rasulullah)': maka Beliau tidak menghiraukan mereka setelah Beliau membulatkan tekad, seraya berkata: “Tidak pantas bagi seorang Nabi apabila telah memakai dari Allah.' Dan Beliau s.a.w. telah bermusyawarah dengan Ali orang munafik terhadap “Aisyah dan beliau mendengar dari Beliau melaksanakan hukum yang telah diperintahkan oleh Allah. Dan begitu juga para imam (pemimpin) sepeninggal Nabi s.a.w., diperbolehkan agar mereka bisa mengambil yang termudah. sunnah, mereka tidak akan meninggalkannya untuk mencari yang lain, karena mengikuti apa yang dilakukan oleh Nabi s.a.w..",
+    "Ala” al-Din al-Kasani al-Hanafi dalam Bada'i' al-Shana'i (Dar al- Kutub al-Ilmiyah, cet. 2, 1986 M), Juz 6, h. 58: (Adapun) pembahasan tentang syirkah dengan harta: maka (syirkah) “Inan dibolehkan berdasarkan Ijma' ulama fikih, dan sudah berjalan di masyarakat sepanjang masa tanpa ada pengingkaran, apa saja yang dipandang baik oleh orang Islam, maka di sisi Allah hal tersebut adalah baik, juga berdasarkan riwayat bahwa Usamah bin Syarik datang menemui Rasulullah",
+    "Pendapat Ahmad Ibnu Oudamah Al-Magdisi di dalam Asy-Syarh al-Kabir “ala Matn al-Mugni ': (Seandainya pemilik modal (rabb al-mal) berkata: “Untukmu sepertiga keuntungan,” maka hukumnya sah, sedangkan sisanya adalah untuk pemilik modal.) Jika pemilik modal menetapkan bagian 'amil (mudharib), dengan mengatakan: “Untukmu sepertiga keuntungan, atau seperempatnya atau bagian tertentu,” maka hukumnya sah, sedangkan sisanya untuk pemilik modal. Hal ini karena ia berhak untuk mendapatkan keuntungan berdasarkan harta/modalnya, keuntungan adalah hasil pengembangan dan mengambil (bagian tertentu dari keuntungan) yang menjadi haknya berdasarkan syarat (yang disepakati). Dengan demikian, bagian keuntungan yang telah ditetapkan menjadi hak 'amil adalah haknya, sedangkan sisanya adalah untuk pemilik modal berdasarkan hukum asal.",
+    "Hasil Focus Group Discussion pada hari Jumat, tanggal 11 September",
+    "Pendapat Peserta Rapat Koordinasi Pimpinan BPH DSN-MUI dan Pimpinan Badan Pengurus (Pleno) DSN-MUI pada tanggal 2 Mei",
+    "Pendapat dan saran para peserta Rapat Pleno DSN-MUI ke-53 pada hari Kamis Tanggal 10 Muharram 1443 H/19 Agustus 2021 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Koperasi adalah badan usaha yang beranggotakan orang seorang atau badan hukum koperasi dengan melandaskan kegiatannya pada prinsip koperasi sekaligus sebagai gerakan ekonomi rakyat yang berdasar atas azas kekeluargaan. 2.",
+        "Koperasi Syariah adalah Koperasi yang didirikan, dikelola dan menjalankan kegiatan usaha berdasarkan prinsip syariah.",
+        "Anggota Koperasi Syariah adalah pemilik dan pengguna jasa Koperasi Syariah.",
+        "Pengurus adalah perangkat organisasi Koperasi yang bertanggung jawab penuh atas kepengurusan Koperasi untuk kepentingan dan tujuan Koperasi, serta mewakili Koperasi baik di dalam maupun di luar pengadilan sesuai dengan ketentuan Anggaran Dasar, yang dipilih dari anggota dalam Rapat Anggota untuk mengelola Koperasi Syariah dan usahanya.",
+        "Pengawas adalah perangkat organisasi Koperasi Syariah yang bertugas mengawasi dan memberikan nasihat kepada pengurus, yang dipilih dari anggota dalam Rapat Anggota untuk mengawasi Koperasi Syariah dan usahanya.",
+        "Dewan Pengawas Syariah adalah dewan yang diangkat melalui keputusan rapat anggota yang menjalankan tugas dan fungsi sebagai pengawas syariah.",
+        "Modal Usaha (ra's al-mal) Koperasi Syariah adalah modal usaha yang bersumber dari Anggota dan non-Anggota, terdiri dari kewajiban (liabilitas), modal penyertaan, dan modal sendiri (ekuitas).",
+        "Simpanan Pokok adalah simpanan uang yang sama banyaknya yang wajib dibayarkan anggota kepada Koperasi pada saat menjadi anggota, yang tidak dapat diambil kembali selama yang bersangkutan menjadi anggota.",
+        "Simpanan Wajib adalah simpanan uang yang tidak harus sama jumlahnya yang wajib dibayar anggota kepada koperasi dalam waktu dan kesempatan tertentu, yang tidak dapat diambil kembali selama yang bersangkutan menjadi anggota.",
+        "Pembiayaan Multijasa adalah pembiayaan untuk memperoleh sejumlah manfaat barang dan/atau jasa.",
+        "Pembiayaan Ulang (refinancing) adalah penyediaan fasilitas pembiayaan baru bagi nasabah baru atau nasabah yang belum melunasi pembiayaan sebelumnya.",
+        "Ekuitas Koperasi Syariah adalah modal sendiri Koperasi yang terdiri dari simpanan pokok, simpanan wajib, hibah, dan dana cadangan.",
+        "Wakaf adalah adalah perbuatan hukum wakif (orang yang berwakaf) untuk memisahkan dan/atau menyerahkan sebagian hartanya kepada nazhir baik secara permanen atau berjangka waktu tertentu untuk dimanfaatkan guna keperluan ibadah, kemaslahatan dan/atau kesejahteraan umum menurut syariah.",
+        "Dana Cadangan adalah dana yang diperoleh dari penyisihan hasil usaha setelah pajak yang dimaksudkan untuk memupuk modal sendiri dan menutup kerugian Koperasi bila diperlukan.",
+        "Sisa Hasil Usaha Koperasi Syariah adalah pendapatan setelah dikurangi biaya operasional, dana cadangan, pembayaran zakat dan pajak sesuai peraturan yang berlaku, dan pembayaran kewajiban lainnya.",
+        "Akad Syirkah “Inan, selanjutnya disebut Syirkah, adalah akad kerja sama antara dua pihak atau lebih untuk suatu usaha tertentu di mana setiap pihak memberikan kontribusi dana/modal usaha (ra's al-mal) dengan ketentuan bahwa keuntungan dibagi sesuai nisbah yang disepakati atau secara proporsional, sedangkan kerugian ditanggung oleh para pihak secara proporsional.",
+        "Akad jual beli adalah akad antara penjual dan pembeli yang mengakibatkan berpindahnya kepemilikan obyek yang dipertukarkan (barang (mabi '/mutsman|) dan harga (tsaman).",
+        "Akad Bai\" al-Musawamah adalah jual beli dengan harga yang disepakati melalui proses tawar-menawar dan ra 'sul mal-nya (harga perolehan atau harga produksi ditambah biaya-biaya yang diperkenankan) tidak wajib disampaikan oleh penjual kepada pembeli.",
+        "Akad Bai ' al-Murabahah adalah akad jual beli suatu barang dengan menegaskan harga belinya kepada pembeli dan pembeli membayarnya dengan harga yang lebih sebagai",
+        "Akad Bai al-Salam adalah jual beli dalam bentuk pemesanan atas suatu barang dengan kriteria tertentu yang harganya wajib dibayar tunai pada saat akad.",
+        "Akad Bai\" al-Istishna\" adalah Akad jual beli dalam bentuk pemesanan pembuatan suatu barang dengan kriteria tertentu yang pembayaran harganya dilakukan berdasarkan kesepakatan antara pemesan dan penjual.",
+        "Akad Ijarah Muntahiyyah bi al-Tamlik UMBT) adalah akad ijarah atas manfaat barang yang disertai dengan janji pemindahan hak milik atas barang sewa kepada penyewa, setelah selesai atau diakhirinya akad ijarah.",
+        "Akad Ijarah adalah akad antara mu 'jir (penyedia barang sewaaan) dan musta'jir (penyewa), atau antara ajir (penyedia jasa) dan musta 'jir (penyewa) mengenai pemanfaatan barang sewaan dan/atau penyedia jasa dengan ujrah (imbal",
+        "Akad al-Ijarah al-Maushufah fi al-Dzimmah adalah akad sewa menyewa atas manfaat suatu barang (manfaat 'ain) dan/atau jasa (amal) yang pada saat akad hanya disebutkan sifat-sifat dan spesifikasinya (kuantitas dan kualitas). 25.",
+        "Akad Kafalah adalah akad jaminan yang diberikan oleh penjamian (kafil) kepada pihak ketiga (makful lah) untuk memenuhi kewajiban pihak kedua (makful “anhu, ashil).",
+        "Akad Kafalah bil Ujrah adalah akad Kafalah yang disertai dengan imbalan berupa ujrah.",
+        "Akad Oardh adalah akad pinjaman dana antara Koperasi Syariah dan pihak lain dengan ketentuan bahwa dana tersebut wajib dkembalikan kepada pemberi pinjaman (mugridh) dengan jumlah dana yang sama pada waktu yang disepakati.",
+        "Akad Wakalah adalah akad pelimpahan kuasa dari pemberi kuasa (muwakkil) kepada penerima kuasa (wakil) untuk melakukan perbuatan hukum tertentu yang boleh diwakilkan.",
+        "Akad wakalah bi al-Ujrah adalah akad wakalah yang disertai dengan imbalan berupa ujrah.",
+        "Akad Hawalah bi al-Ujrah adalah pengalihan utang dari satu pihak ke pihak lain dengan pengenaan ujrah/fee.",
+        "Akad Ju'alah adalah janji atau komitmen (iltizam) untuk memberikan imbalan (reward/ 'iwadh/ju 'I) tertentu atas pencapaian hasil (natijah) yang ditentukan dari suatu pekerjaan.",
+        "Akad Mudharabah adalah akad kerjasama suatu usaha antara pemilik modal (shahib al-mal) yang menyediakan modal kepada pengelola ('amil/mudharib) dengan ketentuan bahwa keuntungan dibagi di antara mereka sesuai nisbah yang disepakati.",
+        "Akad Musyarakah Mutanagishah adalah Musyarakah atau Syirkah yang kepemilikan asset (barang) atau modal salah satu pihak (Syarik) berkurang disebabkan pembelian secara bertahap oleh pihak lainnya.",
+        "Akad Wakalah bi al-Istitsmar adalah akad Wakalah untuk menginvestasikan dan mengembangkan modal Muwakkil baik dengan imbalan (Wakalah bi al-Ujrah) maupun tanpa imbalan (Wakalah bi ghairi al-Ujrah).",
+        "Akad Wadi 'ah adalah akad penitipan barang atau uang antara pihak yang mempunyai barang atau uang dan pihak yang diberi kepercayaan dengan tujuan untuk menjaga keselamatan, keamanan, serta keutuhan barang atau uang.",
+        "Akad Rahn adalah akad jaminan dalam bentuk barang /aset terhadap utang-piutang (al-dainy yang dikuasai Murtahin yang dapat dijadikan sumber pembayaran utang.",
+        "Akad Hibah adalah akad pemberian dana, barang dan/atau jasa yang tidak perlu dikembalikan. ' 38. Akad Wasathah adalah akad keperantaraan (brokerage) yang menimbulkan hak bagi wasith (perantara) untuk memperoleh pendapatan/imbalan baik berupa keuntungan (al-ribh) atau upah (ujrah) yang diketahui (ma 'lum) atas pekerjaan yang dilakukannya.",
+        "Akad Muzara'ah adalah akad kerjasama usaha pertanian antara pemilik lahan dan pengelola (penggarap), di mana benih tanaman berasal dari pemilik lahanzhasil pertanian dibagi antara pemilik dan penggarap sesuai nisbah yang disepakati.",
+        "Akad Mukhabarah adalah akad kerjasana usaha pertanian antara pemilik lahan dan pengelola (penggarap), di mana benih tanaman berasal dari penggarap lahan, hasil pertanian dibagi antara pemilik dan penggarap sesuai nisbah yang disepakati.",
+        "Akad 'Musagah adalah akad kerjasama antara pemilik tanaman/kebun dan penggarap dalam rangka pemeliharaan tanaman agar tumbuh dan berbuah secara baik yang hasilnya dibagi antara pemilik dan penggarap sesuai nisbah yang disepakati.",
+        "Akad Mugharasah adalah akad kerjasama antara pemilik lahan dan penggarap dalam rangka penanaman pohon keras di mana yang dipanen adalah pohonnya (bukan buahnya), yang hasilnya dibagi antara pemilik lahan dan penggarap sesuai nisbah yang disepakati.",
+        "Riba adalah tambahan yang diberikan dalam pertukaran barang- barang ribawi (riba fadhl) atau tambahan yang diperjanjikan atas pokok utang sebagai imbalan penangguhan pembayaran secara mutlak (riba nasi",
+        "Gharar adalah ketidakpastian dalam suatu akad, baik mengenai kualitas atau kuantitas obyek akad maupun mengenai penyerahannya.",
+        "Maysir adalah setiap akad yang dilakukan dengan tujuan yang tidak jelas, dan perhitungan yang tidak cermat, spekulasi, atau untung-",
+        "Tadlis adalah tindakan menyembunyikan kecacatan obyek akad yang dilakukan oleh penjual untuk mengelabui pembeli seolah-olah obyek akad tersebut tidak cacat.",
+        "Dharar adalah tindakan yang dapat menimbulkan bahaya atau kerugian pihak lain.",
+        "Zhulm (penganiayaan) adalah sesuatu yang mengandung unsur ketidakadilan, ketidakseimbangan, dan merugikan pihak lain.",
+        "Risywah adalah pemberian yang diberikan oleh seseorang/pihak kepada orang/pihak lain (pejabat) dengan maksud meluluskan suatu perbuatan yang batil (tidak benar menurut syariah).",
+        "Melampaui batas (al-ta'addi) adalah melakukan sesuatu yang seharusnya tidak dilakukan. “51. Lalai (al-tagshir) adalah tidak melakukan sesuatu yang seharusnya dilakukan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Koperasi Syariah boleh didirikan dan dioperasikan dengan syarat tunduk dan patuh pada ketentuan (dhawabith) dan batasan (hudud) yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Pendirian Koperasi Syariah",
+      "pengantar": null,
+      "butir": [
+        "Akad pendirian Koperasi Syariah antar para pihak (anggota yang berserikat) menggunakan akad Syirkah,",
+        "Pendirian Koperasi Syariah harus memenuhi ketentuan peraturan perundang-undangan yang tidak bertentangan dengan prinsip syariah,",
+        "Ra's al-mal (modal usaha) harus berupa uang (nugud), dan/atau barang yang boleh dijadikan obyek akad Syirkah,",
+        "Dalam hal ra's al-mal berupa barang, harus dilakukan penaksiran barang (tagwim al- urudh) agar diketahui",
+        "Pengelolaan usaha Koperasi Syariah dikuasakan (wakalah) oleh para syarik/anggota kepada Pengurus Koperasi Syariah melalui mekanisme musyawarah (Rapat Anggota) sesuai ketentuan peraturan perundang-undangan yang berlaku,",
+        "Anggota Koperasi Syariah boleh menyepakati jenis usaha Koperasi Syariah (produsen, konsumen, simpan pinjam dan pembiayaan, jasa dan pemasaran) sebagai tunggal usaha atau serba usaha, fungsi operasi Syariah, dan tata cara serta waktu pembagian pendapatan/keuntungan dan pembagian beban kerugian,",
+        "Anggota Koperasi Syariah dapat menyepakati antara lain: bidang dan jenis usaha Koperasi Syariah, fungsi Koperasi Syariah, dan tata cara serta waktu pembagian pendapatan/keuntungan dan pembagian beban kerugian."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Kelembagaan Koperasi Syariah",
+      "pengantar": null,
+      "butir": [
+        "Pengurus, Pengawas, dan Dewan Pengawas Syariah (DPS) Koperasi Syariah diangkat dan ditetapkan dalam rapat anggota,",
+        "Pengurus wajib melakukan tijarah/usaha yang tidak bertentangan dengan prinsip dan ketentuan syariah serta peraturan perundang-",
+        "Anggota Koperasi Syariah tidak bertanggung jawab secara pribadi atas perikatan yang dibuat atas nama Koperasi Syariah dan tidak bertanggung jawab atas kerugian dan/atau utang Koperasi Syariah yang melebihi jumlah simpanan pokok dan simpanan wajib yang dimilikinya,",
+        "Kerugian Koperasi Syariah yang disebabkan oleh perbuatan Pengurus yang termasuk melampaui batas (al-ta 'addi), lalai (al- tagshir) dan/atau menyalahi peraturan perundang-undangan yang berlaku menjadi tanggungjawab Pengurus secara bersama-sama (tanggung",
+        "Anggota yang berhenti dari keanggotaan Koperasi Syariah berhak mengambil atau menghibahkan modal miliknya kepada Koperasi Syariah atau kepada pihak lain,",
+        "Akad antara para Anggota Koperasi Syariah (Entitas Syirkah) dengan: a. Pengurus Koperasi Syariah adalah akad Mudharabah atau Wakalah bi al-Istitsmar. b. Pengawas Koperasi Syariah adalah wakalah, baik dengan ujrah maupun tidak dengan ujrah. c. Dewan Pengawas Syariah adalah akad ijarah atau akad lainnya yang sesuai dengan prinsip syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan Permodalan Usaha",
+      "pengantar": "Koperasi Syariah dapat menghimpun modal usaha dengan ketentuan sebagai berikut:",
+      "butir": [
+        "Modal usaha (ra's al-mal) Syirkah yang menjadi kekayaan Koperasi Syariah merupakan kekayaan yang terpisah dari kekayaan pribadi anggota Koperasi Syariah,",
+        "Modal Sendiri/Ekuitas (Dana Syirkah Permanen) Koperasi Syariah adalah: a. Simpanan Pokok dan Simpanan Wajib dengan akad Syirkah, b. Cadangan (laba yang disisihkan) untuk dijadikan ra 's al-mal, c. Hibah dengan akad hibah: d. Manfaat wakaf (Koperasi Syariah sebagai Mauguf 'alaih), e. Sumber dana lain yang tidak bertentangan dengan syariah dan peraturan perundang-undangan yang berlaku.",
+        "Modal dari Luar (Kewajiban/Liabilitas) Koperasi Syariah adalah: a. Simpanan/Tabungan, dengan akad Wadi 'ah, b. Kewajiban dana talangan, dengan akad Oardh.",
+        "Modal dari luar (Dana Temporer yang Diterima) Koperasi Syariah adalah: a. Simpanan/Tabungan, dengan akad Mudharabah atau Wakalah bi al-Istitsmar, b. Simpanan Berjangka, dengan akad Mudharabah atau Wakalah bi al-Istitsmar, c. Pembiayaan yang diterima dari perorangan/lembaga lain dengan akad Mudharabah atau Musyarakah, d. Modal Penyertaan Koperasi (temporer), dengan akad Mudharabah, Musyarakah, atau Wakalah bi al-Istitsmar, e. Bagian (dari manfaat wakaf) yang menjadi hak koperasi syariah sebagai nazhir."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Kegiatan Usaha",
+      "pengantar": null,
+      "butir": [
+        "Kegiatan usaha Koperasi Syariah tidak boleh bertentangan dengan prinsip syariah dan peraturan perundang-undangan,",
+        "Jenis usaha Koperasi Syariah boleh bersifat single purpose (tunggal usaha) atau multi purpose (serba usaha),",
+        "Koperasi Syariah boleh melakukan kegiatan usaha di bidang pertanian, peternakan, perikanan, industri, perdagangan, properti, keuangan, transportasi, logistik, pariwisata, pendidikan, jasa, sosial, serta bidang usaha lain yang tidak bertentangan dengan prinsip syariah,",
+        "Kegiatan Koperasi Syariah sebagaimana dimaksud pada angka 3, dapat menggunakan akad yang tidak bertentangan dengan prinsip syariah, di antaranya dengan prinsip dan akad jual-beli, jasa, dan kerjasama usaha,",
+        "Akad dan prinsip jual-beli yang dilakukan Koperasi Syariah dalam kegiatan usaha di antaranya jual-beli musawamah, jual-beli murabahah, jual-beli salam, dan jual-beli istishna $,",
+        "Akad dan prinsip sewa yang dilakukan Koperasi Syariah dalam kegiatan usaha di antaranya akad ijarah, ijarah muntahiyyah bi al-tamlik, ijarah maushufah fi al-dzimmah, ju'alah, wakalah bi al-ujrah, kafalah bi al-ujrah, dan hawalah bi al-ujrah,",
+        "Akad dan prinsip kerjasama usaha yang dilakukan Koperasi Syariah dalam kegiatan usaha di antaranya akad musyarakah, musyarakah muntahiyyah bi al-tamlik, musyarakah mutanagishah, mudharabah, dan mudharabah musytarakah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Kegiatan Sosial (Tabarru 'at)",
+      "pengantar": null,
+      "butir": [
+        "Kegiatan usaha Koperasi yang bersifat sosial (tabarru'at) dapat menggunakan akad Oardh, dan",
+        "Koperasi Syariah dapat menerima Zakat, Wakaf, Infag, Shadagah dan dana sosial lainnya serta menyalurkannya sesuai peraturan perundang-undangan yang berlaku dengan mengikuti ketentuan Fatwa Majelis Ulama Indonesia."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "“1. Akad antara Koperasi Syariah dengan pihak lain boleh dilakukan secara lisan, tertulis, isyarat, dan perbuatan termasuk dilakukan dengan menggunakan fasilitas elektronik,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Bai\" al-Musawamah, berlaku ketentuan Fatwa DSN-MUI nomor 110/DSN-MUI/IX/2017 tentang Akad Jual Beli,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Bai\" al-Murabahah, berlaku ketentuan Fatwa DSN-MUI nomor: 04/DSN-MUI/IV/2000 tentang Murabahah, dan nomor: 111/DSN-MUI/IX/2017 tentang Akad Jual beli Murabahah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Bai\" al-Salam, berlaku ketentuan Fatwa DSN-MUI nomor: 05/DSN-MUT/IV/2000 tentang Jual Beli Salam,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Bai\" al-Istishna?', berlaku ketentuan Fatwa DSN-MUI nomor: 06/DSN-MUI/IV/2000 tentang Jual Beli Istishna”:",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Ijarah, berlaku ketentuan Fatwa DSN-MUI nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah dan Fatwa DSN-MUI nomor: 112/DSN-MULIX/2017 tentang Akad Ijarah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad IMBT, berlaku ketentuan Fatwa DSN-MUI nomor: 27/DSN-MUT/III/2002 tentang Akad Al-Ijarah al-Muntahiyah bi al-Tamlik,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad IMFZ, dengan mengikuti ketentuan Fatwa DSN-MUI nomor: 101/DSN-MUI/X/2016 tentang Akad al-Ijarah al-Maushufah fi al-Dzimmah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Wakalah bi al-ujrah, berlaku ketentuan Fatwa DSN-MUI nomor: 113/DSN-MULIX/2017 tentang Akad Wakalah bi al-Ujrah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Kafalah bi al-Ujrah, berlaku ketentuan Fatwa DSN-MUI nomor: 11/DSN-MUI/III/2000 tentang Kafalah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Hawalah bil al-Ujrah, berlaku ketentuan Fatwa DSN-MUI nomor: 12/DSN-MUI!II1I/2000 tentang Hawalah dan Fatwa DSN-MUI nomor: 58/DSN-MUI/V/2007 tentang Hawalah Bil Ujrah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Ju alah, berlaku ketentuan Fatwa DSN-MUI nomor: 62/DSN-MUI/XII/2007 tentang Akad Ju 'alah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Musyarakah, berlaku ketentuan Fatwa DSN-MUI nomor: 114/DSN-MUY/IX/2017 tentang Akad Syirkah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Musyarakah Mutanagishah (MMO), berlaku ketentuan Fatwa DSN-MUI nomor: 73/DSN-MUI/XI/2008 tentang Akad Musyarakah Mutanagishah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Musyarakah Muntahiyyah bi al-Tamlik (MMBT), berlaku ketentuan Fatwa DSN-MUI nomor: 133/DSN-MUI/X/2019 tentang al-Musyarakah al-Muntahiyyah bi al-Tamlik,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad Mudharabah, berlaku ketentuan Fatwa DSN-MUI nomor: 115/DSN-MUI/IX/2017 tentang Akad Mudharabah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad mudharabah, maka berlaku ketentuan Fatwa DSN MUI nomor: 115/DSN-MUY/IX/2017 tentang Akad Mudharabah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad wakalah bi al-istitsmar, berlaku ketentuan Fatwa DSN MUI nomor: 126/DSN-MUI/VII/2019 tentang Akad Wakalah bi al-Istitsmar,",
+        "Dalam hal Koperasi Syariah dan Pihak lain yang melakukan akad wadi 'ah, berlaku substansi ketentuan Fatwa DSN-MUI nomor 01/DSN-MUI/IV/2000 tentang Giro, dan Fatwa nomor 02/DSN-MUJI/IV/2000 tentang Tabungan,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad gardh, berlaku ketentuan Fatwa DSN-MUI nomor: 19/DSN-MUI/IV/2001 tentang Al-Oardh, dan Fatwa DSN-MUI nomor: 79/DSN-MUN/III/2011 tentang Oardh dengan Menggunakan Dana Nasabah,",
+        "Dalam hal Koperasi Syariah dan Pihak lain melakukan akad al-Rahn, berlaku ketentuan Fatwa DSN-MUI nomor: 92/DSN-MULIV/2014 tentang Pembiayaan yang disertai Rahn (al-Tamwil al-Mautsug bi al-Rahn),",
+        "Dalam hal Koperasi Syariah dan Pihak lain sepakat melakukan transaksi secara elektronik, berlaku ketentuan Fatwa DSN-MUI nomor: No. 116/DSNMUI/IX/2017 tentang Uang Elektronik Syariah dan Fatwa DSN-MUI No. 117/DSN-MUI/IX/2018 tentang Layanan Pembiayaan Berbasis Teknologi Informasi Berdasarkan Prinsip Syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesembilan",
+      "judul": "Penyelesaian Perselisihan",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian perselisihan wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian perselisihan, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesepuluh",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan dapat diubah serta disempurnakan sebagaimana mestinya jika dikemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian perselisihan wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian perselisihan, antara lain melalui Badan Arbitrase Syariah Nasional (BASYARNAS) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1-TR4Sjvz36Nc0ecZvTBW_E0b4fm5vTZr/view",
+    "sha256": "2ab4b6ee524ba69622680701ff7f51bba71d31ed942e9cf134d0e64dc48a82ef",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 0.9972,
+      "skor_glosarium_sesudah": 0.9976,
+      "butir_diselaraskan": 69,
+      "butir_dipertahankan_teks_lama": 33,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

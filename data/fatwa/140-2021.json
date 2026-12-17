@@ -1,0 +1,306 @@
+{
+  "lembaga": "DSN",
+  "id": "140-2021",
+  "nomor": "140/DSN-MUI/VIII/2021",
+  "tema": null,
+  "judul": "Penawaran Efek Syariah Melalui Layanan Urun Dana Berbasis Teknologi Informasi Berdasarkan Prinsip Syariah (Islamic Securities Crowd Funding)",
+  "tanggal_masehi": "2021-08-24",
+  "tanggal_hijriah": "15 Muharram 1443 H",
+  "industri": [
+    "pasar-modal",
+    "fintech",
+    "filantropi"
+  ],
+  "akad": [
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa perkembangan teknologi memungkinkan dilakukan pengumpulan dana investasi dengan mekanisme penawaran efek melalui platform Layanan Urun Dana,",
+    "bahwa masyarakat memerlukan penjelasan terkait dhawabith (ketentuan) dan hudud (batasan) tentang penawaran efek melalui layanan urun dana berbasis teknologi informasi berdasarkan prinsip syariah,",
+    "bahwa berdasarkan pertimbangan pada huruf a dan b di atas, DSN-MUI memandang perlu menetapkan fatwa tentang Penawaran Efek Syariah Melalui Layanan Urun Dana Berbasis Teknologi Informasi Berdasarkan Prinsip Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Tunaikanlah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra (17): 34:",
+      "arab": "",
+      "terjemah": "Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa '(4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Salah seorang dari kedua wanita itu berkata, “Hai ayahku! ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang yang paling baik yang kamu ambil untuk bekerja (pada kita) adalah orang yang kuat lagi dapat dipercaya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Oashash (28): 26:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya...”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 72:",
+      "arab": "",
+      "terjemah": "“Mereka menjawab, “Kami kehilangan piala raja, dan siapa yang dapat mengembalikannya akan memperoleh (bahan makanan seberat) beban unta, dan aku jamin itu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud dan al-Tirmidzi dari Abu Hurairah, dan riwayat al-Thabrani dan al-Daraguthni dari Anas bin Malik:",
+      "arab": "",
+      "terjemah": "amanah (titipan) kepada yang berhak menerimanya dan janganlah membalas khianat orang yang menghianatimu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari “Ubadah bin Shamit, riwayat Ahmad dari Ibnu “Abbas, riwayat Malik dari Yahya al-Mazini, riwayat Hakim dan al-Daraguthni dari Abu Sa'id al-Khudri:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari “Amr bin “Auf al-Muzani, dan riwayat al-Hakim dari Katsir bin Abdillah bin “Amr bin “Auf al- Muzani r.a., dari ayahnya, dari kakeknya, Rasulullah s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat yang diberlakukan di antara mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat “Abdar-Razzag dari Abu Hurairah dan Abu Sa'id al-Khudri:",
+      "arab": "",
+      "terjemah": "“Siapa mempekerjakan pekerja, beritahukanlah upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibn Majah dari Ibnu Umar, riwayat al- Thabarani dari Jabir, dan riwayat al-Baihagi dari Abu Hurairah:",
+      "arab": "",
+      "terjemah": "“Berikanlah upah pekerja sebelum keringatnya kering.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari “Aisyah dan riwayat Tsabit dari Anas:",
+      "arab": "",
+      "terjemah": "“Kalian lebih mengetahui urusan dunia kalian”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat diperbolehkan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Segala dharar (bahaya/kerugian) harus dihilangkan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Segala dharar (bahaya/kerugian) harus dicegah sebisa mungkin.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara “(selama tidak bertentangan dengan syariat).”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Adat kebiasaan dapat ditetapkan sebagai hukum.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Ketetapan hukum tergantung pada ada tidaknya “illah.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Kebijakan pemimpin terhadap rakyat harus mengikuti (mengacu/berpihak ) kepada kemaslahatan (masyarakat). ”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah.”"
+    }
+  ],
+  "memperhatikan": [
+    "Muhyiddin Syarf al-Nawawi, Raudhah al-Thalibin, Riyadh: Dar al-Alam al-Kutub, 1423 H/2003 M Juz V, hlm. 687: “Yang dimaksud dengan majelis akad yang disyaratkan di dalamnya ada penyerahan adalah majelis tawajub, yaitu suatu cara yang menimbulkan perikatan antara ijab dan gabul, tanpa mempertimbangkan tempat berlangsungnya akad.”",
+    "Muhyiddin Syarf al-Nawawi, Raudhah al-Thalibin, Riyadh: Dar al-Alam al-Kutub, 1423 H/2003 M Juz V, hlm. 687: “Ala Madzahib al-Arba “ah, Beirut: Dar al-Fikr, 1990, Vol. IV, hlm. 19: SY AI aa METE If ente CS Wis | SI 5S WA UIN sus LG Klg “Syarat keempat dari ijab gabul akad adalah shighat terdengar oleh kedua pihak yang melakukan akad. Maka masing-masing pihak yang melakukan akad harus mendengar pernyataan pihak yang lainnya. Adakalanya mendengar secara nyata, seperti ketika keduanya hadir, atau mendengar secara hukum, seperti tulisan dari pihak yang tidak menghadiri majelis akad. Sebab membaca tulisannya tersebut dalam hal ini bisa menggantikan dialog secara langsung.”",
+    "Wahbah az-Zuhaili, al-Figh al-Islami wa Adillatuh, Bairut-Dar al- Fikr, Cet Ke-36, 1441 H/2020 M, Juz VII, hlm. 96-97: “Shighat akad adalah sesuatu yang muncul dari kedua orang yang berakad yang menunjukkan adanya keinginan batin untuk mengadakan dan menetapkan akad. Kehendak batin tersebut dapat diketahui melalui lafaz atau ucapan atau sesuatu yang menempati kedudukannya berupa perbuatan, isyarat atau tulisan. Shighat ini adalah ijab-gabul. d. Wahbah al-Zuhaili, al-Figh al-Islami wa Adillatuh, Damaskus-Dar al-Fikr, 1989 M, Juz IV, hlm. 106: ah WA Ia IG) ENI OA HE Uas HA IG BLN ant OA Sah Ula (SI) alatadu dh SAS ji and IAI Ja Hat Ad UEA MIA 9 si If AI IA mb NA ga D3 bm Sep SEE KA yulia O| ARI JG Ia 23 sid 3 ASET 3 UJAN 3 IU ji tadi IKA 9 ai og Ink BEN AT eat IN) OBASAN PASI SP sb ss g “Yang dimaksud dengan satu majelis dalam setiap akad seperti yang telah kami jelaskan bukanlah keberadaan kedua pihak yang bertransaksi dalam satu tempat. Sebab terkadang tempat kedua pihak itu berbeda sepanjang ada perantara yang menghubungkan keduanya. Seperti transaksi via telepon, radiogram atau via surat (tertulis). Adapun yang dimaksud dengan satu majelis adalah zaman atau waktu yang sama ketika kedua belah pihak melakukan transaksi. Maka majelis akad adalah kondisi yang di dalamnya kedua belah pihak sungguh-sungguh/terfokus dalam melakukan akad. Dari hal ini para ahli figh berkesimpulan: “Sungguh majelis itu mengumpulkan beberapa hal yang terpisah.” Berdasarkan keterangan ini, maka majelis akad dalam perbincangan via telepon atau radiogram adalah waktu tersambungnya kedua belah pihak selama pembicaraan masih terkait akad. Oleh sebab itu, bila pembicaraan kedua belah sudah beralih ke hal lain, maka majelis akad berakhir”.",
+    "Hasyiyah ad-Dasugi “ala Syarh al-Kabir, Bairut-Dar al-Fikr, tt, Juz III, hlm. 129: “Ketahuilah, bahwa hukum asal upah broker itu menjadi kewajiban penjual jika tidak ada syarat atau '“urf.”",
+    "Muhammad al-Baghdadi, Majma 'adl-Dlamanat, Kairo-Dar as- Salam, cet ke-1, 1420 H/1999 M, Juz I, hlm. 159: “Dalam hal dallal (broker) menjual barang atas dasar izin dari pemiliknya, maka dia tidak berhak mendapatkan imbalan jasa penjualan dari pembeli, karena hakikatnya dia berkedudukan sebagai pihak (penjual): Dalam hal dallal (broker) menjual barang atas dasar perintah (untuk menjual dari) pemiliknya, penjual wajib membayar upah kepada dallal (broker): dan dalam hal dallal (broker) melakukan pemasaran untuk kepentingan penjual dan pembeli, dan penjualan langsung dilakukan oleh pemiliknya, maka upah dallal (broker) diberikan sesuai dengan “urf. Atas dasar ini, upah broker bisa jadi menjadi kewajiban penjual atau pembeli atau keduanya sesuai dengan kebiasaan yang berlaku.”",
+    "Pendapat Peserta Rapat Koordinasi Pimpinan BPH DSN-MUI dan Pimpinan Badan Pengurus (Pleno) DSN-MUI pada tanggal 2 Mei",
+    "dari Otoritas Jasa Keuangan Direktorat Pasar Modal Syariah melalui surat No. S-113/PM.122/2021 perihal Tanggapan atas Draft Fatwa Tentang Penawaran Efek Syariah Melalui Layanan Urun Dana Berbasis Teknologi Informasi pada tanggal 2 Agustus",
+    "Pendapat dan saran para peserta Rapat Pleno DSN-MUI ke-53 pada hari Kamis tanggal 10 Muharram 1443 H/19 Agustus 2021 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Layanan Urun Dana Berbasis Teknologi Informasi, selanjutnya disebut Layanan Urun Dana, adalah mekanisme pengumpulan dana masyarakat secara terbuka untuk dijadikan modal usaha atau membiayai suatu bisnis yang menggunakan platform digital atau berbasis teknologi informasi.",
+        "Penawaran Efek Syariah Melalui Layanan Urun Dana, selanjutnya disebut Penawaran Efek Syariah, adalah mekanisme penerbitan Efek Syariah oleh Penerbit kepada Pemodal melalui Layanan Urun Dana yang memenuhi ketentuan dan kriteria syariah.",
+        "Efek Syariah adalah surat berharga sebagaimana dimaksud dalam undang-undang yang memenuhi ketentuan dan kriteria berdasarkan prinsip syariah. . 4. Saham adalah bukti kepemilikan atas suatu perusahaan yang batas bagian kepemilikannya tidak bisa dipastikan (hishshah sya'i'ah) dan bernilai sama.",
+        "Sukuk adalah sertifikat atau bukti kepemilikan yang bernilai sama dan mewakili bagian kepemilikan yang tidak bisa ditentukan batas- batasnya (musya”) atas aset yang mendasarinya (aset Sukuk/ushul al-shukuk) setelah diterimanya dana Sukuk, ditutupnya pemesanan dan dimulainya penggunaan dana sesuai",
+        "Aset Sukuk (ushul al-shukuk) adalah aset yang menjadi dasar penerbitan Sukuk yang terdiri atas aset berwujud (al-a'yan), nilai manfaat atas aset berwujud (manafi' al-a'yan), jasa (al-khidmaat), aset proyek tertentu (maujudat masyru' mu'ayyan) dan/atau aset kegiatan investasi yang telah ditentukan (nasyath istitsmar khashsh).",
+        "Harga wajar dari efek adalah nilai pasar wajar yang dapat diperoleh dari transaksi efek yang dilakukan antar para pihak yang dilakukan secara sukarela, bukan karena paksaan atau likuidasi.",
+        "Penyelenggara Layanan Urun Dana, selanjutnya disebut Penyelenggara, adalah badan hukum yang menyediakan, mengelola, dan mengoperasikan Layanan Urun Dana.",
+        "Penerbit adalah badan usaha yang melakukan penawaran atau menerbitkan Efek Syariah melalui Layanan Urun Dana.",
+        "Pemodal adalah investor atau pihak yang melakukan investasi pada Efek Syariah yang diterbitkan melalui Layanan Urun Dana.",
+        "Akad Syirkah adalah akad kerja sama antara dua pihak atau lebih untuk usaha tertentu, di mana setiap pihak memberikan kontribusi hartaimodal usaha (ra's al-mal) dengan ketentuan bahwa keuntungan dibagi sesuai nisbah yang disepakati atau secara proporsional, sedangkan kerugian ditanggung oleh para pihak secara proporsional.",
+        "Akad Syirkah Musahamah (Syirkah al-Musahamah Dzat al- Mas'uliyyah al-Mahdudah) adalah akad Syirkah yang kepemilikan porsi (hishshah) modal Syarik berdasarkan modal disetor yang Dewan Syariah Nasional-Majelis Ulama Indonesia F ud 140",
+        "Syirkah Musahamah adalah perusahaan yang pendiriannya menggunakan Akad Syirkah Musahamah.",
+        "Akad Ijarah adalah akad sewa antara pemberi sewa (mu jir) dengan penyewa (musta jir), atau antara musta'jir dengan pihak yang memberikan jasa (ajir) untuk mempertukarkan manfaat dan ujrah, baik manfaat barang maupun jasa.",
+        "Akad Wakalah adalah akad pemberian kuasa dari pihak yang memberi kuasa (muwakkil) kepada pihak yang menerima kuasa (wakil) untuk melakukan perbuatan hukum tertentu.",
+        "Akad Bai' adalah akad pertukaran harta yang bertujuan mengalihkan kepemilikan obyek yang dipertukarkan (barang/mabi /mutsman) dan harga (tsaman).",
+        "Riba adalah tambahan dalam pertukaran barang-barang ribawi (al- amwal al-ribawiyah) dan tambahan yang diberikan atas pokok utang secara",
+        "Gharar adalah ketidakpastian dalam suatu akad, baik mengenai kualitas dan/atau kuantitas obyek akad maupun mengenai penyerahannya.",
+        "Maysir adalah segala bentuk permainan atau transaksi yang disyaratkan adanya suatu harta/materi yang diambil dari pihak yang kalah untuk diberikan kepada pihak yang menang.",
+        "Tadlis adalah tindakan menyembunyikan kecacatan obyek akad yang dilakukan oleh penjual untuk mengelabui pembeli seolah-olah obyek akad tersebut tidak cacat.",
+        "Dharar adalah tindakan yang dapat menimbulkan bahaya atau kerugian pihak lain.",
+        "Al-Ta'addi adalah melakukan suatu perbuatan yang tidak boleh/seharusnya tidak dilakukan.",
+        "Al-Tagshir adalah tidak melakukan suatu perbuatan yang seharusnya dilakukan.",
+        "Mukhalafah al-syuruth adalah menyalahi isi dan/atau substansi atau syarat-syarat yang disepakati dalam akad.",
+        "Zhulm (penganiayaan) adalah sesuatu yang mengandung unsur ketidakadilan, ketidakseimbangan, dan merugikan pihak lain.",
+        "Ta'zir adalah sanksi berupa pembebanan sejumlah dana kepada seseorang atau badan karena melakukan wanprestasi dengan tujuan agar lebih disiplin dalam melaksanakan kewajibannya dan diperuntukkan sebagai dana sosial.",
+        "Ta'widh (ganti rugi) adalah sejumlah uang atau barang yang dapat dinilai dengan uang yang dibebankan kepada seseorang atau badan karena melakukan wanprestasi yang menimbulkan kerugian."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Kegiatan Penawaran Efek Syariah Melalui Layanan Urun Dana Berbasis Teknologi Informasi boleh dilakukan dengan mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan tentang Layanan Urun Dana",
+      "pengantar": null,
+      "butir": [
+        "Kegiatan Layanan Urun Dana tidak boleh bertentangan dengan prinsip syariah, yaitu antara lain terhindar dari Riba, Gharar, Maysir, Tadlis, Dharar, haram, Zhulm dan maksiat,",
+        "Penyelenggara harus amanah, menjalankan dan mematuhi prinsip kehati-hatian, dan memenuhi prinsip-prinsip syariah dalam menyelenggarakan layanan urun dana,",
+        "Penyelenggara tidak boleh melakukan kegiatan usaha yang bertentangan dengan Syariah dan peraturan perundang-undangan yang berlaku,",
+        "Penyelenggara berhak mengenakan ujrah (fee) atas penggunaan platform Layanan Urun Dana Berbasis Teknologi Informasi dari: a. Pemodal untuk melakukan investasi: dan b. Penerbit untuk mencari Pemodal melalui Penawaran Efek Syariah",
+        "Penyelenggara wajib melakukan analisis kelayakan Penerbit dan bisnis/kegiatan usaha yang dijadikan dasar penerbitan, baik secara hukum, bisnis dan pemenuhan prinsip-prinsip syariah,",
+        "Penyelenggara berhak menyetujui atau menolak setiap pengajuan penggunaan Layanan Urun Dana oleh Penerbit berdasarkan prinsip kehati-hatian dan prinsip syariah,",
+        "Penyelenggara wajib melakukan analisis atau memeriksa permohonan Pemodal yang akan menggunakan Layanan Urun Dana,",
+        "Penyelenggara berhak menyetujui atau menolak setiap pengajuan penggunaan Layanan Urun Dana oleh Penerbit berdasarkan prinsip kehati-hatian dan prinsip syariah, 7. Penyelenggara",
+        "Penyelenggara harus melakukan pencatatan/administrasi kepemilikan/pembiayaan Efek Syariah,",
+        "Penyelenggara tidak boleh membuka rekening penampungan dana (escrow account) yang bertentangan dengan prinsip syariah dan ketentuan peraturan perundang-undangan,",
+        "Setelah Efek Syariah ditawarkan melalui Layanan Urun Dana, tetapi penawaran efek tidak dilanjutkan karena sebab yang sah, maka Penyelenggara wajib mengembalikan dana dan manfaat yang timbul dari dana tersebut selama berada di dalam escrow account (rekening penampungan dana) secara proporsional kepada Pemodal,",
+        "Setiap kegiatan Layanan Urun Dana oleh penyelenggara harus diawasi oleh Dewan Pengawas Syariah (DPS) yang memenuhi persyaratan yang ditetapkan dalam peraturan perundang-undangan,",
+        "Penerbit harus amanah, menjalankan dan mematuhi prinsip kehati- hatian, dan memenuhi prinsip-prinsip syariah dalam melakukan Penawaran Efek Syariah Melalui Layanan Urun",
+        "Penerbit dapat dikenakan Ta zir (sanksi) dan/atau Ta 'widh (ganti rugi) jika secara sepihak tidak melanjutkan penawaran efek sebelum berakhirnya masa penawaran Efek, karena perbuatan tersebut termasuk al-Tagshir,",
+        "Dalam hal Penerbit dikenakan Ta 'zir, berlaku ketentuan Fatwa No: 17/DSN-MUI/IX/2000 tentang Sanksi Atas Nasabah Mampu Yang Menunda-Nunda Pembayaran,",
+        "Dalam hal Penerbit dikenakan Ta'widh, berlaku ketentuan Fatwa No: 43/DSN-MUI/VIII/2004 tentang Ganti Rugi (Ta 'widh),",
+        "Pemodal harus menjalankan dan mematuhi prinsip kehati-hatian dan memenuhi prinsip-prinsip syariah dalam melakukan kegiatan investasi melalui Layanan Urun Dana,",
+        "Selama masa Penawaran Efek Syariah, setoran dana yang ditampung di dalam rekening penampungan dana (escrow account) dan manfaat dari hasil penempatan dana tersebut merupakan milik Pemodal:",
+        "Dalam hal terdapat manfaat dari penempatan dana yang bertentangan dengan prinsip syariah maka harus dimasukkan ke dalam dana yang tidak dapat diakui sebagai pendapatan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan tentang Penawaran Efek Syariah",
+      "pengantar": null,
+      "butir": [
+        "Penawaran Efek Syariah Berbentuk Saham a. Efek Syariah berbentuk Saham yang boleh diterbitkan/ ditawarkan melalui Layanan Urun Dana hanya Efek yang memenuhi dhawabit (ketentuan) dan hudud (batasan) dalam Fatwa DSN-MUI No. 135/DSN-MUI/V/2020 tentang Saham, b. Penawaran Efek Syariah berbentuk Saham melalui Layanan Urun Dana hanya boleh dilakukan oleh Penerbit yang kegiatan usahanya berdasarkan prinsip syariah atau Penerbit yang menerbitkan Saham yang memenuhi kriteria syariah, Dewan Syariah Nasional-Majelis Ulama Indonesia Av 140 Layanan Urun Dana (Islamic Securities Crowd Funding) 11 c. Penawaran Efek Syariah berbentuk Saham melalui Layanan Urun Dana menggunakan akad Syirkah Musahamah, d. Tujuan Penerbit melakukan Penawaran Efek Syariah berbentuk Saham untuk memperoleh tambahan modal usaha, sehingga status Pemodal akan menjadi syarik (pemegang saham/mitra) setelah terjadi penyertaan modal melalui Layanan Urun Dana, e. Hubungan hukum antar Pemodal dalam Efek Syariah berbentuk Saham adalah persekutuan modal dengan menggunakan Akad Syirkah Musahamah yang memiliki tanggung jawab secara terbatas dan dilarang mengakhiri akad secara sepihak (faskh) sampai dengan pembubaran syirkah, f. Sebagai pemegang saham, Pemodal berhak untuk mendapatkan imbal hasil usaha dalam bentuk dividen secara proporsional berdasarkan jumlah kepemilikan saham, g. Ra's al-mal (modal usaha) yang disertakan pemegang saham menjadi milik Penerbit, dan sebaliknya, Penerbit menjadi milik para pemegang saham yang melakukan syirkah, h. Penyelenggara dapat menerima kuasa dan bertindak sebagai wakil Pemodal dalam berhubungan dengan Penerbit berdasarkan akad Wakalah, i. Kepemilikan Efek Syariah berbentuk Saham yang diterbitkan/ditawarkan melalui Layanan Urun Dana dapat dialihkan (intigal al-milkiyyah) ke Penerbit dan/atau pihak lain sesuai dengan akad-akad yang tidak bertentangan dengan prinsip syariah dan ketentuan peraturan perundang-undangan, j. Pemegang Saham dapat mengakhiri akad Syirkah dalam Penawaran",
+        "Penawaran Efek Syariah Berbentuk Sukuk a. Efek syariah berbentuk Sukuk yang ditawarkan melalui Layanan Urun Dana hanya efek yang memenuhi dhawabit (ketentuan) dan hudud (batasan) berdasarkan Fatwa DSN-MUI No. 137/DSN- MUI/IX/2020 tentang Sukuk, b. Sukuk yang diterbitkan melalui Layanan Urun Dana wajib mempunyai ushul al-shukuk (aset yang menjadi dasar penerbitan Sukuk) yang memenuhi prinsip-prinsip syariah, c. Setiap unit Sukuk yang diterbitkan melalui Layanan Urun Dana harus memiliki nilai yang sama (mutasawiyah al-gimah), d. Akad antara Penyelenggara dengan Pemodal (Pemegang sukuk) dalam Penawaran Efek Syariah berbentuk Sukuk melalui Layanan Urun Dana adalah akad Wakalah untuk investasi, Dewan Syariah Nasional-Majelis Ulama Indonesia 7 140 Layanan Urun Dana (Islamic Securities Crowd Funding) 12 Pemodal sebagai muwakkil, dan Penyelenggara sebagai wakil dalam berhubungan dengan Penerbit, e. Akad antara Penyelenggara dengan Penerbit dalam Penawaran Efek Syariah berbentuk Sukuk melalui Layanan Urun Dana adalah akad Wakalah untuk mendapatkan investor, Penerbit sebagai muwakkil, dan penyelenggara sebagai wakil dalam berhubungan dengan pihak lain, f. Penerbit wajib membayarkan keuntungan investasi kepada Pemodal (pemegang Sukuk) berupa bagi hasil/margin/fee secara berkala atau saat jatuh tempo dalam hal usaha menghasilkan keuntungan, dan mengembalikan dana Sukuk pada saat jatuh tempo sesuai dengan skema akad yang digunakan, g. Kepemilikan Efek Syariah berbentuk Sukuk yang diterbitkan melalui Layanan Urun Dana dapat dialihkan (intigal al- milkiyyah) ke"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan tentang Tadawul (Mekanisme Perdagangan) Efek",
+      "pengantar": null,
+      "butir": [
+        "Syariah",
+        "Penyelenggara dapat menyediakan mekanisme perdagangan Efek Syariah melalui platform Layanan Urun Dana,",
+        "Perdagangan Efek Syariah melalui Layanan Urun Dana harus terhindar dari tindakan yang tidak sesuai dengan prinsip syariah dan terbebas dari unsur-unsur yang diharamkan, antara lain Riba, Gharar, Maysir, Tadlis, Dharar, Zhulm dan maksiat:",
+        "Penyelenggara dapat menyampaikan harga wajar yang digunakan sebagai referensi oleh penjual dan pembeli dalam melakukan perdagangan Efek Syariah,",
+        "Harga referensi yang ditetapkan oleh Penyelenggara, tidak boleh merugikan para pihak yang melakukan perdagangan Efek Syariah dan tidak boleh bertentangan dengan prinsip-prinsip syariah,",
+        "Kepemilikan Efek Syariah dapat dialihkan dengan akad Bai' (jual beli), hibah, wakaf, infak/sedekah, zakat, waris, mahar, hadiah, dan/atau cara-cara lain yang tidak bertentangan dengan Syariah dan peraturan perundang-undangan yang berlaku,",
+        "Pengalihan imbal hasil Efek Syariah dapat dilakukan dengan akad hibah, wakaf, infak/sedekah, zakat, hadiah, dan/atau cara-cara lain yang diperbolehkan secara hukum dan tidak bertentangan dengan syariah,",
+        "mekanisme perdagangan Efek Syariah melalui platform Layanan Urun Dana, 2. Perdagangan Efek Syariah melalui Layanan",
+        "Mekanisme perdagangan Efek Syariah yang diterbitkan melalui penawaran Efek Layanan Urun Dana tidak boleh bertentangan dengan prinsip syariah dan ketentuan peraturan perundang-"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Penyelesaian Perselisihan",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan yang berlaku: a. melalui musyawarah mufakat, b. melalui lembaga penyelesaian sengketa, antara lain Badan Arbitrase Syariah Nasional (Basyarnas) atau pengadilan Agama. Ketujuh"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan yang berlaku:\na. melalui musyawarah mufakat, — b. melalui lembaga penyelesaian sengketa, antara lain Badan Arbitrase Syariah Nasional (Basyarnas) atau pengadilan Agama.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1dWLZUGqG-5ExEmQrDdohsUqKuFW2MTSR/view",
+    "sha256": "e6f8506be786a7c104bd2237bdca4fe1a5a68383f1274b0b46bee5d7a46190ad",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 57,
+      "butir_dipertahankan_teks_lama": 3,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

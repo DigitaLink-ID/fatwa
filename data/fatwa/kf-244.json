@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-244",
+  "nomor": "FATWA MUI TAHUN 1984",
+  "tema": "Ibadah",
+  "judul": "Ibadah Haji Hanya Sekali Seumur Hidup",
+  "tanggal_masehi": "1984-03-07",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/244/18.-Ibadah-Haji-Hanya-Sekali-Seumur-Hidup.pdf",
+    "sha256": "a1c1220f706841deb7a3491ec6dcc3e6cf51ca01b40a5849bc8dbe217122ec10",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                 18\n IBADAH HAJI HANYA SEKALI SEUMUR HIDUP\n\n\n\n\n    Majelis Ulama Indonesia dalam Rapat Kerja Nasional bulan\nJumadil Akhir 1404/Maret 1984 merekomendasikan tentang kewajiban\nIbadah Haji sebagai berikut :\n      Umat Islam hendaknya memahami betapa besar dan luas masalah\nyang dihadapi oleh pemerintah Arab Saudi dan Pemerintah RI dalam\nusaha melayani dan menyediakan kemudahan bagi kepentingan\njamaah haji yang jumlahnya tiap tahun semakin besar yang harus\ndijalani dalam waktu yang bersamaan dan dalam lingkungan alamiah\nyang sangat terbatas.\n   Oleh karena itu Majelis Ulama Indonesia menghimbau kepada\nUmat Islam Indonesia yang sudah melaksanakan haji untuk :\n1.    Menghayati bahwa ibadah haji itu diwajibkan hanya sekali seumur\n      hidup dan dengan syarat istitha’ah dalam arti yang luas.\n2. Memberi kesempatan pada mereka yang belum menunaikan ibadah\n   haji terutama kepada keluarga yang belum haji.\n3. Kepada umat Islam yang sudah beberapa kali melaksanakan\n   ibadah haji akan lebih bermanfaat bila dana yang tersedia itu\n   disalurkan untuk amal/jariyah yang dapat dirasakan manfaatnya\n   oleh umum disamping mendapat pahala yang terus mengalir bagi\n   yang melaksanakannya.\n\n\n\n\n178\n\f                          HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n                         Ditetapkan : Jakarta, 7 Maret 1984 M\n                                       4 Jumadil Akhir 1404 H\n\n\n                 KOMISI FATWA\n            MAJELIS ULAMA INDONESIA\n\n\n           Ketua                          Sekretaris\n\n             ttd                              ttd\n\nProf. K.H. Ibrahim Hosen, LML      H. Musytari Yusuf, LA\n\n\n\n\n                                                            179\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

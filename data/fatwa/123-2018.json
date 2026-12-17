@@ -1,0 +1,158 @@
+{
+  "lembaga": "DSN",
+  "id": "123-2018",
+  "nomor": "123/DSN-MUI/XI/2018",
+  "tema": null,
+  "judul": "Penggunaan Dana Yang Tidak Boleh Diakui Sebagai Pendapatan Bagi Lembaga Keuangan Syariah, Lembaga Bisnis Syariah, dan Lembaga Perekonomian Syariah",
+  "tanggal_masehi": "2018-11-08",
+  "tanggal_hijriah": "30 Safar 1440 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Lembaga Keuangan Syariah (LKS), Lembaga Bisnis Syariah (LBS) dan Lembaga Perekonomian Syariah (LPS) memerlukan pedoman dalam penggunaan dana yang tidak boleh diakui sebagai pendapatan bagi lembaga keuangan syariah, lembaga bisnis syariah dan lembaga perekonomian syariah.",
+    "bahwa dhawabith (ketentuan) dan hudud (batasan) terkait penggunaan dana yang tidak boleh diakui sebagai pendapatan bagi lembaga keuangan syariah, lembaga bisnis syariah dan lembaga perekonomian syariah belum diatur dalam fatwa DSN-MUI:",
+    "bahwa berdasarkan pertimbangan sebagaimana pada huruf a dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang Penggunaan Dana yang Tidak Boleh Diakui Sebagai Pendapatan Bagi Lembaga Keuangan Syariah, Lembaga Bisnis Syariah dan Lembaga Perekonomian Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa” (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kamu makan harta kamu di antara kamu dengan jalan yang batil (tidak benar, melanggar ketentuan agama), tetapi (hendaklah) dengan perniagaan yang berdasar kerelaan di antara kamu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 2:",
+      "arab": "",
+      "terjemah": "“..Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan janganlah kamu tolong-menolong dalam (mengerjakan) dosa dan pelanggaran...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": "“...Dan Allah telah menghalalkan jual beli dan mengharamkan riba...”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Ahmad dalam Musand-nya (hadis nomor 22003) dari Zaidah, dari “Ashim bin Kulaib dari ayahnya: Bahwa seseorang dari kalangan Anshar memberi kabar padanya (Kulaib), ia berkata: Kami pergi bersama Rasulullah SAW mereka. Kemudian makanan dihidangkan. Lalu Rasulullah SAW meletakkan tangan (pada makanan), dan orang-orang pun meletakkan tangan. Lalu orang-orang memperhatikan beliau, saat itu beliau sedang menggigit makanan namun tidak sampai mereka pun mengangkat tangan masing-masing, namun mereka mengabaikan kami (anak-anak kecil). Lalu mereka sadar, dan meraih tangan kami. Kemudian seseorang memukul makanan yang ada ditangannya hingga jatuh, lalu mereka menahan tangan kami. Mereka melihat apa yang akan dilakukan Rasulullah SAW. Beliau",
+      "arab": "",
+      "terjemah": "\"Aku menemukan daging kambing yang diambil tanpa izin dari pemiliknya.\" Wanita itu berdiri lalu berkata “Wahai Rasulullah! Niatku semula, aku ingin mengumpulkan Baginda dan orang-orang yang bersama Baginda untuk (makan) hidangan makanan, kemudian aku mengutus orang pergi ke Bagi\" tapi tidak menemukan kambing yang dijual: sementara itu, 'Amir bin Abu Waggash membeli kambing dari Bagi' kemarin, aku mengutus seseorang kepadanya agar ia mencarikan untukku seekor kambing di Bagi' tapi tidak ada, kemudian saya mengutus orang untuk menemui Amir bin Abu Waggash dalam rangka mencarikan kambing buat saya di Bagi tapi tidak dapat juga. Diceritakan kepadaku (utusanku): “bahwa anda (Waggash) telah membeli kambing, untuk itu kambingmu agar diserahkan kepada saya,” namun utusan tersebut tidak menemukannya. Lalu utusanku menemui keluarga Waggash, lalu mereka (keluarga Waggash) memberikan kambing itu kepada utusanku.” Kemudian Rasulullah saw bersabda: \"Berikan (makanan ini) kepada para tawanan.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Atsar riwayat dari Ibnu Abi Syaibah Mb ES ehh Takan OS AI A6 SAM JB olah al ga Dari Abi Wa'il ia berkata, “Abdullah bin Mas'ud ra pernah saat hendak melunasi harganya, pent) ternyata pemiliknya dan mensedekahkan uang tersebut dan mengatakan: “Ya Allah, sedekah ini miliknya, dan jika ia tidak rela, maka pahalanya untuk saya.”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "“Setiap utang piutang yang mendatangkan manfaat (bagi yang berpiutang, mugridh) adalah riba jika dipersyaratkan (di awal) atau sudah menjadi kebiasaan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah”."
+    }
+  ],
+  "memperhatikan": [
+    "Abu Hamid al-Ghazali, Ihya' “Ulumuddin, Bairut-Dar al-Fikr, tt. juz, Il, h. 146. “Dan ketika turun firman Allah swt: “Alif, Lam, Mim. Telah dikalahkan bangsa Romawi, di negeri yang terdekat dan mereka sesudah dikalahkan itu akan menang. ' (OS. Ar-Rum /30J: 1-3), maka orang musyrik mendustakan firman Allah tersebut, dan mereka berkata kepada para sahabat, “Tidaklah kalian lihat apa yang dikemukakan sahabat kalian yang beranggapan bahwa Romawi akan dikalahkan. Kemudian Abu Bakar ra mengajak mereka bertaruh dengan seizin Rasulullah saw. Maka ketika Allah membuktikan kebenarannya, lantas Abu Bakar ra datang kepada beliau dengan membawa hasil taruhan dengan orang- orang musyrik. Rasul pun bersabda, “Ini adalah harta haram, karenanya sedekahkanlah! '. Orang-orang mukmin pun merasa gembira dengan pertolongan Allah, dan Allah menetapkan keharaman taruhan setelah Rasulullah saw mengizinkan Abu Bakar ra bertaruh dengan orang-orang kafir. b. Abu Hamid al-Ghazali, Ihya\" “Ulumuddin, Bairut-Dar al-Fikr, tt, juz, II, h. 147: LL ta RAN AI Gg gk sh Oh Muh P3 NE HN 1G C3 Bb SA BAL AI Ga All AE “Adapun dasar dari atsar adalah bahwa Ibnu Mas 'ud ra pernah membeli budak perempuan tetapi Ibnu Mas'ud ra tidak menjumpai pemiliknya untuk melunasi harganya. Maka Ibnu Mas'ud pun mencarinya beberapa lama tetapi tidak menemukannya. Kemudian beliau bersedekah dengan uang “Ya Allah, ini adalah dari dia Jika ia ridha, apabila tidak, maka pahalanya buat aku.”",
+    "An-Nawawi, al-Majmu ' Syarh al-Muhadzdzab, Jeddah: Maktabah al-Irsyad, Juz 9, h. 428: “Al-Ghazali berkata: “Apabila terdapat harta haram pada seseorang, dan ia ingin bertaubat serta melepaskan diri dari harta haram tersebut, maka jika pemilik harta tersebut diketahui, wajib baginya untuk menyerahkan harta tersebut kepadanya atau wakilnya. Jika pemiliknya sudah meninggal dunia, wajib diberikan kepada ahli warisnya, dan jika tidak diketahui pemiliknya dan tidak ada harapan (Sulit sekali) untuk mengetahuinya, maka sebaiknya ia menggunakan harta tersebut untuk kemaslahatan kaum muslim, seperti membangun jembatan, sarana pendidikan Islam, masjid, jalan menuju ke Makkah dan semisalnya, yang menjadi kebaikan bersama bagi kaum muslim. Apabila tidak, maka sedekahkanlah kepada seorang fakir atau lebih.”",
+    "Risalah, cet ke-27, 1415 H/1994 M, juz, V, h. 778-779: “Sesungguhnya orang yang memperoleh sesuatu tidak dengan cara yang syar'i, maka apabila yang ia diperoleh tanpa keridlaan dari pemiliknya dan ia tidak memenuhi iwadh-nya (barang yang ada digenggamannya) maka ia harus mengembalikan kepada pemiliknya. Jika ia mengalami kendala maka ia harus membayarkan dengannya hutang si pemilik yang ia ketahui: dan Jika masih mengalami kendala maka maka harus diberikan kepada ahli warisnya. Dan begitu juga jika masih tetap mengalami kendala maka ia harus mensedekahkannya. ”",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI pada hari Kamis, tanggal 08 November 2018 di Jakarta."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Dana yang Tidak Boleh Diakui Sebagai Pendapatan Bagi Lembaga Keuangan Syariah, Lembaga Bisnis Syariah dan Lembaga Perekonomian Syariah, yang selanjutnya disingkat Dana TBDSP, adalah dana yang diterima atau dikuasai oleh LKS, LBS dan LPS tetapi tidak boleh diakui sebagai pendapatan atau kekayaannya,",
+        "Lembaga Keuangan Syariah, yang selanjutnya disingkat LKS, adalah badan hukum yang menyelenggarakan kegiatan usaha bidang keuangan berdasarkan prinsip-prinsip syariah,",
+        "Lembaga Bisnis Syariah, yang selanjutnya disingkat LBS, adalah badan hukum yang menyelenggarakan kegiatan bisnis berdasarkan prinsip-prinsip syariah,",
+        "Lembaga Perekonomian Syariah, yang selanjutnya disingkat LPS, adalah badan hukum yang menyelenggarakan kegiatan perekonomian syariah yang tidak masuk dalam kategori sebagai LKS dan LBS,"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Terkait Dana TBDSP",
+      "pengantar": null,
+      "butir": [
+        "Dana TBDSP berasal antara lain dari: a. transaksi tidak sesuai dengan prinsip syariah yang tidak dapat dihindarkan, termasuk pendapatan bunga (riba), b. transaksi syariah yang tidak terpenuhi ketentuan dan batasannya (rukun dan/atau syaratnya), c. dana sanksi (denda) karena tidak memenuhi kewajiban sesuai kesepakatan (“adam al-wafa ' bi al-iltizam), dan d. dana yang tidak diketahui pemiliknya, diketahui pemiliknya tetapi tidak ditemukan, atau diketahui pemiliknya tetapi biaya pengembaliannya lebih besar dari jumlah dana tersebut.",
+        "Dana pada angka 1 huruf d boleh diakui sebagai Dana TBDSP setelah satu tahun sejak diumumkan kecuali ditentukan lain oleh peraturan perundang-undangan yang berlaku,",
+        "LKS, LBS dan LPS wajib membentuk rekening khusus untuk penampungan Dana TBDSP."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penggunaan Dana TBDSP",
+      "pengantar": null,
+      "butir": [
+        "Dana TBDSP wajib digunakan dan disalurkan secara langsung untuk kemaslahatan umat Islam dan kepentingan umum yang tidak bertentangan dengan prinsip syariah,",
+        "Bentuk-bentuk penyaluran Dana TBDSP yang dibolehkan adalah bantuan/sumbangan secara langsung untuk:\na. Penanggulangan korban bencana,\nb. Sarana penunjang lembaga pendidikan Islam:\nc. Masjid/musholla dan penunjangnya,\nd. Pembangunan fasilitas umum yang berdampak sosial:\ne. Sosialisasi, edukasi dan literasi ekonomi, keuangan dan bisnis syariah untuk masyarakat umum:\nf. Beasiswa untuk siswa/mahasiswa berprestasi dan/atau kurang mampu,\ng. Kegiatan produktif bagi dhuafa”:\nh. Fagir-miskin,\ni. Kegiatan sosial lainnya yang tidak bertentangan dengan prinsip syariah.",
+        "Dana TBDSP boleh disalurkan secara langsung oleh LKS, LBS dan LPS dan/atau melalui lembaga sosial,",
+        "Dana TBDSP tidak boleh dimanfaatkan untuk kepentingan LKS, LBS dan LPS antara lain dalam bentuk: a. Promosi produk maupun iklan (branding) perusahaan, b. Pendidikan dan pelatihan untuk karyawan, c. Pembayaran pajak, zakat & wakaf: d. Pembayaran/pelunasan tunggakan nasabah/end-user, e. Kegiatan yang bertentangan dengan prinsip syariah.",
+        "Setiap penggunaan dan penyaluran Dana TBDSP harus mendapatkan persetujuan atau opini dari Dewan Pengawas Syariah LKS, LBS dan LPS tersebut,",
+        "Dalam hal Dana TBDSP digunakan untuk kegiatan produktif sebagaimana dimaksud pada angka 2 huruf g, maka penyalurannya harus sesuai dengan prinsip syariah dan peraturan perundang- undangan yang"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1ueeutJQGmvFEvYLADqySzeBx_cs2dkde/view?usp=sharing",
+    "sha256": "0af0efcc804bae2270c55d58a9d915617f79f142339c7f0d3bc3202b595fd5f2",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 13,
+      "butir_dipertahankan_teks_lama": 3,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

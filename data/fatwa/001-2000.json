@@ -1,0 +1,175 @@
+{
+  "lembaga": "DSN",
+  "id": "001-2000",
+  "nomor": "01/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Giro",
+  "tanggal_masehi": "2000-04-01",
+  "tanggal_hijriah": "26 Dzulhijjah 1420 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "mudharabah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa keperluan masyarakat dalam peningkatan kesejahteraan dan dalam bidang investasi, pada masa kini, memerlukan jasa perbankan; dan salah satu produk perbankan di bidang penghimpunan dana dari masyarakat adalah giro, yaitu simpanan dana yang penarikannya dapat dilakukan setiap saat dengan penggunaan cek, bilyet giro, sarana perintah pembayaran lainnya, atau dengan pemindahbukuan;",
+    "bahwa kegiatan giro tidak semuanya dapat dibenarkan oleh hukum Islam (syari'ah);",
+    "bahwa oleh karena itu, Dewan Syari'ah Nasional (DSN) memandang perlu menetapkan fatwa tentang bentuk-bentuk mu'amalah syar'iyah untuk dijadikan pedoman dalam pelaksanaan giro pada bank syari'ah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Nisa' [4]: 29:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian saling memakan (mengambil) harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan sukarela di antaramu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 283:",
+      "arab": "...فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذِى اؤْتُمِنَ أَمَانَتَهُ، وَلْيَتَّقِ اللهَ رَبَّهُ...",
+      "terjemah": "\"…Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya…\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 2:",
+      "arab": "… وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى …",
+      "terjemah": "\"... dan tolong-menolonglah dalam (mengerjakan) kebajikan ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Thabrani:",
+      "arab": "كَانَ سَيِّدُنَا الْعَبَّاسُ بْنُ عَبْدِ الْمُطَلِّبِ إِذَا دَفَعَ الْمَالَ مُضَارَبَةً اِشْتَرَطَ عَلَى صَاحِبِهِ أَنْ لاَ يَسْلُكَ بِهِ بَحْرًا، وَلاَ يَنْزِلَ بِهِ وَادِيًا، وَلاَ يَشْتَرِيَ بِهِ دَابَّةً ذَاتَ كَبِدٍ رَطْبَةٍ، فَإِنْ فَعَلَ ذَلِكَ ضَمِنَ، فَبَلَغَ شَرْطُهُ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ فَأَجَازَهُ (رواه الطبراني فى الأوسط عن ابن عباس).",
+      "terjemah": "\"Abbas bin Abdul Muthallib jika menyerahkan harta sebagai mudharabah, ia mensyaratkan kepada mudharib-nya agar tidak mengarungi lautan dan tidak menuruni lembah, serta tidak membeli hewan ternak. Jika persyaratan itu dilanggar, ia (mudharib) harus menanggung resikonya. Ketika persyaratan yang ditetapkan Abbas itu didengar Rasulullah, beliau membenarkannya\" (HR. Thabrani dari Ibnu Abbas)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah:",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ: اَلْبَيْعُ إِلَى أَجَلٍ، وَالْمُقَارَضَةُ، وَخَلْطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ (رواه ابن ماجه عن صهيب)",
+      "terjemah": "\"Nabi bersabda, 'Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum dengan jewawut untuk keperluan rumah tangga, bukan untuk dijual.'\" (HR. Ibnu Majah dari Shuhaib)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِيْنَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا، وَالْمُسْلِمُونَ عَلَى شُرُوْطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف).",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin, kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram\" (HR. Tirmidzi dari 'Amr bin 'Auf)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Ijma. Diriwayatkan, sejumlah sahabat menyerahkan (kepada orang, mudharib) harta anak yatim sebagai mudharabah dan tak ada seorang pun mengingkari mereka. Karenanya, hal itu dipandang sebagai ijma' (Wahbah Zuhaily, al-Fiqh al-Islami wa Adillatuhu, 1989, 4/838).",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Qiyas. Transaksi mudharabah, yakni penyerahan sejumlah harta (dana, modal) dari satu pihak (malik, shahib al-mal) kepada pihak lain ('amil, mudharib) untuk diperniagakan (diproduktifkan) dan keuntungan dibagi di antara mereka sesuai kesepakatan, diqiyaskan kepada transaksi musaqah.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "Para ulama menyatakan, dalam kenyataan banyak orang yang mempunyai harta namun tidak mempunyai kepandaian dalam usaha memproduktifkannya, sementara itu tidak sedikit pula orang yang tidak memiliki harta namun ia mempunyai kemampuan dalam memproduktifkannya. Oleh karena itu, diperlukan adanya kerjasama di antara kedua pihak tersebut.",
+      "arab": "",
+      "terjemah": ""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Sabtu, tanggal 26 Dzulhijjah 1420 H./1 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "butir": [
+        "Giro ada dua jenis"
+      ]
+    },
+    {
+      "bab": "Ketentuan",
+      "judul": "",
+      "butir": [
+        "Giro yang tidak dibenarkan secara syari'ah, yaitu giro yang berdasarkan perhitungan bunga."
+      ]
+    },
+    {
+      "bab": "Ketentuan",
+      "judul": "",
+      "butir": [
+        "Giro yang dibenarkan secara syari'ah, yaitu giro yang berdasarkan prinsip Mudharabah dan Wadi'ah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Umum Giro berdasarkan Mudharabah"
+      ]
+    },
+    {
+      "bab": "Ketentuan",
+      "judul": "",
+      "butir": [
+        "Dalam transaksi ini nasabah bertindak sebagai shahibul maal atau pemilik dana, dan bank bertindak sebagai mudharib atau pengelola dana.",
+        "Dalam kapasitasnya sebagai mudharib, bank dapat melakukan berbagai macam usaha yang tidak bertentangan dengan prinsip syari'ah dan mengembangkannya, termasuk di dalamnya mudharabah dengan pihak lain.",
+        "Modal harus dinyatakan dengan jumlahnya, dalam bentuk tunai dan bukan piutang.",
+        "Pembagian keuntungan harus dinyatakan dalam bentuk nisbah dan dituangkan dalam akad pembukaan rekening.",
+        "Bank sebagai mudharib menutup biaya operasional giro dengan menggunakan nisbah keuntungan yang menjadi haknya.",
+        "Bank tidak diperkenankan mengurangi nisbah keuntungan nasabah tanpa persetujuan yang bersangkutan."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "butir": [
+        "Ketentuan Umum Giro berdasarkan Wadi'ah"
+      ]
+    },
+    {
+      "bab": "Ketentuan",
+      "judul": "",
+      "butir": [
+        "Bersifat titipan.",
+        "Titipan bisa diambil kapan saja (on call).",
+        "Tidak ada imbalan yang disyaratkan, kecuali dalam bentuk pemberian ('athaya) yang bersifat sukarela dari pihak bank."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzUDREVGhwZ2FfRUE/view?usp=sharing&#038;resourcekey=0-QU1lUqK77tkDtp3G8zdb9Q",
+    "sha256": "f1e7e4fd11b273ae5ef10a88fa2c12ff6aa16f2c6f09f706c17e56b2326f577e",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/giro"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "lembaga": "DSN",
+  "id": "090-2013",
+  "nomor": "90/DSN-MUI/XII/2013",
+  "tema": null,
+  "judul": "Pengalihan Pembiayaan Murabahah Antar Lembaga Keuangan Syariah (LKS)",
+  "tanggal_masehi": "2013-12-04",
+  "tanggal_hijriah": "01 Shafar 1435 H",
+  "industri": [
+    "pasar-modal"
+  ],
+  "akad": [
+    "musyarakah-mutanaqishah",
+    "imbt",
+    "murabahah",
+    "ijarah",
+    "musyarakah",
+    "hawalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa masyarakat dan Lembaga Keuangan Syariah (LKS) memerlukan penjelasan dari segi syariah tentang pengalihan pembiayaan murabahah antar Lembaga Keuangan Syariah;",
+    "bahwa ketentuan hukum mengenai pengalihan pembiayaan murabahah antar Lembaga Keuangan Syariah belum diatur dalam fatwa DSN-MUI;",
+    "bahwa atas dasar pertimbangan huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang pengalihan pembiayaan murabahah antar Lembaga Keuangan Syariah untuk dijadikan sebagai pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ …",
+      "terjemah": "\"Hai orang yang beriman. Penuhilah akad-akad itu ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Isra` [17]: 34:",
+      "arab": "... وَأَوْفُوْا بِالْعَهْدِ إِنَّ الْعَهْدَ كَانَ مَسْئُوْلًا ...",
+      "terjemah": "\"... Dan penuhilah janji; sesungguhnya janji itu pasti diminta pertanggunganjawabannya ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Rasulullah SAW tentang larangan bai’ al-‘inah:",
+      "arab": "عَنِ ابْنِ عُمَرَ رَضِيَ اللهُ عَنْهُمَا أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَالَ : إِذَا ضَنَّ النَّاسُ بِالدِّيْنَارِ وَالدِّرْهَمِ، وَتَبَايَعُوْا بِالْعِيْنَةِ، وَاتَّبَعُوْا أَذْنَابَ البَقَرِ، وَتَرَكُوْا الْجِهَادَ فِيْ سَبِيْلِ اللهِ، أَنْزَلَ اللهُ بِهِمْ بَلَاءً، فَلَا يَرْفَعُهُ حَتَّى يُرَاجِعُوْا دِيْنَهُمْ.\nعَنْ عَمْرِو بْنِ عَوْفٍ الْمُزَنِيِّ رضي الله تعالى عنه أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ : الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إلَّا صُلْحًا حَرَّمَ حَلَالًا أَوْ أَحَلَّ حَرَامًا. وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ، إلَّا شَرْطًا حَرَّمَ حَلَالًا، أَوْ أَحَلَّ حَرَامًا. رَوَاهُ التِّرْمِذِيُّ وَصَحَّحَهُ. (سبل السلام للصنعاني 2/84)\nعَنْ عُبَادَةَ بْنِ الصَّامِتِ قَالَ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم : الذَّهَبُ بِالذَّهَبِ وَالْفِضَّةُ بِالْفِضَّةِ وَالْبُرُّ بِالْبُرِّ وَالشَّعِيرُ بِالشَّعِيرِ وَالتَّمْرُ بِالتَّمْرِ وَالْمِلْحُ بِالْمِلْحِ مِثْلاً بِمِثْلٍ سَوَاءً بِسَوَاءٍ يَدًا بِيَدٍ فَإِذَا اخْتَلَفَتْ هَذِهِ الأَصْنَافُ فَبِيعُوا كَيْفَ شِئْتُمْ إِذَا كَانَ يَدًا بِيَدٍ. رواه مسلم.\nعَنْ ابْنِ عُمَرَ ، قَالَ: كُنْتُ أَبِيعُ الْإِبِلَ بِالْبَقِيعِ فَأَبِيعُ بِالدَّنَانِيرِ، وَآخُذُ الدَّرَاهِمَ وَأَبِيعُ بِالدَّرَاهِمِ وَآخُذُ الدَّنَانِيرَ، آخُذُ هَذِهِ مِنْ هَذِهِ وَأُعْطِي هَذِهِ مِنْ هَذِهِ فَأَتَيْتُ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَهُوَ فِي بَيْتِ حَفْصَةَ فَقُلْتُ: يَا رَسُولَ اللَّهِ، رُوَيْدَكَ أَسْأَلُكَ إِنِّي أَبِيعُ الْإِبِلَ بِالْبَقِيعِ فَأَبِيعُ بِالدَّنَانِيرِ وَآخُذُ الدَّرَاهِمَ ، وَأَبِيعُ بِالدَّرَاهِمِ وَآخُذُ الدَّنَانِيرَ ، آخُذُ هَذِهِ مِنْ هَذِهِ وَأُعْطِي هَذِهِ مِنْ هَذِهِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا بَأْسَ أَنْ تَأْخُذَهَا بِسِعْرِ يَوْمِهَا مَا لَمْ تَفْتَرِقَا وَبَيْنَكُمَا شَيْءٌ» (رواه أبو داود)",
+      "terjemah": "\"Dari Ibnu Umar RA, bahwa Rasulullah SAW bersabda, \"Apabila manusia kikir dengan dinar dan dirham, melakukan jual beli ‘inah, mengikuti ekor-ekor sapi dan meninggalkan jihad fi sabilillah, maka Allah SWT akan menurunkan musibah kepada mereka dan tidak akan mengangkatnya kembali kecuali mereka kembali (komitmen) kepada agama mereka.\" (Hadis diriwayatkan oleh Imam Ahmad dari Ibnu Umar (Musnad Imam Ahmad, Kitab ; al Muktsirin min ash Shahabah, Bab ; Musnad Abdullah ibnu Umar al Khaththab RA, No. 4593. Hadis ini shahih dan perawinya tsiqah (Nashb ar Rayah 4/24)\nDari ‘Amr bin ‘Auf al-Muzanni, bahwa Rasulullah SAW bersabda, \"Sulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali sulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (H.R. At-Tirmidzi dan beliau menilainya shahih)\nDari ‘Ubadah bin al-Shamit RA. Dia berkata, Rasulullah SAW bersabda, \"(Juallah) emas dengan emas, perak dengan perak, gandum dengan gandum, sya'ir dengan sya'ir, kurma dengan kurma, dan garam dengan garam (dengan syarat harus) sama dan sejenis serta secara tunai. Jika jenisnya berbeda, juallah sekehendakmu jika dilakukan secara tunai.\" (H.R. Muslim)\nDari Ibn Umar RA: \"Dulu aku menjual unta di Baqi’. Aku menjualnya dengan dinar dan menerima pembayarannya dengan dirham. Aku (juga) menjualnya dengan dirham dan menerima (pembayarannya) dengan dinar. Aku mengambil ini untuk itu, dan memberi itu untuk ini (maksudnya: dinar dan dirham). Lalu aku mendatangi Rasulullah SAW. Saat itu beliau sedang di rumah Hafshah. Aku bertanya, \"Wahai Rasulullah. Sebentar, aku ingin bertanya kepadamu, aku menjual unta di Baqi’. Aku menjualnya dengan dinar dan menerima (pembayarannya) dengan dirham. Aku (juga) menjualnya dengan dinar dan menerima (pembayarannya) dengan dinar. Aku mengambil ini untuk itu, dan memberi itu untuk ini.\" Rasulullah SAW menjawab, \"Tidak ada masalah jika kamu menerimanya dengan harga di hari itu dan kalian berdua tidak berpisah sementara masih ada sesuatu (yang belum dibayar).\" (H.R. Abu Dawud)"
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma’ ulama tentang larangan bai’ al-dain bi al-dain:",
+      "arab": "وَأَجْمَعُوْا عَلَى أَنَّ بَيْعَ الدَّيْنِ بِالدَّيْنِ لَا يَجُوْزُ",
+      "terjemah": "\"Para ulama telah konsensus bahwa bai’ ad-dain bi ad-dain itu tidak dibolehkan.\" (Ibnu al-Mundzir an-Naisaburi, al-Ijma’, Maktabah al-Shafa, 1999, Kairo, hal. 73)."
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلَاتِ الإِبَاحَةُ إِلاَّ أَنْ يَّدُلَّ دَلِيلٌ عَلَى تَحْرِيمِهَا",
+      "terjemah": "\"Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya.\" (Yusuf al-Qardhawi, al-Qawa’id al-Hakimah li Fiqh al-Muamalat, Kairo, Dar al-Syuruq, 2010, hlm. 15)"
+    }
+  ],
+  "memperhatikan": [
+    "Penjelasan para fuqaha mengenai keharaman bai’ al-‘inah:\n1) Pendapat madzhab Hanafi. Di antaranya penjelasan al-Marghinani: يَقُوْلُ الْمَرْغِيْنَانِيّ مِنَ الْحَنَفِيَّة : وَمَنْ اشْتَرَى جَارِيَةً بِأَلفِ دِرْهَمٍ حَالَّةً أَوْ نَسِيْئَةً فَقَبَضَهَا ثُمَّ بَاعَهَا مِنَ البَائِعِ بِخَمْسِ مِائَةٍ قَبْلَ أَنْ يُّنَقَّدَ الثَّمَنُ الأَوَّلُ لَا يَجُوْزُ البَيْعُ \"Al-Marghinani dari madzhab Hanafi berkata: \"Siapa yang membeli seorang budak perempuan seharga 1000 dirham, baik tunai ataupun tidak tunai; setelah menerimanya (qabdh), kemudian ia menjualnya kembali kepada penjual (pertama) seharga 500 sebelum harga akad yang pertama dibayar tunai, maka akad jual beli (yang kedua) tidak boleh.\" (al-Marghinani, Fath al Qadir, 5/207)\n2) Penjelasan Madzhab Maliki. Di antaranya penjelasan al-Dardiri: يَقُوْلُ الدَّرْدِيْرِيّ مِنَ الْمَالِكِيَّة : وَهُوَ بَيْعٌ ظَاهِرُهُ الجَوَازُ لَكِنَّهُ يُؤَدِّى إِلَى مَمْنُوْعٍ فَيُمْنَعُ وَلَوْ لَمْ يَقْصُدْ فِيْهِ إِلَى التَّوَصُّلِ إِلَى الْمَمْنُوْعِ سَدًّا لِلذَّرِيْعَةِ الَّتِيْ هِيَ مِنْ قَوَاعِدِ المذْهَبِ، وَالْحَاصِلُ أَنَّ مَا أَدَّى إِلَى الوَاجِبِ وَاجِبٌ وَمَاأَدَّى إِلَى الحَرَامِ حَرَامٌ، فَيُمْنَعُ مِنَ الْبُيُوْعِ مَا أَدَّى لِمَمْنُوْعٍ يَكْثُرُ قَصْدُهُ لِلْمُتَبَايِعَيْنِ وَلَوْ لَمْ يَقْصُدْ بِالْفِعْلِ، كَبَيْعٍ أَدَّى إِلَى سَلَفٍ بِمَنْفَعَةٍ كَبَيْعِهِ سِلْعَةً بِعَشْرَةٍ لِأَجَلٍ ثُمَّ يَشْتَرِيْهَا بِخَمْسَةٍ نَقْدًا، فَقَدْ أَدَّى الأَمْرُ إِلَى رُجُوْعِ السِّلْعَةِ وَقَدْ دَفَعَ قَلِيْلاً عَادَ إلَيْهِ كَثِيْرًا. \"Al-Dardiri dari madzhab Maliki berkata, \"(Bai’ al-‘Inah) itu zahirnya boleh, tetapi menyebabkan kepada hal yang dilarang, maka jual beli ini dilarang, walaupun pelaku akad tidak bertujuan untuk melakukan hal terlarang, sesuai dengan prinsip sadd adz-dzari’ah yang merupakan salah satu kaidah madzhab (Maliki). Kesimpulannya, setiap hal yang menyebabkan kepada yang wajib, adalah wajib, dan sebaliknya, setiap hal yang menyebabkan kepada yang haram adalah haram. (Karena itu) bentuk-bentuk jual beli yang menyebabkan kepada praktik terlarang yang pada umumnya menjadi tujuan dua pihak yang berakad --walaupun kenyataannya tidak dimaksudkan demikian—adalah dilarang. Seperti jual beli yang mengakibatkan pinjaman berbunga (manfaat), contohnya, seseorang menjual barang seharga 10 dengan tidak tunai, kemudian ia membelinya kembali seharga 5 secara tunai; transaksi ini menyebabkan barang kembali kepada pemilik pertama, dan ia telah membayar (mengeluarkan) uang dalam jumlah sedikit, namun ia memperoleh kembali uang dalam jumlah yang lebih besar.\" (Abu al-Abbas Muhammad ash-Shawi, asy Syarh ash-Shagir ma’a Hasyiyati ash-Shawi, 3/116)\n3) Penjelasan Madzhab Hanbali. Di antaranya penjelasan al-Khiraqi: يَقُوْلُ الْخِرَقِيّ مِنَ الْحَنَابِلَة : وَمَنْ بَاعَ سِلْعَةً بِنَسِيْئَةٍ لَمْ يَجُزْ لَهُ أَنْ يَّشْتَرِيَهَا بِأَقَلَّ مِمَّا بَاعَاهَا بِهِ. \"Al-Khiraqi dari madzhab Hanbali berkata, \"Siapa yang menjual komoditi secara tidak tunai, maka ia tidak boleh membelinya kembali (dari pembeli pertama) dengan harga lebih kecil dari harga jual.\" (Ibnu Quddamah, al-Mughni, 4/259)",
+    "Fatwa-fatwa kontemporer yang menegaskan bahwa pengalihan utang pembiayaan dengan akad murabahah itu termasuk bai’ al-‘inah. Di antaranya:\n1) Standar syariah AAOIFI: يَجِبُ عَلَى الْمُؤَسَّسَةِ أَنْ تَتَأَكَّدَ أَنَّ الَّذِيْ يَبِيْعُ إِلَيْهَا السِّلْعَةَ طَرْفٌ ثَالِثٌ غَيْرُ الْعَمِيْلِ أَوْ وَكِيْلِهِ، فَلَا يَصِحُّ مَثَلاً أَنْ يَّكُوْنَ الْعَمِيْلُ الآمِرُ بِالشِّرَاءِ هُوَ نَفْسُهُ أَوْ وَكِيْلُهُ الْمَالِكَ الأَصْلِيَّ لِلسِّلْعَةِ أَوْ أَنْ تَكُوْنَ الْجِهَةُ الْبَائِعَةُ لِلسِّلْعَةِ مَمْلُوْكَةً لِلْعَمِيْلِ، فَإِنْ وَقَعَ مِثْلُ ذَلِكَ الْبَيْعِ ثُمَّ تَبَيَّنَ الْأَمْرُ كَانَتِ الْعَمَلِيَّةُ بَاطِلَةً. \"Lembaga keuangan syariah harus memastikan bahwa pihak yang menjual barang kepadanya adalah pihak ketiga; bukan nasabah atau wakilnya. Oleh karena itu, jika nasabah atau wakilnya adalah pemilik barang tersebut atau entitas penjual barang tersebut itu dimiliki nasabah, maka transaksinya batal (tidak sah).\" (Hai`ah al-Muhasabah wa al-Muraja’ah al-Islamiyah, al-Ma’ayir al-Syar’iyyah, AAOIFI, Bahrain, tahun 2010, hal. 92)\n2) Fatwa Dallah Baraka: لَا يَجُوْزُ لِلْبَنْكِ شِرَاءُ السِّلْعَةِ مِنْ الْوَاعِدِ بِالشِّرَاءِ نَفْسِهِ - ثُمَّ فِيْ نَفْسِ الْوَقْتِ - بَيْعُهَا إِلَيْهِ مُرَابَحَةً بِالْأَجَلِ بِثَمَنٍ أَكْبَرَ، لِأَنَّ ذَلِكَ مِنْ بُيُوْعِ الْعِيْنَةِ الْمُحَرَّمَةِ شَرْعًا. \"Bank tidak boleh membeli barang dari nasabah calon pembeli, dengan kesepakatan bahwa bank akan menjualnya kembali kepada nasabah tersebut dengan akad murabahah secara tidak tunai dan dengan harga lebih tinggi, karena praktik ini termasuk bai’ al-‘inah yang diharamkan oleh syara’.\" (DR ‘Izzudin Muhammad Khaujah, editor : Dr. Abdu Sattar Abu Gudah, al-Dalil al-Syar’i li al-Murabahah, Majmu’ah Dallah al-Barakah – al-Amanah al-‘Ammah – li al-Hai`ah al-Syar’iyah al-Muwahhadah, cet. I, tahun 1998, hal 18)",
+    "Fatwa-fatwa kontemporer yang menegaskan bahwa pengalihan utang pembiayaan dengan akad hawalah bil ujrahdibolehkan. Di antaranya: إِطَّلَعَتِ الْهَيْئَةُ عَلىَ اسْتِفْسَارِ الشَّرِكَةِ الإِسْلَامِيَّةِ لِلتَّأْمِيْنِ بِشَأْنِ مَشْرُوْعِيَّةِ نَقْلِ الْمُرَابَحَةِ مِنْ عَمِيْلٍ إِلَى آخَر بِرَصِيْدِهَا الْمُتَبَقِّى، وَرَأَتِ الْهَيْئَةُ أَنْ ذَلِكَ مِنْ قَبِيْلِ حِوَالَةِ الدَّيْنِ وَلَا تُسَمَّى نَقْلًا لِلْمُرَابَحَةِ لِأَنَّ الْمُرَابَحَةَ تَمَّتْ بَيْنَ الشِّرْكَةِ وَالْعَمِيْلِ الْأَوَّلِ وَانْتَهَتْ، وَلَا يُمْكِنُ نَقلُ الْعَقْدِ، وَإِنَّمَا يُمْكِنُ نَقْلُ الْإِلْتِزَامِ النَّاشِئِ عَنِ الْمُرَابَحَةِ بِوَاسِطَةِ عَقْدِ الْحِوَالَةِ. \"Dewan pengawas syariah telah menelaah pertanyaan yang diajukan oleh perusahaan asuransi syariah tentang hukum mengalihkan akad murabahah dari satu nasabah ke pihak lain dengan sisa cicilannya. Menurut Dewan pengawas syariah, pengalihan tersebut termasuk hawalah dan bukan termasuk pengalihan murabahah, karena akad murabahah antara perusahaan dengan nasabah yang pertama sudah berakhir, dan akadnya tidak bisa dialihkan, tetapi yang mungkin adalah mengalihkan kewajiban (iltizam) yang ditimbulkan akad murabahah dengan akad hawalah.\" (DR ‘Izzudin Muhammad Khaujah, editor : Dr. Abdu Sattar Abu Gudah, al-Dalil al-Syar’i li al-Murabahah, Majmu’ah Dallah al-Barakah –al-Amanah al-‘Ammah– li al-Hai`ah al-Syar’iyah al-Muwahhadah, cet. I, tahun 1998, hal. 18)",
+    "Fatwa-fatwa kontemporer tentang larangan jual beli piutang dengan harga berbentuk uang tanpa taqabudh dan tamatsul. Di antaranya:\n1) Keputusan Lembaga Fikih Islam OKI لَا يَجُوْزُ بَيْعُ الدَّيْنِ الْمُؤَجَّلِ مِنْ غَيْرِ الْمَدِيْنِ بِنَقْدٍ مُعَجَّلٍ مِنْ جِنْسِهِ أَوْ مِنْ غَيْرِ جِنْسِهِ لِإْفَضَائِهِ إِلَى الرِّبَا، كَمَا لَا يَجُوْزُ بَيْعُهُ بِنَقْدٍ مُؤَجَّلٍ مِنْ جِنْسِهِ أَوْ مِنْ غَيْرِ جِنْسِهِ لِأَنَّهُ مِنْ بَيْعِ الْكَالِئِ بِالْكَالِئِ الْمَنْهِيِّ عَنْهُ شَرْعًا، وَلَا فَرْقَ فِيْ ذَلِكَ بَيْنَ كَوْنِ الدَّيْنِ نَاشِئًا عَنْ قَرْضٍ أَوْ بَيْعٍ آجِلٍ. \"Tidak boleh menjual piutang yang belum jatuh tempo kepada selain debitur dengan uang yang dibayar tunai, baik mata uang sejenis atau berbeda jenis, karena menyebabkan terjadinya riba. Begitu pula tidak boleh menjual piutang dengan uang yang dibayar tidak tunai, baik dengan mata uang sejenis atau berbeda jenis, karena termasuk bai’ al-kali` bi al-kali` yang diharamkan menurut syariah. Larangan tersebut berlaku pada piutang yang timbul dari akad qardh atau jual beli tangguh (tidak tunai).\" (Keputusan Lembaga Fikih Islam OKI no. 101 [11/4] tentang bai' al-dain)\n2) Keputusan Nadwah al-Baraka : وَمِنَ الصُّوَرِ الْمَمْنُوْعَةِ عِنْدَ جُمْهُوْرِ الْفُقَهَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ بَيْعُ الدَّيْنِ لِغَيْرِ الْمَدِيْنِ بِنَقْدٍ يَدْفَعُهُ الْمُشْتَرِى أَقَلَّ مِنْ قِيْمَةِ الدَّيْنِ لِأَنَّ ذَلِكَ مِنْ الرِّبَا لِوُقُوْعِ الْمُبَادَلَةِ بَيْنَ النَّقْدَيْنِ من جِنْسٍ وَاحِدٍ دُوْنَ مُرَاعَاةِ التَّمَاثُلِ وَالتَّقَابُضِ وَلَا فَرْقَ فِيْ هَذِهِ الصُّوْرَةِ الْمَمْنُوْعَةِ بَيْنَ أَنْ تَكُوْنَ الْمَدْيُوْنِيَّةُ نَاشِئَةً عَنْ قَرْضٍ أَوْ بَيْعٍ آجِلٍ. \"Di antara bentuk-bentuk (transaksi, pen.) yang dilarang adalah menjual piutang kepada selain debitur dengan harga (pembayaran) berupa uang yang dibayar tunai dan lebih kecil dari pokok utang. Transaksi ini merupakan salah satu bentuk riba karena terjadi pertukaran dua mata uang sejenis (transaksi sharf) yang tidak memenuhi unsur tamatsul (saling sama) dan taqabudh (saling tunai). Bentuk transaksi yang dilarang ini berlaku pada piutang yang ditimbulkan dari akad qardh ataupun jual beli tidak tunai.\" (Qararat wa Taushiyat Nadawat al-Barakah’, Al-Amanah al-‘Ammah li al-Hai`at al-Syar’iyyah, Majmu’ah Dallah al-Barakah, Jeddah, cet. VII, Tahun 2006)",
+    "Standar syariah AAOIFI tentang kebolehan tawarruq jika ada hajah syar’iyah. التَّوَرُّقُ لَيْسَ صِيْغَةً مِنْ صِيَغِ الإِسْتِثْمَارِ أَوِ التَّمْوِيْلِ، وَإِنَّمَا أُجِيْزَ لِلْحَاجَةِ بِشُرُوْطِهَا، وَلَا يَجُوْزُ عَلَى الْمُؤَسَّسَاتِ أَنْ تُقْدِمَ عَلَى التَّوَرُّقِ لِتَوْفِيْرِ السُّيُوْلَةِ لِعَمَلِيَّتِهَا بَدَلاً مِنْ بَذْلِ الْجُهْدِ لِتَلَقِّى الأَمْوَالِ عَنْ طُرُقِ الْمُضَارَبَةِ أَوِ الْوَكَالَةِ بِاْلإِسْتِثْمَارِ أَوْ إِصْدَارِ الصُّكُوْكِ الإِسْتِثْمَارِيَّةِ أَوْ الصَّنَادِيْقِ الْإِسْتِثْمَارِيَّةِ وَغَيْرِهَا. وَيَنْبَغِى حَصْرُ اسْتِخْدَامَاتِهَا لَهُ لِتَفَادِى العَجْزِ أَوِ النَّقْصِ فِيْ السُّيُوْلَةِ لِتَلْبِيَةِ الْحَاجَةِ وَتَجَنُّبِ خَسَارَةِ عُمَلَائِهَا وَتَعَثُّرِ عَمَلِيَّاتِهَا. تُجَنِّبُ الْمُؤَسَّسَاتُ التَّوْكِيْلَ عِنْدَ بَيْعِ السِّلْعَةِ مَحَلِّ التَّوَرُّقِ وَلَوْ كَانَ التَّوْكِيْلُ لِغَيْرِ مَنْ بَاعَ إِلَيْهَا السِّلْعَةَ وَالْقِيَامِ بِذَلِكَ مِنْ خِلَالِ أَجْهِزَتِهَا الذَّاتِيَةِ وَلَا مَانِعَ مِنَ الإِسْتِفَادَةِ مِنَ خَدَمَاتِ السَّمَاسِرَةِ. \"Tawarruq bukan merupakan produk investasi atau pembiayaan. Tawarruq hanya dibolehkan jika ada hajat (kebutuhan). LKS tidak boleh memanfaatkan tawarruq untuk memenuhi keperluan dana (likuiditas) sebagai alternatif dari upaya penghimpunan dana melalui produk mudharabah, wakalah bil istitsmar, penerbitan shukuk, dan lain-lain. LKS hanya boleh menggunakan tawarruq jika ada hajat (kebutuhan) yaitu menutupi kekurangan likuiditas dan meminimalisir risiko likuiditas lembaga-lembaga keuangan syariah. Jika LKS menggunakan tawarruq, maka LKS tidak boleh mewakilkan kepada pihak lain untuk menjual barang tersebut, tetapi harus menjual langsung, walaupun dengan memanfaatkan pialang/mediator.\" (Hai`ah al-Muhasabah wa al-Muraja’ah al-Islamiyah, al-Ma’ayir al-Syar’iyyah, AAOIFI, Bahrain, tahun 2010, hal. 413)",
+    "Keputusan Lembaga Fikih Islam OKI tentang kebolehan jual beli piutang dengan harga berbentuk barang. مِنْ صُوَرِ بَيْعِ الدَّيْنِ الْجَائِزَةِ : بَيْعُ الدَّيْنِ بِسِلْعَةٍ مُعَيَّنَةٍ . \"Diantara bentuk-bentuk bai’ al-dain yang dibolehkan adalah menjual piutang dengan komoditas tertentu.\" (Keputusan Lembaga Fikih Islam OKI no. 158 [17/7] tentang bai’ al-dain)",
+    "Surat-surat dan fatwa-fatwa terkait, yaitu:\n1) Surat Bank BNI Syariah Nomor BNIsy/DIR/766, tanggal 19 November 2012;\n2) Surat Bank CIMB Niaga Syariah Nomor 114/UUS/IX/2012, tanggal 04 Oktober 2012;\n3) Rekomendasi Ijtima' Sanawi (Annual Meeting) Dewan Pengawas Syariah VIII, Tahun 2012 tanggal 02 - 05 Desember 2012;\n4) Pembahasan Working Group Perbankan Syariah (WGPS) tentang Pengalihan Piutang Pembiayaan Antar Lembaga Keuangan Syariah (LKS) di Bandung tanggal 07 - 09 Februari 2013;\n5) Pembahasan Working Group Perbankan Syariah (WGPS) bersama Asosiasi Bank Syariah Indonesia (ASBISINDO) tentang Pengalihan Piutang Pembiayaan Antar Lembaga Keuangan Syariah (LKS) di Anyer Banten tanggal 20 - 22 Juni 2013;\n6) Pembahasan final dan rekomendasi WGPS tentang Pengalihan Piutang Pembiayaan Antar Lembaga Keuangan Syariah (LKS) di Bandung tanggal 27 - 29 September 2013;\n7) Fatwa DSN-MUI No: 58/DSN-MUI/V/2007 tentang Hawalah bil Ujrah;\n8) Fatwa DSN-MUI No: 27/DSN-MUI/III/2002 tentang al-Ijarah al-Muntahiyah bi al-Tamlik;\n9) Fatwa DSN-MUl No: 73/DSN-MUI/XI/2008 tentang Musyarakah Mutanaqisah;\n10) Fatwa DSN-MUl No: 40/DSN-MUI/X/2003 tentang Pedoman Umum Penerapan Prinsip Syariah Di Bidang Pasar Modal;\n11) Fatwa DSN-MUl No: DSN 80/DSN-MUI/III/2011 tentang Penerapan Prinsip Syariah dalam Mekanisme Perdagangan Efek Bersifat Ekuitas di Pasar Reguler Bursa Efek;\n12) Fatwa DSN-MUl No: 20/DSN-MUI/IV/2001 tentang Pedoman Pelaksanaan Investasi Untuk Reksa Dana Syari'ah;\n13) Pendapat peserta Rapat Pleno DSN-MUI pada hari Rabu, tanggal 04 Desember 2013."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pasal 1",
+      "judul": "Ketentuan Umum",
+      "pengantar": null,
+      "butir": [
+        "Pengalihan Pembiayaan Murabahah antar LKS adalah pengalihan utang atau piutang nasabah yang timbul dari pembiayaan LKS kepada nasabah dengan akad murabahah, yang pembayaran harga (tsaman)-nya dilakukan secara tidak tunai atau angsuran;",
+        "Utang pembiayaan murabahah adalah utang nasabah yang timbul dari pembiayaan LKS kepada nasabah dengan akad murabahah;",
+        "Pengalihan utang pembiayaan murabahah atas inisiatif nasabah adalah pengalihan utang pembiayaan murabahah yang diajukan oleh nasabah dari satu LKS ke LKS lain;",
+        "Piutang pembiayaan murabahah adalah piutang LKS yang timbul karena pembiayaan kepada nasabah dengan akad murabahah;",
+        "Pengalihan piutang pembiayaan murabahah atas inisiatif LKS adalah penjualan piutang murabahah yang dilakukan oleh satu LKS kepada LKS atau pihak lain;",
+        "Bai' al-'inah adalah akad di mana satu pihak menjual barang secara tidak tunai, dengan kesepakatan bahwa penjual akan membelinya kembali dengan harga lebih kecil secara tunai;",
+        "Hawalah adalah akad pengalihan utang dari pihak yang berutang (muhil/madin/debitur) kepada pihak lain yang bersedia menanggung (membayar)-nya (muhal 'alaih);",
+        "Hawalah bil ujrah adalah akad hawalah dengan imbalan (ujrah) yang diterima oleh muhal alaih dari pihak yang mengalihkan (muhil/madin);",
+        "Pembiayaan ijarah muntahiyah bi al-tamlik (IMBT) adalah pembiayaan yang menggunakan akad ijarah (sewa) yang disertai dengan janji (wa'd) pemindahan hak milik atas benda yang disewa kepada penyewa setelah selesainya akad ijarah serta kewajibannya;",
+        "Pembiayaan musyarakah adalah pembiayaan berdasarkan akad kerjasama antara dua pihak atau lebih untuk suatu usaha tertentu, masing-masing pihak menyertakan modal usaha, keuntungan dibagi atas dasar kesepakatan atau sesuai porsi modal, kerugian yang terjadi bukan karena kelalaian pengguna dibagi sesuai porsi modal yang disertakan;",
+        "Pembiayaan musyarakah mutanaqishah (MMQ) adalah pembiayaan musyarakah yang modal salah satu syarik berkurang karena hishshahnya dibeli oleh syarik lain secara bertahap;",
+        "Bai' al-dain al-mu`ajjal li ghair al-madin bi tsaman hall adalah menjual piutang yang belum jatuh tempo kepada selain debitur dengan harga tunai;",
+        "Tsaman adalah harga baik berupa uang ataupun barang yang wajib dibayarkan oleh pembeli kepada penjual sebagai imbalan atas obyek yang dibeli;",
+        "Barang adalah seluruh harta kekayaan (mal) selain uang, baik yang diperjualbelikan di bursa berjangka yang berdasarkan prinsip syariah, seperti komoditi maupun yang diperjualbelikan di bursa efek yang berdasarkan prinsip syariah, seperti saham syariah dan sukuk.",
+        "Bagian I Pengalihan Utang Pembiayaan Murabahah atas Inisiatif Nasabah"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 2",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Pengalihan utang pembiayaan murabahah atas inisiatif nasabah boleh dilakukan dengan menggunakan akad Hawalah bi al-ujrah, MMQ atau IMBT dan tidak boleh menggunakan akad murabahah karena termasuk bai' al-'inah;"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 3",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Apabila pengalihan utang pembiayaan murabahah menggunakan akad hawalah, berlaku substansi fatwa DSN-MUI No. 12/DSN-MUI/IV/2000 tentang Hawalah dan fatwa No. 58/DSN-MUI/V/2007 tentang Hawalah bil ujrah;",
+        "Apabila pengalihan utang pembiayaan murabahah menggunakan akad IMBT, berlaku substansi fatwa DSN-MUI NO: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah dan fatwa No: 27/DSN-MUI/III/2002 tentang al-Ijarah al-Muntahiyah bi al-Tamlik;",
+        "Apabila pengalihan utang pembiayaan murabahah menggunakan akad MMQ, berlaku substansi fatwa No: 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah, dan fatwa No: 73/DSN-MUI/XI/2008 tentang Musyarakah Mutanaqishah, dan substansi Keputusan DSN-MUI No. 1/DSN-MUI/XI/2013 tentang Pedoman Implementasi Musyarakah Mutanaqishah dalam Produk Pembiayaan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 4",
+      "judul": "Mekanisme Pengalihan Utang Pembiayaan Murabahah",
+      "pengantar": null,
+      "butir": [
+        "Mekanisme I : Akad Hawalah bil Ujrah\na. Nasabah (muhil / madin / debitur) yang memiliki utang pembiayaan murabahah pada suatu LKS (LKS A) mengajukan permohonan pengalihan utangnya kepada LKS lain (muhal 'alaih);\nb. LKS lain (muhal 'alaih/ muhtal ) setelah menyetujui permohonan nasabah tersebut, melakukan akad hawalah bi al-ujrah dan membayar sebagian atau seluruh utang nasabah ke LKS A (muhal / muhtal / da'in / kreditur) pada waktu yang disepakati;\nc. Nasabah (muhil / madin / debitur) membayar ujrah kepada LKS lain (Muhal 'alaih) atas jasa hawalah;\nd. Nasabah (muhil / madin / debitur) membayar kewajibannya yang timbul dari akad hawalah kepada LKS lain, baik secara tunai maupun secara tangguh/angsur sesuai kesepakatan.",
+        "Mekanisme II : Akad IMBT\na. Nasabah yang memiliki utang pembiayaan murabahah pada suatu LKS (LKS A), mengajukan permohonan pengalihan utangnya kepada LKS lain dengan akad IMBT;\nb. LKS lain setelah menyetujui permohonan nasabah tersebut, membeli aset nasabah tersebut yang dibeli dengan akad murabahah dari LKS A, dengan janji obyek tersebut akan disewa oleh nasabah dengan akad IMBT;\nc. LKS lain dan nasabah melakukan akad IMBT;\nd. Nasabah melunasi utang pembiayaan murabahahnya ke LKS A.",
+        "Mekanisme III : Akad MMQ\na. Nasabah yang memiliki utang pembiayaan murabahah pada suatu LKS (LKS A), mengajukan permohonan pengalihan utangnya kepada LKS lain dengan akad MMQ;\nb. LKS lain dan nasabah melakukan akad MMQ dengan ketentuan LKS lain menyertakan modal usaha senilai sisa utang nasabah ke LKS A, dan nasabah menyertakan modal usaha dalam bentuk barang yang nilainya sama dengan sebagian utangnya yang sudah dibayar ke LKS A;\nc. Nasabah melunasi utang pembiayaan murabahahnya ke LKS A;\nd. Nasabah menyewa barang yang menjadi obyek syirkah (musyarakah) dengan akad Ijarah;\ne. Nasabah membeli hishshah modal syirkah LKS lain secara bertahap;",
+        "Bagian II Pengalihan Piutang Pembiayaan Murabahah Atas Inisiatif LKS"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 5",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Menjual piutang dengan tsamanberupa barang, dibolehkan; dan",
+        "Menjual piutang dengan tsamanberupa uang, diharamkan karena termasuk bai' al-dain al-mu`ajjal li ghair al-madin bi tsaman hall."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 6",
+      "judul": "Mekanisme Jual Beli Piutang dengan Harga Berupa Barang",
+      "pengantar": null,
+      "butir": [
+        "LKS A yang memiliki piutang pada Nasabah, mengajukan penjualan piutangnya kepada LKS B;",
+        "LKS A bersedia dan setuju untuk menjual piutangnya dengan barang;",
+        "LKS B membeli barang di Bursa Indonesia (BBJ / JFX atau BEI / IDX) atau di pasar lain yang diakui oleh DSN;",
+        "LKS A menjual piutangnya dengan barang tersebut;",
+        "LKS A menyerahkan piutangnya kepada LKS B dan LKS B menyerahkan barang kepada LKSA;",
+        "LKS A menjual barang kepada pihak lain;",
+        "LKS B boleh memberikan kuasa (wakalah) ke LKS A untuk menerima pembayaran dari Nasabah, lalu menyampaikannya kepada LKS B, atau Nasabah membayar ke LKS B melalui rekeningnya pada LKS A."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 7",
+      "judul": "Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzUHl2eGJtTEpjUXc/view?usp=sharing&#038;resourcekey=0-DPGsLlvZzh1VL_gNpemyAQ",
+    "sha256": "95d7ce92c381a18030ad74384acac24ced29870e6b99c3105e819a36301bd818",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pengalihan-pembiayaan-murabahah-antar-lembaga-keuangan-syariah-lks"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 34,
+      "butir_sesudah": 34,
+      "sub_butir_terpisah": 13,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

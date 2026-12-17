@@ -1,0 +1,63 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-341",
+  "nomor": "FATWA MUI TAHUN 1979",
+  "tema": "POM Iptek",
+  "judul": "Bayi Tabung/ Inseminasi Buatan",
+  "tanggal_masehi": "1979-06-13",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Fatwa",
+      "pengantar": null,
+      "butir": [
+        "Bayi tabung dengan sperma dan ovum dari pasangan suami isteri yang sah hukumnya mubah (boleh), sebab hak ini termasuk ikhtiar berdasarkan kaidah-kaidah agama.",
+        "Bayi tabung dari pasangan suami-isteri dengan titipan rahim isteri yang lain (misalnya dari isteri kedua dititipkan pada isteri pertama) hukumnya haram beraasarkan kaidah Sadd az-zari'ah, sebab hal ini akan menimbulkan masalah yang rumit dalam kaitannya dengan masalah warisan (khususnya antara anak yang dilahirkan dengan ibu yang mempunyai ovum dan ibu yang mengandung kemudian melahirkannya, dan sebaliknya).",
+        "Bayi tabung dari sperma yang dibekukan dari suami yang telah meninggal dunia hukumnya haram berdasarkan kaidah Sadd az-zari'ah, sebab hal ini akan menimbulkan masalah yang pelik, baik dalam kaitannya dengan penentuan nasab maupun dalam kaitannya dengan hal kewarisan.",
+        "Bayi tabung yang sperma dan ovumnya diambil dari selain pasangna suami isteri yang sah hukumnya haram, karena itu statusnya sama dengan hubungan kelamin antar lawan jenis di luar pernikahan yang sah (zina), dan berdasarkan kaidah Sadd az-zari'ah, yaitu untuk menghindarkan terjadinya perbuatan zina sesungguhnya."
+      ],
+      "flags": [
+        "struktur-baru-dari-ocr-ulang-generik"
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/341/05.-Bayi-tabung-imseminasi-Buatan.pdf",
+    "sha256": "4a4fda88e20f82539d497b9853142c37e0c6fbe3405c88a4be00f81bd915cf6e",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "BAYI TABUNG/ INSEMINASI BUATAN\n\nAL\n\nDewan Pimpinan Majelis Ulama Indonesia,\n\nMEMUTUSKAN\n\nMemfatwakan :\n\n1. Bayi tabung dengan sperma dan ovum dari pasangan suami isteri\nyang sah hukumnya mubah (boleh), sebab hak ini termasuk ikhtiar\nberdasarkan kaidah-kaidah agama.\n\n2. Bayi tabung dari pasangan suami-isteri dengan titipan rahim isteri\nyang lain (misalnya dari isteri kedua dititipkan pada isteri pertama)\nhukumnya haram beraasarkan kaidah Sadd az-zari'ah, sebab\nhal ini akan menimbulkan masalah yang rumit dalam kaitannya\ndengan masalah warisan (khususnya antara anak yang dilahirkan\ndengan ibu yang mempunyai ovum dan ibu yang mengandung\nkemudian melahirkannya, dan sebaliknya).\n\n3. Bayi tabung dari sperma yang dibekukan dari suami yang telah\nmeninggal dunia hukumnya haram berdasarkan kaidah Sadd\naz-zari'ah, sebab hal ini akan menimbulkan masalah yang pelik,\nbaik dalam kaitannya dengan penentuan nasab maupun dalam\nkaitannya dengan hal kewarisan.\n\n4. Bayi tabung yang sperma dan ovumnya diambil dari selain\npasangna suami isteri yang sah hukumnya haram, karena itu\nstatusnya sama dengan hubungan kelamin antar lawan jenis di\nluar pernikahan yang sah (zina), dan berdasarkan kaidah Sadd\naz-zari'ah, yaitu untuk menghindarkan terjadinya perbuatan zina\nsesungguhnya.\n\nJakarta, 13 Juni 1979\n\n559\n\nBIDANG POM DAN IPTEK\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris Umum\nttd ttd\nProf.Dr. HAMKA Drs. H. Kafrawi\n\nKetua Komisi Fatwa,\nttd.\n\nKH. M. Syukri Ghozali\n\n560\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "jumlah_butir_terdeteksi": 4,
+      "grup": "C_komisi_struktur_baru",
+      "catatan": "Ekstraksi generik (cari 'Memfatwakan/MEMUTUSKAN' lalu daftar bernomor). Menimbang/mengingat tidak diekstrak granular — lihat teks mentah di ekstraksi.catatan."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

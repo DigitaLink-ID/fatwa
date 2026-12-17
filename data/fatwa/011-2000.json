@@ -1,0 +1,131 @@
+{
+  "lembaga": "DSN",
+  "id": "011-2000",
+  "nomor": "11/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Kafalah",
+  "tanggal_masehi": "2000-04-13",
+  "tanggal_hijriah": "08 Muharram 1421 H",
+  "industri": [
+    "perbankan",
+    "penjaminan",
+    "umum"
+  ],
+  "akad": [
+    "kafalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam rangka menjalankan usahanya, seseorang sering memerlukan penjaminan dari pihak lain melalui akad kafalah, yaitu jaminan yang diberikan oleh penanggung (kafiil) kepada pihak ketiga untuk memenuhi kewajiban pihak kedua atau yang ditanggung (makfuul ‘anhu, ashil);",
+    "bahwa untuk memenuhi kebutuhan usaha tersebut, Lembaga Keuangan Syariah (LKS) berkewajiban untuk menyediakan satu skema penjaminan (kafalah) yang berdasarkan prinsip-prinsip syar’iah;",
+    "bahwa agar kegiatan kafalah tersebut dilakukan sesuai dengan ajaran Islam, DSN memandang perlu menetapkan fatwa tentang kafalah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah dalam QS. Yusuf [12]: 72:",
+      "arab": "قَالُوْا نَفْقِدُ صُوَاعَ الْمَلِكِ وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيْرٍ وَأَنَا بِهِ زَعِيْمٌ.",
+      "terjemah": "\"Penyeru-penyeru itu berseru: 'Kami kehilangan piala Raja; dan barang siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma’idah [5]: 2:",
+      "arab": "وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوَى، وَلاَ تَعَاوَنُوْا عَلَى اْلإِثْمِ وَالْعُدْوَانِ.",
+      "terjemah": "\"Dan tolong-menolonglah dalam (mengerjakan) kebajikan dan taqwa, dan janganlah tolong-menolong dalam (mengerjakan) dosa dan pelanggaran.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Bukhari:",
+      "arab": "عن سلمة بن الأكوع أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ أُتِيَ بِجَنَازَةٍ لِيُصَلِّيَ عَلَيْهَا، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: لاَ، فَصَلَّى عَلَيْهِ، ثُمَّ أُتِيَ بِجَنَازَةٍ أُخْرَى، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: نَعَمْ، قَالَ: صَلُّوْا عَلَى صَاحِبِكُمْ، قَالَ أَبُوْ قَتَادَةَ: عَلَيَّ دَيْنُهُ يَارَسُوْلَ اللهِ، فَصَلَّى عَلَيْهِ.",
+      "terjemah": "\"Telah dihadapkan kepada Rasulullah SAW jenazah seorang laki-laki untuk disalatkan. Rasulullah saw bertanya, 'Apakah ia mempunyai utang?' Sahabat menjawab, 'Tidak'. Maka, beliau mensalatkannya. Kemudian dihadapkan lagi jenazah lain, Rasulullah pun bertanya, 'Apakah ia mempunyai utang?' Sahabat menjawab, 'Ya'. Rasulullah berkata, 'Salatkanlah temanmu itu' (beliau sendiri tidak mau mensalatkannya). Lalu Abu Qatadah berkata, 'Saya menjamin utangnya, ya Rasulullah'. Maka Rasulullah pun menshalatkan jenazah tersebut.\" (HR. Bukhari dari Salamah bin Akwa')."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Sabda Rasulullah SAW :",
+      "arab": "وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَاكَانَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ.",
+      "terjemah": "\"Allah menolong hamba selama hamba menolong saudaranya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.\nالضَّرَرُ يُزَالُ",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”\n\"Bahaya (beban berat) harus dihilangkan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Kamis, tanggal 8 Muharram 1421 H./13 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Ketentuan",
+      "judul": "Ketentuan Umum Kafalah",
+      "pengantar": null,
+      "butir": [
+        "Pernyataan ijab dan qabul harus dinyatakan oleh para pihak untuk menunjukkan kehendak mereka dalam mengadakan kontrak (akad).",
+        "Dalam akad kafalah, penjamin dapat menerima imbalan (fee) sepanjang tidak memberatkan.",
+        "Kafalah dengan imbalan bersifat mengikat dan tidak boleh dibatalkan secara sepihak."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Rukun dan Syarat Kafalah",
+      "pengantar": null,
+      "butir": [
+        "Pihak Penjamin (Kafiil)\na. Baligh (dewasa) dan berakal sehat.\nb. Berhak penuh untuk melakukan tindakan hukum dalam urusan hartanya dan rela (ridha) dengan tanggungan kafalah tersebut.",
+        "Pihak Orang yang berutang (Ashiil, Makfuul ‘anhu)\na. Sanggup menyerahkan tanggungannya (piutang) kepada penjamin.\nb. Dikenal oleh penjamin.",
+        "Pihak Orang yang Berpiutang (Makfuul Lahu)\na. Diketahui identitasnya.\nb. Dapat hadir pada waktu akad atau memberikan kuasa.\nc. Berakal sehat.",
+        "Obyek Penjaminan (Makful Bihi)\na. Merupakan tanggungan pihak/orang yang berutang, baik berupa uang, benda, maupun pekerjaan.\nb. Bisa dilaksanakan oleh penjamin.\nc. Harus merupakan piutang mengikat (lazim), yang tidak mungkin hapus kecuali setelah dibayar atau dibebaskan.\nd. Harus jelas nilai, jumlah dan spesifikasinya.\ne. Tidak bertentangan dengan syari’ah (diharamkan)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzNWFmSkdadEc1RTQ/view?usp=sharing&#038;resourcekey=0-cjRxwTcEH4Al5slTtJzIyg",
+    "sha256": "3620755d46016c41c1d4c95db9ed14d0e7eb7df6f1f2a3725e69756ca59fd174",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/kafalah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 8,
+      "butir_sesudah": 8,
+      "sub_butir_terpisah": 12,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

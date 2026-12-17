@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-268",
+  "nomor": "FATWA MUI TAHUN 1988",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Memuseumkan Mayat",
+  "tanggal_masehi": "1988-02-05",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/268/MEMUSEUMKAN-MAYAT.pdf",
+    "sha256": "adfde731917f29dada6fb36ed2a08d393b378a131df606ad6f7132f4c86f45e2",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "MEMUSEUMKAN MAYAT\n\nAL\n\nDewan Pimpinan Majelis Ulama Indonesia setelah :\n\nMembaca : Surat Lalu Bilfit, SH, Ketua Umum Yayasan “Azas\nMusyawarah” tanggal 1 Februari 1988 Nomor:\n042/sk/A.M/2/1988 tentang mayat Nyonya\nIcih.\n\nMengingat : Ketentuan hukum Islam tentang perawatan\njenazah.\n\nMEMUTUSKAN\n\n1. Hukum menanam/mengubur mayat orang Islam adalah wajib.\n\n2. Dalam hal penyelidikan ilmiah terhadap mayat, tidak dilarang\noleh Islam. Atau dengan kata lain dibolehkan.\n\n3. Lamanya penundaan penguburan untuk penyelidikan ilmiah\ndiharapkan saudara berhubungan dengan Majelis Pertimbangan\nKesehatan dan Syara' (MPKS) Departemen Kesehatan RI., Jalan\nGondangdia Lama, Jakarta.\n\n4. Adapun untuk memumifikasikan dan untuk dimuseumkan, Majelis\nUlama Indonesia berpendapat, tidak dapat dibenarkan.\n\nDitetapkan : Jakarta, 5 Februari 1988 M\n\n311\n\nBIDANG SOSIAL DAN BUDAYA\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris Umum\nttd ttd\nK.H. Hasan Basri H.S. Prodjokusumo\n\n312\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\nTAMBAHAN PENJELASAN\n\nMenurut hukum Islam, jenazah (mayat) seorang muslim wajib\ndimandikan, dikafankan, dishalatkan, dan dikuburkan. Cukup banyak\ndalil mengenai hal tersebut, antara lain :\n\n1. Hadis Nabi SAW, tentang kewajiban memandikan, menshalatkan\ndan menguburkan mayat:\n\nBR\n\n(33 ‏وَ‎ AE ‏وَالصّلاة‎ BER ‏غسل‎ APP\n\n“Diwajibkan atas umatku memandikan, menshalatkan. Dan\nmenguburkan mayat sesamanya.” (Lihat al-Mawardi, al-Hawi al-\nKabir, (Beirut: Dar al-Kutub al-Ilmiyah, 1994) juz III, h.6).\n\n2. Hadis Nabi mengenai orang meninggal dunia karena jatuh dari\n\nكوو ‎unta : PN‏\nاغسلوه بماء و ميدر , و كفئوه في ثوبيه (متفق عليه)\n\n“Mandikanlah ia dengan air dan daun bidara (sejenis dedaunan\nyang dapat berbusa seperti sabun, dan kafanilah ia dalam dua\npakaiannya.“ (Muttafag'alaih)\n\n3. Firman Allah yang oleh para ulama dijadikan sebagai dalil perintah\nmenguburkan jenazah :\n\n26( Wol ‏أَحياءَ‎ )259 ES ‏تَجْعَل الْأَرْض‎ ai\n(26) ‏الارض كمانا (25) واموانا‎\n\n“Bukankah Kami menjadikan bumi (tempat) berkumpul, orang-\norang hidup da orang-orang mati. “OS. al-Mursalat (771: 25-\n26)\n\n313\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong); baca teks lengkap / PDF resmi."
+  }
+}

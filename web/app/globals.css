@@ -1,0 +1,196 @@
+@import "tailwindcss";
+
+@theme {
+  /* Tema Digitalink: biru royal + hijau neon (desain canvas, Des 2026) */
+  --color-bg: #F5F6FB;
+  --color-ink: #0B0F2E;
+  --color-ink-2: #343A57;
+  --color-muted: #4B5170;
+  --color-line: #DDE0EE;
+  --color-line-soft: #ECEEF6;
+  --color-line-2: #9EA4C4;
+  --color-brand: #0111BC;
+  --color-brand-dark: #000C8A;
+  --color-brand-soft: #E8EAFB;
+  --color-accent: #37FF21;
+  --color-ok: #0B6E00;
+  --color-ok-soft: #DCFFD6;
+  /* teks & garis di atas latar biru */
+  --color-on-brand: #DDE1FF;
+  --color-on-brand-line: #6B76E0;
+  --color-draft: #7A4306;
+  --color-draft-soft: #FDF1D8;
+  --color-draft-ink: #3D2A10;
+  --color-review: #343A57;
+  --color-review-soft: #ECEEF6;
+  --color-cabut: #8A1C1C;
+  --color-cabut-soft: #FBE7E7;
+  /* --font-jakarta & --font-amiri diisi next/font di layout.tsx */
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  /* judul memakai keluarga yang sama (tema baru tanpa serif) */
+  --font-serif: var(--font-jakarta), system-ui, sans-serif;
+  --font-arab: var(--font-amiri), "Traditional Arabic", serif;
+  /* monospace bawaan sistem: hemat satu berkas font di hampir setiap halaman */
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, monospace;
+}
+
+@layer base {
+html { scroll-padding-top: 88px; } /* tinggi header sticky + jarak */
+body { background: var(--color-bg); color: var(--color-ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.55; }
+a { color: var(--color-brand); }
+a:hover { color: var(--color-brand-dark); }
+:focus-visible { outline: 3px solid var(--color-brand); outline-offset: 2px; border-radius: 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+mark { background: #FCE7A8; color: inherit; padding: 0 2px; border-radius: 3px; }
+
+}
+
+/* ---- Hero beranda: latar biru berlapis + motif bintang delapan + ilustrasi (HeroArt.tsx) ---- */
+.hero-bg {
+  position: relative; isolation: isolate; overflow: hidden;
+  background:
+    radial-gradient(55% 70% at 88% 18%, rgb(255 226 122 / .18), transparent 65%),
+    radial-gradient(45% 60% at 0% 105%, rgb(55 255 33 / .14), transparent 65%),
+    linear-gradient(165deg, #0B1BD6 0%, var(--color-brand) 45%, var(--color-brand-dark) 100%);
+}
+.hero-bg::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; opacity: .09;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image: linear-gradient(to left, #000 10%, transparent 75%);
+  mask-image: linear-gradient(to left, #000 10%, transparent 75%);
+}
+.hero-art { overflow: visible; }
+.hero-art * { transform-box: fill-box; transform-origin: center; }
+.ha-glow { animation: ha-glow 4s ease-in-out infinite; }
+.ha-bulb { animation: ha-bulb 4s ease-in-out infinite; }
+.ha-rays { animation: ha-rays 4s ease-in-out infinite; }
+.ha-beam { animation: ha-beam 4s ease-in-out infinite; }
+.ha-twinkle { animation: ha-twinkle 3.2s ease-in-out infinite; }
+.ha-d2 { animation-delay: -.8s; } .ha-d3 { animation-delay: -1.7s; } .ha-d4 { animation-delay: -2.4s; }
+.ha-float { animation: ha-float 7s ease-in-out infinite; }
+.ha-spin { animation: ha-spin 24s linear infinite; }
+.ha-page { transform-origin: 0% 50%; animation: ha-page 6s cubic-bezier(.45,0,.25,1) infinite; }
+@keyframes ha-glow { 0%,100% { opacity: .7; transform: scale(.92); } 50% { opacity: 1; transform: scale(1.06); } }
+@keyframes ha-bulb { 0%,100% { fill: #FFF0B3; } 50% { fill: #FFF8DA; } }
+@keyframes ha-rays { 0%,100% { opacity: .35; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.04); } }
+@keyframes ha-beam { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+@keyframes ha-twinkle { 0%,100% { opacity: .35; transform: scale(.7); } 50% { opacity: 1; transform: scale(1); } }
+@keyframes ha-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes ha-spin { to { transform: rotate(360deg); } }
+/* halaman kanan terbalik ke kiri, lalu diam sebentar */
+@keyframes ha-page {
+  0% { transform: scaleX(1); opacity: 0; }
+  6% { opacity: 1; }
+  45% { transform: scaleX(-1); opacity: 1; fill: #fff; }
+  52%,100% { transform: scaleX(-1); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-art * { animation: none !important; }
+  .ha-page { display: none; }
+}
+
+/* ---- Rak beranda (Rak.tsx) ---- */
+.rak { scrollbar-width: none; overscroll-behavior-x: contain; }
+.rak::-webkit-scrollbar { display: none; }
+.rak-gelap {
+  isolation: isolate;
+  background:
+    radial-gradient(50% 80% at 100% 0%, rgb(255 226 122 / .12), transparent 60%),
+    linear-gradient(160deg, var(--color-brand-dark) 0%, #000A6E 100%);
+}
+.rak-gelap::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; opacity: .07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent 85%);
+  mask-image: linear-gradient(to bottom, #000, transparent 85%);
+}
+/* kartu fatwa terbaru yang ditonjolkan */
+.terbaru-utama {
+  background:
+    radial-gradient(70% 60% at 100% 0%, rgb(55 255 33 / .18), transparent 60%),
+    linear-gradient(150deg, #0B1BD6, var(--color-brand) 50%, var(--color-brand-dark));
+  box-shadow: 0 20px 40px -24px rgb(1 17 188 / .6);
+}
+.terbaru-utama:hover { box-shadow: 0 24px 44px -20px rgb(1 17 188 / .7); }
+
+/* kartu ajakan mahasiswa di section verifikasi */
+.ajakan-mhs {
+  position: relative; isolation: isolate; overflow: hidden;
+  background:
+    radial-gradient(80% 60% at 100% 0%, rgb(55 255 33 / .22), transparent 60%),
+    linear-gradient(155deg, #0B1BD6, var(--color-brand) 45%, var(--color-brand-dark));
+  box-shadow: 0 24px 48px -28px rgb(1 17 188 / .7);
+}
+.ajakan-mhs::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; opacity: .08;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* footer: senada hero (gradasi biru + motif bintang delapan) */
+.footer-situs {
+  background:
+    radial-gradient(45% 70% at 100% 0%, rgb(255 226 122 / .12), transparent 60%),
+    radial-gradient(40% 60% at 0% 100%, rgb(55 255 33 / .12), transparent 60%),
+    linear-gradient(165deg, var(--color-brand) 0%, var(--color-brand-dark) 55%, #000866 100%);
+}
+.footer-situs::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; opacity: .08;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Crect x='18' y='18' width='20' height='20'/%3E%3Crect x='18' y='18' width='20' height='20' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-image: linear-gradient(to left, #000 10%, transparent 80%);
+  mask-image: linear-gradient(to left, #000 10%, transparent 80%);
+}
+
+/* halaman prosa (Tentang, Metodologi): tiap section jadi kartu putih, senada beranda */
+.prosa > section { background: #fff; border: 1px solid var(--color-line); border-radius: 1rem; padding: 1.5rem; }
+@media (min-width: 640px) { .prosa > section { padding: 1.75rem 2rem; } }
+
+/* Kartu pasal kodifikasi (Detail Buku & halaman Bab): kelas bersama supaya HTML Bab besar tetap ringan */
+.pasal-li { @apply flex gap-3 sm:gap-5 px-4 sm:px-[22px] py-4 sm:py-5 border-t border-line-soft scroll-mt-24 print:px-0 print:break-inside-avoid; }
+.pasal-kiri { @apply flex-none w-[64px] sm:w-[108px] flex flex-col gap-2; }
+.pasal-no { @apply m-0 pt-0.5 font-mono text-sm font-semibold text-brand no-underline scroll-mt-24; }
+.pasal-isi { @apply flex-1 min-w-0 flex flex-col gap-2.5; }
+.pasal-teks { @apply m-0 text-[15px] sm:text-base leading-[1.75] text-[#1A2040]; }
+.pasal-ayat { @apply list-none m-0 p-0 flex flex-col gap-1.5; }
+.pasal-ayat > li { @apply flex gap-2.5 text-[15px] leading-[1.7] text-[#1A2040]; }
+.pasal-ayat > li > b { @apply flex-none w-7 font-bold text-brand; }
+.pasal-cek { @apply self-start inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#FFF1D0] text-[#6E4A00] text-xs font-bold; }
+.pasal-cek::before { content: "⚠"; }
+.pasal-cite { @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#EEF0FF] text-brand text-[13px] font-semibold no-underline hover:bg-brand hover:text-white; }
+.pasal-cite::before {
+  content: ""; width: 14px; height: 14px; flex: none; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z'/%3E%3Cpath d='M14 3v6h6'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Z'/%3E%3Cpath d='M14 3v6h6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.pasal-badan { @apply flex flex-col gap-2.5; }
+/* Mobile: pasal panjang diringkas ke ±6 baris (teks utuh tetap di HTML untuk SEO/Pagefind/cetak).
+   Dilepas saat dibuka (data-buka), saat mencari ([data-cari]) dan saat pasal jadi target tautan #pasal-N. */
+@media screen and (max-width: 639.98px) {
+  .pasal-badan { max-height: 10.5rem; overflow: hidden; }
+  .pasal-badan[data-potong]:not([data-buka]) {
+    -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent);
+            mask-image: linear-gradient(to bottom, #000 62%, transparent);
+  }
+  .pasal-badan[data-buka], [data-cari] .pasal-badan, .pasal-li:is(:target, :has(:target)) .pasal-badan { max-height: none; overflow: visible; }
+  [data-cari] .pasal-lagi, .pasal-li:is(:target, :has(:target)) .pasal-lagi { display: none; }
+}
+.pasal-lagi { @apply self-start inline-flex items-center gap-1 -mt-1 p-0 bg-transparent border-0 text-sm font-bold text-brand cursor-pointer hover:underline sm:hidden print:hidden; }
+.pasal-koreksi { @apply -ml-2 w-9 h-9 rounded-lg text-[#6A7190] hover:bg-brand-soft hover:text-brand flex items-center justify-center cursor-pointer print:hidden; }
+
+/* Pagefind UI, diselaraskan dengan palet */
+
+/* Cetak/Simpan PDF (F6 kodifikasi): sembunyikan chrome situs, beri nomor halaman, pecah pasal
+   dengan rapi. details dibuka programatik sebelum print lewat PrintButton.tsx. */
+@media print {
+  header, footer { display: none !important; }
+  .hero-bg { background: none !important; color: #000 !important; }
+  .hero-bg::before { display: none; }
+  .hero-bg * { color: #000 !important; }
+  .prosa > section { border: 0; padding: 0; }
+  main { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+  @page { margin: 18mm 14mm; }
+  @page { @bottom-center { content: counter(page) " / " counter(pages); } }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  a { color: inherit; text-decoration: none; }
+  li, details > div > div { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+}

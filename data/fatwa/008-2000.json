@@ -1,0 +1,116 @@
+{
+  "lembaga": "DSN",
+  "id": "008-2000",
+  "nomor": "08/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Pembiayaan Musyarakah",
+  "tanggal_masehi": "2000-04-13",
+  "tanggal_hijriah": "08 Muharram 1421 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "musyarakah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa kebutuhan masyarakat untuk meningkatkan kesejahteraan dan usaha terkadang memerlukan dana dari pihak lain, antara lain melalui pembiayaan musyarakah, yaitu pembiayaan berdasarkan akad kerjasama antara dua pihak atau lebih untuk suatu usaha tertentu, di mana masing-masing pihak memberikan kontribusi dana dengan ketentuan bahwa keuntungan dan resiko akan ditanggung bersama sesuai dengan kesepakatan;",
+    "bahwa pembiayaan musyarakah yang memiliki keunggulan dalam kebersamaan dan keadilan, baik dalam berbagi keuntungan maupun resiko kerugian, kini telah dilakukan oleh lembaga keuangan syari’ah (LKS);",
+    "bahwa agar cara tersebut dilakukan sesuai dengan prinsip-prinsip syari’ah Islam, DSN memandang perlu menetapkan fatwa tentang musyarakah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. Shad [38]: 24:",
+      "arab": "… وَإِنَّ كَثِيْرًا مِنَ الْخُلَطَاءِ لَيَبْغِيْ بَعْضُهُمْ عَلَى بَعْضٍ، إِلاَّ الَّذِيْنَ آمَنُوْا وَعَمِلُوا الصَّالِحَاتِ وَقَلِيْلٌ مَا هُمْ …",
+      "terjemah": "\"… Dan sesungguhnya kebanyakan dari orang-orang yang bersyarikat itu sebagian dari mereka berbuat zalim kepada sebagian lain, kecuali orang yang beriman dan mengerjakan amal shaleh; dan amat sedikitlah mereka ini …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Abu Daud dari Abu Hurairah, Rasulullah SAW berkata:",
+      "arab": "إِنَّ اللهَ تَعَالَى يَقُوْلُ: أَنَا ثَالِثُ الشَّرِيْكَيْنِ مَا لَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ، فَإِذَا خَانَ أَحَدُهُمَا صَاحِبَهُ خَرَجْتُ مِنْ بَيْنِهِمَا.",
+      "terjemah": "\"Allah swt. berfirman: 'Aku adalah pihak ketiga dari dua orang yang bersyarikat selama salah satu pihak tidak mengkhianati pihak yang lain. Jika salah satu pihak telah berkhianat, Aku keluar dari mereka.\" (HR. Abu Daud, yang dishahihkan oleh al-Hakim, dari Abu Hurairah)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Taqrir Nabi terhadap kegiatan musyarakah yang dilakukan oleh masyarakat pada saat itu.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma’ Ulama atas keboleh musyarakah.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Kamis, tanggal 8 Muharram 1421 H./13 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Ketentuan",
+      "judul": "Beberapa Ketentuan",
+      "pengantar": null,
+      "butir": [
+        "Pernyataan ijab dan qabul harus dinyatakan oleh para pihak untuk menunjukkan kehendak mereka dalam mengadakan kontrak (akad), dengan memperhatikan hal-hal berikut:\na. Penawaran dan penerimaan harus secara eksplisit menunjukkan tujuan kontrak (akad).\nb. Penerimaan dari penawaran dilakukan pada saat kontrak.\nc. Akad dituangkan secara tertulis, melalui korespondensi, atau dengan menggunakan cara-cara komunikasi modern.",
+        "Pihak-pihak yang berkontrak harus cakap hukum, dan memperhatikan hal-hal berikut:\na. Kompeten dalam memberikan atau diberikan kekuasaan perwakilan.\nb. Setiap mitra harus menyediakan dana dan pekerjaan, dan setiap mitra melaksanakan kerja sebagai wakil.\nc. Setiap mitra memiliki hak untuk mengatur aset musyarakah dalam proses bisnis normal.\nd. Setiap mitra memberi wewenang kepada mitra yang lain untuk mengelola aset dan masing-masing dianggap telah diberi wewenang untuk melakukan aktifitas musyarakah dengan memperhatikan kepentingan mitranya, tanpa melakukan kelalaian dan kesalahan yang disengaja.\ne. Seorang mitra tidak diizinkan untuk mencairkan atau menginvestasikan dana untuk kepentingannya sendiri.",
+        "Obyek akad (modal, kerja, keuntungan dan kerugian)\na. Modal\nb. Modal yang diberikan harus uang tunai, emas, perak atau yang nilainya sama. Modal dapat terdiri dari aset perdagangan, seperti barang-barang, properti, dan sebagainya. Jika modal berbentuk aset, harus terlebih dahulu dinilai dengan tunai dan disepakati oleh para mitra.\nc. Para pihak tidak boleh meminjam, meminjamkan, menyumbangkan atau menghadiahkan modal musyarakah kepada pihak lain, kecuali atas dasar kesepakatan.\nd. Pada prinsipnya, dalam pembiayaan musyarakah tidak ada jaminan, namun untuk menghindari terjadinya penyimpangan, LKS dapat meminta jaminan.\ne. Kerja\nf. Partisipasi para mitra dalam pekerjaan merupakan dasar pelaksanaan musyarakah; akan tetapi, kesamaan porsi kerja bukanlah merupakan syarat. Seorang mitra boleh melaksanakan kerja lebih banyak dari yang lainnya, dan dalam hal ini ia boleh menuntut bagian keuntungan tambahan bagi dirinya.\ng. Setiap mitra melaksanakan kerja dalam musyarakah atas nama pribadi dan wakil dari mitranya. Kedudukan masing-masing dalam organisasi kerja harus dijelaskan dalam kontrak.\nh. Keuntungan\ni. Keuntungan harus dikuantifikasi dengan jelas untuk menghindarkan perbedaan dan sengketa pada waktu alokasi keuntungan atau penghentian musyarakah.\nj. Setiap keuntungan mitra harus dibagikan secara proporsional atas dasar seluruh keuntungan dan tidak ada jumlah yang ditentukan di awal yang ditetapkan bagi seorang mitra.\nk. Seorang mitra boleh mengusulkan bahwa jika keuntungan melebihi jumlah tertentu, kelebihan atau prosentase itu diberikan kepadanya.\nl. Sistem pembagian keuntungan harus tertuang dengan jelas dalam akad.\nm. Kerugian Kerugian harus dibagi di antara para mitra secara proporsional menurut saham masing-masing dalam modal.",
+        "Biaya Operasional dan Persengketaan\na. Biaya operasional dibebankan pada modal bersama.\nb. Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzUXk1MXdDa241QUE/view?usp=sharing&#038;resourcekey=0-IdZe1HAEmh5htzyEDYIkIg",
+    "sha256": "ec53381617d42687e4475b3501764a1d47f15314ce25cdf77aa144d1a5dccf0c",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pembiayaan-musyarakah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 4,
+      "butir_sesudah": 4,
+      "sub_butir_terpisah": 23,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

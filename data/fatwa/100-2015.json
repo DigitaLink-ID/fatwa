@@ -1,0 +1,211 @@
+{
+  "lembaga": "DSN",
+  "id": "100-2015",
+  "nomor": "100/DSN-MUI/XII/2015",
+  "tema": null,
+  "judul": "Pedoman Transaksi Voucher Multi Manfaat Syariah",
+  "tanggal_masehi": "2015-12-22",
+  "tanggal_hijriah": "10 Rabi' al-Awwal 1437 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa perkembangan bisnis dan keuangan syariah tidak lepas dari proses pembelajaran dan peningkatan literasi keuangan, termasuk membuka akses lembaga keuangan syariah yang luas bagi masyarakat;",
+    "bahwa dalam rangka meningkatkan upaya tersebut di atas, sekaligus untuk memberikan keuntungan ekonomis kepada masyarakat, perlu dibuat sarana yang mampu mewujudkan tujuan di atas;",
+    "bahwa salah satu sarana yang dapat diterapkan adalah melalui produk voucher yang memiliki banyak manfaat bagi masyarakat, baik konsumen, lembaga bisnis syariah, dan terutama Lembaga Keuangan Syariah;",
+    "bahwa berdasarkan pertimbangan huruf a, b, dan c, Dewan Syariah Nasional - Majelis Ulama Indonesia, memandang perlu untuk menetapkan fatwa tentang Pedoman Transaksi Voucher Multi Manfaat Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَوفوا بِالعُقودِ ...",
+      "terjemah": "\"Hai orang-orang yang beriman! Tunaikanlah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa` [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأمُرُكُم أَن تُؤَدُّوا الأَمٰنٰتِ إِلىٰ أَهلِها ...",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya. …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ ٱللَّهُ ٱلْبَيْعَ وَحَرَّمَ ٱلرِّبَوٰا۟ ...",
+      "terjemah": "\"... Allah telah menghalalkan jual beli dan mengharamkan riba ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 278:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَذَرُوا۟ مَا بَقِىَ مِنَ ٱلرِّبَوٰٓا۟ إِن كُنتُم مُّؤْمِنِينَ",
+      "terjemah": "\"Hai orang yang beriman! Bertakwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa’ [4] : 29:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍ مِّنكُمْ …",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 2:",
+      "arab": "وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ",
+      "terjemah": "\"... Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan. ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibnu Majah dari Shuhaib RA:",
+      "arab": "ثَلَاثٌ فِيهِنَّ الْبَرَكَةُ الْبَيْعُ إِلَى أَجَلٍ وَالْمُقَارَضَةُ وَأَخْلَاطُ الْبُرِّ بِالشَّعِيرِ لِلْبَيْتِ لَا لِلْبَيْعِ.",
+      "terjemah": "\"Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum halus dengan gandum kasar (jewawut) untuk keperluan rumah tangga, bukan untuk dijual.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Muslim, al-Tirmidzi, al-Nasa`i, Abu Dawud, Ibnu Hibban, dan Ibnu Majah dari Abu Hurairah RA, riwayat Malik dari Sa’id bin al-Musayyab RA, riwayat Ahmad dari Ibnu Abbas RA dan Ibnu Umar RA:",
+      "arab": "نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ .",
+      "terjemah": "\"Rasulullah SAW melarang jual beli yang mengandung gharar.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibnu Majah dari ‘Ubadah bin al-Shamit RA, riwayat Ahmad dari Ibnu ‘Abbas RA, riwayat Malik dari Yahya al-Mazini RA, dan riwayat al-Hakim dan al-Daraquthni dari Abu Sa’id al-Khudriy RA:",
+      "arab": "لاَضَرَرَ وَلاَضِرَارَ .",
+      "terjemah": "\"Tidak boleh membahayakan / merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Thabarani dari ‘Amr bin ‘Auf al-Muzani, riwayat al-Hakim dari Abu Hurairah RA:",
+      "arab": "وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat, kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الْأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ.",
+      "terjemah": "\"Segala madharat (bahaya) harus dihindarkan sedapat mungkin.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 62)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُزَالُ.",
+      "terjemah": "\"\"Segala madharat (bahaya) harus dihilangkan.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 60)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلَى الرَعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ.",
+      "terjemah": "Tindakan Imam (pemegang otoritas) terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 121)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ.",
+      "terjemah": "\"Mencegah mafsadah (kerusakan) harus didahulukan daripada mengambil kemaslahatan.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 78, 105)"
+    }
+  ],
+  "memperhatikan": [
+    "Fatwa DSN-MUI No. 02/DSN-MUI/IV/2000 tentang Tabungan;",
+    "Substansi Fatwa DSN-MUI No. 86/DSN-MUI/XII/2012 tentang Hadiah dalam Penghimpunan Dana Lembaga Keuangan Syariah;",
+    "Permohonan fatwa dari Pelaku Usaha terkait Hukum Voucher Multi Manfaat dari segi syariah;",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI pada Selasa, 10 Rabi` al-Awwal 1437 H/22 Desember 2015 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Voucher Multi Manfaat Syariah adalah voucher komersial yang ditawarkan kepada konsumen untuk mendapatkan hak akses multi media pendidikan dan hiburan (edutainment) yang tidak bertentangan dengan prinsip syariah, serta memberikan tambahan manfaat berupa:\na. tabungan investasi jangka panjang sebagai akses dan dorongan untuk memperoleh layanan keuangan syariah;\nb. diskon atas produk halal untuk kebutuhan sehari-hari;\nc. bonus hadiah yang diundi secara periodik;",
+        "Tabungan Investasi Jangka Panjang adalah sejumlah uang yang dihibahkan Penerbit Voucher untuk tujuan tabungan investasi yang baru bisa diambil pokok dan bagi hasilnya setelah jangka waktu tertentu;",
+        "Diskon adalah pengurangan harga jual suatu produk atas kerjasama Penerbit Voucher dengan pihak lain;",
+        "Bonus hadiah adalah hadiah berupa uang atau barang yang bersumber dari pihak ketiga atau sponsor yang akan diberikan kepada sebagian konsumen melalui undian;",
+        "Ighra’ adalah daya tarik luar biasa yang menyebabkan orang lalai terhadap kewajibannya demi melakukan hal-hal atau transaksi dalam rangka memperoleh hadiah yang dijanjikan."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Hukum Transaksi Jual Beli Voucher Multi Manfaat Syariah boleh dilakukan dengan berpedoman pada ketentuan fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Transaksi",
+      "pengantar": null,
+      "butir": [
+        "Syarat Penjual/Penerbit Voucher:\na. Telah memiliki atau mempunyai kewenangan untuk menjual obyek akad (manfaat voucher/mabi’);\nb. Telah memiliki kemampuan dan sarana pendukung teknis (termasuk pusat pengolahan data) untuk merealisasikan pelaksaanaan manfaat voucher;",
+        "Syarat Pembeli:\na. Memiliki pengetahuan yang memadai atas obyek akad;\nb. Cakap hukum (mukallaf);",
+        "Syarat Obyek Akad (harga dan manfaat voucher):\na. Jelas dan dapat terukur;\nb. Halal dan thayyib; dan\nc. Dapat diserahterimakan pada saat akad atau pada saat disepakati;",
+        "Penerbit Voucher boleh menentukan:\na. Batas waktu pemanfaatan voucher; dan\nb. Syarat-syarat atau ketentuan yang terkait manfaat voucher untuk memperoleh bagi hasil tabungan investasi jangka panjang dan bonus yang berupa hadiah;",
+        "Tambahan manfaat berupa tabungan investasi jangka panjang dilakukan berdasarkan akad hibah (pemberian) yang dijanjikan oleh Penerbit Voucher kepada konsumen. Tabungan Investasi Jangka Panjang harus memenuhi ketentuan sebagai berikut:\na. Ditempatkan pada bank syariah dan dapat diakses oleh konsumen; dan\nb. Pihak Penerbit Voucher dan pihak bank harus menjamin keamanan dana investasi konsumen yang ada di rekening bank;",
+        "Tambahan manfaat berupa bonus dalam bentuk hadiah dilakukan berdasarkan akad hibah dan harus memenuhi ketentuan sebagai berikut:\na. Hadiah bersumber dari pihak ketiga atau sponsor, bukan bersumber dari Penerbit dan/atau Penjual Voucher;\nb. Hadiah dapat berupa uang atau barang yang aman (terproteksi) secara operasional dan teknologi, yang pemanfaatannya tidak bertentangan dengan syariah serta tidak menimbulkan ighra’;\nc. Proses undian harus dilaksanakan secara jujur dan transparan serta sesuai dengan Prinsip Syariah dan peraturan perundang-undangan yang berlaku."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penutup Fatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan"
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzS0QyOVVlZVhfT2c/view?usp=sharing&#038;resourcekey=0-5ixwDSw0nx4M0UjitUj1uA",
+    "sha256": "c2f90c0c21eeac73ab18d9228b8ab8a147991ee43e8be5875c891ad6f82a76c6",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pedoman-transaksi-voucher-multi-manfaat-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 14,
+      "butir_sesudah": 14,
+      "sub_butir_terpisah": 17,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

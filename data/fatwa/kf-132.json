@@ -1,0 +1,112 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-132",
+  "nomor": "10 Tahun 2017",
+  "tema": "Ibadah",
+  "judul": "Hukum Meragukan Kesempurnaan Al Quran",
+  "tanggal_masehi": "2017-03-01",
+  "tanggal_hijriah": "2 Jumadil Akhir 1438 H",
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa al-Quran sebagai kalamullah terjaga kemurniannya, dan meyakini kesempurnaan al-Quran dan otentisitasnya merupakan bagian dari rukun iman;",
+    "bahwa ada sebagian orang yang meyakini bahwa al-Quran yang ada di tengah masyarakat belum lengkap, masih ada ayat atau surat lain yang tidak dicantumkan, ada perubahan, ada pengurangan, dan sejenisnya yang muaranya meragukan kesempuranaan al-Quran;",
+    "bahwa terhadap permasalahan tersebut muncul pertanyaan dari masyarakat tentang status hukum orang Islam yang meragukan kesempurnaan Al-Qur’an yang dimiliki umat Islam saat ini;",
+    "bahwa berdasarkan pertimbangan sebagaimana tersebut di atas, Majelis Ulama Indonesia memandang perlu menetapkan fatwa tentang hukum meragukan kesempurnaan Al-Qur’an sebagai pedoman;"
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Ijma Ulama. Para Ulama sepakat tentang otentisitas dan kesempurnaan al-Quran serta keterjagaannya dari perubahan. Ulama juga sepakat bahwa mengingkari kesempurnaan al-Quran hukumnya kafir.",
+      "arab": "",
+      "terjemah": ""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat, saran, dan masukan dari Peserta Rapat Komisi Fatwa MUI pada tanggal 1 Maret 2017. Dengan bertawakkal kepada Allah SWT."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": ": Ketentuan Umum",
+      "pengantar": "Dalam Fatwa ini, yang dimaksud dengan:",
+      "butir": [],
+      "flags": []
+    },
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Fatwa",
+      "pengantar": null,
+      "butir": [
+        "Al-Qur’an adalah firman Allah SWT yang diturunkan kepada Nabi Muhammad SAW dengan perantaraan malaikat Jibril alaihis salam sebagai mukjizat, diriwayatkan secara mutawatir, membacanya bernilai ibadah, diawali dengan surat al-Fatihah dan diakhiri dengan surat an-Nas.",
+        "Al-Qur'an Mush-haf Utsmani adalah Al-Qur'an yang pengumpulan dan pembukuannya berdasarkan riwayat mutawatir dan ijma' para shahabat yang hingga sekarang ada di tengah masyarakat."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": ": Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Meragukan kesempurnaan Al-Qur’an sebagaimana dimaksud pada ketentuan umum hukumnya kafir."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": ": Rekomendasi",
+      "pengantar": null,
+      "butir": [
+        "Umat Islam perlu meningkatkan keimanan terhadap al-Quran dan kesempurnaannya dengan membaca, memahami, dan mengamalkan seluruh ajarannya, srta senantiasa memelihara keaslian, kesucian, dan kemuliaan Al-Quran.",
+        "Umat Islam perlu mewaspadai adanya pandangan dan/atau aliran keagamaan yang meragukan kesempurnaan al-Quran Mush-haf Utsmani.",
+        "Pemerintah cq. Kementerian Agama harus melakukan pembinaan, pengawasan, dan penindakan terhadap setiap upaya yang meragukan kesempurnaan Al-Qur’an.",
+        "Aparat penegak hukum perlu melakukan penindakan terhadap setiap orang yang menyebarkan pemahaman yang mengarah kepada meragukan kesempurnaan al-Quran"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": ": Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini mulai berlaku pada tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata membutuhkan perbaikan, akan diperbaiki dan disempurnakan sebagaimana mestinya.",
+        "Agar setiap muslim dan pihak-pihak yang memerlukan dapat mengetahuinya, semua pihak dihimbau untuk menyebarluaskan fatwa ini."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/132/Fatwa-No.10-Tahun-2017-Tentang-Hukum-Meragukan-Keaslian-Al-Qur'an.pdf",
+    "sha256": "8a7ef85a4114aa21c1baac8fc26775022850cd839ffd46101f970aea7bb7c95b",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "FATWA\nMAJELIS ULAMA INDONESIA\nNomor : 10 Tahun 2017\nTentang\nHUKUM MERAGUKAN KESEMPURNAAN AL-QUR’AN\nKomisi Fatwa Majelis Ulama Indonesia (MUI), setelah :\nMenimbang : a. bahwa al-Quran sebagai kalamullah terjaga kemurniannya, dan meyakini\nkesempurnaan al-Quran dan otentisitasnya merupakan bagian dari rukun\niman;\nb. bahwa ada sebagian orang yang meyakini bahwa al-Quran yang ada di\ntengah masyarakat belum lengkap, masih ada ayat atau surat lain yang\ntidak dicantumkan, ada perubahan, ada pengurangan, dan sejenisnya yang\nmuaranya meragukan kesempuranaan al-Quran;\nc. bahwa terhadap permasalahan tersebut muncul pertanyaan dari\nmasyarakat tentang status hukum orang Islam yang meragukan\nkesempurnaan Al-Qur’an yang dimiliki umat Islam saat ini;\nb. bahwa berdasarkan pertimbangan sebagaimana tersebut di atas, Majelis\nUlama Indonesia memandang perlu menetapkan fatwa tentang hukum\nmeragukan kesempurnaan Al-Qur’an sebagai pedoman;\nMengingat : 1. Al-Quran al-Karim:\na. Firman Allah SWT yang menerangkan tentang kesempuranaan ajaran\nagama, antara lain :\nPada hari ini telah Aku sempurnakan untuk kamu agamamu, dan\ntelah Aku cukupkan kepadamu nikmat-Ku, dan telah Aku ridhai Islam\nmenjadi agama bagimu. (QS. Al-Maidah [5]: 3).\nb. Firman Allah SWT yang menerangkan tentang adanya jaminan\npemeliharaan al-Quran, antara lain :\nSesungguhnya Kami telah menurunkan Al Qur'an, dan sesungguhnya\nKami benar-benar memeliharanya. (QS. Al-Hijr [15]: 9).\nc. Firman Allah SWT yang menerangkan tentang tidak adanya\nperubahan di dalam al-Quran, antara lain :\nTidak ada perubahan bagi kalimat-kalimat Allah. Yang demikian itu\nadalah kemenangan yang besar. (QS. Yunus [10]: 64).\nd. Firman Allah SWT yang menerangkan tentang perbuatan orang\nYahudi yang melakukan pengubahan ayat-ayat Allah, antara lain :\nYaitu orang-orang Yahudi, mereka merubah kalimat-kalimat dari tempattempatnya (di Taurat). Mereka berkata: \"Kami mendengar\", tetapi kami\ntidak mau menurutinya. Dan (mereka mengatakan pula: \"Dengarlah\"\nsedang kamu sebenarnya tidak mendengar apa-apa. Dan (mereka\nmengatakan): \"Raa`ina\", dengan memutar-mutar lidahnya dan mencela\nagama. Sekiranya mereka mengatakan: \"Kami mendengar dan patuh, dan\ndengarlah, dan perhatikanlah kami\", tentulah itu lebih baik bagi mereka\ndan lebih tepat, akan tetapi Allah mengutuk mereka, karena kekafiran\nmereka. Mereka tidak beriman kecuali iman yang sangat tipis. (QS. AnNisaa [4]: 46).\n2. Hadits-hadits Nabi SAW, antara lain:\nDari Umar ibn al-Khat-thab, ia berkata: \"Wahai Rasulullah SAW., sungguh\naku telah mendengar dia (Hisyam ibn Hakim) membaca surah Al-Furqan\nberbeda dari apa yang telah engkau bacakan kepadaku\". Lalu Rasulullah\nSAW. bersabda: \"Bawa ke sini, dia – (kemudian beliau bersabda kepadanya)\nBacalah\". Lalu ia membacanya sebagaimana bacaan yang telah aku dengar\nketika ia membacanya. Sabda Rasulullah SAW.: \"Demikianlah surat itu\nditurunkah\". Kemudian beliau bersabda kepadaku: \"Bacalah\", lalu aku\nmembacanya. Sabda beliau: \"Demikiahlah surat itu diturunkan,\nsesungguhnya Al-Qur'an diturunkan atas tujuh huruf, bacalah dengan cara\nyang mudah\". (HR. Bukhari dan Muslim)\nDari Abu Hurairah ra, ia berkata: Rasulullah SAW. bersabda: \"Keraguan\nterhadap Al-Qur'an adalah kekufuran\" (HR. Ahmad, Abu Dawud, al-Nasai\ndan al-Thabrani)\nDari Abu Hurairah, ia berkata: Rasulullah SAW. bersabda: \"Siapa saja yang\nberdusta atas nama saya dengan sengaja, maka hendaklah ia menempati\ntempat duduknya di neraka\" (HR. Bukhari dan Muslim)\n3. Ijma Ulama.\nPara Ulama sepakat tentang otentisitas dan kesempurnaan al-Quran\nserta keterjagaannya dari perubahan. Ulama juga sepakat bahwa\nmengingkari kesempurnaan al-Quran hukumnya kafir.\nMemperhatikan : 1. Pendapat para ulama, antara lain ;\na. Pendapat Abu Hamid Muhammad al-Ghazaliy di dalam AlMustashfa, bahwa para shahabat telah berhati-hati dalam penulisan\nAl-Qur'an yang sampai kepada kita secara mutawatir.\nKitab yang kita maksud adalah Al-Qur'an yang diturunkan kepada\nRasulullah SAW., yang kita sebut mush-haf. Para shahabat sangat\nberhati-hati dalam menyalin Al-Qur'an, dan tidak suka\nmencampurkan catatan dan menulis menggunakan titik. Mereka\nmenyuruh untuk menulisnya secara terpisah agar tidak tercampur\ndengan lainnya. Al-Qur'an sampai kepada kita secara mutawatir,\nsehingga diketahui bahwa yang tertulis di mush-haf yang disetujui\nitu adalah Al-Qur'an. Adapun tulisan yang terpisah itu bukanlah AlQur'an.\nb. Pendapat Muhammad ibn Alauddin Ali ibn Muhamad di dalam Syarh\nal-Aqidah al-Thahawiyah, bahwa mush-haf Utsmani mencakup qiraah\nsab'ah.\nPembahasan bahwa mush-haf Utsmani itu mencakup al-ahruf alsab'ah karena tidak boleh untuk diabaikan yang sedikit pun dari alahruf al-sab'ah. Para Ulama sepakat untuk meriwayatkan mush-haf\nUtsmani dan meninggalkan yang selainnya.\nc. Pendapat Ibnu Qudamah al-Maqdisiy di dalam Lum'ah al-I'tiqad\nmengenai pengingkaran terhadap satu huruf Al-Qur'an adalah sama\ndengan mengingkari seluruhnya.\nAli ra. berkata: \"Siapa saja mengingkari satu huruf dari Al-Qur'an,\nmaka ia sama dengan mengingkari seluruhnya. Kaum Muslimin\nmenyepakati jumlah surah, ayat, kalimat dan bahkan huruf di dalam\nAl-Qur'an. Tidak ada perbedaan di antara kaum Muslimin,\nbahwasanya orang yang menentang satu surat, ayat, kalimat atau\nhuruf di dalam Al-Qur'an adalah kafir.\nd. Pendapat Al-Qadli Iyadl ibn Musa al-Yahshiy di dalam Asy-Syifa biTa'rif Huquq al-Mushthafa mengenai ijma' umat Islam, bahwa AlQur'an yang dibaca di seluruh dunia yang ditulis di dalam Mush-haf\nUtsmani (pada hasyiyah \"Muzil al-Khafa' An Alfadh al-Syifa', Bairut,\nTh. 1409 H. / 1988 M., Dar al-Fikr, Jilid II, H. 646:\nDi kalangan kaum muslimin terjadi ijma', bahwasanya Al-Qur'an\nyang dibaca di seluruh dunia itu tertulis pada mush-haf oleh tangan\numat Islam yang ada di antara dua sampul dari awal (surah Fatihah)\nsampai akhir (surah An-Nas) adalah Kalam Allah SWT. dan\nmerupakan wahyu-Nya yang diturunkan kepada Nabi Muhammad\nSAW. dengan seluruh isinya adalah benar. Sesungguhnya telah\nterjadi ijma' bahwa orang yang secara sengaja mengurangi satu\nhuruf, menggantinya dengan huruf lain, atau menambah satu huruf\nyang tidak termasuk mush-haf berdasarkan ijma', ia menjadi kafir.\n2. Pendapat, saran, dan masukan dari Peserta Rapat Komisi Fatwa MUI\npada tanggal 1 Maret 2017.\nDengan bertawakkal kepada Allah SWT.\nMEMUTUSKAN\nMenetapkan : FATWA TENTANG HUKUM MERAGUKAN KESEMPURNAAN ALQUR’AN\nPertama\n: Ketentuan Umum\nDalam Fatwa ini, yang dimaksud dengan:\nPertama : Ketentuan Fatwa\n1. Al-Qur’an adalah firman Allah SWT yang diturunkan kepada Nabi\nMuhammad SAW dengan perantaraan malaikat Jibril alaihis salam\nsebagai mukjizat, diriwayatkan secara mutawatir, membacanya bernilai\nibadah, diawali dengan surat al-Fatihah dan diakhiri dengan surat an-Nas.\n2. Al-Qur'an Mush-haf Utsmani adalah Al-Qur'an yang pengumpulan dan\npembukuannya berdasarkan riwayat mutawatir dan ijma' para shahabat\nyang hingga sekarang ada di tengah masyarakat.\nKedua\n: Ketentuan Hukum\nMeragukan kesempurnaan Al-Qur’an sebagaimana dimaksud pada\nketentuan umum hukumnya kafir.\nKetiga\n: Rekomendasi\n1. Umat Islam perlu meningkatkan keimanan terhadap al-Quran dan\nkesempurnaannya dengan membaca, memahami, dan mengamalkan\nseluruh ajarannya, srta senantiasa memelihara keaslian, kesucian, dan\nkemuliaan Al-Quran.\n2. Umat Islam perlu mewaspadai adanya pandangan dan/atau aliran\nkeagamaan yang meragukan kesempurnaan al-Quran Mush-haf Utsmani.\n3. Pemerintah cq. Kementerian Agama harus melakukan pembinaan,\npengawasan, dan penindakan terhadap setiap upaya yang meragukan\nkesempurnaan Al-Qur’an.\n4. Aparat penegak hukum perlu melakukan penindakan terhadap setiap\norang yang menyebarkan pemahaman yang mengarah kepada meragukan\nkesempurnaan al-Quran\nKeempat\n: Ketentuan Penutup\n1. Fatwa ini mulai berlaku pada tanggal ditetapkan, dengan ketentuan jika di\nkemudian hari ternyata membutuhkan perbaikan, akan diperbaiki dan\ndisempurnakan sebagaimana mestinya.\n2. Agar setiap muslim dan pihak-pihak yang memerlukan dapat\nmengetahuinya, semua pihak dihimbau untuk menyebarluaskan fatwa ini.\nDitetapkan di : Jakarta\nPada tanggal : 2 Jumadil Akhir 1438 H.\n1 Maret 2017 M.\nMAJELIS ULAMA INDONESIA\nKOMISI FATWA\nKetua\nPROF. DR. H. HASANUDDIN AF, MA.\nSekretaris\nDR. HM. ASRORUN NI’AM SHOLEH, MA.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 10,
+      "butir_sesudah": 9,
+      "sub_butir_terpisah": 0,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

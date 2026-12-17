@@ -1,0 +1,220 @@
+{
+  "lembaga": "DSN",
+  "id": "075-2009",
+  "nomor": "75/DSN-MUI/VII/2009",
+  "tema": null,
+  "judul": "Pedoman Penjualan Langsung Berjenjang Syariah (PLBS)",
+  "tanggal_masehi": "2009-07-25",
+  "tanggal_hijriah": "3 Sya’ban 1430 H",
+  "industri": [
+    "bisnis-riil"
+  ],
+  "akad": [
+    "murabahah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa metode penjualan barang dan produk jasa dengan menggunakan jejaring pemasaran (network marketing) atau pola penjualan berjenjang termasuk di dalamnya Multi Level Marketing (MLM) telah dipraktikkan oleh masyarakat;",
+    "bahwa praktik penjualan barang dan produk jasa seperti ter-sebut pada butir a telah berkembang sedemikian rupa dengan inovasi dan pola yang beragam, namun belum dapat dipastikan kesesuaiannya dengan prinsip syariah;",
+    "bahwa praktik penjualan barang dan produk jasa seperti ter-sebut pada butir a dapat berpotensi merugikan masyarakat dan mengandung hal-hal yang diharamkan;",
+    "bahwa agar mendapatkan pedoman syariah yang jelas mengenai praktik penjualan langsung berjenjang syariah (PLBS), DSN-MUI perlu menetapkan Fatwa tentang Pedoman PLBS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 29:",
+      "arab": "يَااَيُّهَا الَّذِيْنَ آَمَنُوْا لاَ تَأْكُلُوْا اَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian saling memakan (mengambil) harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku sukarela di antaramu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يَااَيُّهَا الَّذِيْنَ آَمَنُوْا أَوْفُوْا بِالْعُقُودِ ...",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 2:",
+      "arab": "... وَتَعَاوَنُوْا عَلَى الْبِرِّ وَ التَّقْوَى ...",
+      "terjemah": "\"... dan tolong menolonglah kalian dalam (mengerjakan) kebajikan …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Muthaffifiin [8]: 1-3",
+      "arab": "وَيْلٌ لِّلْمُطَفِّفِيْنَ الَّذِيْنَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ وَإِذَا كَالُوهُمْ أَوْ وََّزَنُوهُمْ يُخْسِرُونَ",
+      "terjemah": "\"Kecelakaan besarlah bagi orang-orang yang curang, (yaitu) orang-orang yang apabila menerima takaran dari orang lain mereka minta dipenuhi, dan apabila mereka menakar atau menimbang untuk orang lain, mereka mengurangi.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 198:",
+      "arab": "... لَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَبْتَغُوْا فَضْلاً مِّنْ رَّبِّكُمْ ...",
+      "terjemah": "\"… Tidak ada dosa bagimu untuk mencari karunia dari Tuhanmu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلََّ الله الْبَيِْعَ وَحَرَّمَ الرِّبَا ...",
+      "terjemah": "\"… Dan Allah telah menghalalkan jual beli dan mengharamkan riba …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 279:",
+      "arab": "... لاَ تَظْلِمُوْنَ وَلاَ تُظْلَمُوْنَ",
+      "terjemah": "\"… Kamu tidak boleh menzalimi orang lain dan tidak boleh dizalimi orang lain.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 90",
+      "arab": "يَا اَيُّهَاالَّذِيْنَ آَمَنُوْا اِنَّمَا الْخَْمرُ وَالْمَيْسِرُ وَالْأَنصَابُ وَالْأَزْلاَمُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَا جْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُوانَ.",
+      "terjemah": "\"Hai orang yang beriman! Sesungguhnya (meminum) khamar, berjudi, (berkorban untuk) berhala, dan mengundi nasib dengan panah, adalah termasuk perbuatan keji, perbuatan setan. Maka jauhilah perbuatan-perbuatan itu agar kamu mendapat keberuntungan.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi",
+      "arab": "... المُسْلِمُوْنَ عَلىَ شُرُوْطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَ لاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف).",
+      "terjemah": "\"… Kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (HR. Tirmidzi dari'Amr bin 'Auf)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجه والدارقطني وغيرهما عن أبي سعيد الخدري)",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri maupun orang lain.\" (HR. Ibnu Majah, Daraquthni, dan yang lain dari Abu Sa'id al-Khudri)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Qudsi riwayat Abu Dawud dari Abu Hurairah, Rasulullah SAW berkata:",
+      "arab": "إِِنَّ اللهَ تَعَالَى يَقُوْلُ : أَنَا ثَالِثُ الشَّرِيْكَيْنِ مَالَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ فَإِذَا خَانَ أَحَدُهُمَا صَاحِبَهُ خَرَجْتُ مِنْ بَيْنِهِمَا (رواه ابو داود عن أبي هريرة)",
+      "terjemah": "\"Allah s.w.t. berfirman, \"Aku adalah pihak ketiga dari dua orang yang bersyarikat selama satu pihak tidak mengkhianati pihak yang lain. Jika salah satu pihak telah berkhianat, Aku keluar dari mereka.\" (HR. Abu Dawud, yang dishahihkan oleh al Hakim, dari Abu Hurairah)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi",
+      "arab": "نَهَى رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْحَصَاةِ، وَعَنْ بَيْعِ الْغَرَرِ (رواَه الخمسة عَنْ أَبِي هُرَيْرَةَ)",
+      "terjemah": "\"Nabi SAW melarang jual beli dengan cara melempar batu dan jual beli gharar.\"(HR. Khomsah dari Abu Hurairah)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi",
+      "arab": "مَنْ غَشَّنَا فَلَيْسَ مِنَّا (رواَه مسلم عَنْ أَبِي هُرَيْرَةَ)",
+      "terjemah": "\"Barang siapa menipu kami, maka ia tidak termasuk golongan kami.\" (Hadis Nabi riwayat Imam Muslim dari Abu Hurairah)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi",
+      "arab": "نَهَى رَسُولُ اللهِ صَلَّى عَلَيْهِ وَسَلَّمَ عَنْ ثَمَنِ الْكَلْبِ وَمَهْرِ الْبَغْيِ وَحُلْوَانِ الْكَا هِنِ (متفق عليه)",
+      "terjemah": "\"Nabi SAW melarang (penggunaan) uang dari penjualan anjing, uang hasil pelacuran dan uang yang diberikan kepada paranormal.\" (Muttafaq 'alaih)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi",
+      "arab": "إِنَّ اللهَ وَرَسُولَهُ حَرَّمَ بَيْعَ الْخَمْرِ وَالْمَيْتَةِ وَالْخِنْزِيْرِ وَالْأَصْنَامِ؛ فَقِيْلَ: يَارَسُولَ اللهِ أَرَأَيْتَ شُحُومَ الْمَيْتَةِ فَإِنَّهَا يُطْلَى بِهَا السُّفُنُ وَيُدْهَنُ بِهَا الْجَلُودُ وَيَسْتَصْبِحُ بِهَا النَّاسُ؟ فَقَالَ لاَ، هُوَ حَرَامٌ. ثُمَّ قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عِنْدَ ذَالِكَ: قَاتَلَ اللهُ اليَهُودَ، إِنَّ اللهَ لَـمَّا حَرَّمَ شُحُومَهَا جَمَلُوهُ ثُمَّ بَاعُوهُ فَأَكَلُوا ثَمَنَهُ (متفق عليه)",
+      "terjemah": "\"Sesungguhnya Allah dan Rasul-Nya mengharamkan jual beli khamar, bangkai, babi dan patung-patung. Rasulullah ditanya, \"Wahai Rasulullah. Tahukah Anda tentang lemak bangkai, ia dapat dipakai untuk mengecat kapal-kapal, untuk meminyaki kulit-kulit dan dipakai untuk penerangan (lampu) oleh banyak orang?\" Nabi SAW menjawab, \"Tidak ! Ia adalah haram.\" Nabi SAW. kemudian berkata lagi, \"Allah memerangi orang-orang Yahudi karena ketika Allah mengharamkan lemak bangkai kepada mereka, mereka mencairkannya dan menjualnya, kemudian mereka memakai hasil penjualannya.\" (Muttafaq 'alaihi)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi",
+      "arab": "لَعَنَ اللهُ الرّاَشِي وَالْمُرْتَشِي (رواه أحمد والترمذى)",
+      "terjemah": "\"Allah melaknat pemberi dan penerima risywah.\" (HR. Ahmad dan al-Tirmidzi)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "الأجْرُ عَلىَ قَدرِ الْمَشَقَّةِ.",
+      "terjemah": "\"Ujrah/kompensasi sesuai dengan tingkat kesulitan (kerja)\""
+    }
+  ],
+  "memperhatikan": [
+    "Keputusan Menteri Perindustrian dan Perdagangan No. 73/MPP/Kep/3/2000 tanggal 20 Maret 2000 tentang Ketentuan Kegiatan Usaha Penjualan Berjenjang;",
+    "Keputusan Menteri Perindustrian dan Perdagangan No. 289/MPP/Kep/10/2001 BAB VIII Pasal 22 tentang Ijin Usaha Penjualan Berjenjang;",
+    "Peraturan Menteri Perdagangan Republik Indonesia Nomor 36/M-DAG/PER/9/2007 tentang Penerbitan Surat Izin Usaha Perdagangan;",
+    "Peraturan Menteri Perdagangan RI Nomor 32/M-DAG/PER/8/2008 tanggal 21 Agustus 2008 tentang Penyelenggaraan Kegiatan Usaha Perdagangan dengan Sistem Penjualan Langsung."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Penjualan Langsung Berjenjang adalah cara penjualan barang atau jasa melalui jaringan pemasaran yang dilakukan oleh perorangan atau badan usaha kepada sejumlah perorangan atau badan usaha lainnya secara berturut-turut.",
+        "Barang adalah setiap benda berwujud, baik bergerak maupun tidak bergerak, dapat dihabiskan maupun tidak dapat dihabiskan, yang dapat dimiliki, diperdagangkan, dipakai, dipergunakan, atau dimanfaatkan oleh konsumen.",
+        "Produk jasa adalah setiap layanan yang berbentuk pekerjaan atau pelayanan untuk dimanfaatkan oleh konsumen.",
+        "Perusahaan adalah badan usaha yang berbentuk badan hukum yang melakukan kegiatan usaha perdagangan barang dan atau produk jasa dengan sistem penjualan langsung yang terdaftar menurut peraturan perundang-undangan yang berlaku.",
+        "Konsumen adalah pihak pengguna barang dan atau jasa, dan tidak bermaksud untuk memperdagangkannya.",
+        "Komisi adalah imbalan yang diberikan oleh perusahaan kepada mitra usaha atas penjualan, yang besaran maupun bentuknya diperhitungkan berdasarkan prestasi kerja nyata yang terkait langsung dengan volume atau nilai hasil penjualan barang dan atau produk jasa.",
+        "Bonus adalah tambahan imbalan yang diberikan oleh perusahaan kepada mitra usaha atas penjualan, karena berhasil melampaui target penjualan barang dan atau produk jasa yang ditetapkan perusahaan.",
+        "Ighra' adalah daya tarik luar biasa yang menyebabkan orang lalai terhadap kewajibannya demi melakukan hal-hal atau transaksi dalam rangka mempereroleh bonus atau komisi yang dijanjikan.",
+        "Money Game adalah kegiatan penghimpunan dana masyarakat atau penggandaan uang dengan praktik memberikan komisi dan bonus dari hasil perek-rutan/pendaftaran Mitra Usaha yang baru/bergabung kemudian dan bukan dari hasil penjualan produk, atau dari hasil penjualan produk namun produk yang dijual tersebut hanya sebagai kamuflase atau tidak mempunyai mutu/kualitas yang dapat dipertanggung jawabkan.",
+        "Excessive mark-up adalah batas marjin laba yang ber-lebihan yang dikaitkan dengan hal-hal lain di luar biaya.",
+        "Member get member adalah strategi perekrutan keang-gotaan baru PLB yang dilakukan oleh anggota yang telah terdaftar sebelumnya.",
+        "Mitra usaha/stockist adalah pengecer/retailer yang men-jual/memasarkan produk-produk penjualan langsung."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum Praktik PLBS wajib memenuhi ketentuan-ketentuan sebagai berikut",
+      "butir": [
+        "Ada obyek transaksi riil yang diperjualbelikan berupa barang atau produk jasa;",
+        "Barang atau produk jasa yang diperdagangkan bukan sesuatu yang diharamkan dan atau yang dipergunakan untuk sesuatu yang haram;",
+        "Transaksi dalam perdagangan tersebut tidak mengandung unsur gharar, maysir, riba, dharar, dzulm, maksiat;",
+        "Tidak ada harga/biaya yang berlebihan (excessive mark-up), sehingga merugikan konsumen karena tidak sepadan dengan kualitas/manfaat yang diperoleh;",
+        "Komisi yang diberikan oleh perusahaan kepada anggota baik besaran maupun bentuknya harus berdasarkan pada prestasi kerja nyata yang terkait langsung dengan volume atau nilai hasil penjualan barang atau produk jasa, dan harus menjadi pendapatan utama mitra usaha dalam PLBS;",
+        "Bonus yang diberikan oleh perusahaan kepada anggota (mitra usaha) harus jelas jumlahnya ketika dilakukan transaksi (akad) sesuai dengan target penjualan barang dan atau produk jasa yang ditetapkan oleh perusahaan;",
+        "Tidak boleh ada komisi atau bonus secara pasif yang diperoleh secara reguler tanpa melakukan pembinaan dan atau penjualan barang dan atau jasa;",
+        "Pemberian komisi atau bonus oleh perusahaan kepada anggota (mitra usaha) tidak menimbulkan ighra'.",
+        "Tidak ada eksploitasi dan ketidakadilan dalam pembagian bonus antara anggota pertama dengan anggota berikutnya;",
+        "Sistem perekrutan keanggotaan, bentuk penghargaan dan acara seremonial yang dilakukan tidak mengandung unsur yang bertentangan dengan aqidah, syariah dan akhlak mulia, seperti syirik, kultus, maksiat dan lain-lain;",
+        "Setiap mitra usaha yang melakukan perekrutan keanggotaan berkewajiban melakukan pembinaan dan pengawasan kepada anggota yang direkrutnya tersebut;",
+        "Tidak melakukan kegiatan money game."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad Akad-akad yang dapat digunakan dalam PLBS adalah",
+      "butir": [
+        "Akad Bai'/Murabahah merujuk kepada substansi Fatwa No. 4/DSN-MUI/IV/2000 tentang Murabahah; Fatwa No. 16/DSN-MUI/IX/2000 tentang Diskon dalam Murabahah;",
+        "Akad Wakalah bil Ujrah merujuk kepada substansi Fatwa No. 52/DSN-MUI/III/2006 tentang Wakalah bil Ujrah pada Asuransi dan Reasuransi Syariah;",
+        "Akad Ju'alah merujuk kepada substansi Fatwa No. 62/DSN-MUI/XII/2007 tentang Akad Ju'alah;",
+        "Akad Ijarah merujuk kepada substansi Fatwa No. 9/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah.",
+        "Akad-akad lain yang sesuai dengan prinsip syariah setelah dikeluarkan fatwa oleh DSN-MUI."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan per-undang-undangan yang berlaku dan sesuai prinsip syariah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan keten-tuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan per-undang-undangan yang berlaku dan sesuai prinsip syariah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan keten-tuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzckhwc3B3U0l6WVU/view?usp=sharing&#038;resourcekey=0-13xSwOyI-ff8tiP2dpnvaw",
+    "sha256": "744d251087f28f0bd47a3f901b6da36f549160a82b4d4c212762e83eb1116d58",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pedoman-penjualan-langsung-berjenjang-syariah-plbs"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

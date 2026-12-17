@@ -1,0 +1,2550 @@
+[
+ {
+  "fatwa_id": "001-2000",
+  "judul": "Giro",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×5', 'giro×9', 'nasabah×2', 'rekening×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "002-2000",
+  "judul": "Tabungan",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×5', 'tabungan×6', 'nasabah×2', 'rekening×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "003-2000",
+  "judul": "Deposito",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×4', 'deposito×6', 'nasabah×2', 'rekening×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "004-2000",
+  "judul": "Murabahah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Murabahah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "005-2000",
+  "judul": "Jual Beli Salam",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "006-2000",
+  "judul": "Jual Beli Istishna’",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "007-2000",
+  "judul": "Pembiayaan Mudharabah (Qiradh)",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Pembiayaan Mudharabah (Qiradh)' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "008-2000",
+  "judul": "Pembiayaan Musyarakah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Pembiayaan Musyarakah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "009-2000",
+  "judul": "Pembiayaan Ijarah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Pembiayaan Ijarah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "010-2000",
+  "judul": "Wakalah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Wakalah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "011-2000",
+  "judul": "Kafalah",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Kafalah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "012-2000",
+  "judul": "Hawalah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Hawalah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "013-2000",
+  "judul": "Uang Muka dalam Murabahah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×4', 'lks\\\\b×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "014-2000",
+  "judul": "Sistem Distribusi Hasil Usaha dalam Lembaga Keuangan Syari’ah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['lks\\\\b×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "015-2000",
+  "judul": "Prinsip Distribusi Hasil Usaha dalam Lembaga Keuangan Syari’ah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "016-2000",
+  "judul": "Diskon dalam Murabahah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "017-2000",
+  "judul": "Sanksi atas Nasabah Mampu yang Menunda-nunda Pembayaran",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×5', 'lks\\\\b×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "018-2000",
+  "judul": "Pencadangan Penghapusan Aktiva Produktif dalam Lembaga Keuangan Syari’",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "019-2001",
+  "judul": "Al-Qardh",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Al-Qardh' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "020-2001",
+  "judul": "Pedoman Pelaksanaan Investasi untuk Reksa Dana Syari’ah",
+  "tag_asli": [
+   "pasar-modal",
+   "bisnis-riil"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×15', 'saham×5', 'obligasi×2', 'reksa dana×18', 'emiten×6', 'bursa×2', 'pasar modal×1', 'investasi×46', 'kustodian×9']",
+  "sekunder": [
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": [
+    "emas×3"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "021-2001",
+  "judul": "Pedoman Umum Asuransi Syari’ah",
+  "tag_asli": [
+   "asuransi"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×21', 'reasuransi×3', 'polis×1', 'premi×7', 'peserta×10', 'pemegang polis×1', 'tabarru×12']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "022-2002",
+  "judul": "Jual Beli Istishna’ Paralel",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×2', 'lks\\\\b×2']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "023-2002",
+  "judul": "Potongan Pelunasan dalam Murabahah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "024-2002",
+  "judul": "Safe Deposit Box",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci 0 di SEMUA tag asli (['perbankan']) -- dipilih tag pertama krn tak ada bukti pembeda, PERLU VERIFIKASI MANUAL",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "025-2002",
+  "judul": "Rahn –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 167/DSN-M",
+  "tag_asli": [
+   "pegadaian",
+   "umum"
+  ],
+  "primer": "pegadaian",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['rahn×4', 'gadai×1', 'marhun×9', 'murtahin×4', 'rahin×9']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "026-2002",
+  "judul": "Rahn Emas –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 167/",
+  "tag_asli": [
+   "pegadaian",
+   "bisnis-riil",
+   "umum"
+  ],
+  "primer": "pegadaian",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['rahn×6', 'gadai×1', 'marhun×2', 'rahin×1']",
+  "sekunder": [
+   "bisnis-riil",
+   "umum"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": [
+    "emas×2"
+   ],
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "027-2002",
+  "judul": "Al-Ijarah Al-Muntahiyah bi Al-Tamlik",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "028-2002",
+  "judul": "Jual Beli Mata Uang (al-Sharf)",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "029-2002",
+  "judul": "Pembiayaan Pengurusan Haji Lembaga Keuangan Syari’ah",
+  "tag_asli": [
+   "perbankan",
+   "bisnis-riil"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×3', 'lks\\\\b×4']",
+  "sekunder": [
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": [
+    "haji×4"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "030-2002",
+  "judul": "Pembiayaan Rekening Koran Syari’ah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×3', 'lks\\\\b×2', 'rekening×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "031-2002",
+  "judul": "Pengalihan Utang",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×2', 'nasabah×25', 'lks\\\\b×19', 'lembaga keuangan syariah×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "032-2002",
+  "judul": "Obligasi Syari’ah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['obligasi×13', 'reksa dana×1', 'emiten×4', 'investasi×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "033-2002",
+  "judul": "Obligasi Syari’ah Mudharabah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['obligasi×17', 'reksa dana×1', 'emiten×7', 'investasi×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "034-2002",
+  "judul": "Letter of Credit (L/C) Impor Syari’ah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "035-2002",
+  "judul": "Letter of Credit (L/C) Ekspor Syari’ah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×31', 'nasabah×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "036-2002",
+  "judul": "Sertifikat Wadi’ah Bank Indonesia (SWBI)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×6', 'giro×1', 'tabungan×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "037-2002",
+  "judul": "Pasar Uang Antarbank Berdasarkan Prinsip Syari’ah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×9']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "038-2002",
+  "judul": "Sertifikat Investasi Mudharabah Antarbank (Sertifikat IMA)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "039-2002",
+  "judul": "Asuransi Haji",
+  "tag_asli": [
+   "asuransi",
+   "bisnis-riil"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×8', 'polis×2', 'premi×3', 'peserta×1', 'pemegang polis×2', 'tabarru×4']",
+  "sekunder": [
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": [
+    "emas×1",
+    "haji×7"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "040-2002",
+  "judul": "Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×28', 'saham×3', 'obligasi×5', 'reksa dana×3', 'emiten×9', 'pasar modal×8', 'investasi×9']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "041-2004",
+  "judul": "Obligasi Syari’ah Ijarah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['obligasi×12', 'emiten×9', 'pasar modal×2', 'investasi×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "042-2004",
+  "judul": "Syari’ah Charge Card",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "043-2004",
+  "judul": "Ganti Rugi (Ta’widh)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['lks\\\\b×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "044-2004",
+  "judul": "Pembiayaan Multijasa",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['lks\\\\b×3']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "kafalah×3"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "045-2005",
+  "judul": "Line facility (at-Tas-hilat as-Saqfiyah)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "046-2005",
+  "judul": "Potongan Tagihan Murabahah (Khashm fi al-Murabahah)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×2', 'lks\\\\b×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "047-2005",
+  "judul": "Penyelesaian Piutang Murabahah bagi Nasabah Tidak Mampu Membayar",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×6', 'lks\\\\b×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "048-2005",
+  "judul": "Penjadwalan Kembali Tagihan Murabahah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci 0 di SEMUA tag asli (['perbankan']) -- dipilih tag pertama krn tak ada bukti pembeda, PERLU VERIFIKASI MANUAL",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "049-2005",
+  "judul": "Konversi Akad Murabahah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×5', 'lks\\\\b×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "050-2006",
+  "judul": "Akad Mudharabah Musytarakah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×2', 'lks\\\\b×6']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "051-2006",
+  "judul": "Akad Mudharabah Musytarakah pada Asuransi Syariah",
+  "tag_asli": [
+   "asuransi",
+   "umum"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×24', 'reasuransi×2', 'polis×2', 'peserta×11', 'pemegang polis×2']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "052-2006",
+  "judul": "Akad Wakalah bil Ujrah pada Asuransi Syari’ah dan reasuransi Syari’ah",
+  "tag_asli": [
+   "asuransi",
+   "umum"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×16', 'reasuransi×3', 'polis×2', 'premi×1', 'peserta×8', 'pemegang polis×2', 'underwriting×1', 'tabarru×4']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "053-2006",
+  "judul": "Akad Tabarru’ pada Asuransi Syari’ah",
+  "tag_asli": [
+   "asuransi",
+   "umum"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×17', 'reasuransi×3', 'polis×1', 'premi×1', 'peserta×15', 'pemegang polis×1', 'underwriting×2', 'tabarru×16']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "054-2006",
+  "judul": "Syariah Card",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "primer": "penjaminan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['kafalah×5', 'penjamin×1']",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "bank×4"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "055-2007",
+  "judul": "Pembiayaan Rekening Koran Syari’ah Musyarakah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×4', 'lks\\\\b×4', 'rekening×5']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "056-2007",
+  "judul": "Ketentuan Review Ujrah pada Lembaga Keuangan Syariah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×1', 'lembaga keuangan syariah×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "057-2007",
+  "judul": "Letter of Credit (L/C) dengan Akad Kafalah bil Ujrah",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "primer": "penjaminan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['penjaminan×3', 'kafalah×9', 'penjamin×3']",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "nasabah×1",
+    "lks\\b×2"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "058-2007",
+  "judul": "Hawalah bil Ujrah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['lks\\\\b×1']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "059-2007",
+  "judul": "Obligasi Syariah Mudharabah Konversi",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['saham×6', 'obligasi×21', 'emiten×11', 'pasar modal×2', 'investasi×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "060-2007",
+  "judul": "Penyelesaian Piutang dalam Ekspor",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['lks\\\\b×6']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "061-2007",
+  "judul": "Penyelesaian Utang dalam Impor",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['lks\\\\b×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "062-2007",
+  "judul": "Akad Ju’alah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "063-2007",
+  "judul": "Sertifikat Bank Indonesia Syariah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×7']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "064-2007",
+  "judul": "Sertifikat Bank Indonesia Syariah Ju’alah (SBIS Ju’alah)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×27', 'rekening×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "065-2008",
+  "judul": "Hak Memesan Efek Terlebih Dahulu (HMETD) Syariah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×11', 'saham×4', 'emiten×4', 'pasar modal×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "066-2008",
+  "judul": "Waran Syariah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×8', 'saham×2', 'emiten×4', 'pasar modal×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "067-2008",
+  "judul": "Anjak Piutang Syariah",
+  "tag_asli": [
+   "pembiayaan"
+  ],
+  "primer": "pembiayaan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['anjak piutang×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "068-2008",
+  "judul": "Rahn Tasjily –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 1",
+  "tag_asli": [
+   "pegadaian",
+   "umum"
+  ],
+  "primer": "pegadaian",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['rahn×10', 'marhun×5', 'murtahin×7', 'rahin×7']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "069-2008",
+  "judul": "Surat Berharga Syariah Negara",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['sukuk×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "070-2008",
+  "judul": "Metode Penerbitan Surat Berharga Syariah Negara",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "071-2008",
+  "judul": "Sale and Lease Back",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "072-2008",
+  "judul": "Surat Berharga Syariah Negara Ijarah Sale and Lease Back",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['sukuk×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "073-2008",
+  "judul": "Musyarakah Mutanaqishah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Musyarakah Mutanaqishah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "074-2009",
+  "judul": "Penjaminan Syariah",
+  "tag_asli": [
+   "asuransi",
+   "penjaminan"
+  ],
+  "primer": "penjaminan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['penjaminan×15', 'kafalah×3', 'penjamin×16']",
+  "sekunder": [
+   "asuransi"
+  ],
+  "sekunder_detail": {
+   "asuransi": [
+    "asuransi×3",
+    "tabarru×1"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "075-2009",
+  "judul": "Pedoman Penjualan Langsung Berjenjang Syariah (PLBS)",
+  "tag_asli": [
+   "bisnis-riil"
+  ],
+  "primer": "bisnis-riil",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['emas×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "076-2010",
+  "judul": "SBSN Ijarah Asset to be Leased",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci 0 di SEMUA tag asli (['pasar-modal']) -- dipilih tag pertama krn tak ada bukti pembeda, PERLU VERIFIKASI MANUAL",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "077-2010",
+  "judul": "Jual-Beli Emas secara Tidak Tunai",
+  "tag_asli": [
+   "bisnis-riil"
+  ],
+  "primer": "bisnis-riil",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['emas×5']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "078-2010",
+  "judul": "Mekanisme dan Instrumen Pasar Uang Antarbank Berdasarkan Prinsip Syari",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×7']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "079-2011",
+  "judul": "Qardh dengan Menggunakan Dana Nasabah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['giro×2', 'tabungan×2', 'deposito×2', 'nasabah×8', 'lks\\\\b×3', 'lembaga keuangan syariah×2']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "080-2011",
+  "judul": "Penerapan Prinsip Syariah dalam Mekanisme Perdagangan Efek Bersifat Ek",
+  "tag_asli": [
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×88', 'saham×10', 'bursa×40', 'pasar modal×2', 'investasi×1', 'kustodian×2']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×5",
+    "penjamin×6"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "081-2011",
+  "judul": "Pengembalian Dana Tabarru’ bagi Peserta Asuransi yang Berhenti Sebelum",
+  "tag_asli": [
+   "asuransi"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×17', 'peserta×13', 'tabarru×13']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "082-2011",
+  "judul": "Perdagangan Komoditi Berdasarkan Prinsip Syariah di Bursa Komoditi",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bursa×22']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "083-2012",
+  "judul": "Penjualan Langsung Berjenjang Syariah Jasa Perjalanan Umrah",
+  "tag_asli": [
+   "bisnis-riil"
+  ],
+  "primer": "bisnis-riil",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['hotel×1', 'emas×5', 'umrah×39']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "084-2012",
+  "judul": "Metode Pengakuan Keuntungan Tamwil bi al-Murabahah (Pembiayaan Murabah",
+  "tag_asli": [
+   "perbankan",
+   "dana-pensiun"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×2', 'lks\\\\b×11', 'lembaga keuangan syariah×4']",
+  "sekunder": [
+   "dana-pensiun"
+  ],
+  "sekunder_detail": {
+   "dana-pensiun": [
+    "anuitas×5"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "085-2012",
+  "judul": "Janji (Wa’d) dalam Transaksi Keuangan dan Bisnis Syariah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "086-2012",
+  "judul": "Hadiah dalam Penghimpunan Dana Lembaga Keuangan Syariah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×1', 'giro×5', 'tabungan×3', 'deposito×2', 'nasabah×5', 'lks\\\\b×14', 'lembaga keuangan syariah×5']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "087-2012",
+  "judul": "Metode Perataan Penghasilan (Income Smoothing) Dana Pihak Ketiga",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×15', 'lks\\\\b×14', 'lembaga keuangan syariah×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "088-2013",
+  "judul": "Pedoman Umum Penyelenggaraan Program Pensiun Berdasarkan Prinsip Syari",
+  "tag_asli": [
+   "perbankan",
+   "dana-pensiun"
+  ],
+  "primer": "dana-pensiun",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['dana pensiun×77', 'pensiun×138', 'manfaat pensiun×25']",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "bank×9",
+    "rekening×1"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "089-2013",
+  "judul": "Pembiayaan Ulang (Refinancing) Syariah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×22', 'lembaga keuangan syariah×16']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "090-2013",
+  "judul": "Pengalihan Pembiayaan Murabahah Antar Lembaga Keuangan Syariah (LKS)",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×1', 'saham×1', 'sukuk×1', 'bursa×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "091-2014",
+  "judul": "Pembiayaan Sindikasi (al-Tamwil al-Mashrifi al-Mujamma’)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×2', 'lembaga keuangan syariah×9', 'rekening×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "092-2014",
+  "judul": "Pembiayaan yang Disertai Rahn (al-Tamwil al-Mautsuq bi al-Rahn) –dinya",
+  "tag_asli": [
+   "pasar-modal",
+   "pegadaian"
+  ],
+  "primer": "pegadaian",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['rahn×19', 'gadai×1', 'marhun×14', 'murtahin×7', 'rahin×5']",
+  "sekunder": [
+   "pasar-modal"
+  ],
+  "sekunder_detail": {
+   "pasar-modal": [
+    "efek×1",
+    "sukuk×1"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "093-2014",
+  "judul": "Keperantaraan (Wasathah) dalam Bisnis Properti",
+  "tag_asli": [
+   "perbankan",
+   "bisnis-riil"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×9', 'lks\\\\b×17']",
+  "sekunder": [
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "094-2014",
+  "judul": "Repo Surat Berharga Syariah (SBS) Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci 0 di SEMUA tag asli (['pasar-modal']) -- dipilih tag pertama krn tak ada bukti pembeda, PERLU VERIFIKASI MANUAL",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "095-2014",
+  "judul": "Surat Berharga Syariah Negara (SBSN) Wakalah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['investasi×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "096-2015",
+  "judul": "Transaksi Lindung Nilai Syariah (Al-Tahawwuth Al-Islami / Islamic Hedg",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bursa×12']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "097-2015",
+  "judul": "Sertifikat Deposito Syariah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×3', 'deposito×6', 'lembaga keuangan syariah×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "098-2015",
+  "judul": "Pedoman Penyelenggaraan Jaminan Sosial Kesehatan Syariah",
+  "tag_asli": [
+   "penjaminan"
+  ],
+  "primer": "penjaminan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['kafalah×7']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "099-2015",
+  "judul": "Anuitas Syariah Untuk Program Pensiun",
+  "tag_asli": [
+   "dana-pensiun",
+   "penjaminan"
+  ],
+  "primer": "dana-pensiun",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['dana pensiun×5', 'anuitas×24', 'pensiun×10', 'manfaat pensiun×1']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "100-2015",
+  "judul": "Pedoman Transaksi Voucher Multi Manfaat Syariah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×3', 'tabungan×6', 'rekening×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "101-2016",
+  "judul": "Akad Al-Ijarah Al-Maushufah fi Al-Dzimmah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "102-2016",
+  "judul": "Akad Al-Ijarah Al-Maushufah fi Al-Dzimmah untuk Produk Pembiayaan Pemi",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "103-2016",
+  "judul": "Novasi Subjektif Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×4', 'lks\\\\b×19']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "104-2016",
+  "judul": "Subrogasi Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bursa×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "105-2016",
+  "judul": "Penjaminan Pengembalian Modal Pembiayaan Mudharabah, Musyarakah, dan W",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "primer": "penjaminan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['penjaminan×3', 'penjamin×3']",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "nasabah×1",
+    "lks\\b×1"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "106-2016",
+  "judul": "Wakaf Manfaat Asuransi dan Manfaat Investasi pada Asuransi Jiwa Syaria",
+  "tag_asli": [
+   "asuransi",
+   "filantropi"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×15', 'peserta×4', 'tabarru×1']",
+  "sekunder": [
+   "filantropi"
+  ],
+  "sekunder_detail": {
+   "filantropi": [
+    "wakaf×12"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "107-2016",
+  "judul": "Pedoman Penyelenggaraan Rumah Sakit Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "asuransi",
+   "bisnis-riil",
+   "filantropi"
+  ],
+  "primer": "filantropi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['wakaf×1', 'zakat×1', 'sedekah×1']",
+  "sekunder": [
+   "asuransi",
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "asuransi": [
+    "asuransi×3",
+    "reasuransi×1"
+   ],
+   "bisnis-riil": [
+    "rumah sakit×38",
+    "emas×14"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "108-2016",
+  "judul": "Pedoman Penyelenggaraan Pariwisata Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "bisnis-riil"
+  ],
+  "primer": "bisnis-riil",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['pariwisata×16', 'hotel×14', 'emas×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "109-2017",
+  "judul": "Pembiayaan Likuiditas Jangka Pendek Syariah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci 0 di SEMUA tag asli (['pasar-modal']) -- dipilih tag pertama krn tak ada bukti pembeda, PERLU VERIFIKASI MANUAL",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "110-2017",
+  "judul": "Akad Jual Beli",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "111-2017",
+  "judul": "Akad Jual Beli Murabahah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "112-2017",
+  "judul": "Akad Ijarah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Akad Ijarah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "113-2017",
+  "judul": "Akad Wakalah bi Al-Ujrah",
+  "tag_asli": [
+   "asuransi",
+   "pasar-modal",
+   "dana-pensiun",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Akad Wakalah bi Al-Ujrah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "asuransi",
+   "pasar-modal",
+   "dana-pensiun"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "114-2017",
+  "judul": "Akad Syirkah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "115-2017",
+  "judul": "Akad Mudharabah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "judul 'Akad Mudharabah' = nama akad generik -> fatwa akad dasar, override ke Buku I walau teks banyak sebut bank/LKS",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "116-2017",
+  "judul": "Uang Elektronik Syariah",
+  "tag_asli": [
+   "perbankan",
+   "fintech"
+  ],
+  "primer": "fintech",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['elektronik×36', 'digital×3']",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "bank×12"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "117-2018",
+  "judul": "Layanan Pembiayaan Berbasis Teknologi Informasi Berdasarkan Prinsip Sy",
+  "tag_asli": [
+   "pembiayaan",
+   "fintech"
+  ],
+  "primer": "fintech",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['teknologi informasi×17', 'platform×2', 'elektronik×19', 'digital×1']",
+  "sekunder": [
+   "pembiayaan"
+  ],
+  "sekunder_detail": {
+   "pembiayaan": [
+    "anjak piutang×3"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "118-2018",
+  "judul": "Pedoman Penjaminan Simpanan Nasabah Bank Syariah",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×38', 'giro×2', 'tabungan×2', 'deposito×4', 'nasabah×22', 'rekening×1']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×27",
+    "kafalah×2",
+    "penjamin×29",
+    "lembaga penjamin simpanan×1"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "119-2018",
+  "judul": "Pembiayaan Ultra Mikro Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×3', 'lembaga keuangan syariah×1']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "kafalah×3"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "120-2018",
+  "judul": "Sekuritisasi Berbentuk Efek Beragun Aset Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×9', 'investasi×1', 'wali amanat×1']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×3",
+    "kafalah×4",
+    "penjamin×3"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "121-2018",
+  "judul": "EBA-SP Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×8', 'wali amanat×7', 'kustodian×7']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×3",
+    "kafalah×3",
+    "penjamin×3"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "122-2018",
+  "judul": "Pengelolaan Dana BPIH dan BPIH Khusus Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "bisnis-riil"
+  ],
+  "primer": "bisnis-riil",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['haji×31']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "123-2018",
+  "judul": "Penggunaan Dana Yang Tidak Boleh Diakui Sebagai Pendapatan Bagi Lembag",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×7', 'lembaga keuangan syariah×3', 'rekening×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "124-2018",
+  "judul": "Penerapan Prinsip Syariah dalam Pelaksanaan Layanan Jasa Penyimpanan d",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×49', 'saham×1', 'obligasi×1', 'reksa dana×6', 'emiten×1', 'bursa×2', 'pasar modal×7', 'investasi×30', 'kustodian×7']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "125-2018",
+  "judul": "Kontrak Investasi Kolektif-Efek Beragun Aset (KIK EBA) Berdasarkan Pri",
+  "tag_asli": [
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×11', 'pasar modal×2', 'investasi×21', 'kustodian×6']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×3",
+    "kafalah×2",
+    "penjamin×8"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "126-2019",
+  "judul": "Akad Wakalah bi al-Istitsmar",
+  "tag_asli": [
+   "pasar-modal",
+   "umum"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×2', 'reksa dana×1', 'bursa×1', 'pasar modal×4', 'investasi×26']",
+  "sekunder": [
+   "umum"
+  ],
+  "sekunder_detail": {
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "127-2019",
+  "judul": "Sukuk Wakalah bi al-Istitsmar",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×1', 'sukuk×46', 'pasar modal×2', 'investasi×8']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "128-2019",
+  "judul": "Penyelenggaraan Usaha Pialang Asuransi dan Usaha Pialang Reasuransi Be",
+  "tag_asli": [
+   "asuransi",
+   "penjaminan"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×68', 'reasuransi×29', 'polis×6', 'peserta×6', 'pemegang polis×6']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×6",
+    "penjamin×6"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "129-2019",
+  "judul": "Biaya Riil sebagai Ta’widh Akibat Wanprestasi (at-Takalif al-Fi’liyyah",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×2', 'nasabah×1', 'lks\\\\b×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "130-2019",
+  "judul": "Pedoman bagi Lembaga Penjamin Simpanan dalam Pelaksanaan Penanganan at",
+  "tag_asli": [
+   "perbankan",
+   "penjaminan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×86', 'giro×1', 'tabungan×1', 'deposito×2', 'nasabah×10']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjamin×4",
+    "lembaga penjamin simpanan×4"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "131-2019",
+  "judul": "Sukuk Wakaf",
+  "tag_asli": [
+   "pasar-modal",
+   "filantropi"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×1', 'sukuk×49', 'obligasi×2', 'emiten×1', 'investasi×3']",
+  "sekunder": [
+   "filantropi"
+  ],
+  "sekunder_detail": {
+   "filantropi": [
+    "wakaf×35"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "132-2019",
+  "judul": "Perjumpaan Piutang (Muqashshah) Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "133-2019",
+  "judul": "Al-Musyarakah Al-Muntahiyah Bi al-Tamlik",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×1', 'lks\\\\b×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "134-2020",
+  "judul": "Biaya RiiI Sebagai Akibat Penjadwalan Kembali Tagihan",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×1', 'nasabah×3', 'lks\\\\b×3', 'lembaga keuangan syariah×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "135-2020",
+  "judul": "Saham",
+  "tag_asli": [
+   "pasar-modal",
+   "filantropi"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×4', 'saham×85', 'emiten×2', 'bursa×2', 'investasi×1']",
+  "sekunder": [
+   "filantropi"
+  ],
+  "sekunder_detail": {
+   "filantropi": [
+    "wakaf×2",
+    "zakat×2",
+    "infak×2"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "136-2020",
+  "judul": "Konversi, Pengubahan, dan Pengalihan Aset-Liabilitas Bank Konvensional",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×51', 'giro×4', 'tabungan×4', 'deposito×3', 'nasabah×10']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "137-2020",
+  "judul": "Sukuk",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×1', 'sukuk×44', 'obligasi×2', 'investasi×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "138-2020",
+  "judul": "Penerapan Prinsip Syariah dalam Mekanisme Kliring, dan Penjaminan Peny",
+  "tag_asli": [
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×48', 'saham×5', 'obligasi×1', 'bursa×32', 'pasar modal×1', 'investasi×2']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×24",
+    "penjamin×24"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "139-2021",
+  "judul": "Pemasaran Produk Asuransi Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "asuransi",
+   "bisnis-riil"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×57', 'polis×15', 'peserta×13', 'pemegang polis×4', 'tabarru×1']",
+  "sekunder": [
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": [
+    "emas×41"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "140-2021",
+  "judul": "Penawaran Efek Syariah Melalui Layanan Urun Dana Berbasis Teknologi In",
+  "tag_asli": [
+   "pasar-modal",
+   "fintech",
+   "filantropi"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×42', 'saham×22', 'sukuk×17', 'investasi×6']",
+  "sekunder": [
+   "fintech",
+   "filantropi"
+  ],
+  "sekunder_detail": {
+   "fintech": [
+    "teknologi informasi×5",
+    "urun dana×36",
+    "platform×4",
+    "digital×1"
+   ],
+   "filantropi": [
+    "wakaf×2",
+    "zakat×2",
+    "infak×2",
+    "sedekah×2"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "141-2021",
+  "judul": "Pedoman Pendirian dan Operasional Koperasi Syariah",
+  "tag_asli": [
+   "perbankan",
+   "pegadaian",
+   "fintech",
+   "penjaminan",
+   "bisnis-riil",
+   "filantropi"
+  ],
+  "primer": "bisnis-riil",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['pariwisata×1', 'emas×2', 'koperasi×82']",
+  "sekunder": [
+   "perbankan",
+   "pegadaian",
+   "fintech",
+   "penjaminan",
+   "filantropi"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "giro×1",
+    "tabungan×3",
+    "nasabah×3"
+   ],
+   "pegadaian": [
+    "rahn×4",
+    "murtahin×1"
+   ],
+   "fintech": [
+    "teknologi informasi×1",
+    "elektronik×3"
+   ],
+   "penjaminan": [
+    "kafalah×6"
+   ],
+   "filantropi": [
+    "wakaf×5",
+    "zakat×2"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "142-2021",
+  "judul": "Pendapatan Lembaga Keuangan Syariah Selama Masa Konstruksi",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×4', 'lks\\\\b×8', 'lembaga keuangan syariah×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "143-2021",
+  "judul": "Pembiayaan Personal (At-Tamwil Asy-Syakhshi/Personal Financing)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×12', 'lks\\\\b×9', 'lembaga keuangan syariah×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "144-2021",
+  "judul": "Marketplace Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "perbankan",
+   "fintech",
+   "bisnis-riil"
+  ],
+  "primer": "fintech",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['teknologi informasi×1', 'platform×14', 'elektronik×20']",
+  "sekunder": [
+   "perbankan",
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "bank×2",
+    "giro×1",
+    "rekening×1"
+   ],
+   "bisnis-riil": [
+    "emas×2"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "145-2021",
+  "judul": "Dropship Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "perbankan",
+   "fintech"
+  ],
+  "primer": "fintech",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['teknologi informasi×3', 'platform×6', 'elektronik×13']",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "bank×2",
+    "giro×1",
+    "rekening×1"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "146-2021",
+  "judul": "Online Shop Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "fintech"
+  ],
+  "primer": "fintech",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['teknologi informasi×1', 'platform×8', 'elektronik×9']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "147-2021",
+  "judul": "Penyelenggaraan Jaminan Sosial Ketenagakerjaan Berdasarkan Prinsip Sya",
+  "tag_asli": [
+   "dana-pensiun",
+   "bisnis-riil"
+  ],
+  "primer": "bisnis-riil",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['rumah sakit×3', 'emas×7']",
+  "sekunder": [
+   "dana-pensiun"
+  ],
+  "sekunder_detail": {
+   "dana-pensiun": [
+    "pensiun×4"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "148-2022",
+  "judul": "Reasuransi Syariah",
+  "tag_asli": [
+   "asuransi"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×88', 'reasuransi×47', 'polis×3', 'peserta×16', 'pemegang polis×2', 'underwriting×5', 'tabarru×10']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "149-2022",
+  "judul": "Produk Asuransi Jabatan dan Pemutusan Hubungan Kerja (PHK) karena Peru",
+  "tag_asli": [
+   "asuransi"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×36', 'polis×2', 'peserta×26', 'pemegang polis×2', 'tabarru×4']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "150-2022",
+  "judul": "Produk Asuransi Kesehatan Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "asuransi",
+   "penjaminan"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×21', 'polis×4', 'peserta×19', 'pemegang polis×3', 'tabarru×5']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×1",
+    "kafalah×2",
+    "penjamin×2"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "151-2022",
+  "judul": "Akad Samsarah",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "152-2022",
+  "judul": "Penghimpunan Dana dengan Akad Wakalah bi al-Istitsmar",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×1', 'lks\\\\b×3', 'lembaga keuangan syariah×2']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "153-2022",
+  "judul": "Pelunasan Utang Pembiayaan Murabahah Sebelum Jatuh Tempo",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×7', 'lks\\\\b×6', 'lembaga keuangan syariah×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "154-2023",
+  "judul": "Exchange Traded Fund (ETF) Syariah",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×34', 'reksa dana×4', 'bursa×13', 'pasar modal×3', 'investasi×18', 'kustodian×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "155-2023",
+  "judul": "Produk Asuransi Jiwa Dwiguna Murni (Pure Endowment) Syariah",
+  "tag_asli": [
+   "asuransi"
+  ],
+  "primer": "asuransi",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['asuransi×30', 'reasuransi×2', 'polis×3', 'peserta×26', 'underwriting×2', 'tabarru×1']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "156-2023",
+  "judul": "Penerapan Prinsip Syariah dalam Kegiatan Penyediaan Infrastruktur mela",
+  "tag_asli": [
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "penjaminan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['penjaminan×6', 'kafalah×4', 'penjamin×11']",
+  "sekunder": [
+   "pasar-modal"
+  ],
+  "sekunder_detail": {
+   "pasar-modal": [
+    "saham×5"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "157-2024",
+  "judul": "Penerapan Prinsip Syariah dalam Pelindungan Aset Investor Pasar Modal",
+  "tag_asli": [
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×22', 'bursa×4', 'pasar modal×16', 'investasi×7', 'kustodian×12']",
+  "sekunder": [
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "penjaminan": [
+    "penjaminan×6",
+    "kafalah×4",
+    "penjamin×9"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "158-2024",
+  "judul": "Akad I’arah",
+  "tag_asli": [
+   "perbankan",
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [
+   "perbankan"
+  ],
+  "sekunder_detail": {
+   "perbankan": []
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "159-2024",
+  "judul": "Jual Beli al-Mal al-Musytarak dan al-Mal al-Musya’",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "160-2024",
+  "judul": "Ijarah al-Mal al-Musytarak dan al-Mal al-Musya’",
+  "tag_asli": [
+   "umum"
+  ],
+  "primer": "umum",
+  "alasan_primer": "skor kata kunci 0 di semua tag asli, 'umum' ada di tag asli -> dipakai sbg default akad dasar",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "161-2025",
+  "judul": "Syirkah Milk Mutanaqishah (Syirkah al-Milk al-Mutanaqishah)",
+  "tag_asli": [
+   "perbankan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×3', 'lks\\\\b×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "162-2025",
+  "judul": "Tanggung Renteng Berdasarkan Prinsip Syariah dalam Pembiayaan Ultra Mi",
+  "tag_asli": [
+   "perbankan",
+   "fintech",
+   "penjaminan"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['nasabah×7', 'lks\\\\b×26', 'lembaga keuangan syariah×1']",
+  "sekunder": [
+   "fintech",
+   "penjaminan"
+  ],
+  "sekunder_detail": {
+   "fintech": [
+    "elektronik×3"
+   ],
+   "penjaminan": [
+    "penjaminan×6",
+    "kafalah×8",
+    "penjamin×13"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "163-2025",
+  "judul": "Exchange Traded Fund (ETF) Syariah Emas",
+  "tag_asli": [
+   "pasar-modal",
+   "bisnis-riil"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×25', 'reksa dana×2', 'bursa×12', 'pasar modal×3', 'investasi×17', 'kustodian×4']",
+  "sekunder": [
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": [
+    "emas×69"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "164-2025",
+  "judul": "Penyelenggaraan Manfaat Pensiun Berkala Berdasarkan Prinsip Syariah da",
+  "tag_asli": [
+   "dana-pensiun"
+  ],
+  "primer": "dana-pensiun",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['pensiun×18', 'manfaat pensiun×14']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "165-2025",
+  "judul": "Pedoman Penyelenggaraan Program Restrukturisasi Perbankan (PRP) Syaria",
+  "tag_asli": [
+   "perbankan",
+   "pasar-modal",
+   "penjaminan"
+  ],
+  "primer": "penjaminan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['penjaminan×3', 'penjamin×6', 'lembaga penjamin simpanan×3']",
+  "sekunder": [
+   "perbankan",
+   "pasar-modal"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "bank×65",
+    "nasabah×2"
+   ],
+   "pasar-modal": [
+    "saham×3",
+    "sukuk×3"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "166-2026",
+  "judul": "Kegiatan Usaha Bulion Berdasarkan Prinsip Syariah",
+  "tag_asli": [
+   "perbankan",
+   "bisnis-riil"
+  ],
+  "primer": "perbankan",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['bank×1', 'nasabah×16']",
+  "sekunder": [
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "bisnis-riil": [
+    "emas×68"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": false
+ },
+ {
+  "fatwa_id": "167-2026",
+  "judul": "Akad Rahn dan Produk Rahn",
+  "tag_asli": [
+   "asuransi",
+   "pasar-modal",
+   "pegadaian",
+   "fintech",
+   "bisnis-riil",
+   "umum"
+  ],
+  "primer": "pegadaian",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['rahn×31', 'marhun×43', 'murtahin×33', 'rahin×30']",
+  "sekunder": [
+   "asuransi",
+   "pasar-modal",
+   "fintech",
+   "bisnis-riil",
+   "umum"
+  ],
+  "sekunder_detail": {
+   "asuransi": [
+    "asuransi×3"
+   ],
+   "pasar-modal": [
+    "efek×1",
+    "saham×1",
+    "sukuk×1"
+   ],
+   "fintech": [
+    "elektronik×2",
+    "digital×1"
+   ],
+   "bisnis-riil": [
+    "emas×26"
+   ],
+   "umum": []
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "168-2026",
+  "judul": "Jual Beli Emas Fisik Secara Digital",
+  "tag_asli": [
+   "perbankan",
+   "fintech",
+   "bisnis-riil"
+  ],
+  "primer": "fintech",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['platform×2', 'elektronik×5', 'digital×19']",
+  "sekunder": [
+   "perbankan",
+   "bisnis-riil"
+  ],
+  "sekunder_detail": {
+   "perbankan": [
+    "bank×1",
+    "nasabah×23",
+    "rekening×1"
+   ],
+   "bisnis-riil": [
+    "emas×47"
+   ]
+  },
+  "berbeda_dari_tag_asli_pertama": true
+ },
+ {
+  "fatwa_id": "169-2026",
+  "judul": "Efek Beragun Aset Syariah Berbentuk Surat Partisipasi dengan Mekanisme",
+  "tag_asli": [
+   "pasar-modal"
+  ],
+  "primer": "pasar-modal",
+  "alasan_primer": "skor kata kunci tertinggi di antara tag asli: ['efek×6', 'investasi×1', 'wali amanat×3', 'kustodian×3']",
+  "sekunder": [],
+  "sekunder_detail": {},
+  "berbeda_dari_tag_asli_pertama": false
+ }
+]

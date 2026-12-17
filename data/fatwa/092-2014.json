@@ -1,0 +1,224 @@
+{
+  "lembaga": "DSN",
+  "id": "092-2014",
+  "nomor": "92/DSN-MUI/IV/2014",
+  "tema": null,
+  "judul": "Pembiayaan yang Disertai Rahn (al-Tamwil al-Mautsuq bi al-Rahn) –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 167/DSN-MUI/IX/2026 tentang Akad Rahn dan Produk Rahn–",
+  "tanggal_masehi": "2014-04-02",
+  "tanggal_hijriah": "24 Jumadil Tsani 1435 H",
+  "industri": [
+    "pasar-modal",
+    "pegadaian"
+  ],
+  "akad": [
+    "ijarah",
+    "qardh",
+    "rahn"
+  ],
+  "status": "dicabut",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": [
+      "167-2026"
+    ]
+  },
+  "menimbang": [
+    "bahwa fatwa-fatwa DSN-MUI terkait rahn dipandang belum mengakomodasi pengembangan usaha berbasis rahn;",
+    "bahwa Lembaga Keuangan Syariah memerlukan fatwa terkait pengembangan usaha berbasis rahn;",
+    "bahwa atas dasar pertimbangan huruf a dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang pembiayaan yang disertai rahn (al-tamwil al-mautsuq bi al-rahn) untuk dijadikan pedoman;"
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Baqarah [2]: 283:",
+      "arab": "وَإِن كُنتُمْ عَلَىٰ سَفَرٍۢ وَلَمْ تَجِدُوا۟ كَاتِبًۭا فَرِهَٰنٌۭ مَّقْبُوضَةٌۭ ۖ …",
+      "terjemah": "\"Dan apabila kalian dalam perjalanan sedang kalian tidak memperoleh seorang juru tulis maka hendaklah ada barang tanggungan yang dipegang ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ …",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS al-Isra` [17] : 34:",
+      "arab": "... وَأَوْفُوا۟ بِٱلْعَهْدِ ۖ إِنَّ ٱلْعَهْدَ كَانَ مَسْـُٔولًۭا",
+      "terjemah": "\"… Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari dan Muslim dari 'Aisyah RA, ia berkata:",
+      "arab": "أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ اِشْتَرَى طَعَامًا مِنْ يَهُوْدِيٍّ إِلَى أَجَلٍ وَرَهَنَهُ دِرْعًا مِنْ حَدِيْدٍ .",
+      "terjemah": "\"Sesungguhnya Rasulullah SAW pernah membeli makanan dengan berutang dari seorang Yahudi, dan Nabi menggadaikan sebuah baju besi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Syafi'i, al-Daraquthni dan Ibnu Majah dari Abu Hurairah, Nabi SAW bersabda:",
+      "arab": "لاَ يَغْلَقُ الرَّهْنُ مِنْ صَاحِبِهِ الَّذِيْ رَهَنَهُ، لَهُ غُنْمُهُ وَعَلَيْهِ غُرْمُهُ .",
+      "terjemah": "\"Tidak terlepas kepemilikan barang gadai dari pemilik yang menggadaikannya. Ia memperoleh manfaat dan menanggung risikonya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Jama'ah, kecuali Muslim dan al-Nasa`i, Nabi SAW bersabda:",
+      "arab": "الظَّهْرُ يُرْكَبُ بِنَفَقَتِهِ إِذَا كَانَ مَرْهُوْنًا، وَلَبَنُ الدَّرِّ يُشْرَبُ بِنَفَقَتِهِ إِذَا كَانَ مَرْهُوْنًا، وَعَلَى الَّذِيْ يَرْكَبُ وَيَشْرَبُ النَّفَقَة .",
+      "terjemah": "\"Tunggangan (kendaraan) yang digadaikan boleh dinaiki dengan menanggung biayanya dan binatang ternak yang digadaikan dapat diperah susunya dengan menanggung biayanya. Orang yang menggunakan kendaraan dan memerah susu tersebut wajib menanggung biaya perawatan dan pemeliharaan.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma': Para ulama sepakat membolehkan akad Rahn (al-Zuhaili, al-Fiqh al-Islami wa Adillatuh, 1985, V: 181).",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Ulama tentang Rahn, antara lain:\na. Pendapat Ibnu Qudamah: وَأَمَّا الإِجْمَاعُ فَأَجْمَعَ اْلمُسْلِمُوْنَ عَلىَ جَوَازِ الرَّهْنِ فِي اْلجُمْلَةِ (المغني لابن قدامة، ج 4 ، ص 367) \"Mengenai dalil ijma' umat Islam sepakat (ijma') bahwa secara garis besar akad rahn (gadai/penjaminan utang) diperbolehkan.\"\nb. Pendapat al-Khathib al-Syirbini: لِلرَّاهِنِ كُلُّ انْتِفَاعٍ بِالرَّهْنِ لاَ يَتَرَتَّبُ عَلَيْهِ نَقْصُ اْلمَرْهُوْنِ (مغني المحتاج للشِّرْبِينيّ ، ج 2 ص 131) \"Pemberi gadai boleh memanfaatkan barang gadai secara penuh dengan syarat tidak mengakibatkan berkurangnya (nilai) barang gadai tersebut.\"\nc. Pendapat mayoritas ulama: وَالْجُمْهُوْرُ عَلَى أَنْ لَيْسَ لِلْمُرْتَهِنِ أَنْ يَنْتَفِعَ بِشَيٍءِ مِنَ الرَّهْنِ (بداية المجتهد ونهاية المقتصد لابن رشد الحفيد، ج 2 ص 223) \"Mayoritas ulama (selain Ahmad, pen) berpendapat bahwa penerima gadai tidak boleh memanfaatkan barang gadai sama sekali.\"",
+    "Ketentuan al-Ma'ayir al-Syar'iyyah No: 39 (2-3-3): لاَ يَجُوْزُ اشْتِرَاطُ الرَّهْنِ فِيْ عُقُوْدِ الأَمَانَةِ كَالْوَكَالَةِ وَالْإِيْدَاعِ وَالْمُشَارَكَةِ وَالْمُضَارَبَةِ وَالْعَيْنِ لَدَي الْمُسْتَأْجِرِ. فَإِنْ كَانَ لِلْإِسْتِيْفَاءِ مِنْهُ فِيْ حَالَاتِ التَّعَدِّي أَوِ التَّقْصِيْرِ أَوْ الْمُخَالَفَةِ لِلشُّرُوْطِ جَازَ . \"Tidak boleh mensyaratkan adanya jaminan dalam bentuk barang (akad al-rahn) terhadap akad yang bersifat amanat, antara lain akad wakalah, akad wadi'ah, akad musyarakah, akad mudharabah, dan obyek ijarah di tangan musta`jir. Apabila rahn dimaksudkan untuk dijadikan sumber pembayaran (hak Pemberi Amanah) ketika Pemegang Amanah melampaui batas, lalai dan/atau menyalahi syarat-syarat, maka akad rahn diperbolehkan.\"",
+    "Fatwa-fatwa DSN-MUI:\na. Fatwa DSN-MUI Nomor: 25/DSN-MUI/III/2002 tentang Rahn;\nb. Fatwa DSN-MUI Nomor: 68/DSN-MUI/III/2008 tentang Rahn Tasjily;\nc. Fatwa DSN-MUI Nomor: 43/DSN-MUI/VIII/2004 tentang Ganti Rugi (Ta'widh);",
+    "Surat dari Pegadaian Syariah Nomor: 240/S-001202/2013 tentang Fatwa Rahn untuk Pengembangan Produk Pegadaian Syariah tertanggal 10 Oktober 2013;",
+    "Hasil pembahasan Focus Group Discussion (FGD) antara Tim Pegadaian Syariah dan Dewan Syariah Nasional - Majelis Ulama Indonesia (DSN-MUI) di Hotel Acacia Jakarta tanggal 07-08 Pebruari 2014;",
+    "Pendapat Peserta Rapat Pleno Dewan Syariah Nasional - Majelis Ulama Indonesia pada hari Rabu, tanggal 02 April 2014."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Akad Rahn adalah sebagaimana dalam fatwa DSN-MUI Nomor: 25/DSN-MUI/III/2002 tentang Rahn; fatwa DSN-MUI Nomor: 26/DSN-MUI/III/2002 tentang Rahn Emas; dan fatwa DSN-MUI Nomor: 68/DSN-MUI/III/2008 tentang Rahn Tasjily;",
+        "Akad Jual-beli (al-bai') adalah sebagaimana dalam fatwa DSN-MUI Nomor: 04/DSN-MUI/IV/2000 tentang Murabahah; fatwa DSN-MUI Nomor: 05/DSN-MUI/IV/2000 tentang Jual-Beli Salam; dan fatwa DSN-MUI Nomor: 06/DSN-MUI/IV/2000 tentang Jual-Beli Istishna';",
+        "Akad Qardh adalah sebagaimana dalam fatwa DSN-MUI Nomor: 19/DSN-MUI/IV/2001 tentang al-Qardh;",
+        "Akad Ijarah adalah sebagaimana dalam fatwa DSN-MUI Nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah;",
+        "Akad Musyarakah adalah sebagaimana dalam fatwa DSN-MUI Nomor: 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah;",
+        "Akad Mudharabah adalah sebagaimana dalam fatwa DSN-MUI Nomor: 07/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah (Qiradh);",
+        "Ta'widh adalah sebagaimana dalam fatwa DSN-MUI Nomor: 43/DSN-MUI/VIII/2004 tentang Ganti Rugi (Ta'widh);",
+        "Akad amanah adalah akad-akad yang tidak melahirkan kewajiban untuk bertanggungjawab terhadap harta pihak lain ketika harta tersebut rusak, hilang, atau berkurang (kualitas dan kuantitasnya);"
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Hukum Semua bentuk pembiayaan/penyaluran dana Lembaga Keuangan Syariah (LKS) boleh dijamin dengan agunan (Rahn) sesuai ketentuan dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan terkait Barang Jaminan (Marhun)",
+      "pengantar": null,
+      "butir": [
+        "Barang jaminan(marhun) harus berupa harta (mal) berharga baik benda bergerak maupun tidak bergerak yang boleh dan dapat diperjual-belikan, termasuk aset keuangan berupa sukuk, efek syariah atau surat berharga syariah lainnya;",
+        "Dalam hal barang jaminan (marhun) merupakan musya' (bagian dari kepemilikan bersama/part of undivided ownership), maka musya' yang digadaikan harus sesuai dengan porsi kepemilikannya;",
+        "Barang jaminan(marhun) boleh diasuransikan sesuai peraturan perundang-undangan yang berlaku dan/atau kesepakatan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Utang (Marhun bih/Dain)",
+      "pengantar": null,
+      "butir": [
+        "Utang boleh dalam bentuk uang dan/atau barang;",
+        "Utang harus bersifat mengikat (lazim), yang tidak mungkin hapus kecuali setelah dibayar atau dibebaskan (fatwa DSN-MUI Nomor: 11/DSN-MUI/IV/2000 tentang Kafalah (Ketentuan Kedua, 4.c)",
+        "Utang harus jelas jumlah (kuantitas) dan/atau kualitasnya serta jangka waktunya;",
+        "Utang tidak boleh bertambah karena perpanjangan jangka waktu pembayaran;",
+        "Apabila jangka waktu pembayaran utang/pengembalian modal diperpanjang, Lembaga Keuangan Syariah boleh:\na. mengenakan ta'widh dan ta'zir dalam hal Rahin melanggar perjanjian atau terlambat menunaikan kewajibannya;\nb. mengenakan pembebanan biaya riildalam hal jangka waktu pembayaran utang diperpanjang."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Akad",
+      "pengantar": null,
+      "butir": [
+        "Pada prinsipnya, akad rahn dibolehkan hanya atas utang-piutang (al-dain) yang antara lain timbul karena akad qardh, jual-beli (al-bai') yang tidak tunai, atau akad sewa-menyewa (ijarah) yang pembayaran ujrahnya tidak tunai;",
+        "Pada prinsipnya dalam akad amanah tidak dibolehkan adanya barang jaminan (marhun); namun agar pemegang amanah tidak melakukan penyimpangan perilaku (moral hazard), Lembaga Keuangan Syariah boleh meminta barang jaminan (marhun) dari pemegang amanah (al-Amin, antara lain syarik, mudharib, dan musta`jir) atau pihak ketiga.",
+        "Barang jaminan (marhun) dalam akad amanah hanya dapat dieksekusi apabila pemegang amanah (al-Amin, antara lain syarik, mudharib, dan musta`jir) melakukan perbuatan moral hazard, yaitu:\na. Ta`addi (Ifrath), yaitu melakukan sesuatu yang tidak boleh/tidak semestinya dilakukan;\nb. Taqshir (tafrith), yaitu tidak melakukan sesuatu yang boleh/semestinya dilakukan; atau\nc. Mukhalafat al-syuruth, yaitu melanggar ketentuan-ketentuan (yang tidak bertentangan dengan syariah) yang disepakati pihak-pihak yang berakad;"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan terkait Pendapatan Murtahin",
+      "pengantar": null,
+      "butir": [
+        "Dalam hal rahn (dain/marhun bih) terjadi karena akad jual-beli (al-bai’) yang pembayarannya tidak tunai, maka pendapatan Murtahin hanya berasal dari keuntungan (al-ribh) jual-beli;",
+        "Dalam hal rahn (dain/marhun bih) terjadi karena akad sewa-menyewa (ijarah) yang pembayaran ujrahnya tidak tunai, maka pendapatan Murtahin hanya berasal dari ujrah;",
+        "Dalam hal rahn (dain/marhun bih) terjadi karena peminjaman uang (akad qardh), maka pendapatan Murtahin hanya berasal dari mu’nah (jasa pemeliharaan/penjagaan) atas marhun yang besarnya harus ditetapkan pada saat akad sebagaimana ujrah dalam akad ijarah;",
+        "Dalam hal rahn dilakukan pada akad amanah, maka pendapatan/penghasilan Murtahin (Syarik/Shahibul Mal) hanya berasal dari bagi hasil atas usaha yang dilakukan oleh Pemegang Amanah (Syarik-Pengelola/Mudharib)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan terkait Penyelesaian Akad Rahn",
+      "pengantar": null,
+      "butir": [
+        "Akad Rahn berakhir apabila Rahin melunasi utangnya atau menyelesaikan kewajibannya dan Murtahin mengembalikan Marhun kepada Rahin;",
+        "Dalam hal Rahin tidak melunasi utangnya atau tidak menyelesaikan kewajibannya pada waktu yang telah disepakati, maka Murtahin wajib mengingatkan/memberitahukan tentang kewajibannya;",
+        "Setelah dilakukan pemberitahuan/peringatan, dengan memperhatikan asas keadilan dan kemanfaatan pihak-pihak, Murtahinboleh melakukan hal-hal berikut:\na. Menjual paksa barang jaminan (marhun) sebagaimana diatur dalam substansi fatwa DSN-MUI Nomor: 25/DSN-MUI/III/2002 tentang Rahn (ketentuan ketiga angka 5); atau\nb. Meminta Rahin agar menyerahkan marhun untuk melunasi utangnya sesuai kesepakatan dalam akad, di mana penentuan harganya mengacu/berpatokan pada harga pasar yang berlaku pada saat itu. Dalam hal terdapat selisih antara harga (tsaman) jual marhun dengan utang (dain) atau modal (ra’sul mal), berlaku substansi fatwa DSN-MUI Nomor: 25/DSN-MUI/III/2002 tentang Rahn (ketentuan ketiga angka 5)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesembilan",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1oF996ZlTkJraMeoLDuxRo8zBvQC0wOMF/view?usp=sharing",
+    "sha256": "6eb7c0ab43a4255e3baf6bccfc056642ece029f6f765065513ed8b22d3236c79",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pembiayaan-yang-disertai-rahn-al-tamwil-al-mautsuq-bi-al-rahn"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 29,
+      "butir_sesudah": 29,
+      "sub_butir_terpisah": 7,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

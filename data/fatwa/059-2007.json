@@ -1,0 +1,162 @@
+{
+  "lembaga": "DSN",
+  "id": "059-2007",
+  "nomor": "59/DSN-MUI/V/2007",
+  "tema": null,
+  "judul": "Obligasi Syariah Mudharabah Konversi",
+  "tanggal_masehi": "2007-05-30",
+  "tanggal_hijriah": "13 Jumadil Awal 1428 H",
+  "industri": [
+    "pasar-modal"
+  ],
+  "akad": [
+    "mudharabah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa obligasi syariah adalah salah satu instrumen investasi pada pasar modal syariah;",
+    "bahwa obligasi syariah dimungkinkan untuk dikonversi ke saham syariah yang diperjanjikan di depan pada saat penerbitan obligasi syariah;",
+    "bahwa agar obligasi yang kemudian dikonversi ke saham dapat diterbitkan sesuai dengan prinsip syariah, DSN-MUI memandang perlu menetapkan fatwa mengenai hal tersebut untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman, penuhilah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 282:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُواْ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَى أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ وَلْيَكْتُبْ بَّيْنَكُمْ كَاتِبٌ بِالْعَدْلِ وَلاَ يَأْبَ كَاتِبٌ أَنْ يَكْتُبَ كَمَا عَلَّمَهُ اللّهُ فَلْيَكْتُبْ وَلْيُمْلِلِ الَّذِيْ عَلَيْهِ الْحَقُّ وَلْيَتَّقِ اللّهَ رَبَّهُ وَلاَ يَبْخَسْ مِنْهُ شَيْئًا ...",
+      "terjemah": "\"Hai orang yang beriman, apabila kamu bermu'amalah tidak secara tunai untuk waktu yang ditentukan, hendaklah kamu menuliskannya. Dan hendaklah seorang penulis di antara kamu menuliskannya dengan benar. Dan janganlah penulis enggan menuliskannya sebagaimana Allah mengajarkannya, maka hendaklah ia menulis, dan hendaklah orang yang berutang itu mengimlakkan (apa yang akan ditulis itu), dan hendaklah ia bertakwa kepada Allah Tuhannya, dan janganlah ia mengurangi sedikitpun daripada hutangnya …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Muslim dari Abu Hurairah, Ibnu Majah dari Abu al-Hamra', dan Ahmad dari Ibnu Umar dan Abu Burdah bin Niyar; Nabi SAW bersabda:",
+      "arab": "مَنْ غَشَّنَا فَلَيْسَ مِنَّا.",
+      "terjemah": "\"Barang siapa menipu kami, maka ia tidak termasuk golongan kami.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Thabrani dan al-Baihaqi dari Ibn Abbas RA:",
+      "arab": "كَانَ الْعَبَّاسُ بْنُ عَبْدِ الْمُطَّلِبِ إِذَا دَفَعَ مَالاً مُضَارَبَةً اِشْتَرَطَ عَلَى صَاحِبِهِ أَنْ لاَ يَسْلُكَ بِهِ بَحْرًا وَلاَ يَنْزِلَ بِهِ وَادِيًا وَلاَ يَشْتَرِيَ بِهِ ذَاتَ كَبِدٍ رَطْبَةٍ، فَإِنْ فَعَلَ فَهُوَ ضَامِنٌ. فَرَفَعَ شَرْطَهُ إِلَى رَسُوْلِ اللهِ صلى الله عليه وسلم فَأَجَازَهُ.",
+      "terjemah": "Abbas bin Abdul Mutthalib jika menyerahkan harta sebagai Mudharabah ia mensyaratkan kepada mudharib-nya agar tidak mengarungi lautan dan tidak menuruni lembah, serta tidak membeli hewan ternak. Jika persyaratan itu dilanggar, ia (mudharib) harus menanggung risikonya. Kemudian Abbas melaporkan persyaratan tersebut kepada Rasulullah, maka beliau membolehkannya."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Ibnu Majah dari Shuhaib, Nabi SAW bersabda:",
+      "arab": "ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ : اَلْبَيْعُ اِلَى أَجَلٍ، وَالْمُقَارَضَةُ، وَإِخْلاَطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ.",
+      "terjemah": "Nabi bersabda: Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum halus dengan gandum kasar (jewawut) untuk keperluan rumah tangga, bukan untuk dijual."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Tirmidzi dan Ibnu Majah dari 'Amr bin 'Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau yang menghalalkan yang haram."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Ibnu Majah dari 'Ubadah bin al-Shamit, Ahmad dari Ibn 'Abbas, Malik dari 'Amr bin Yahya al-Mazini, al-Daraquthni, dan yang lain, dari Abu Sa'id al-Khudri, Nabi SAW bersabda:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ.",
+      "terjemah": "\"Tidak boleh membahayakan/merugikan (orang lain) dan tidak boleh membalas bahaya dengan bahaya.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma’ para ulama tentang kebolehan menggunakan prinsip Mudharabah dalam investasi sebagaimana dijelaskan oleh Ibnu Qudamah dalam al-Mughni (V/135) dengan mengutip keterangan Ibnul Mundzir dalam Al-Ijma’, Al-Kasani dalam Bada-i’ Al-Shanai’, Al-Shan’ani dalam Subulus Salam (III/103), Al-Zarqani dalam Syarhu Al-Muwattha’ (IV/319) dan Wahbah Al-Zuhaily dalam Al-Fiqh al-Islamy Wa Adillatuhu (IV/838).",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ مَا لَمْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, segala bentuk mu'amalah boleh dilakukan sepanjang tidak ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الْحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ",
+      "terjemah": "\"Keperluan dapat menduduki posisi darurat.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "",
+      "arab": "الثَّابِتُ بِالْعُرْفِ كَالثَّابِتِ بِالشَّرْعِ",
+      "terjemah": "\"Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syari'at).\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama tentang bolehnya mem-fasakh akad Mudharabah, karena berpandangan bahwa akad Mudharabah adalah ghairu lazim, di antaranya : Al-Khatib al-Syarbini dalam Mughni al-Muhtaj, Juz II hal 319; Ibnu Qudamah dalam al-Mughni, V hal 179; Al-Kasani dalam Bada-i’ Al-Sana-i’, Juz VIII h. 3655;",
+    "Pendapat ulama tentang bolehnya pembagian pendapatan Mudharabah sebelum jatuh tempo selama disepakati dalam akad. Lihat: Ibnu Qudamah, al-Mughni, Juz V/57;",
+    "Pendapat para ulama tentang kewajiban Mudharib untuk menjamin pengembalian dana Mudharabah dalam hal terjadi ta’addi (melampaui batas), taqshir (lalai), atau mukhalafah al-syuruth (pelanggaran syarat akad). Lihat: Wahbah Al-Zuhaily dalam Al-Fiqh Al-Islamy Wa Adillatuhu (V/3944) dan Muhammad Abdul Mun’im Abu Zaid dalam Nahwa Tathwir Nidzam Al-Mudharabah fi al-Masharif al-Islamiyah (h.127);",
+    "Pendapat para ulama yang membolehkan pengalihan kepemilikan porsi (حِصَّةsuatu surat berharga selama disepakati dan diizinkan oleh pemilik porsi lain dari suatu surat berharga (bi-idzni syarikihi). Lihat: Wahbah Al-Zuhaili dalam Al-Fiqh Al-Islami wa Adillatuhu;",
+    "Surat dari PT Bank Ekspor Indonesia No. BS.0060/DIR/03/2007 tanggal 1 Maret 2007 tentang Permohonan Fatwa Obligasi Syariah Konversi.",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Rabu, 13 Jumadil Awal 1428 H / 30 Mei 2007."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini, yang dimaksud dengan",
+      "butir": [
+        "Obligasi Syariah adalah suatu surat berharga jangka panjang berdasarkan prinsip syariah yang dikeluarkan oleh Emiten kepada investor (pemegang obligasi) yang mewajibkan emiten untuk membayar pendapatan kepada investor berupa bagi hasil/marjin/fee serta membayar kembali dana investasi pada saat jatuh tempo.",
+        "Obligasi Syariah Mudharabah Konversi (Convertible Mudaraba Bonds) adalah obligasi syariah yang diterbitkan oleh Emiten berdasarkan prinsip Mudharabah dalam rangka menambah kebutuhan modal kerja, dengan opsi investor dapat mengkonversi obligasi menjadi saham Emiten pada saat jatuh tempo (maturity).",
+        "Saham Syariah adalah sertifikat yang menunjukkan bukti kepemilikan suatu porsi (حصة) dalam perusahaan yang diterbitkan oleh Emiten yang kegiatan usaha maupun cara pengelolaannya tidak bertentangan dengan prinsip syariah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Akad",
+      "butir": [
+        "Akad yang digunakan dalam Obligasi Syariah Mudharabah Konversi adalah akad mudharabah dengan memperhatikan substansi Fatwa DSN-MUI Nomor 7/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah, Fatwa DSN-MUI Nomor 32/DSN-MUI/IX/2002 tentang Obligasi Syariah, Fatwa DSN-MUI Nomor 33/DSN-MUI/IX/2002 tentang Obligasi Syariah Mudharabah.",
+        "Emiten dalam Obligasi Syariah Mudharabah Konversi bertindak sebagai Mudharib, sedangkan Pemegang Obligasi Syariah Mudharabah Konversi bertindak sebagai Shahibul Mal. Dalam hal pemegang obligasi syariah konversi menggunakan haknya untuk mengonversi obligasi tersebut menjadi saham emiten, akad yang digunakan adalah akad Musyarakah, dimana Pemegang Obligasi Syariah Mudharabah Konversi bertindak sebagai pemegang saham (hamil al-sahm)."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Khusus",
+      "butir": [
+        "Jenis usaha yang dilakukan Emiten tidak boleh bertentangan dengan prinsip syariah dengan memperhatikan substansi Fatwa DSN-MUI Nomor 20/DSN-MUI/IX/2000 tentang Pedoman Pelaksanaan Investasi untuk Reksadana Syariah dan Nomor 40/DSN-MUI/X/2003 tentang Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar Modal.",
+        "Pendapatan (hasil) investasi yang dibagikan oleh Emiten (Mudharib) kepada Pemegang Obligasi Syariah Mudharabah Konversi (Shahibul Mal) harus bersih dari unsur non-halal.",
+        "Nisbah keuntungan dalam Obligasi Syariah Mudharabah Konversi antara Emiten (Mudharib) dengan Pemegang Obligasi Syariah Mudharabah Konversi (Shahibul Mal) ditentukan sesuai dengan kesepakatan, sebelum emisi (penerbitan) Obligasi Syariah Mudharabah Konversi.",
+        "Pembagian pendapatan (hasil) dapat dilakukan secara periodik sesuai kesepakatan, dengan ketentuan pada saat jatuh tempo diperhitungkan secara keseluruhan.",
+        "Pengawasan aspek syariah dilakukan oleh Dewan Pengawas Syariah atau Tim Ahli Syariah yang ditunjuk oleh DSN-MUI, sejak proses emisi Obligasi Syariah Mudharabah Konversi dimulai.",
+        "Kepemilikan Obligasi Syariah Mudharabah Konversi dapat dialihkan kepada pihak lain selama disepakati dalam akad.",
+        "Dalam hal investor melaksanakan opsi untuk mengonversi obligasi menjadi saham emiten, penentuan harga dilakukan pada saat jatuh tempo (maturity) dan sesuai dengan harga pasar saham saat itu atau harga yang disepakati."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan, jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syariah atau Pengadilan Agama setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan, jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzU3JwZEM2R0NhMlU/view?usp=sharing&#038;resourcekey=0-GSuEK0qze_CtkCGQg0L7bg",
+    "sha256": "ae4614f0bf0e6b2351157d7b3c5b34ab037403003076a3e83e53caa07c119cdc",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/obligasi-syariah-mudharabah-konversi"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

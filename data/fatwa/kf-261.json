@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-261",
+  "nomor": "FATWA MUI TAHUN 1981",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Memindahkan Jenazah",
+  "tanggal_masehi": "1981-10-13",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/261/04.-Memindahkan-Jenasah.pdf",
+    "sha256": "4b0d892ce48435aa9d9c07b1852ed70b9798d7ac89a47bffff13bfe28e276224",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "MEMINDAHKAN JENAZAH\n\nAL\n\nPada bulan Oktober 1981, Majelis Ulama Indonesia menerima\nsurat dari Bambang Sulastomo perihal pemindahan jenazah almarhum\nbung Tomo dari tanah Suci ke tanah air. Setelah rapat Komisi Fatwa\npada tanggal 13 oktober 1981, Majelis Ulama Indonesia memberikan\npenjelasan kepada Bambang Sulastomo sebagai berikut :\n\n1. Mengenai lazimnya para jama'ah haji yang meninggal di tanah suci\nitu dimakamkan di sana sebagai suatu kehormatan dan rahmat\nAllah yang tinggi, maka kami berpendapat bahwa lebih baik jenazah\nalmarhum yang dimakamkan di sana tidak dipindahkan.\n\n2. Jika sekiranya memang ada pertimbangan lain, yang mendorong\nuntuk memindahkan juga, maka perlu diketahui sebagian besar\npara Ulama, menetapkan bahwa memindahkan jenazah yang telah\ndimakamkan itu tidak boleh, kecuali ada alasan yang dibenarkan\noleh syari'at. Adapun Imam Maliki membolehkan pemindahan\njenazah yang telah dimakamkan dengan alasan kemaslahatan, di\nantaranya untuk memudahkan ziarah atau dimakamkan di tengah\nmakam keluarga\n\n3. Jika sekiranya alternatif kedua yang akan ditempuh, perlu kiranya\ndimintakan petunjuk-petunjuk kepada pemerintah\n\n4. Kiranya patut pula menjadi pertimbangan biaya yang tentunya\nbesar itu, akan dapat lebih dimanfaatkan untuk beramal jariyah\nyang akan besar manfaatnya bagi almarhum.\n\nDitetapkan : Jakarta, 13 Oktober 1981 M\n14 Dzulhijjah 1401 H\n\n274\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris\nttd ttd\nK.H. M. Syukri Ghozali H.S. Prodjokusumo\n\n275\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

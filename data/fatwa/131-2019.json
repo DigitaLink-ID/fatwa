@@ -1,0 +1,246 @@
+{
+  "lembaga": "DSN",
+  "id": "131-2019",
+  "nomor": "131/DSN-MUI/X/2019",
+  "tema": null,
+  "judul": "Sukuk Wakaf",
+  "tanggal_masehi": "2019-10-02",
+  "tanggal_hijriah": "03 Safar 1440 H",
+  "industri": [
+    "pasar-modal",
+    "filantropi"
+  ],
+  "akad": [
+    "ijarah",
+    "mudharabah",
+    "musyarakah",
+    "wakalah",
+    "wakaf"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa pengembangan produk pasar modal syariah berbasis Sukuk yang dikaitkan dengan Wakaf diperlukan pelaku industri keuangan syariah dengan tujuan untuk mengoptimalkan aset wakaf dan/atau imbal hasil Sukuk untuk keperluan ibadah dan/atau kesejahteraan umum menurut syariah,",
+    "bahwa dhawabith (ketentuan) dan hudud (batasan) terkait Sukuk Wakaf belum diatur dalam fatwa DSN-MUI,",
+    "bahwa berdasarkan pertimbangan sebagaimana pada huruf a dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang Sukuk Wakaf untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Al-Hajj (22): 77:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Rukuklah, sujudlah, dan sembahlah Tuhanmu, dan berbuatlah kebaikan, agar kamu beruntung.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 267:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Nafkahkanlah (di jalan Allah) sebagian dari hasil usahamu yang baik-baik dan sebagian dari apa yang Kami keluarkan dari bumi untuk kamu. Dan janganlah kamu memilih yang buruk-buruk lalu kamu menafkahkan daripadanya, padahal kamu sendiri tidak mau mengambilnya melainkan dengan memicingkan mata terhadapnya. Dan ketahuilah, bahwa Allah Maha Kaya lagi Maha Terpuji.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Ali Imran (3): 92:",
+      "arab": "",
+      "terjemah": "“Kamu sekali-kali tidak akan memperoleh kebajikan (yang sempurna), sebelum kamu menginfakkan sebagian harta yang kamu cintai. Dan apa pun yang kamu infakkan, maka sesungguhnya tentang hal itu Allah Maha Mengetahui.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa” (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil (tidak benar), kecuali dalam perdagangan yang berlaku atas dasar suka sama suka di antara kamu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Penuhilah akad-akad itu...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 2:",
+      "arab": "",
+      "terjemah": "“..Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan janganlah kamu tolong-menolong dalam (mengerjakan) dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra' (17): 34:",
+      "arab": "",
+      "terjemah": "“..dan penuhilah janji, sesungguhnya janji itu pasti dimintai pertanggungjawabannya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Imam al-Bukhari dan Imam Muslim dari Abdullah bin Umar r.a.: (Redaksi riwayat Imam al-Bukhari)",
+      "arab": "",
+      "terjemah": "“Dari Ibnu 'Umar r.a. bahwa 'Umar bin al- Khaththab r.a. mendapat bagian tanah (kebun) di Khaibar, lalu ia menemui Nabi s.a.w. untuk meminta pendapat beliau tentang tanah tersebut, ia berkata: Wahai Rasulullah, aku mendapatkan tanah di Khaibar dimana aku tidak pernah mendapatkan harta yang lebih bernilai selain itu. Maka apa yang engkau perintahkan tentang tanah tersebut?” Beliau bersabda: Jika kamu mau, kamu tahan (pelihara) pokoknya lalu kamu bershadagah dengan (hasil)-nya.'"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Nasa'i dari Abdullah bi Umar r.a.:",
+      "arab": "",
+      "terjemah": "“Umar berkata kepada Nabi s.a.w., “Sungguh, seratus bagian (tanah/kebun) yang aku dapat di Khaibar belum pernah aku mendapatkan harta yang lebih aku cintai darinya, dan aku berkeinginan untuk bersedekah dengannya.' Maka Nabi s.a.w. bersabda: “Tahanlah pokoknya dan sedekahkanlah buahnya di jalan Allah.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Imam Muslim dari Abu Hurairah r.a.:",
+      "arab": "",
+      "terjemah": "“Diriwayatkan dari Nabi s.a.w., beliau bersabda: Jika seorang anak Adam meninggal dunia, terputuslah amal perbuatannya kecuali dari tiga hal, yaitu: sedekah jariah (wakaf), ilmu yang bermanfaat, dan anak soleh yang mendoakannya. '”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Tirmidzi, dari kakeknya “Amr bin “Auf al-Muzani, dan riwayat al-Hakim dari kakeknya Katsir bin Abdillah bin Amr bin “Aun r.a.:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) boleh dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat yang mereka sepakati kecuali syarat yang (disepakati itu) mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma' Ulama: — Jumhur Ulama dari empat Madzhab, yaitu Hanafiyah, Malikiyah, Syafiiyah dan Hanabilah, bahwa Wakaf hukumnya boleh dan",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Menghindarkan — mafsadat — (kerusakan/bahaya) — harus didahulukan atas mendatangkan kemaslahatan.”"
+    }
+  ],
+  "memperhatikan": [
+    "“Adil wa al-Inshaf li al-Oadha'",
+    "adalah akad ijarah dengan tujuan pemanfaatan tanah wakaf secara permanen untuk bangunan, perkebunan pohon keras atau salah satu dari keduanya.”",
+    "Muhammad Khathib asy-Syarbini, al-Igna' fi Alfazhi Abi Syuja” Bairut-Dar al-Fikr, 1415 H, juz. II, h. 350: “Akad ijarah boleh/sah dilakukan untuk jangka waktu dimana barang-barang yang disewakan secara umum masih tetap utuh. Karena itu, boleh budak atau rumah disewakan selama tiga puluh tahun, kendaraan (unta) selama sepuluh tahun, pakaian selama satu atau dua tahun sesuai dengan kelazimannya, dan tanah selama seratus tahun atau lebih.”",
+    "Al-Dimyathi, Panah al-Thalibin, juz Il, h. 9: “Wakil tidak boleh menjual kepada dirinya sendiri dan kepada orang yang ada di bawah pengampuannya, walaupun hal itu telah diizinkan dan telah pula ditentukan harganya. Hal ini berbeda dengan pendapat Ibnu Rif'ah, maksudnya, menurut Ibnu Rif'ah, wakil boleh menjual kepada dirinya sendiri dan kepada orang yang ada di bawah pengampuannya... Sayyid Umar al-Bashri menulis sebagai berikut: Pendapat Ibnu Rifah tersebut adalah pendapat yang sangat berbobot dan mempunyai landasan hukum, dilihat dari sudut makna (semangat hukum). Hanya saja, dilihat dari sisi nagl, pendapat Jumhur --yang memandang kuat bahwa wakil (dalam hibah) tidak boleh memberikan (hibah) kepada diri sendiri-- menolak pendapat Ibnu Rif'ah tersebut. ””",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI pada hari Rabu, tanggal 03 Safar 1441 H/ 02 Oktober 2019 di Bogor."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "‎Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Sukuk adalah Surat Berharga Syariah (Efek Syariah) berupa sertifikat atau bukti kepemilikan yang bernilai sama, dan mewakili bagian kepemilikan yang tidak bisa ditentukan batas-batasnya (musya”) atas aset yang mendasarinya (Aset Sukuk/Ushul al-Shukuk) setelah diterimanya dana sukuk, ditutupnya pemesanan dan dimulainya penggunaan dana sesuai peruntukannya.",
+        "Aset Sukuk (Ushul al-Shukuk) adalah Aset yang menjadi dasar penerbitan Sukuk yang terdiri atas aset berwujud (al-a 'yan), manfaat atas aset berwujud (manafi' al-a'yan), jasa (al-khadamat), aset proyek tertentu (maujudat masyru' mu 'ayyan) dan/atau aset kegiatan investasi yang telah ditentukan (nasyath istitsmar khashsh).",
+        "Wakaf adalah perbuatan hukum wakif untuk memisahkan dan/atau menyerahkan sebagian harta benda miliknya untuk dimanfaatkan selamanya atau untuk jangka waktu tertentu sesuai dengan peruntukannya guna keperluan ibadah dan/atau kesejahteraan umum menurut syariah.",
+        "Sukuk Wakaf adalah Sukuk yang diterbitkan dalam rangka mengoptimalkan Manfaat Aset Wakaf dan/atau imbal hasilnya untuk kepentingan umum (mashalih 'ammah) yang tidak bertentangan dengan prinsip syariah.",
+        "Aset Wakaf adalah harta benda yang menjadi objek Wakaf (mawguf).",
+        "Manfaat Aset Wakaf adalah manfaat dari penggunaan Aset Wakaf.",
+        "Nazhir adalah pihak yang menerima Aset Wakaf dari wakif (pihak yang berwakaf) dan bertugas untuk mengelola dan mengembangkan Aset Wakaf sesuai dengan peruntukannya.",
+        "Akad Hikr adalah akad sewa-menyewa atas tanah/Aset Wakaf berjangka panjang untuk mendirikan bangunan atau kegiatan usaha di atasnya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Sukuk Wakaf boleh diterbitkan dengan ketentuan sebagai berikut: a. Aset Wakaf tidak boleh dijadikan dasar penerbitan Sukuk. b. Manfaat Aset Wakaf boleh dijadikan dasar penerbitan Sukuk. c. Kegiatan usaha pada Aset Wakaf boleh dijadikan dasar penerbitan Sukuk."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan terkait Akad",
+      "pengantar": null,
+      "butir": [
+        "Akad yang digunakan dalam penerbitan Sukuk Wakaf adalah: a. Mudharabah: b. Ijarah, c. Wakalah bi al-Istitsmar, d. Musyarakah, atau e. Akad lain yang sesuai dengan prinsip syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Nazhir dalam Sukuk Wakaf",
+      "pengantar": null,
+      "butir": [
+        "Dalam penerbitan Sukuk Wakaf, Nazhir boleh berperan sebagai penerbit Sukuk atau tidak sebagai penerbit Sukuk.",
+        "Dalam hal Nazhir sebagai penerbit Sukuk, kedudukan Nazhir dalam penerbitan Sukuk disesuaikan dengan akad yang digunakan dalam skema Sukuk yang diterbitkannya.",
+        "Dalam hal Nazhir bukan sebagai penerbit Sukuk, pihak lain yang bertindak sebagai penerbit Sukuk melakukan akad dengan Nazhir sesuai dengan prinsip syariah, antara lain akad Ijarah dan Akad Hikr."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Skema Sukuk",
+      "pengantar": null,
+      "butir": [
+        "Sukuk dengan Skema Akad Mudharabah a. Investor (Shahib al-mal) melakukan akad Mudharabah dengan Mudharib: b. Yang bertindak sebagai Mudharib adalah Nazhir atau pihak"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "yang menerbitkan Sukuk",
+      "pengantar": null,
+      "butir": [
+        "c. Dalam hal Sukuk diterbitkan oleh Nazhir, maka kedudukan manfaat Aset Wakaf boleh disewa oleh entitas Sukuk Mudharabah: d. Jika terjadi kerugian karena kesalahan Nazhir dalam kegiatan usaha yang didanai dari hasil penerbitan Sukuk Mudharabah, Dewan Syariah Nasional-Majelis Ulama Indonesia 7 131 Sukuk Wakaf 8 maka Nazhir bertanggung jawab sebatas dana hasil pengembangan (tsamrah) Aset Wakaf dan tidak boleh mengurangi Aset Wakaf: e. Dalam hal Sukuk diterbitkan oleh pihak ketiga, maka pihak ketiga boleh melakukan akad Ijarah atau akad Hikr dengan Nazhir, f. Dana Sukuk harus digunakan untuk usaha yang halal dan sesuai dengan prinsip-prinsip syariah dan peraturan perundang- undangan yang berlaku, g. Nisbah bagi hasil harus disepakati pada saat akad: h. Shahib al-mal berhak atas bagi hasil yang menjadi bagiannya, i. Mudharib wajib mengembalikan modal Mudharabah kepada Shahib al-mal pada saat jatuh tempo atau sesuai dengan kesepakatan, dan j. Ketentuan lain terkait Sukuk Mudharabah yang belum diatur dalam fatwa ini, berlaku ketentuan dan batasan sebagaimana tertuang dalam Fatwa DSN-MUI Nomor: 33!DSN-MUI/IX/2002 tentang Obligasi",
+        "Sukuk dengan Skema Akad Ijarah a. Dalam hal penerbit adalah Nazhir: 1) Nazhir sebagai emiten melakukan akad Sukuk Ijarah atas Manfaat Aset Wakaf dengan Investor, 2) Ujrah dalam akad Ijarah harus disepakati nilainya pada saat akad berupa uang dan/atau barang/bangunan, 3) Pembayaran ujrah dalam akad Ijarah dilakukan berdasarkan kesepakatan, baik di awal, di akhir, atau secara bertahap: 4) Investor boleh menunjuk pihak ketiga untuk mengembangkan Aset Wakaf untuk jangka waktu tertentu sesuai jangka waktu akad Ijarah antara Nazhir dengan Investor, 5) Atas Manfaat Aset Wakaf, Investor berhak untuk menggunakannya termasuk berhak atas hasil manfaat penggunaan dimaksud, dan 6) Sepanjang disepakati, Investor boleh melakukan akad Ijarah kembali dengan pihak lain. b. Dalam hal penerbit adalah pihak ketiga (bukan Nazhir): 1) Nazhir melakukan akad dengan pihak ketiga sesuai dengan prinsip syariah, antara Jain akad Hikr atau akad Ijarah, 2) Pembayaran ujrah dalam akad sebagaimana dimaksud pada angka 1) di atas, boleh dilakukan di awal, di akhir atau secara bertahap: Dewan Syariah Nasional-Majelis Ulama Indonesia As 131 Sukuk Wakaf 9 3) Ujrah dalam akad Ijarah harus disepakati nilainya pada saat akad berupa uang dan/atau barang/bangunan: 4) Penerbit berhak atas Manfaat Aset Wakaf selama jangka waktu sebagimana dimaksud pada angka 1) di atas: 5) Penerbit dan Investor melakukan akad Sukuk Ijarah: c. Ketentuan lain terkait Sukuk Ijarah yang belum diatur dalam fatwa ini, berlaku ketentuan dan batasan sebagaimana tertuang dalam Fatwa DSN-MUI No: 41/DSN-MUN/III/2004 tentang Obligasi",
+        "Sukuk dengan Skema Akad Wakalah bi al-Istitsmar a. Investor (Muwakkil) melakukan akad Wakalah bi al-Istitsmar dengan Wakil, b. Yang bertindak sebagai Wakil adalah Nazhir atau pihak ketiga yang menerbitkan Sukuk: c. Muwakkil memberikan Wakalah kepada Wakil untuk mengembangkan dan menginvestasikan (isftitsmar) dana dari Muwakkil dalam usaha untuk mengoptimalkan Aset Wakaf: d. Dalam hal Sukuk diterbitkan oleh Nazhir, maka kedudukan Manfaat Aset Wakaf boleh disewa oleh entitas Sukuk Wakalah bi al-Istitsmar, e. Jika terjadi kerugian karena kesalahan Nazhir dalam kegiatan usaha yang didanai dari hasil penerbitan sukuk Wakalah bi al- Istitsmar, maka Nazhir bertanggung jawab sebatas dana hasil pengembangan (tsamrah) Aset Wakaf dan tidak boleh mengurangi Aset Wakaf: f. Dalam hal Sukuk diterbitkan oleh pihak ketiga, maka pihak ketiga dapat melakukan akad dengan Nazhir sesuai dengan prinsip syariah, antara lain akad ijarah atau Akad Hikr: g. Dana Sukuk harus digunakan untuk istitsmar (investasi/kegiatan usaha) yang halal dan sesuai dengan prinsip-prinsip syariah dan peraturan perundang-undangan yang berlaku, h. Seluruh hasil istitsmar menjadi hak Muwakkil, i. Dalam hal Wakil berhasil mendapatkan hasil istitsmar melebihi target keuntungan tertentu, maka kelebihan tersebut boleh disepakati menjadi hak Wakil, baik sebagian atau seluruhnya: ‎Wakil wajib mengembalikan modal Muwakkil pada saat jatuh‏ .لز ‎tempo atau sesuai kesepakatan,‏ ‎| ‎Dewan Syariah Nasional-Majelis Ulama Indonesia N ١ 131 Sukuk Wakaf 10 k. Ketentuan lain terkait Wakalah yang belum diatur dalam fatwa ini, berlaku ketentuan dan batasan sebagaimana tertuang dalam Fatwa DSN-MUI No:",
+        "Sukuk dengan Skema Akad Musyarakah a. Investor melakukan akad Musyarakah dengan Penerbit Sukuk, b. Yang bertindak sebagai syarik aktif adalah Nazhir atau pihak"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "yang menerbitkan Sukuk",
+      "pengantar": null,
+      "butir": [
+        "c. Dalam hal Sukuk diterbitkan oleh pihak ketiga, maka pihak ketiga dapat melakukan akad dengan Nazhir sesuai dengan prinsip syariah, antara lain akad Ijarah dan akad Hikr,\na. Dana Sukuk harus digunakan untuk kegiatan usaha yang halal dan sesuai dengan prinsip-prinsip syariah dan peraturan perundang-undangan yang berlaku,\nb. Jika terjadi kerugian karena kesalahan Nazhir dalam kegiatan usaha yang didanai dari hasil penerbitan Sukuk Musyarakah, maka Nazhir bertanggung jawab sebatas dana hasil pengembangan (tsamrah) Aset Wakaf dan tidak boleh mengurangi Aset Wakaf:\nc. Nisbah bagi hasil harus disepakati pada saat akad,\nd. Masing-masing Syarik berhak atas bagi hasil yang menjadi bagiannya,\ne. Penerbit Sukuk wajib mengembalikan modal musyarakah kepada para syarik pada saat jatuh tempo atau sesuai kesepakatan,\nf. Ketentuan lain terkait Musyarakah yang belum diatur dalam fatwa ini, berlaku ketentuan dan batasan sebagaimana tertuang dalam Fatwa DSN-MUI No: 114/DSN-MUI/IX/2017 tentang Akad Syirkah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku: a. melalui musyawarah mufakat, b. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dan akan disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan. Dewan Syariah Nasional-Majelis Ulama Indonesia 4 131 Sukuk Wakaf 11 Ditetapkandi : Jakarta Pada Tanggal : 03 Safar 1440 H 02 Oktober 2019 M DEWAN SYARIAH NASIONAL MAJELIS ULAMA INDONESIA N Ketua, / Sekretaris, ‏و‎ | ١ ‏سسا‎ ‎PROF. DR. K.H. MAPRUF AMIN ‏ون"
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1nYibLORbZdfXLeiZg0Mda_kWSgXDGTF5/view?usp=sharing",
+    "sha256": "c3f36d721432c365d2f7591c975189c989bd91b637e5232c0336426979344fcf",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 1.0,
+      "butir_diselaraskan": 21,
+      "butir_dipertahankan_teks_lama": 1,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

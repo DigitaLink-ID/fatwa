@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-232",
+  "nomor": "FATWA MUI TAHUN 1980",
+  "tema": "Ibadah",
+  "judul": "Miqat Haji dan Umroh (I)",
+  "tanggal_masehi": "1980-03-29",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/232/06.-Miqat-Haji-dan-Umroh-I.pdf",
+    "sha256": "e5d8da124e9bca661794e6ebd98a6772d3401e638e62e5004a2ed692ec77b251",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "MIOAT HAJI DAN UMROH (1)\n\nAL\n\nKomisi Fatwa Majelis Ulama Indonesia dalam sidangnya di Ciawi\npada tanggal 12 Jumadil Awwa11400 H/29Maret 1980 M, setelah :\n\nMembaca : Surat Departemen Agama Dirjen Bimas Islam\nNo. : D-11/bd/1950, tanggal 8 Maret 1950.\n\nMenimbang : 1. Migat bagi Jama'ah Haji yang datang dari\nIndonesia adalah masalah ijtihad karena\nmereka datang tidak melalui salah satu dari\nmigat yang ditentukan Rasulullah SAW.\n\n2. Pendapat Mujtahidin tentang masalah migat\nantara lain adalah sebagai berikut:\n\na. Ibnu Hajar pengarang Kitab “Tuhfah”\nmemfatwakan bahwa Jama'ah Haji yang\ndatang dari arah Yaman boleh memulai\nihram setelah tiba di Jeddah karena\njarak Jeddah-Mekkah sama dengan jarak\nYalamlam-Mekkah. An-Nasyili Mufti\nMekkah dan lain-lain sepakat dengan Ibnu\nHajar (Tanah At-Tabilin, II, h. 303).\n\nb. Menurut mazhab Maliki dan Hanafi,\njama'ah haji yang melakukan dua migat\nmemenuhi ihramnya dari migat kedua\ntanpa membayar dam (Figh' ala al-\nMazahib al-Arba'ah, ha1.640).\n\nc. Menurut Ibnu Hazm, jemaah haji yang\ntidak melalui salah satu migat boleh ihram\n\n143\n\nBIDANG IBADAH\n\ndarimana dia suka, baik di darat maupun\ndi laut (Figh as-Sunnah, I, hal. 658).\n\nMEMUTUSKAN\n\nDengan tidak mengurangi penghargaan terhadap keputusan\nMajelis Badan Ulama Ulama terkemuka Kerajaan Saudi Arabia di\nTaif No. :73 tanggal 21 Syawal 1399 H, Komisi Fatwa Majelis Ulama\nIndonesia memfatwakan sebagai berikut :\n\n1. Jemaah haji Indonesia baik melalui laut atau udara boleh memulai\nihramnya dari Jeddah, tanpa wajib membayar dam.\n\n2. Jamaah haji Indonesia yang akan meneruskan perjalanan lebih\ndahulu ke Madinah akan memulai ihramnya dari Zulhulaifah (Bir\nAli).\n\nDitetapkan : Jakarta, 12 Jumadil Awa1 1400 H\n29 Maret 1980 M\n\nKOMISI FATWA\nMAJELIS ULAMA INDONESIA\n\nKetua Sekretaris\nttd ttd\nK.H. M. Syukri Ghozali H. Musytari Yusuf, LA\n\n144\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

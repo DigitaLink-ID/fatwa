@@ -1,0 +1,4298 @@
+{
+  "matriks_akad": [
+    {
+      "fatwa_id": "001-2000",
+      "judul": "Giro",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "002-2000",
+      "judul": "Tabungan",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "003-2000",
+      "judul": "Deposito",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "004-2000",
+      "judul": "Murabahah",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "005-2000",
+      "judul": "Jual Beli Salam",
+      "akad": [
+        "salam"
+      ]
+    },
+    {
+      "fatwa_id": "006-2000",
+      "judul": "Jual Beli Istishna’",
+      "akad": [
+        "istishna"
+      ]
+    },
+    {
+      "fatwa_id": "007-2000",
+      "judul": "Pembiayaan Mudharabah (Qiradh)",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "008-2000",
+      "judul": "Pembiayaan Musyarakah",
+      "akad": [
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "009-2000",
+      "judul": "Pembiayaan Ijarah",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "010-2000",
+      "judul": "Wakalah",
+      "akad": [
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "011-2000",
+      "judul": "Kafalah",
+      "akad": [
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "012-2000",
+      "judul": "Hawalah",
+      "akad": [
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "013-2000",
+      "judul": "Uang Muka dalam Murabahah",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "014-2000",
+      "judul": "Sistem Distribusi Hasil Usaha dalam Lembaga Keuangan Syari’ah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "015-2000",
+      "judul": "Prinsip Distribusi Hasil Usaha dalam Lembaga Keuangan Syari’ah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "016-2000",
+      "judul": "Diskon dalam Murabahah",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "017-2000",
+      "judul": "Sanksi atas Nasabah Mampu yang Menunda-nunda Pembayaran",
+      "akad": []
+    },
+    {
+      "fatwa_id": "018-2000",
+      "judul": "Pencadangan Penghapusan Aktiva Produktif dalam Lembaga Keuangan Syari’",
+      "akad": []
+    },
+    {
+      "fatwa_id": "019-2001",
+      "judul": "Al-Qardh",
+      "akad": [
+        "qardh"
+      ]
+    },
+    {
+      "fatwa_id": "020-2001",
+      "judul": "Pedoman Pelaksanaan Investasi untuk Reksa Dana Syari’ah",
+      "akad": [
+        "mudharabah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "021-2001",
+      "judul": "Pedoman Umum Asuransi Syari’ah",
+      "akad": [
+        "ijarah",
+        "mudharabah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "022-2002",
+      "judul": "Jual Beli Istishna’ Paralel",
+      "akad": [
+        "istishna"
+      ]
+    },
+    {
+      "fatwa_id": "023-2002",
+      "judul": "Potongan Pelunasan dalam Murabahah",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "024-2002",
+      "judul": "Safe Deposit Box",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "025-2002",
+      "judul": "Rahn –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 167/DSN-M",
+      "akad": [
+        "rahn"
+      ]
+    },
+    {
+      "fatwa_id": "026-2002",
+      "judul": "Rahn Emas –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 167/",
+      "akad": [
+        "rahn"
+      ]
+    },
+    {
+      "fatwa_id": "027-2002",
+      "judul": "Al-Ijarah Al-Muntahiyah bi Al-Tamlik",
+      "akad": [
+        "imbt",
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "028-2002",
+      "judul": "Jual Beli Mata Uang (al-Sharf)",
+      "akad": [
+        "sharf"
+      ]
+    },
+    {
+      "fatwa_id": "029-2002",
+      "judul": "Pembiayaan Pengurusan Haji Lembaga Keuangan Syari’ah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "030-2002",
+      "judul": "Pembiayaan Rekening Koran Syari’ah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "031-2002",
+      "judul": "Pengalihan Utang",
+      "akad": [
+        "murabahah",
+        "ijarah",
+        "qardh"
+      ]
+    },
+    {
+      "fatwa_id": "032-2002",
+      "judul": "Obligasi Syari’ah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "033-2002",
+      "judul": "Obligasi Syari’ah Mudharabah",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "034-2002",
+      "judul": "Letter of Credit (L/C) Impor Syari’ah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "035-2002",
+      "judul": "Letter of Credit (L/C) Ekspor Syari’ah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "mudharabah",
+        "musyarakah",
+        "qardh"
+      ]
+    },
+    {
+      "fatwa_id": "036-2002",
+      "judul": "Sertifikat Wadi’ah Bank Indonesia (SWBI)",
+      "akad": [
+        "wadiah"
+      ]
+    },
+    {
+      "fatwa_id": "037-2002",
+      "judul": "Pasar Uang Antarbank Berdasarkan Prinsip Syari’ah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "038-2002",
+      "judul": "Sertifikat Investasi Mudharabah Antarbank (Sertifikat IMA)",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "039-2002",
+      "judul": "Asuransi Haji",
+      "akad": []
+    },
+    {
+      "fatwa_id": "040-2002",
+      "judul": "Pasar Modal dan Pedoman Umum Penerapan Prinsip Syariah di Bidang Pasar",
+      "akad": []
+    },
+    {
+      "fatwa_id": "041-2004",
+      "judul": "Obligasi Syari’ah Ijarah",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "042-2004",
+      "judul": "Syari’ah Charge Card",
+      "akad": []
+    },
+    {
+      "fatwa_id": "043-2004",
+      "judul": "Ganti Rugi (Ta’widh)",
+      "akad": []
+    },
+    {
+      "fatwa_id": "044-2004",
+      "judul": "Pembiayaan Multijasa",
+      "akad": [
+        "ijarah",
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "045-2005",
+      "judul": "Line facility (at-Tas-hilat as-Saqfiyah)",
+      "akad": []
+    },
+    {
+      "fatwa_id": "046-2005",
+      "judul": "Potongan Tagihan Murabahah (Khashm fi al-Murabahah)",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "047-2005",
+      "judul": "Penyelesaian Piutang Murabahah bagi Nasabah Tidak Mampu Membayar",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "048-2005",
+      "judul": "Penjadwalan Kembali Tagihan Murabahah",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "049-2005",
+      "judul": "Konversi Akad Murabahah",
+      "akad": [
+        "murabahah",
+        "ijarah",
+        "mudharabah",
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "050-2006",
+      "judul": "Akad Mudharabah Musytarakah",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "051-2006",
+      "judul": "Akad Mudharabah Musytarakah pada Asuransi Syariah",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "052-2006",
+      "judul": "Akad Wakalah bil Ujrah pada Asuransi Syari’ah dan reasuransi Syari’ah",
+      "akad": [
+        "wakalah-bil-ujrah"
+      ]
+    },
+    {
+      "fatwa_id": "053-2006",
+      "judul": "Akad Tabarru’ pada Asuransi Syari’ah",
+      "akad": [
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "054-2006",
+      "judul": "Syariah Card",
+      "akad": [
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "055-2007",
+      "judul": "Pembiayaan Rekening Koran Syari’ah Musyarakah",
+      "akad": [
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "056-2007",
+      "judul": "Ketentuan Review Ujrah pada Lembaga Keuangan Syariah",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "057-2007",
+      "judul": "Letter of Credit (L/C) dengan Akad Kafalah bil Ujrah",
+      "akad": [
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "058-2007",
+      "judul": "Hawalah bil Ujrah",
+      "akad": [
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "059-2007",
+      "judul": "Obligasi Syariah Mudharabah Konversi",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "060-2007",
+      "judul": "Penyelesaian Piutang dalam Ekspor",
+      "akad": [
+        "qardh"
+      ]
+    },
+    {
+      "fatwa_id": "061-2007",
+      "judul": "Penyelesaian Utang dalam Impor",
+      "akad": [
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "062-2007",
+      "judul": "Akad Ju’alah",
+      "akad": [
+        "jualah"
+      ]
+    },
+    {
+      "fatwa_id": "063-2007",
+      "judul": "Sertifikat Bank Indonesia Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "064-2007",
+      "judul": "Sertifikat Bank Indonesia Syariah Ju’alah (SBIS Ju’alah)",
+      "akad": [
+        "jualah"
+      ]
+    },
+    {
+      "fatwa_id": "065-2008",
+      "judul": "Hak Memesan Efek Terlebih Dahulu (HMETD) Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "066-2008",
+      "judul": "Waran Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "067-2008",
+      "judul": "Anjak Piutang Syariah",
+      "akad": [
+        "qardh"
+      ]
+    },
+    {
+      "fatwa_id": "068-2008",
+      "judul": "Rahn Tasjily –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 1",
+      "akad": [
+        "rahn"
+      ]
+    },
+    {
+      "fatwa_id": "069-2008",
+      "judul": "Surat Berharga Syariah Negara",
+      "akad": []
+    },
+    {
+      "fatwa_id": "070-2008",
+      "judul": "Metode Penerbitan Surat Berharga Syariah Negara",
+      "akad": []
+    },
+    {
+      "fatwa_id": "071-2008",
+      "judul": "Sale and Lease Back",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "072-2008",
+      "judul": "Surat Berharga Syariah Negara Ijarah Sale and Lease Back",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "073-2008",
+      "judul": "Musyarakah Mutanaqishah",
+      "akad": [
+        "musyarakah-mutanaqishah",
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "074-2009",
+      "judul": "Penjaminan Syariah",
+      "akad": [
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "075-2009",
+      "judul": "Pedoman Penjualan Langsung Berjenjang Syariah (PLBS)",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "076-2010",
+      "judul": "SBSN Ijarah Asset to be Leased",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "077-2010",
+      "judul": "Jual-Beli Emas secara Tidak Tunai",
+      "akad": []
+    },
+    {
+      "fatwa_id": "078-2010",
+      "judul": "Mekanisme dan Instrumen Pasar Uang Antarbank Berdasarkan Prinsip Syari",
+      "akad": []
+    },
+    {
+      "fatwa_id": "079-2011",
+      "judul": "Qardh dengan Menggunakan Dana Nasabah",
+      "akad": [
+        "qardh"
+      ]
+    },
+    {
+      "fatwa_id": "080-2011",
+      "judul": "Penerapan Prinsip Syariah dalam Mekanisme Perdagangan Efek Bersifat Ek",
+      "akad": []
+    },
+    {
+      "fatwa_id": "081-2011",
+      "judul": "Pengembalian Dana Tabarru’ bagi Peserta Asuransi yang Berhenti Sebelum",
+      "akad": []
+    },
+    {
+      "fatwa_id": "082-2011",
+      "judul": "Perdagangan Komoditi Berdasarkan Prinsip Syariah di Bursa Komoditi",
+      "akad": [
+        "murabahah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "083-2012",
+      "judul": "Penjualan Langsung Berjenjang Syariah Jasa Perjalanan Umrah",
+      "akad": [
+        "ijarah",
+        "jualah"
+      ]
+    },
+    {
+      "fatwa_id": "084-2012",
+      "judul": "Metode Pengakuan Keuntungan Tamwil bi al-Murabahah (Pembiayaan Murabah",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "085-2012",
+      "judul": "Janji (Wa’d) dalam Transaksi Keuangan dan Bisnis Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "086-2012",
+      "judul": "Hadiah dalam Penghimpunan Dana Lembaga Keuangan Syariah",
+      "akad": [
+        "wadiah"
+      ]
+    },
+    {
+      "fatwa_id": "087-2012",
+      "judul": "Metode Perataan Penghasilan (Income Smoothing) Dana Pihak Ketiga",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "088-2013",
+      "judul": "Pedoman Umum Penyelenggaraan Program Pensiun Berdasarkan Prinsip Syari",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "mudharabah",
+        "wakalah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "089-2013",
+      "judul": "Pembiayaan Ulang (Refinancing) Syariah",
+      "akad": [
+        "musyarakah-mutanaqishah",
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "090-2013",
+      "judul": "Pengalihan Pembiayaan Murabahah Antar Lembaga Keuangan Syariah (LKS)",
+      "akad": [
+        "musyarakah-mutanaqishah",
+        "imbt",
+        "murabahah",
+        "ijarah",
+        "musyarakah",
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "091-2014",
+      "judul": "Pembiayaan Sindikasi (al-Tamwil al-Mashrifi al-Mujamma’)",
+      "akad": [
+        "musyarakah-mutanaqishah",
+        "imbt",
+        "murabahah",
+        "salam",
+        "istishna",
+        "ijarah",
+        "mudharabah",
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "092-2014",
+      "judul": "Pembiayaan yang Disertai Rahn (al-Tamwil al-Mautsuq bi al-Rahn) –dinya",
+      "akad": [
+        "ijarah",
+        "qardh",
+        "rahn"
+      ]
+    },
+    {
+      "fatwa_id": "093-2014",
+      "judul": "Keperantaraan (Wasathah) dalam Bisnis Properti",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "musyarakah",
+        "jualah"
+      ]
+    },
+    {
+      "fatwa_id": "094-2014",
+      "judul": "Repo Surat Berharga Syariah (SBS) Berdasarkan Prinsip Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "095-2014",
+      "judul": "Surat Berharga Syariah Negara (SBSN) Wakalah",
+      "akad": [
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "096-2015",
+      "judul": "Transaksi Lindung Nilai Syariah (Al-Tahawwuth Al-Islami / Islamic Hedg",
+      "akad": [
+        "murabahah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "097-2015",
+      "judul": "Sertifikat Deposito Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "098-2015",
+      "judul": "Pedoman Penyelenggaraan Jaminan Sosial Kesehatan Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "qardh",
+        "wakalah",
+        "kafalah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "099-2015",
+      "judul": "Anuitas Syariah Untuk Program Pensiun",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "qardh",
+        "wakalah",
+        "kafalah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "100-2015",
+      "judul": "Pedoman Transaksi Voucher Multi Manfaat Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "101-2016",
+      "judul": "Akad Al-Ijarah Al-Maushufah fi Al-Dzimmah",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "102-2016",
+      "judul": "Akad Al-Ijarah Al-Maushufah fi Al-Dzimmah untuk Produk Pembiayaan Pemi",
+      "akad": [
+        "imbt",
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "103-2016",
+      "judul": "Novasi Subjektif Berdasarkan Prinsip Syariah",
+      "akad": [
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "104-2016",
+      "judul": "Subrogasi Berdasarkan Prinsip Syariah",
+      "akad": [
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "105-2016",
+      "judul": "Penjaminan Pengembalian Modal Pembiayaan Mudharabah, Musyarakah, dan W",
+      "akad": [
+        "mudharabah",
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "106-2016",
+      "judul": "Wakaf Manfaat Asuransi dan Manfaat Investasi pada Asuransi Jiwa Syaria",
+      "akad": [
+        "wakaf"
+      ]
+    },
+    {
+      "fatwa_id": "107-2016",
+      "judul": "Pedoman Penyelenggaraan Rumah Sakit Berdasarkan Prinsip Syariah",
+      "akad": [
+        "musyarakah-mutanaqishah",
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "108-2016",
+      "judul": "Pedoman Penyelenggaraan Pariwisata Berdasarkan Prinsip Syariah",
+      "akad": [
+        "ijarah",
+        "jualah"
+      ]
+    },
+    {
+      "fatwa_id": "109-2017",
+      "judul": "Pembiayaan Likuiditas Jangka Pendek Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "110-2017",
+      "judul": "Akad Jual Beli",
+      "akad": [
+        "murabahah",
+        "salam",
+        "istishna"
+      ]
+    },
+    {
+      "fatwa_id": "111-2017",
+      "judul": "Akad Jual Beli Murabahah",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "112-2017",
+      "judul": "Akad Ijarah",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "113-2017",
+      "judul": "Akad Wakalah bi Al-Ujrah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "114-2017",
+      "judul": "Akad Syirkah",
+      "akad": [
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "115-2017",
+      "judul": "Akad Mudharabah",
+      "akad": [
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "116-2017",
+      "judul": "Uang Elektronik Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "wadiah",
+        "jualah"
+      ]
+    },
+    {
+      "fatwa_id": "117-2018",
+      "judul": "Layanan Pembiayaan Berbasis Teknologi Informasi Berdasarkan Prinsip Sy",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "mudharabah",
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "118-2018",
+      "judul": "Pedoman Penjaminan Simpanan Nasabah Bank Syariah",
+      "akad": [
+        "mudharabah",
+        "wadiah"
+      ]
+    },
+    {
+      "fatwa_id": "119-2018",
+      "judul": "Pembiayaan Ultra Mikro Berdasarkan Prinsip Syariah",
+      "akad": [
+        "murabahah",
+        "salam",
+        "istishna",
+        "ijarah",
+        "wakalah",
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "120-2018",
+      "judul": "Sekuritisasi Berbentuk Efek Beragun Aset Berdasarkan Prinsip Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "121-2018",
+      "judul": "EBA-SP Berdasarkan Prinsip Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "122-2018",
+      "judul": "Pengelolaan Dana BPIH dan BPIH Khusus Berdasarkan Prinsip Syariah",
+      "akad": [
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "123-2018",
+      "judul": "Penggunaan Dana Yang Tidak Boleh Diakui Sebagai Pendapatan Bagi Lembag",
+      "akad": []
+    },
+    {
+      "fatwa_id": "124-2018",
+      "judul": "Penerapan Prinsip Syariah dalam Pelaksanaan Layanan Jasa Penyimpanan d",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "125-2018",
+      "judul": "Kontrak Investasi Kolektif-Efek Beragun Aset (KIK EBA) Berdasarkan Pri",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "126-2019",
+      "judul": "Akad Wakalah bi al-Istitsmar",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "127-2019",
+      "judul": "Sukuk Wakalah bi al-Istitsmar",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "128-2019",
+      "judul": "Penyelenggaraan Usaha Pialang Asuransi dan Usaha Pialang Reasuransi Be",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "129-2019",
+      "judul": "Biaya Riil sebagai Ta’widh Akibat Wanprestasi (at-Takalif al-Fi’liyyah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "130-2019",
+      "judul": "Pedoman bagi Lembaga Penjamin Simpanan dalam Pelaksanaan Penanganan at",
+      "akad": [
+        "ijarah",
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "131-2019",
+      "judul": "Sukuk Wakaf",
+      "akad": [
+        "ijarah",
+        "mudharabah",
+        "musyarakah",
+        "wakalah",
+        "wakaf"
+      ]
+    },
+    {
+      "fatwa_id": "132-2019",
+      "judul": "Perjumpaan Piutang (Muqashshah) Berdasarkan Prinsip Syariah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "133-2019",
+      "judul": "Al-Musyarakah Al-Muntahiyah Bi al-Tamlik",
+      "akad": [
+        "imbt",
+        "musyarakah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "134-2020",
+      "judul": "Biaya RiiI Sebagai Akibat Penjadwalan Kembali Tagihan",
+      "akad": []
+    },
+    {
+      "fatwa_id": "135-2020",
+      "judul": "Saham",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "136-2020",
+      "judul": "Konversi, Pengubahan, dan Pengalihan Aset-Liabilitas Bank Konvensional",
+      "akad": [
+        "mudharabah",
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "137-2020",
+      "judul": "Sukuk",
+      "akad": [
+        "murabahah",
+        "salam",
+        "istishna",
+        "ijarah",
+        "mudharabah",
+        "musyarakah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "138-2020",
+      "judul": "Penerapan Prinsip Syariah dalam Mekanisme Kliring, dan Penjaminan Peny",
+      "akad": [
+        "hawalah"
+      ]
+    },
+    {
+      "fatwa_id": "139-2021",
+      "judul": "Pemasaran Produk Asuransi Berdasarkan Prinsip Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "140-2021",
+      "judul": "Penawaran Efek Syariah Melalui Layanan Urun Dana Berbasis Teknologi In",
+      "akad": [
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "141-2021",
+      "judul": "Pedoman Pendirian dan Operasional Koperasi Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "murabahah",
+        "salam",
+        "istishna",
+        "ijarah",
+        "mudharabah",
+        "musyarakah",
+        "wakalah",
+        "kafalah",
+        "hawalah",
+        "rahn",
+        "hibah",
+        "wakaf"
+      ]
+    },
+    {
+      "fatwa_id": "142-2021",
+      "judul": "Pendapatan Lembaga Keuangan Syariah Selama Masa Konstruksi",
+      "akad": [
+        "istishna",
+        "ijarah",
+        "mudharabah"
+      ]
+    },
+    {
+      "fatwa_id": "143-2021",
+      "judul": "Pembiayaan Personal (At-Tamwil Asy-Syakhshi/Personal Financing)",
+      "akad": [
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "144-2021",
+      "judul": "Marketplace Berdasarkan Prinsip Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "145-2021",
+      "judul": "Dropship Berdasarkan Prinsip Syariah",
+      "akad": [
+        "salam",
+        "ijarah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "146-2021",
+      "judul": "Online Shop Berdasarkan Prinsip Syariah",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "147-2021",
+      "judul": "Penyelenggaraan Jaminan Sosial Ketenagakerjaan Berdasarkan Prinsip Sya",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "148-2022",
+      "judul": "Reasuransi Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "149-2022",
+      "judul": "Produk Asuransi Jabatan dan Pemutusan Hubungan Kerja (PHK) karena Peru",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "150-2022",
+      "judul": "Produk Asuransi Kesehatan Berdasarkan Prinsip Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "151-2022",
+      "judul": "Akad Samsarah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "152-2022",
+      "judul": "Penghimpunan Dana dengan Akad Wakalah bi al-Istitsmar",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "wakalah"
+      ]
+    },
+    {
+      "fatwa_id": "153-2022",
+      "judul": "Pelunasan Utang Pembiayaan Murabahah Sebelum Jatuh Tempo",
+      "akad": [
+        "murabahah"
+      ]
+    },
+    {
+      "fatwa_id": "154-2023",
+      "judul": "Exchange Traded Fund (ETF) Syariah",
+      "akad": [
+        "wakalah-bil-ujrah"
+      ]
+    },
+    {
+      "fatwa_id": "155-2023",
+      "judul": "Produk Asuransi Jiwa Dwiguna Murni (Pure Endowment) Syariah",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "mudharabah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "156-2023",
+      "judul": "Penerapan Prinsip Syariah dalam Kegiatan Penyediaan Infrastruktur mela",
+      "akad": [
+        "imbt",
+        "ijarah",
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "157-2024",
+      "judul": "Penerapan Prinsip Syariah dalam Pelindungan Aset Investor Pasar Modal",
+      "akad": [
+        "kafalah"
+      ]
+    },
+    {
+      "fatwa_id": "158-2024",
+      "judul": "Akad I’arah",
+      "akad": []
+    },
+    {
+      "fatwa_id": "159-2024",
+      "judul": "Jual Beli al-Mal al-Musytarak dan al-Mal al-Musya’",
+      "akad": []
+    },
+    {
+      "fatwa_id": "160-2024",
+      "judul": "Ijarah al-Mal al-Musytarak dan al-Mal al-Musya’",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "161-2025",
+      "judul": "Syirkah Milk Mutanaqishah (Syirkah al-Milk al-Mutanaqishah)",
+      "akad": [
+        "ijarah"
+      ]
+    },
+    {
+      "fatwa_id": "162-2025",
+      "judul": "Tanggung Renteng Berdasarkan Prinsip Syariah dalam Pembiayaan Ultra Mi",
+      "akad": [
+        "kafalah",
+        "hibah"
+      ]
+    },
+    {
+      "fatwa_id": "163-2025",
+      "judul": "Exchange Traded Fund (ETF) Syariah Emas",
+      "akad": [
+        "wakalah-bil-ujrah"
+      ]
+    },
+    {
+      "fatwa_id": "164-2025",
+      "judul": "Penyelenggaraan Manfaat Pensiun Berkala Berdasarkan Prinsip Syariah da",
+      "akad": []
+    },
+    {
+      "fatwa_id": "165-2025",
+      "judul": "Pedoman Penyelenggaraan Program Restrukturisasi Perbankan (PRP) Syaria",
+      "akad": []
+    },
+    {
+      "fatwa_id": "166-2026",
+      "judul": "Kegiatan Usaha Bulion Berdasarkan Prinsip Syariah",
+      "akad": [
+        "ijarah",
+        "mudharabah",
+        "musyarakah"
+      ]
+    },
+    {
+      "fatwa_id": "167-2026",
+      "judul": "Akad Rahn dan Produk Rahn",
+      "akad": [
+        "ijarah",
+        "rahn"
+      ]
+    },
+    {
+      "fatwa_id": "168-2026",
+      "judul": "Jual Beli Emas Fisik Secara Digital",
+      "akad": []
+    },
+    {
+      "fatwa_id": "169-2026",
+      "judul": "Efek Beragun Aset Syariah Berbentuk Surat Partisipasi dengan Mekanisme",
+      "akad": [
+        "wakalah-bil-ujrah",
+        "mudharabah",
+        "musyarakah"
+      ]
+    }
+  ],
+  "heatmap_fatwa_komponen": {
+    "001-2000": {
+      "ketentuan-hukum": 6,
+      "definisi": 2,
+      "subjek-para-pihak": 2,
+      "ujrah-nisbah-biaya": 4
+    },
+    "002-2000": {
+      "definisi": 2,
+      "subjek-para-pihak": 2,
+      "ketentuan-hukum": 3,
+      "ujrah-nisbah-biaya": 4
+    },
+    "003-2000": {
+      "definisi": 2,
+      "subjek-para-pihak": 2,
+      "ketentuan-hukum": 1,
+      "ujrah-nisbah-biaya": 3
+    },
+    "004-2000": {
+      "subjek-para-pihak": 16,
+      "ketentuan-hukum": 2,
+      "ujrah-nisbah-biaya": 2,
+      "jaminan": 2,
+      "larangan": 1,
+      "sengketa": 1
+    },
+    "005-2000": {
+      "ketentuan-hukum": 6,
+      "larangan": 6,
+      "rukun-syarat": 1,
+      "subjek-para-pihak": 3,
+      "sengketa": 1
+    },
+    "006-2000": {
+      "ketentuan-hukum": 9,
+      "larangan": 3,
+      "sengketa": 1
+    },
+    "007-2000": {
+      "definisi": 1,
+      "subjek-para-pihak": 6,
+      "ketentuan-hukum": 3,
+      "jaminan": 1,
+      "mekanisme-alur-akad": 1,
+      "ujrah-nisbah-biaya": 1,
+      "ganti-rugi-denda-tazir": 2,
+      "rukun-syarat": 2,
+      "larangan": 1,
+      "sengketa": 1
+    },
+    "008-2000": {
+      "subjek-para-pihak": 2,
+      "objek": 1,
+      "ujrah-nisbah-biaya": 1
+    },
+    "009-2000": {
+      "definisi": 3,
+      "subjek-para-pihak": 2,
+      "ketentuan-hukum": 5,
+      "sengketa": 2,
+      "ujrah-nisbah-biaya": 3
+    },
+    "010-2000": {
+      "subjek-para-pihak": 1,
+      "larangan": 1,
+      "rukun-syarat": 2,
+      "ketentuan-hukum": 1,
+      "sengketa": 1
+    },
+    "011-2000": {
+      "subjek-para-pihak": 4,
+      "ujrah-nisbah-biaya": 1,
+      "larangan": 1,
+      "objek": 1,
+      "sengketa": 1
+    },
+    "012-2000": {
+      "definisi": 1,
+      "subjek-para-pihak": 3,
+      "ketentuan-hukum": 2,
+      "sengketa": 1
+    },
+    "013-2000": {
+      "subjek-para-pihak": 3,
+      "ketentuan-hukum": 1,
+      "ganti-rugi-denda-tazir": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "014-2000": {
+      "ketentuan-hukum": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "015-2000": {
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "016-2000": {
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 1,
+      "subjek-para-pihak": 1,
+      "ketentuan-hukum": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "017-2000": {
+      "ganti-rugi-denda-tazir": 5,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "018-2000": {
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "019-2001": {
+      "definisi": 1,
+      "subjek-para-pihak": 3,
+      "ujrah-nisbah-biaya": 1,
+      "jaminan": 2,
+      "ganti-rugi-denda-tazir": 2,
+      "ketentuan-hukum": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "020-2001": {
+      "definisi": 9,
+      "mekanisme-alur-akad": 1,
+      "ketentuan-hukum": 25,
+      "ujrah-nisbah-biaya": 3,
+      "jaminan": 1,
+      "subjek-para-pihak": 5,
+      "pelaporan-dps": 3,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "021-2001": {
+      "definisi": 8,
+      "larangan": 1,
+      "ketentuan-hukum": 12,
+      "subjek-para-pihak": 5,
+      "rukun-syarat": 1,
+      "ujrah-nisbah-biaya": 2,
+      "pelaporan-dps": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "022-2002": {
+      "rukun-syarat": 2,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "023-2002": {
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 1,
+      "penutup": 1
+    },
+    "024-2002": {
+      "ketentuan-hukum": 1,
+      "rukun-syarat": 2,
+      "larangan": 1,
+      "ujrah-nisbah-biaya": 1,
+      "penutup": 1
+    },
+    "025-2002": {
+      "-": 8
+    },
+    "026-2002": {
+      "-": 5
+    },
+    "027-2002": {
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 2,
+      "subjek-para-pihak": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "028-2002": {
+      "ketentuan-hukum": 4,
+      "definisi": 1,
+      "larangan": 3,
+      "penutup": 1
+    },
+    "029-2002": {
+      "ujrah-nisbah-biaya": 1,
+      "subjek-para-pihak": 1,
+      "larangan": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "030-2002": {
+      "definisi": 4,
+      "ketentuan-hukum": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "031-2002": {
+      "definisi": 4,
+      "subjek-para-pihak": 11,
+      "ketentuan-hukum": 3,
+      "larangan": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "032-2002": {
+      "definisi": 2,
+      "ujrah-nisbah-biaya": 1,
+      "ketentuan-hukum": 4,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "033-2002": {
+      "ujrah-nisbah-biaya": 2,
+      "definisi": 3,
+      "larangan": 1,
+      "ketentuan-hukum": 2,
+      "pelaporan-dps": 1,
+      "rukun-syarat": 2,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "034-2002": {
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 1,
+      "ketentuan-hukum": 1,
+      "penutup": 1
+    },
+    "035-2002": {
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 4,
+      "ketentuan-hukum": 2,
+      "penutup": 1
+    },
+    "036-2002": {
+      "subjek-para-pihak": 1,
+      "definisi": 1,
+      "larangan": 2,
+      "penutup": 1
+    },
+    "037-2002": {
+      "definisi": 4,
+      "ketentuan-hukum": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "038-2002": {
+      "ketentuan-hukum": 1,
+      "pelaporan-dps": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "039-2002": {
+      "ketentuan-hukum": 4,
+      "ujrah-nisbah-biaya": 2,
+      "subjek-para-pihak": 1,
+      "definisi": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "040-2002": {
+      "definisi": 10,
+      "mekanisme-alur-akad": 3,
+      "ketentuan-hukum": 8,
+      "larangan": 1,
+      "ujrah-nisbah-biaya": 1,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "041-2004": {
+      "ujrah-nisbah-biaya": 2,
+      "definisi": 2,
+      "ketentuan-hukum": 2,
+      "subjek-para-pihak": 4,
+      "objek": 1,
+      "larangan": 1,
+      "pelaporan-dps": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "042-2004": {
+      "ketentuan-hukum": 4,
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 4,
+      "ganti-rugi-denda-tazir": 4,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "043-2004": {
+      "ganti-rugi-denda-tazir": 7,
+      "ujrah-nisbah-biaya": 2,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "044-2004": {
+      "ketentuan-hukum": 3,
+      "ujrah-nisbah-biaya": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "045-2005": {
+      "definisi": 3,
+      "ketentuan-hukum": 3,
+      "ujrah-nisbah-biaya": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "046-2005": {
+      "subjek-para-pihak": 1,
+      "ketentuan-hukum": 1,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "047-2005": {
+      "jaminan": 1,
+      "subjek-para-pihak": 4,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "048-2005": {
+      "ketentuan-hukum": 1,
+      "ujrah-nisbah-biaya": 1,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "049-2005": {
+      "objek": 1,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "050-2006": {
+      "definisi": 2,
+      "ketentuan-hukum": 2,
+      "subjek-para-pihak": 2,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "051-2006": {
+      "definisi": 3,
+      "ketentuan-hukum": 8,
+      "subjek-para-pihak": 5,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "052-2006": {
+      "definisi": 2,
+      "ujrah-nisbah-biaya": 8,
+      "subjek-para-pihak": 4,
+      "larangan": 1,
+      "ketentuan-hukum": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "053-2006": {
+      "definisi": 5,
+      "ketentuan-hukum": 6,
+      "subjek-para-pihak": 4,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "054-2006": {
+      "definisi": 3,
+      "ujrah-nisbah-biaya": 10,
+      "ganti-rugi-denda-tazir": 4,
+      "ketentuan-hukum": 6,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "055-2007": {
+      "definisi": 3,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 2,
+      "ujrah-nisbah-biaya": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "056-2007": {
+      "ujrah-nisbah-biaya": 3,
+      "ketentuan-hukum": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "057-2007": {
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 4,
+      "ketentuan-hukum": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "058-2007": {
+      "definisi": 3,
+      "ujrah-nisbah-biaya": 5,
+      "subjek-para-pihak": 3,
+      "ketentuan-hukum": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "059-2007": {
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 6,
+      "definisi": 1,
+      "larangan": 1,
+      "pelaporan-dps": 1,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "060-2007": {
+      "subjek-para-pihak": 4,
+      "ujrah-nisbah-biaya": 5,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "061-2007": {
+      "subjek-para-pihak": 5,
+      "ujrah-nisbah-biaya": 3,
+      "ketentuan-hukum": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "062-2007": {
+      "ujrah-nisbah-biaya": 5,
+      "definisi": 1,
+      "subjek-para-pihak": 2,
+      "larangan": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "063-2007": {
+      "definisi": 2,
+      "subjek-para-pihak": 3,
+      "ujrah-nisbah-biaya": 1,
+      "ketentuan-hukum": 1,
+      "penutup": 1
+    },
+    "064-2007": {
+      "definisi": 3,
+      "ketentuan-hukum": 1,
+      "objek": 1,
+      "ujrah-nisbah-biaya": 2,
+      "larangan": 1,
+      "ganti-rugi-denda-tazir": 1,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "065-2008": {
+      "definisi": 5,
+      "ketentuan-hukum": 4,
+      "ujrah-nisbah-biaya": 1,
+      "mekanisme-alur-akad": 2,
+      "penutup": 1
+    },
+    "066-2008": {
+      "definisi": 5,
+      "ketentuan-hukum": 4,
+      "ujrah-nisbah-biaya": 1,
+      "mekanisme-alur-akad": 2,
+      "penutup": 1
+    },
+    "067-2008": {
+      "subjek-para-pihak": 4,
+      "ujrah-nisbah-biaya": 5,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "068-2008": {
+      "-": 12
+    },
+    "069-2008": {
+      "ketentuan-hukum": 8,
+      "definisi": 2,
+      "ujrah-nisbah-biaya": 2,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "070-2008": {
+      "definisi": 9,
+      "ujrah-nisbah-biaya": 3,
+      "ketentuan-hukum": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "071-2008": {
+      "definisi": 3,
+      "ketentuan-hukum": 1,
+      "subjek-para-pihak": 2,
+      "objek": 1,
+      "rukun-syarat": 1,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "072-2008": {
+      "ketentuan-hukum": 2,
+      "definisi": 2,
+      "subjek-para-pihak": 3,
+      "objek": 3,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "073-2008": {
+      "definisi": 5,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 4,
+      "ujrah-nisbah-biaya": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "074-2009": {
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 3,
+      "ganti-rugi-denda-tazir": 4,
+      "ketentuan-hukum": 2,
+      "objek": 2,
+      "subjek-para-pihak": 4,
+      "larangan": 4,
+      "jaminan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "075-2009": {
+      "definisi": 9,
+      "ujrah-nisbah-biaya": 5,
+      "objek": 1,
+      "larangan": 2,
+      "ketentuan-hukum": 12,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "076-2010": {
+      "objek": 9,
+      "rukun-syarat": 1,
+      "subjek-para-pihak": 3,
+      "ketentuan-hukum": 1,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "077-2010": {
+      "ketentuan-hukum": 1,
+      "larangan": 2,
+      "jaminan": 1,
+      "penutup": 1
+    },
+    "078-2010": {
+      "definisi": 5,
+      "ketentuan-hukum": 3,
+      "ujrah-nisbah-biaya": 1,
+      "subjek-para-pihak": 2,
+      "ganti-rugi-denda-tazir": 1,
+      "mekanisme-alur-akad": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "079-2011": {
+      "definisi": 2,
+      "ketentuan-hukum": 2,
+      "larangan": 1,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "080-2011": {
+      "mekanisme-alur-akad": 3,
+      "definisi": 23,
+      "ketentuan-hukum": 5,
+      "ujrah-nisbah-biaya": 4,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "081-2011": {
+      "definisi": 2,
+      "larangan": 1,
+      "subjek-para-pihak": 4,
+      "penutup": 1
+    },
+    "082-2011": {
+      "definisi": 18,
+      "pelaporan-dps": 1,
+      "ketentuan-hukum": 6,
+      "larangan": 5,
+      "subjek-para-pihak": 25,
+      "mekanisme-alur-akad": 3,
+      "rukun-syarat": 1,
+      "jaminan": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "083-2012": {
+      "ujrah-nisbah-biaya": 9,
+      "definisi": 19,
+      "ketentuan-hukum": 8,
+      "subjek-para-pihak": 1,
+      "rukun-syarat": 1,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "084-2012": {
+      "definisi": 5,
+      "ketentuan-hukum": 6,
+      "larangan": 1,
+      "penutup": 1
+    },
+    "085-2012": {
+      "definisi": 5,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 1,
+      "rukun-syarat": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "086-2012": {
+      "definisi": 14,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 7,
+      "larangan": 3,
+      "subjek-para-pihak": 2,
+      "rukun-syarat": 2,
+      "pelaporan-dps": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "087-2012": {
+      "pelaporan-dps": 3,
+      "ujrah-nisbah-biaya": 8,
+      "rukun-syarat": 1,
+      "larangan": 2,
+      "subjek-para-pihak": 2,
+      "definisi": 1,
+      "penutup": 1
+    },
+    "088-2013": {
+      "definisi": 22,
+      "ujrah-nisbah-biaya": 2,
+      "subjek-para-pihak": 6,
+      "ketentuan-hukum": 6,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "089-2013": {
+      "definisi": 3,
+      "subjek-para-pihak": 14,
+      "ketentuan-hukum": 3,
+      "rukun-syarat": 2,
+      "ujrah-nisbah-biaya": 1,
+      "objek": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "090-2013": {
+      "definisi": 11,
+      "subjek-para-pihak": 5,
+      "ujrah-nisbah-biaya": 4,
+      "larangan": 1,
+      "ketentuan-hukum": 9,
+      "mekanisme-alur-akad": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "091-2014": {
+      "definisi": 8,
+      "ujrah-nisbah-biaya": 5,
+      "ketentuan-hukum": 5,
+      "subjek-para-pihak": 3,
+      "objek": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "092-2014": {
+      "-": 29
+    },
+    "093-2014": {
+      "ujrah-nisbah-biaya": 8,
+      "definisi": 5,
+      "larangan": 1,
+      "ketentuan-hukum": 5,
+      "objek": 1,
+      "mekanisme-alur-akad": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "094-2014": {
+      "definisi": 3,
+      "ketentuan-hukum": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "095-2014": {
+      "definisi": 2,
+      "ketentuan-hukum": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "096-2015": {
+      "definisi": 11,
+      "ketentuan-hukum": 10,
+      "rukun-syarat": 1,
+      "mekanisme-alur-akad": 2,
+      "larangan": 2,
+      "objek": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "097-2015": {
+      "definisi": 3,
+      "ketentuan-hukum": 7,
+      "subjek-para-pihak": 1,
+      "ujrah-nisbah-biaya": 2,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "098-2015": {
+      "jaminan": 18,
+      "ujrah-nisbah-biaya": 9,
+      "definisi": 8,
+      "subjek-para-pihak": 6,
+      "ketentuan-hukum": 6,
+      "larangan": 2,
+      "ganti-rugi-denda-tazir": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "099-2015": {
+      "definisi": 21,
+      "ujrah-nisbah-biaya": 6,
+      "ketentuan-hukum": 4,
+      "subjek-para-pihak": 7,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "100-2015": {
+      "definisi": 5,
+      "ketentuan-hukum": 4,
+      "rukun-syarat": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "101-2016": {
+      "ujrah-nisbah-biaya": 5,
+      "definisi": 1,
+      "ketentuan-hukum": 11,
+      "sengketa": 2,
+      "subjek-para-pihak": 2,
+      "ganti-rugi-denda-tazir": 2,
+      "jaminan": 1,
+      "penutup": 1
+    },
+    "102-2016": {
+      "ujrah-nisbah-biaya": 5,
+      "definisi": 4,
+      "ketentuan-hukum": 13,
+      "sengketa": 3,
+      "subjek-para-pihak": 2,
+      "ganti-rugi-denda-tazir": 1,
+      "jaminan": 1,
+      "penutup": 1
+    },
+    "103-2016": {
+      "definisi": 7,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 7,
+      "mekanisme-alur-akad": 4,
+      "subjek-para-pihak": 2,
+      "objek": 1,
+      "jaminan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "104-2016": {
+      "definisi": 6,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 1,
+      "mekanisme-alur-akad": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "105-2016": {
+      "ujrah-nisbah-biaya": 2,
+      "definisi": 6,
+      "larangan": 2,
+      "subjek-para-pihak": 6,
+      "ketentuan-hukum": 1,
+      "sengketa": 2,
+      "penutup": 1
+    },
+    "106-2016": {
+      "definisi": 3,
+      "subjek-para-pihak": 1,
+      "ketentuan-hukum": 3,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "107-2016": {
+      "definisi": 17,
+      "ujrah-nisbah-biaya": 5,
+      "ketentuan-hukum": 15,
+      "rukun-syarat": 5,
+      "subjek-para-pihak": 2,
+      "mekanisme-alur-akad": 1,
+      "pelaporan-dps": 1,
+      "larangan": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "108-2016": {
+      "definisi": 12,
+      "ujrah-nisbah-biaya": 3,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 27,
+      "subjek-para-pihak": 4,
+      "larangan": 2,
+      "mekanisme-alur-akad": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "109-2017": {
+      "subjek-para-pihak": 11,
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 8,
+      "jaminan": 7,
+      "ganti-rugi-denda-tazir": 2,
+      "rukun-syarat": 2,
+      "ketentuan-hukum": 4,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "110-2017": {
+      "definisi": 15,
+      "ujrah-nisbah-biaya": 1,
+      "ketentuan-hukum": 11,
+      "subjek-para-pihak": 6,
+      "rukun-syarat": 1,
+      "sengketa": 1,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "111-2017": {
+      "definisi": 14,
+      "ujrah-nisbah-biaya": 1,
+      "subjek-para-pihak": 6,
+      "ketentuan-hukum": 11,
+      "larangan": 1,
+      "sengketa": 1,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "112-2017": {
+      "ujrah-nisbah-biaya": 5,
+      "definisi": 13,
+      "ketentuan-hukum": 23,
+      "larangan": 4,
+      "sengketa": 1,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "113-2017": {
+      "definisi": 6,
+      "ujrah-nisbah-biaya": 21,
+      "subjek-para-pihak": 6,
+      "sengketa": 1,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "114-2017": {
+      "ujrah-nisbah-biaya": 9,
+      "definisi": 10,
+      "ketentuan-hukum": 30,
+      "larangan": 7,
+      "sengketa": 2,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "115-2017": {
+      "ujrah-nisbah-biaya": 8,
+      "definisi": 11,
+      "ketentuan-hukum": 22,
+      "subjek-para-pihak": 2,
+      "larangan": 8,
+      "sengketa": 2,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "116-2017": {
+      "definisi": 18,
+      "ujrah-nisbah-biaya": 11,
+      "ketentuan-hukum": 2,
+      "larangan": 3,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "117-2018": {
+      "ketentuan-hukum": 11,
+      "definisi": 20,
+      "ujrah-nisbah-biaya": 10,
+      "rukun-syarat": 2,
+      "subjek-para-pihak": 4,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "118-2018": {
+      "definisi": 10,
+      "subjek-para-pihak": 15,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 3,
+      "jaminan": 1,
+      "objek": 1,
+      "pelaporan-dps": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "119-2018": {
+      "subjek-para-pihak": 3,
+      "definisi": 11,
+      "ujrah-nisbah-biaya": 1,
+      "jaminan": 1,
+      "rukun-syarat": 2,
+      "ketentuan-hukum": 4,
+      "objek": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "120-2018": {
+      "definisi": 11,
+      "ujrah-nisbah-biaya": 6,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 4,
+      "larangan": 3,
+      "subjek-para-pihak": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "121-2018": {
+      "definisi": 14,
+      "ujrah-nisbah-biaya": 6,
+      "ketentuan-hukum": 4,
+      "rukun-syarat": 1,
+      "larangan": 1,
+      "subjek-para-pihak": 4,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "122-2018": {
+      "definisi": 7,
+      "ujrah-nisbah-biaya": 4,
+      "ketentuan-hukum": 1,
+      "subjek-para-pihak": 6,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "123-2018": {
+      "larangan": 2,
+      "definisi": 3,
+      "ketentuan-hukum": 6,
+      "ganti-rugi-denda-tazir": 1,
+      "pelaporan-dps": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "124-2018": {
+      "definisi": 23,
+      "ketentuan-hukum": 2,
+      "pelaporan-dps": 1,
+      "ujrah-nisbah-biaya": 4,
+      "larangan": 2,
+      "rukun-syarat": 1,
+      "subjek-para-pihak": 2,
+      "objek": 2,
+      "mekanisme-alur-akad": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "125-2018": {
+      "definisi": 21,
+      "ujrah-nisbah-biaya": 6,
+      "subjek-para-pihak": 3,
+      "rukun-syarat": 1,
+      "larangan": 2,
+      "ketentuan-hukum": 8,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "126-2019": {
+      "definisi": 12,
+      "ujrah-nisbah-biaya": 9,
+      "larangan": 8,
+      "rukun-syarat": 3,
+      "subjek-para-pihak": 15,
+      "ketentuan-hukum": 11,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "127-2019": {
+      "ujrah-nisbah-biaya": 4,
+      "definisi": 5,
+      "ketentuan-hukum": 4,
+      "larangan": 2,
+      "subjek-para-pihak": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "128-2019": {
+      "ketentuan-hukum": 9,
+      "definisi": 7,
+      "rukun-syarat": 3,
+      "subjek-para-pihak": 1,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "129-2019": {
+      "ganti-rugi-denda-tazir": 1,
+      "ujrah-nisbah-biaya": 7,
+      "larangan": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "130-2019": {
+      "definisi": 16,
+      "ujrah-nisbah-biaya": 1,
+      "rukun-syarat": 2,
+      "subjek-para-pihak": 18,
+      "larangan": 1,
+      "ketentuan-hukum": 2,
+      "mekanisme-alur-akad": 3,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "131-2019": {
+      "definisi": 9,
+      "larangan": 3,
+      "ketentuan-hukum": 2,
+      "subjek-para-pihak": 4,
+      "ujrah-nisbah-biaya": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "132-2019": {
+      "definisi": 6,
+      "subjek-para-pihak": 5,
+      "jaminan": 1,
+      "rukun-syarat": 4,
+      "larangan": 1,
+      "objek": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "133-2019": {
+      "ujrah-nisbah-biaya": 6,
+      "definisi": 9,
+      "ketentuan-hukum": 7,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "134-2020": {
+      "definisi": 3,
+      "ujrah-nisbah-biaya": 15,
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "135-2020": {
+      "definisi": 28,
+      "ujrah-nisbah-biaya": 8,
+      "ketentuan-hukum": 14,
+      "larangan": 4,
+      "sengketa": 2,
+      "mekanisme-alur-akad": 4,
+      "rukun-syarat": 2,
+      "penutup": 1
+    },
+    "136-2020": {
+      "definisi": 11,
+      "ujrah-nisbah-biaya": 4,
+      "subjek-para-pihak": 4,
+      "ketentuan-hukum": 6,
+      "pelaporan-dps": 2,
+      "larangan": 1,
+      "jaminan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "137-2020": {
+      "definisi": 3,
+      "ketentuan-hukum": 19,
+      "ujrah-nisbah-biaya": 1,
+      "larangan": 1,
+      "rukun-syarat": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "138-2020": {
+      "definisi": 21,
+      "jaminan": 3,
+      "ujrah-nisbah-biaya": 5,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 4,
+      "objek": 1,
+      "subjek-para-pihak": 1,
+      "larangan": 3,
+      "ganti-rugi-denda-tazir": 3,
+      "mekanisme-alur-akad": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "139-2021": {
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 3,
+      "definisi": 23,
+      "ujrah-nisbah-biaya": 8,
+      "rukun-syarat": 1,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "140-2021": {
+      "mekanisme-alur-akad": 4,
+      "definisi": 17,
+      "ketentuan-hukum": 18,
+      "ujrah-nisbah-biaya": 4,
+      "larangan": 7,
+      "ganti-rugi-denda-tazir": 5,
+      "pelaporan-dps": 1,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "141-2021": {
+      "definisi": 30,
+      "sengketa": 3,
+      "pelaporan-dps": 3,
+      "ujrah-nisbah-biaya": 20,
+      "jaminan": 3,
+      "rukun-syarat": 1,
+      "subjek-para-pihak": 20,
+      "ketentuan-hukum": 17,
+      "objek": 1,
+      "larangan": 1,
+      "penutup": 1
+    },
+    "142-2021": {
+      "ujrah-nisbah-biaya": 3,
+      "definisi": 6,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 5,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "143-2021": {
+      "subjek-para-pihak": 6,
+      "definisi": 5,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 6,
+      "larangan": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "144-2021": {
+      "definisi": 21,
+      "subjek-para-pihak": 11,
+      "ujrah-nisbah-biaya": 12,
+      "ketentuan-hukum": 41,
+      "larangan": 2,
+      "objek": 2,
+      "mekanisme-alur-akad": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "145-2021": {
+      "definisi": 21,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 16,
+      "subjek-para-pihak": 11,
+      "larangan": 1,
+      "ujrah-nisbah-biaya": 2,
+      "objek": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "146-2021": {
+      "definisi": 15,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 15,
+      "subjek-para-pihak": 7,
+      "larangan": 1,
+      "objek": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "147-2021": {
+      "jaminan": 18,
+      "definisi": 15,
+      "ujrah-nisbah-biaya": 6,
+      "subjek-para-pihak": 4,
+      "larangan": 2,
+      "ketentuan-hukum": 1,
+      "ganti-rugi-denda-tazir": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "148-2022": {
+      "definisi": 16,
+      "ujrah-nisbah-biaya": 11,
+      "ganti-rugi-denda-tazir": 1,
+      "ketentuan-hukum": 7,
+      "subjek-para-pihak": 2,
+      "pelaporan-dps": 1,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "149-2022": {
+      "definisi": 10,
+      "ujrah-nisbah-biaya": 7,
+      "objek": 1,
+      "rukun-syarat": 2,
+      "subjek-para-pihak": 3,
+      "ketentuan-hukum": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "150-2022": {
+      "definisi": 13,
+      "ujrah-nisbah-biaya": 8,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 4,
+      "subjek-para-pihak": 5,
+      "larangan": 2,
+      "objek": 1,
+      "sengketa": 1
+    },
+    "151-2022": {
+      "definisi": 6,
+      "ujrah-nisbah-biaya": 1,
+      "ketentuan-hukum": 11,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "152-2022": {
+      "definisi": 6,
+      "ujrah-nisbah-biaya": 5,
+      "ketentuan-hukum": 1,
+      "larangan": 1,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "153-2022": {
+      "ketentuan-hukum": 3,
+      "definisi": 5,
+      "subjek-para-pihak": 3,
+      "ujrah-nisbah-biaya": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "154-2023": {
+      "definisi": 25,
+      "ujrah-nisbah-biaya": 6,
+      "ketentuan-hukum": 11,
+      "larangan": 1,
+      "subjek-para-pihak": 1,
+      "mekanisme-alur-akad": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "155-2023": {
+      "definisi": 18,
+      "ujrah-nisbah-biaya": 6,
+      "ketentuan-hukum": 4,
+      "subjek-para-pihak": 7,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "156-2023": {
+      "subjek-para-pihak": 1,
+      "definisi": 23,
+      "ketentuan-hukum": 18,
+      "jaminan": 3,
+      "ujrah-nisbah-biaya": 8,
+      "larangan": 2,
+      "rukun-syarat": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "157-2024": {
+      "definisi": 21,
+      "ujrah-nisbah-biaya": 4,
+      "ganti-rugi-denda-tazir": 4,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 10,
+      "jaminan": 1,
+      "subjek-para-pihak": 1,
+      "pelaporan-dps": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "158-2024": {
+      "ujrah-nisbah-biaya": 1,
+      "definisi": 9,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 15,
+      "larangan": 2,
+      "ganti-rugi-denda-tazir": 4,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "159-2024": {
+      "definisi": 18,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 7,
+      "subjek-para-pihak": 5,
+      "rukun-syarat": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "160-2024": {
+      "definisi": 13,
+      "ujrah-nisbah-biaya": 2,
+      "ketentuan-hukum": 8,
+      "rukun-syarat": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "161-2025": {
+      "definisi": 10,
+      "ketentuan-hukum": 18,
+      "larangan": 2,
+      "rukun-syarat": 1,
+      "subjek-para-pihak": 6,
+      "ujrah-nisbah-biaya": 3,
+      "sengketa": 2,
+      "penutup": 1
+    },
+    "162-2025": {
+      "definisi": 9,
+      "ujrah-nisbah-biaya": 3,
+      "jaminan": 4,
+      "ketentuan-hukum": 11,
+      "subjek-para-pihak": 2,
+      "rukun-syarat": 3,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "163-2025": {
+      "definisi": 29,
+      "pelaporan-dps": 1,
+      "ujrah-nisbah-biaya": 6,
+      "ketentuan-hukum": 16,
+      "larangan": 1,
+      "subjek-para-pihak": 1,
+      "mekanisme-alur-akad": 2,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "164-2025": {
+      "ketentuan-hukum": 2,
+      "definisi": 8,
+      "ujrah-nisbah-biaya": 3,
+      "subjek-para-pihak": 10,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "165-2025": {
+      "definisi": 7,
+      "subjek-para-pihak": 15,
+      "ujrah-nisbah-biaya": 2,
+      "sengketa": 2,
+      "larangan": 1,
+      "ketentuan-hukum": 2,
+      "jaminan": 1,
+      "ganti-rugi-denda-tazir": 1,
+      "penutup": 1
+    },
+    "166-2026": {
+      "definisi": 18,
+      "ujrah-nisbah-biaya": 3,
+      "ketentuan-hukum": 22,
+      "rukun-syarat": 2,
+      "subjek-para-pihak": 2,
+      "objek": 3,
+      "sengketa": 1
+    },
+    "167-2026": {
+      "jaminan": 41,
+      "definisi": 3,
+      "subjek-para-pihak": 2,
+      "ujrah-nisbah-biaya": 6,
+      "ganti-rugi-denda-tazir": 2,
+      "ketentuan-hukum": 4,
+      "larangan": 3,
+      "sengketa": 2,
+      "penutup": 1
+    },
+    "168-2026": {
+      "definisi": 7,
+      "subjek-para-pihak": 12,
+      "ketentuan-hukum": 10,
+      "rukun-syarat": 1,
+      "objek": 1,
+      "mekanisme-alur-akad": 1,
+      "ujrah-nisbah-biaya": 1,
+      "larangan": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "169-2026": {
+      "mekanisme-alur-akad": 4,
+      "definisi": 10,
+      "ujrah-nisbah-biaya": 3,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 5,
+      "subjek-para-pihak": 1,
+      "sengketa": 1,
+      "penutup": 1
+    },
+    "kf-108": {
+      "definisi": 1,
+      "ketentuan-hukum": 2,
+      "larangan": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-109": {
+      "ketentuan-hukum": 4,
+      "larangan": 1,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-110": {
+      "definisi": 2,
+      "ketentuan-hukum": 7,
+      "rukun-syarat": 1,
+      "larangan": 6,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-111": {
+      "ketentuan-hukum": 2,
+      "definisi": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-112": {
+      "ketentuan-hukum": 10,
+      "definisi": 1,
+      "ujrah-nisbah-biaya": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-113": {
+      "ketentuan-hukum": 6,
+      "larangan": 4,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-114": {
+      "ketentuan-hukum": 6,
+      "rukun-syarat": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-116": {
+      "ketentuan-hukum": 7,
+      "larangan": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-117": {
+      "definisi": 4,
+      "ketentuan-hukum": 3,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-119": {
+      "ketentuan-hukum": 7,
+      "larangan": 2,
+      "ujrah-nisbah-biaya": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-120": {
+      "definisi": 2,
+      "larangan": 3,
+      "ketentuan-hukum": 8,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-121": {
+      "definisi": 2,
+      "ketentuan-hukum": 6,
+      "larangan": 1,
+      "ujrah-nisbah-biaya": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-122": {
+      "ketentuan-hukum": 7,
+      "larangan": 3,
+      "subjek-para-pihak": 1
+    },
+    "kf-123": {
+      "definisi": 8,
+      "ketentuan-hukum": 8,
+      "larangan": 6,
+      "subjek-para-pihak": 2
+    },
+    "kf-125": {
+      "definisi": 4,
+      "ketentuan-hukum": 10,
+      "larangan": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-126": {
+      "definisi": 5,
+      "ketentuan-hukum": 7,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-127": {
+      "ketentuan-hukum": 6,
+      "larangan": 3,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-128": {
+      "definisi": 5,
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-129": {
+      "definisi": 4,
+      "larangan": 3,
+      "ganti-rugi-denda-tazir": 1,
+      "ketentuan-hukum": 5,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-131": {
+      "definisi": 1,
+      "larangan": 2,
+      "ketentuan-hukum": 5,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-132": {
+      "definisi": 2,
+      "ketentuan-hukum": 5,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-133": {
+      "ketentuan-hukum": 7,
+      "larangan": 1
+    },
+    "kf-134": {
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-135": {
+      "ketentuan-hukum": 10,
+      "rukun-syarat": 1,
+      "definisi": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-136": {
+      "definisi": 7,
+      "ketentuan-hukum": 22,
+      "larangan": 13,
+      "subjek-para-pihak": 3,
+      "penutup": 1
+    },
+    "kf-137": {
+      "definisi": 2,
+      "ketentuan-hukum": 6,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-138": {
+      "definisi": 5,
+      "larangan": 8,
+      "ketentuan-hukum": 7,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-139": {
+      "definisi": 3,
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-140": {
+      "larangan": 2,
+      "ketentuan-hukum": 6,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-141": {
+      "definisi": 5,
+      "ketentuan-hukum": 7,
+      "larangan": 2,
+      "rukun-syarat": 1,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-142": {
+      "ketentuan-hukum": 3,
+      "definisi": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-143": {
+      "definisi": 2,
+      "larangan": 1,
+      "ketentuan-hukum": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-144": {
+      "definisi": 1,
+      "ketentuan-hukum": 2
+    },
+    "kf-145": {
+      "definisi": 3,
+      "ketentuan-hukum": 5,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-146": {
+      "ketentuan-hukum": 5,
+      "definisi": 2,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-147": {
+      "definisi": 1,
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-148": {
+      "definisi": 3,
+      "larangan": 2,
+      "ketentuan-hukum": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-149": {
+      "definisi": 1,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-150": {
+      "definisi": 3,
+      "ketentuan-hukum": 1,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-152": {
+      "definisi": 2,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-153": {
+      "ketentuan-hukum": 6,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-154": {
+      "definisi": 4,
+      "ketentuan-hukum": 7,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-155": {
+      "definisi": 1,
+      "ketentuan-hukum": 5,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-156": {
+      "definisi": 7,
+      "rukun-syarat": 1,
+      "larangan": 2,
+      "mekanisme-alur-akad": 1,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-157": {
+      "definisi": 2,
+      "rukun-syarat": 1,
+      "larangan": 1,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-158": {
+      "definisi": 2,
+      "ketentuan-hukum": 39,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-160": {
+      "ketentuan-hukum": 14,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-161": {
+      "definisi": 2,
+      "ketentuan-hukum": 6,
+      "subjek-para-pihak": 3
+    },
+    "kf-163": {
+      "definisi": 2,
+      "ketentuan-hukum": 13,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-164": {
+      "definisi": 3,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-165": {
+      "definisi": 4,
+      "ketentuan-hukum": 10,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-166": {
+      "definisi": 3,
+      "larangan": 1,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 5,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-167": {
+      "definisi": 2,
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-168": {
+      "definisi": 2,
+      "rukun-syarat": 2,
+      "larangan": 1,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-169": {
+      "definisi": 3,
+      "ketentuan-hukum": 6,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-170": {
+      "definisi": 1,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-171": {
+      "definisi": 3,
+      "ketentuan-hukum": 6,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-172": {
+      "definisi": 2,
+      "ketentuan-hukum": 5,
+      "penutup": 1
+    },
+    "kf-173": {
+      "ketentuan-hukum": 9,
+      "larangan": 2,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-174": {
+      "ketentuan-hukum": 10,
+      "larangan": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-175": {
+      "ketentuan-hukum": 8,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-176": {
+      "definisi": 2,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-177": {
+      "definisi": 1,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-178": {
+      "ketentuan-hukum": 9,
+      "larangan": 2,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-179": {
+      "definisi": 2,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-180": {
+      "ketentuan-hukum": 8,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-185": {
+      "ketentuan-hukum": 14,
+      "definisi": 4,
+      "rukun-syarat": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-219": {
+      "ketentuan-hukum": 6
+    },
+    "kf-222": {
+      "larangan": 3
+    },
+    "kf-224": {
+      "larangan": 3,
+      "definisi": 4,
+      "ketentuan-hukum": 6,
+      "sengketa": 1
+    },
+    "kf-225": {
+      "ketentuan-hukum": 22,
+      "sengketa": 2,
+      "definisi": 4,
+      "subjek-para-pihak": 1
+    },
+    "kf-226": {
+      "ketentuan-hukum": 5,
+      "definisi": 1
+    },
+    "kf-228": {
+      "ketentuan-hukum": 2
+    },
+    "kf-247": {
+      "ketentuan-hukum": 3,
+      "penutup": 1
+    },
+    "kf-248": {
+      "larangan": 1,
+      "ketentuan-hukum": 1
+    },
+    "kf-249": {
+      "ujrah-nisbah-biaya": 1,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 2,
+      "definisi": 1
+    },
+    "kf-251": {
+      "ketentuan-hukum": 5
+    },
+    "kf-252": {
+      "definisi": 2,
+      "subjek-para-pihak": 1
+    },
+    "kf-253": {
+      "definisi": 1,
+      "ketentuan-hukum": 4,
+      "larangan": 3
+    },
+    "kf-254": {
+      "larangan": 1,
+      "ketentuan-hukum": 1
+    },
+    "kf-256": {
+      "ketentuan-hukum": 2
+    },
+    "kf-257": {
+      "definisi": 3,
+      "ketentuan-hukum": 1,
+      "larangan": 1
+    },
+    "kf-272": {
+      "ketentuan-hukum": 19,
+      "subjek-para-pihak": 1,
+      "definisi": 2,
+      "larangan": 1
+    },
+    "kf-277": {
+      "ketentuan-hukum": 1
+    },
+    "kf-281": {
+      "ketentuan-hukum": 1,
+      "penutup": 1
+    },
+    "kf-283": {
+      "sengketa": 2,
+      "ketentuan-hukum": 2,
+      "penutup": 1
+    },
+    "kf-284": {
+      "ketentuan-hukum": 1,
+      "larangan": 2,
+      "subjek-para-pihak": 1,
+      "penutup": 1,
+      "sengketa": 1
+    },
+    "kf-285": {
+      "larangan": 13,
+      "subjek-para-pihak": 2,
+      "ketentuan-hukum": 2,
+      "penutup": 1
+    },
+    "kf-290": {
+      "ketentuan-hukum": 2
+    },
+    "kf-293": {
+      "larangan": 13,
+      "subjek-para-pihak": 2,
+      "ketentuan-hukum": 2,
+      "penutup": 1
+    },
+    "kf-297": {
+      "sengketa": 2,
+      "ketentuan-hukum": 2,
+      "penutup": 1
+    },
+    "kf-305": {
+      "ketentuan-hukum": 1,
+      "sengketa": 1
+    },
+    "kf-307": {
+      "ketentuan-hukum": 3,
+      "definisi": 1
+    },
+    "kf-308": {
+      "ketentuan-hukum": 1,
+      "sengketa": 1
+    },
+    "kf-309": {
+      "ujrah-nisbah-biaya": 1,
+      "subjek-para-pihak": 1,
+      "larangan": 2,
+      "ketentuan-hukum": 1
+    },
+    "kf-310": {
+      "definisi": 1,
+      "larangan": 1,
+      "ketentuan-hukum": 1
+    },
+    "kf-311": {
+      "definisi": 3,
+      "ketentuan-hukum": 2
+    },
+    "kf-316": {
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-317": {
+      "definisi": 1,
+      "ketentuan-hukum": 3,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-318": {
+      "ketentuan-hukum": 5,
+      "larangan": 2,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-319": {
+      "ketentuan-hukum": 5,
+      "larangan": 2,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-320": {
+      "ketentuan-hukum": 11,
+      "definisi": 1,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-321": {
+      "definisi": 2,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-322": {
+      "jaminan": 1,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-324": {
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "pelaporan-dps": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-325": {
+      "ketentuan-hukum": 9
+    },
+    "kf-326": {
+      "ketentuan-hukum": 3,
+      "larangan": 2,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-327": {
+      "definisi": 1,
+      "larangan": 2,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-329": {
+      "definisi": 2,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-330": {
+      "definisi": 8,
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-331": {
+      "definisi": 4,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-336": {
+      "ketentuan-hukum": 6,
+      "larangan": 3,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-337": {
+      "ketentuan-hukum": 3,
+      "larangan": 1
+    },
+    "kf-338": {
+      "ketentuan-hukum": 1
+    },
+    "kf-339": {
+      "larangan": 1
+    },
+    "kf-340": {
+      "ketentuan-hukum": 1
+    },
+    "kf-341": {
+      "ketentuan-hukum": 1,
+      "larangan": 3
+    },
+    "kf-342": {
+      "larangan": 1,
+      "ketentuan-hukum": 2
+    },
+    "kf-343": {
+      "larangan": 3
+    },
+    "kf-344": {
+      "definisi": 1,
+      "ketentuan-hukum": 4
+    },
+    "kf-345": {
+      "ketentuan-hukum": 1
+    },
+    "kf-346": {
+      "ketentuan-hukum": 1
+    },
+    "kf-347": {
+      "rukun-syarat": 1
+    },
+    "kf-348": {
+      "definisi": 2,
+      "larangan": 2,
+      "ketentuan-hukum": 5,
+      "ganti-rugi-denda-tazir": 1
+    },
+    "kf-349": {
+      "ketentuan-hukum": 8,
+      "subjek-para-pihak": 5,
+      "sengketa": 1,
+      "larangan": 1,
+      "penutup": 1
+    },
+    "kf-350": {
+      "larangan": 5,
+      "ketentuan-hukum": 1,
+      "subjek-para-pihak": 1,
+      "penutup": 1
+    },
+    "kf-351": {
+      "pelaporan-dps": 1,
+      "mekanisme-alur-akad": 1,
+      "ketentuan-hukum": 5
+    },
+    "kf-352": {
+      "larangan": 2,
+      "ketentuan-hukum": 2
+    },
+    "kf-353": {
+      "ketentuan-hukum": 4,
+      "larangan": 2,
+      "subjek-para-pihak": 1
+    },
+    "kf-354": {
+      "larangan": 2,
+      "ketentuan-hukum": 3,
+      "pelaporan-dps": 1
+    },
+    "kf-355": {
+      "ketentuan-hukum": 3,
+      "larangan": 1,
+      "definisi": 2,
+      "penutup": 1
+    },
+    "kf-356": {
+      "larangan": 1
+    },
+    "kf-357": {
+      "larangan": 14,
+      "definisi": 7,
+      "ketentuan-hukum": 9,
+      "rukun-syarat": 1
+    },
+    "kf-358": {
+      "larangan": 2,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-359": {
+      "larangan": 2,
+      "ketentuan-hukum": 1,
+      "mekanisme-alur-akad": 1
+    },
+    "kf-360": {
+      "ketentuan-hukum": 6,
+      "definisi": 1,
+      "larangan": 2
+    },
+    "kf-361": {
+      "definisi": 6,
+      "larangan": 3,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 1
+    },
+    "kf-362": {
+      "definisi": 4,
+      "ketentuan-hukum": 9
+    },
+    "kf-363": {
+      "definisi": 4,
+      "ketentuan-hukum": 10,
+      "larangan": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-377": {
+      "definisi": 4,
+      "rukun-syarat": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-378": {
+      "ketentuan-hukum": 7,
+      "definisi": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-379": {
+      "definisi": 3,
+      "larangan": 1,
+      "ketentuan-hukum": 5,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-380": {
+      "definisi": 2,
+      "ketentuan-hukum": 15,
+      "rukun-syarat": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-399": {
+      "ketentuan-hukum": 10,
+      "larangan": 2,
+      "sengketa": 2
+    },
+    "kf-401": {
+      "definisi": 1,
+      "ketentuan-hukum": 8,
+      "larangan": 3,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-403": {
+      "definisi": 1,
+      "ketentuan-hukum": 8,
+      "rukun-syarat": 1,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-404": {
+      "ketentuan-hukum": 10,
+      "rukun-syarat": 1,
+      "definisi": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-500": {
+      "ketentuan-hukum": 2,
+      "subjek-para-pihak": 1
+    },
+    "kf-501": {
+      "mekanisme-alur-akad": 1,
+      "ketentuan-hukum": 4,
+      "definisi": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-505": {
+      "definisi": 4,
+      "ketentuan-hukum": 6,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-508": {
+      "definisi": 1,
+      "ketentuan-hukum": 8,
+      "larangan": 3,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-509": {
+      "ketentuan-hukum": 2
+    },
+    "kf-510": {
+      "definisi": 2,
+      "ketentuan-hukum": 10,
+      "larangan": 4
+    },
+    "kf-511": {
+      "definisi": 1,
+      "larangan": 1,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-512": {
+      "definisi": 1,
+      "larangan": 1
+    },
+    "kf-513": {
+      "definisi": 1,
+      "ketentuan-hukum": 3,
+      "rukun-syarat": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-515": {
+      "ketentuan-hukum": 1,
+      "definisi": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-517": {
+      "definisi": 4,
+      "ketentuan-hukum": 1,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-522": {
+      "definisi": 3,
+      "larangan": 1,
+      "mekanisme-alur-akad": 1,
+      "ketentuan-hukum": 6,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-554": {
+      "ketentuan-hukum": 6,
+      "larangan": 1,
+      "ganti-rugi-denda-tazir": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-558": {
+      "definisi": 2,
+      "ketentuan-hukum": 7,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-56": {
+      "definisi": 2,
+      "ketentuan-hukum": 6,
+      "larangan": 1
+    },
+    "kf-57": {
+      "definisi": 3,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 1
+    },
+    "kf-607": {
+      "definisi": 9,
+      "larangan": 1,
+      "ketentuan-hukum": 7,
+      "subjek-para-pihak": 2,
+      "pelaporan-dps": 1,
+      "penutup": 1
+    },
+    "kf-61": {
+      "ketentuan-hukum": 3,
+      "definisi": 1
+    },
+    "kf-610": {
+      "definisi": 2,
+      "ketentuan-hukum": 6,
+      "mekanisme-alur-akad": 2,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-615": {
+      "ketentuan-hukum": 2
+    },
+    "kf-63": {
+      "definisi": 2,
+      "ketentuan-hukum": 2
+    },
+    "kf-64": {
+      "definisi": 3,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-646": {
+      "definisi": 4,
+      "ketentuan-hukum": 9,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-648": {
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 1
+    },
+    "kf-649": {
+      "ujrah-nisbah-biaya": 1,
+      "ketentuan-hukum": 10,
+      "definisi": 1,
+      "larangan": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-65": {
+      "definisi": 1,
+      "rukun-syarat": 1,
+      "ketentuan-hukum": 2,
+      "ujrah-nisbah-biaya": 3,
+      "larangan": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-650": {
+      "definisi": 1,
+      "mekanisme-alur-akad": 1,
+      "ketentuan-hukum": 6,
+      "larangan": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-651": {
+      "definisi": 3,
+      "larangan": 1,
+      "ketentuan-hukum": 8,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-653": {
+      "definisi": 3,
+      "subjek-para-pihak": 4,
+      "ketentuan-hukum": 2,
+      "penutup": 1
+    },
+    "kf-654": {
+      "definisi": 9,
+      "ketentuan-hukum": 4,
+      "larangan": 1,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-656": {
+      "definisi": 3,
+      "subjek-para-pihak": 3,
+      "ketentuan-hukum": 4,
+      "larangan": 1,
+      "penutup": 1
+    },
+    "kf-657": {
+      "jaminan": 4,
+      "definisi": 2,
+      "ujrah-nisbah-biaya": 1,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-659": {
+      "definisi": 2,
+      "larangan": 3,
+      "ketentuan-hukum": 12,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-66": {
+      "definisi": 2,
+      "larangan": 1,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-75": {
+      "ketentuan-hukum": 1,
+      "larangan": 2,
+      "definisi": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-76": {
+      "definisi": 1,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-78": {
+      "ketentuan-hukum": 4,
+      "definisi": 5,
+      "ujrah-nisbah-biaya": 2,
+      "larangan": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-81": {
+      "definisi": 1,
+      "ketentuan-hukum": 1,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-87": {
+      "definisi": 2,
+      "ketentuan-hukum": 6,
+      "rukun-syarat": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-88": {
+      "larangan": 3,
+      "ketentuan-hukum": 4,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-89": {
+      "definisi": 1,
+      "ketentuan-hukum": 3,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-90": {
+      "definisi": 4,
+      "ketentuan-hukum": 10,
+      "subjek-para-pihak": 2,
+      "penutup": 1
+    },
+    "kf-91": {
+      "definisi": 1,
+      "larangan": 1,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-93": {
+      "definisi": 1,
+      "larangan": 2,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-94": {
+      "definisi": 2,
+      "ketentuan-hukum": 18,
+      "larangan": 2,
+      "jaminan": 3,
+      "subjek-para-pihak": 1
+    },
+    "kf-95": {
+      "definisi": 1,
+      "ketentuan-hukum": 2,
+      "penutup": 1,
+      "subjek-para-pihak": 1
+    },
+    "kf-96": {
+      "definisi": 2,
+      "larangan": 2,
+      "ketentuan-hukum": 3,
+      "subjek-para-pihak": 1
+    },
+    "kf-98": {
+      "definisi": 2,
+      "ketentuan-hukum": 5,
+      "larangan": 1,
+      "subjek-para-pihak": 1
+    }
+  },
+  "jumlah_komponen_per_fatwa": {
+    "001-2000": 4,
+    "002-2000": 4,
+    "003-2000": 4,
+    "004-2000": 6,
+    "005-2000": 5,
+    "006-2000": 3,
+    "007-2000": 10,
+    "008-2000": 3,
+    "009-2000": 5,
+    "010-2000": 5,
+    "011-2000": 5,
+    "012-2000": 4,
+    "013-2000": 5,
+    "014-2000": 3,
+    "015-2000": 4,
+    "016-2000": 6,
+    "017-2000": 4,
+    "018-2000": 4,
+    "019-2001": 8,
+    "020-2001": 10,
+    "021-2001": 9,
+    "022-2002": 4,
+    "023-2002": 3,
+    "024-2002": 5,
+    "025-2002": 1,
+    "026-2002": 1,
+    "027-2002": 5,
+    "028-2002": 4,
+    "029-2002": 5,
+    "030-2002": 4,
+    "031-2002": 6,
+    "032-2002": 6,
+    "033-2002": 9,
+    "034-2002": 4,
+    "035-2002": 4,
+    "036-2002": 4,
+    "037-2002": 4,
+    "038-2002": 4,
+    "039-2002": 6,
+    "040-2002": 7,
+    "041-2004": 9,
+    "042-2004": 6,
+    "043-2004": 5,
+    "044-2004": 4,
+    "045-2005": 5,
+    "046-2005": 5,
+    "047-2005": 4,
+    "048-2005": 5,
+    "049-2005": 4,
+    "050-2006": 6,
+    "051-2006": 5,
+    "052-2006": 7,
+    "053-2006": 6,
+    "054-2006": 6,
+    "055-2007": 6,
+    "056-2007": 4,
+    "057-2007": 5,
+    "058-2007": 6,
+    "059-2007": 8,
+    "060-2007": 4,
+    "061-2007": 5,
+    "062-2007": 6,
+    "063-2007": 5,
+    "064-2007": 8,
+    "065-2008": 5,
+    "066-2008": 5,
+    "067-2008": 4,
+    "068-2008": 1,
+    "069-2008": 6,
+    "070-2008": 5,
+    "071-2008": 8,
+    "072-2008": 7,
+    "073-2008": 6,
+    "074-2009": 10,
+    "075-2009": 7,
+    "076-2010": 7,
+    "077-2010": 4,
+    "078-2010": 8,
+    "079-2011": 5,
+    "080-2011": 6,
+    "081-2011": 4,
+    "082-2011": 10,
+    "083-2012": 8,
+    "084-2012": 4,
+    "085-2012": 6,
+    "086-2012": 9,
+    "087-2012": 7,
+    "088-2013": 6,
+    "089-2013": 8,
+    "090-2013": 8,
+    "091-2014": 7,
+    "092-2014": 1,
+    "093-2014": 8,
+    "094-2014": 4,
+    "095-2014": 4,
+    "096-2015": 8,
+    "097-2015": 7,
+    "098-2015": 9,
+    "099-2015": 6,
+    "100-2015": 5,
+    "101-2016": 8,
+    "102-2016": 8,
+    "103-2016": 9,
+    "104-2016": 7,
+    "105-2016": 7,
+    "106-2016": 6,
+    "107-2016": 10,
+    "108-2016": 9,
+    "109-2017": 10,
+    "110-2017": 8,
+    "111-2017": 8,
+    "112-2017": 7,
+    "113-2017": 6,
+    "114-2017": 7,
+    "115-2017": 8,
+    "116-2017": 7,
+    "117-2018": 8,
+    "118-2018": 9,
+    "119-2018": 9,
+    "120-2018": 8,
+    "121-2018": 8,
+    "122-2018": 6,
+    "123-2018": 7,
+    "124-2018": 11,
+    "125-2018": 8,
+    "126-2019": 8,
+    "127-2019": 7,
+    "128-2019": 7,
+    "129-2019": 5,
+    "130-2019": 9,
+    "131-2019": 7,
+    "132-2019": 8,
+    "133-2019": 6,
+    "134-2020": 6,
+    "135-2020": 8,
+    "136-2020": 9,
+    "137-2020": 7,
+    "138-2020": 12,
+    "139-2021": 8,
+    "140-2021": 10,
+    "141-2021": 11,
+    "142-2021": 7,
+    "143-2021": 7,
+    "144-2021": 9,
+    "145-2021": 9,
+    "146-2021": 8,
+    "147-2021": 9,
+    "148-2022": 9,
+    "149-2022": 8,
+    "150-2022": 8,
+    "151-2022": 6,
+    "152-2022": 7,
+    "153-2022": 6,
+    "154-2023": 8,
+    "155-2023": 6,
+    "156-2023": 9,
+    "157-2024": 10,
+    "158-2024": 8,
+    "159-2024": 7,
+    "160-2024": 6,
+    "161-2025": 8,
+    "162-2025": 9,
+    "163-2025": 9,
+    "164-2025": 6,
+    "165-2025": 9,
+    "166-2026": 7,
+    "167-2026": 9,
+    "168-2026": 10,
+    "169-2026": 8,
+    "kf-108": 5,
+    "kf-109": 5,
+    "kf-110": 6,
+    "kf-111": 4,
+    "kf-112": 5,
+    "kf-113": 4,
+    "kf-114": 4,
+    "kf-116": 4,
+    "kf-117": 5,
+    "kf-119": 4,
+    "kf-120": 5,
+    "kf-121": 6,
+    "kf-122": 3,
+    "kf-123": 4,
+    "kf-125": 5,
+    "kf-126": 4,
+    "kf-127": 4,
+    "kf-128": 5,
+    "kf-129": 7,
+    "kf-131": 5,
+    "kf-132": 4,
+    "kf-133": 2,
+    "kf-134": 3,
+    "kf-135": 5,
+    "kf-136": 5,
+    "kf-137": 5,
+    "kf-138": 5,
+    "kf-139": 5,
+    "kf-140": 4,
+    "kf-141": 6,
+    "kf-142": 4,
+    "kf-143": 5,
+    "kf-144": 2,
+    "kf-145": 4,
+    "kf-146": 5,
+    "kf-147": 5,
+    "kf-148": 5,
+    "kf-149": 4,
+    "kf-150": 5,
+    "kf-152": 4,
+    "kf-153": 4,
+    "kf-154": 5,
+    "kf-155": 4,
+    "kf-156": 7,
+    "kf-157": 6,
+    "kf-158": 4,
+    "kf-160": 3,
+    "kf-161": 3,
+    "kf-163": 4,
+    "kf-164": 4,
+    "kf-165": 4,
+    "kf-166": 6,
+    "kf-167": 5,
+    "kf-168": 6,
+    "kf-169": 5,
+    "kf-170": 4,
+    "kf-171": 5,
+    "kf-172": 3,
+    "kf-173": 4,
+    "kf-174": 4,
+    "kf-175": 3,
+    "kf-176": 4,
+    "kf-177": 4,
+    "kf-178": 4,
+    "kf-179": 4,
+    "kf-180": 3,
+    "kf-185": 5,
+    "kf-219": 1,
+    "kf-222": 1,
+    "kf-224": 4,
+    "kf-225": 4,
+    "kf-226": 2,
+    "kf-228": 1,
+    "kf-247": 2,
+    "kf-248": 2,
+    "kf-249": 4,
+    "kf-251": 1,
+    "kf-252": 2,
+    "kf-253": 3,
+    "kf-254": 2,
+    "kf-256": 1,
+    "kf-257": 3,
+    "kf-272": 4,
+    "kf-277": 1,
+    "kf-281": 2,
+    "kf-283": 3,
+    "kf-284": 5,
+    "kf-285": 4,
+    "kf-290": 1,
+    "kf-293": 4,
+    "kf-297": 3,
+    "kf-305": 2,
+    "kf-307": 2,
+    "kf-308": 2,
+    "kf-309": 4,
+    "kf-310": 3,
+    "kf-311": 2,
+    "kf-316": 3,
+    "kf-317": 5,
+    "kf-318": 4,
+    "kf-319": 4,
+    "kf-320": 5,
+    "kf-321": 4,
+    "kf-322": 4,
+    "kf-324": 5,
+    "kf-325": 1,
+    "kf-326": 5,
+    "kf-327": 6,
+    "kf-329": 4,
+    "kf-330": 5,
+    "kf-331": 5,
+    "kf-336": 4,
+    "kf-337": 2,
+    "kf-338": 1,
+    "kf-339": 1,
+    "kf-340": 1,
+    "kf-341": 2,
+    "kf-342": 2,
+    "kf-343": 1,
+    "kf-344": 2,
+    "kf-345": 1,
+    "kf-346": 1,
+    "kf-347": 1,
+    "kf-348": 4,
+    "kf-349": 5,
+    "kf-350": 4,
+    "kf-351": 3,
+    "kf-352": 2,
+    "kf-353": 3,
+    "kf-354": 3,
+    "kf-355": 4,
+    "kf-356": 1,
+    "kf-357": 4,
+    "kf-358": 4,
+    "kf-359": 3,
+    "kf-360": 3,
+    "kf-361": 4,
+    "kf-362": 2,
+    "kf-363": 5,
+    "kf-377": 4,
+    "kf-378": 4,
+    "kf-379": 5,
+    "kf-380": 5,
+    "kf-399": 3,
+    "kf-401": 5,
+    "kf-403": 6,
+    "kf-404": 5,
+    "kf-500": 2,
+    "kf-501": 5,
+    "kf-505": 5,
+    "kf-508": 5,
+    "kf-509": 1,
+    "kf-510": 3,
+    "kf-511": 5,
+    "kf-512": 2,
+    "kf-513": 5,
+    "kf-515": 4,
+    "kf-517": 5,
+    "kf-522": 6,
+    "kf-554": 5,
+    "kf-558": 4,
+    "kf-56": 3,
+    "kf-57": 3,
+    "kf-607": 6,
+    "kf-61": 2,
+    "kf-610": 6,
+    "kf-615": 1,
+    "kf-63": 2,
+    "kf-64": 4,
+    "kf-646": 4,
+    "kf-648": 2,
+    "kf-649": 6,
+    "kf-65": 7,
+    "kf-650": 6,
+    "kf-651": 5,
+    "kf-653": 4,
+    "kf-654": 5,
+    "kf-656": 5,
+    "kf-657": 6,
+    "kf-659": 5,
+    "kf-66": 5,
+    "kf-75": 5,
+    "kf-76": 4,
+    "kf-78": 6,
+    "kf-81": 4,
+    "kf-87": 5,
+    "kf-88": 4,
+    "kf-89": 4,
+    "kf-90": 4,
+    "kf-91": 5,
+    "kf-93": 5,
+    "kf-94": 5,
+    "kf-95": 4,
+    "kf-96": 4,
+    "kf-98": 4
+  },
+  "kronologi_per_industri": {
+    "perbankan": {
+      "2000": 9,
+      "2002": 11,
+      "2004": 2,
+      "2005": 5,
+      "2006": 1,
+      "2007": 7,
+      "2010": 1,
+      "2011": 1,
+      "2012": 3,
+      "2013": 1,
+      "2014": 2,
+      "2015": 2,
+      "2016": 1,
+      "2018": 3,
+      "2019": 3,
+      "2020": 2,
+      "2021": 2,
+      "2022": 2,
+      "2025": 2,
+      "2026": 1
+    },
+    "umum": {
+      "2000": 9,
+      "2001": 1,
+      "2002": 2,
+      "2004": 1,
+      "2007": 1,
+      "2008": 2,
+      "2012": 1,
+      "2016": 2,
+      "2017": 6,
+      "2019": 1,
+      "2022": 1,
+      "2024": 3
+    },
+    "pasar-modal": {
+      "2001": 1,
+      "2002": 3,
+      "2004": 1,
+      "2007": 1,
+      "2008": 5,
+      "2010": 1,
+      "2011": 2,
+      "2013": 1,
+      "2014": 2,
+      "2015": 1,
+      "2016": 1,
+      "2017": 1,
+      "2018": 4,
+      "2019": 3,
+      "2020": 3,
+      "2021": 1,
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 1
+    },
+    "asuransi": {
+      "2001": 1,
+      "2002": 1,
+      "2006": 3,
+      "2011": 1,
+      "2016": 1,
+      "2019": 1,
+      "2021": 1,
+      "2022": 3,
+      "2023": 1
+    },
+    "pegadaian": {
+      "2002": 2,
+      "2008": 1,
+      "2014": 1,
+      "2026": 1
+    },
+    "penjaminan": {
+      "2006": 1,
+      "2007": 1,
+      "2009": 1,
+      "2015": 1,
+      "2016": 1,
+      "2023": 1,
+      "2025": 1
+    },
+    "pembiayaan": {
+      "2008": 1
+    },
+    "bisnis-riil": {
+      "2009": 1,
+      "2010": 1,
+      "2012": 1,
+      "2016": 1,
+      "2018": 1,
+      "2021": 2
+    },
+    "dana-pensiun": {
+      "2013": 1,
+      "2015": 1,
+      "2025": 1
+    },
+    "filantropi": {
+      "2016": 1
+    },
+    "fintech": {
+      "2017": 1,
+      "2018": 1,
+      "2021": 3,
+      "2026": 1
+    }
+  }
+}

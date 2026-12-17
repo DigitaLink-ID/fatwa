@@ -1,0 +1,216 @@
+{
+  "lembaga": "DSN",
+  "id": "021-2001",
+  "nomor": "21/DSN-MUI/X/2001",
+  "tema": null,
+  "judul": "Pedoman Umum Asuransi Syari’ah",
+  "tanggal_masehi": "2001-10-17",
+  "tanggal_hijriah": "29 Rajab 1422 H",
+  "industri": [
+    "asuransi"
+  ],
+  "akad": [
+    "ijarah",
+    "mudharabah",
+    "hibah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam menyongsong masa depan dan upaya meng-antisipasi kemungkinan terjadinya resiko dalam kehidupan ekonomi yang akan dihadapi, perlu dipersiapkan sejumlah dana tertentu sejak dini.",
+    "bahwa salah satu upaya untuk memenuhi kebutuhan dana tersebut dapat dilakukan melalui asuransi;",
+    "bahwa bagi mayoritas umat Islam Indonesia, asuransi merupakan persoalan baru yang masih banyak dipertanyakan; apakah status hukum maupun cara aktifitasnya sejalan dengan prinsip-prinsip syari’ah;",
+    "bahwa oleh karena itu, untuk memenuhi kebutuhan dan menjawab pertanyaan masyarakat, Dewan Syariah Nasional memandang perlu menetapkan fatwa tentang asuransi yang berdasarkan prinsip-prinsip Syariah untuk dijadikan pedoman oleh pihak-pihak yang memerlukannya."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang perintah mempersiapkan hari depan:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوا اتَّقُوا اللّهَ وَلْتَنْظُرْ نَفْسٌ مَاقَدَّمَتْ لِغَدٍ، وَاتَّقُوا اللّهَ، إِنَّ اللّهَ خَبِيْرٌ بِمَاتَعْمَلُوْنَ (الحشر: 18)",
+      "terjemah": "\"Hai orang yang beriman! Bertaqwalah kepada Allah dan hendaklah setiap diri memperhatikan apa yang telah dibuat untuk hari esok (masa depan). Dan bertaqwalah kepada Allah. Sesungguhnya Allah Maha Mengetahui apa yang kamu kerjakan\" (QS. al-Hasyr [59]: 18)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang prinsip-prinsip bermu'amalah, baik yang harus dilaksanakan maupun dihindarkan, antara lain:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ اْلأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّى الصَّيْدِ وَأَنْتُمْ حُرُمٌ، إِنَّ اللهَ يَحْكُمُ مَا يُرِيْدُ (المائدة: 1)\nإِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ إِنَّ اللهَ نِعِمَّا يَعِظُكُمْ بِهِ، إِنَّ اللهَ كَانَ سَمِيْعًا بَصِيْرًا (النساء: 58)\nيَاأَيُّهَا الَّذِينَ ءَامَنُوا إِنَّمَا الْخَمْرُ وَالْمَيْسِرُ وَالْأَنْصَابُ وَالْأَزْلَامُ رِجْسٌ مِنْ عَمَلِ الشَّيْطَانِ فَاجْتَنِبُوْهُ لَعَلَّكُمْ تُفْلِحُونَ (المائدة: 90)\nوَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا (البقرة: 275)\nيَآ أَيُّهَا الَّذِيْنَ آمَنُوْا اتَّقُوا اللهَ وَذَرُوْا مَا بَقِيَ مِنَ الرِّبَوا إِنْ كُنْتُمْ مُؤْمِنِيْنَ (البقرة: 278)\nوَإِنْ تُبْتُمْ فَلَكُمْ رُءُوْسُ أَمْوَالِكُمْ لاَ تَظْلِمُوْنَ وَلاَ تُظْلَمُوْنَ (البقرة: 279)\nوَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ، وَأَنْ تَصَدَّقُوْا خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُوْنَ (البقرة: 280)\nيَاأَيُّهَا الَّذِيْنَ ءَامَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ وَلاَ تَقْتُلُوْا أَنْفُسَكُمْ، إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا (النساء: 29)",
+      "terjemah": "\"Hai orang-orang yang beriman tunaikanlah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hokum-hukum menurut yang dikehendaki-Nya. (QS. al-Maidah [5]: 1)\n\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamiu menetapkan hukum di antara manusia, hendaklah dengan adil…\" (QS. an-Nisa [4]: 58)\n\"Hai orang-orang yang beriman, sesungguhnya (meminum) khamar, berjudi, (berkorban untuk) berhala, mengundi nasib dengan panah, adalah perbuatan keji termasuk perbuatan syaitan. Maka jauhilah perbuatan-perbuatan itu agar kamu mendapat keberuntungan\" (QS. al-Maidah [5]: 90)\n\"Dan Allah menghalalkan jual beli dan mengharamkan riba.\" (QS. al-Baqarah [2]; 275)\n\"Hai orang yang beriman! Bertaqwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman\" (QS.2 : al-Baqarah [2]: 278).\n\"Dan jika kamu bertaubat (dari pengambilan riba), maka bagimu pokok hartamu; kamu tidak menganiaya dan tidak (pula) dianiaya. (QS. al-Baqarah [2]; 279)\n\"Dan jika (orang yang berhutang itu) dalam kesukaran, maka berilah tangguh sampai berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu lebih baik bagimu jika kamu mengetahui\" (QS. al-Baqarah [2]: 280)\n\"Hai orang-orang yang beriman, janganlah kalian memakan (mengambil)harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian..\" (QS. an-Nisa [4] : 29)"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah tentang perintah untuk saling tolong menolong dalam perbuatan positif, antara lain:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ (المائدة: 2)",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya\" (QS. al-Maidah [5]: 2)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis-hadis Nabi shallallahu alaihi wasallam tentang beberapa prinsip bermu'amalah, antara lain:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم).\nمَثَلُ الْمُؤْمِنِيْنَ فِيْ تَوَادّهِمْ وَتَرَاحُمِهِمْ وَتَعَاطُفِهِمْ مِثْلُ الْجَسَدِ إِذَا اشْتَكَى مِنْهُ عَضْوٌ تَدَاعَى لَهُ سَائِرُ الْجَسَدِ بِالسَّهَرِ وَالْحُمَى (رواه مسلم عن النعمان بن بشير)\nاَلْمُؤْمِنُ لِلْمُؤْمِنِ كَالْبُنْيَانِ يَشُدُّ بَعْضُهُ بَعْضًا (رواه مسلم عن أبي موسى)\nوَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا. (رواه الترمذي عن عمرو بن عوف)\nإِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى (رواه البخاري ومسلم عن عُمَرَ بْنِ الْخَطَّابِ)\nنَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ (رواه مسلم والترمذي والنسائي وأبو داود وابن ماجة عن أَبِي هُرَيْرَةَ)\nإِنَّ خَيْرَكُمْ أَحْسَنُكُمْ قَضَاءً (رواه البخاري)\nلاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجة عن عبادة بن الصامت، وأحمد عن ابن عباس، ومالك عن يحي)",
+      "terjemah": "\"Barang siapa melepaskan dari seorang muslim suatu kesulitan di dunia, Allah akan melepaskan kesulitan darinya pada hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya\" (HR. Muslim dari Abu Hurairah)\n\"Perumpamaan orang beriman dalam kasih sayang, saling mengasihi dan mencintai bagaikan tubuh (yang satu); jikalau satu bagian menderita sakit maka bagian lain akan turut menderita\" (HR. Muslim dari Nu'man bin Basyir)\n\"Seorang mu'min dengan mu'min yang lain ibarat sebuah bangunan, satu bagian menguatkan bagian yang lain\" (HR Muslim dari Abu Musa al-Asy'ari)\n\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (HR. Tirmidzi dari 'Amr bin 'Auf)\n\"Setiap amalan itu hanyalah tergantung niatnya. Dan seseorang akan mendapat ganjaran sesuai dengan apa yang diniatkannya\". (HR. Bukhari & Muslim dari Umar bin Khattab)\n\"Rasulullah SAW melarang jual beli yang mengandung gharar\" (HR. Muslim, Tirmizi, Nasa'i, Abu Daud, dan Ibnu Majah dari Abu Hurairah)\n\"Orang yang terbaik di antara kamu adalah orang yang paling baik dalam pembayaran hutangnya\" (HR. Bukhari)\n\"Tidak boleh membahayakan diri sendiri dan tidak boleh pula membahayakan orang lain.\" (Hadis Nabi riwayat Ibnu Majah dari 'Ubadah bin Shamit, riwayat Ahmad dari Ibnu 'Abbas, dan Malik dari Yahya)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh yang menegaskan:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا\nالضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ.\nالضَّرَرُ يُزَالُ.",
+      "terjemah": "\"Pada dasarnya, semua bentuk mu'amalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\"\n\"Segala mudharat harus dihindarkan sedapat mungkin.\"\n\"Segala mudharat (bahaya) harus dihilangkan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Hasil Lokakarya Asuransi Syari'ah DSN-MUI tanggal 13-14 Rabi'uts Tsani 1422 H / 4-5 Juli 2001M.",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syari'ah Nasional pada Senin, tanggal 15 Muharram 1422 H/09 April 2001 M.",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syari'ah Nasional pada 25 Jumadil Awal 1422 H/15 Agustus 2001 & 29 Rajab 1422 H/17 Oktober 2001."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": null,
+      "butir": [
+        "Asuransi Syariah (Ta'min, Takaful atau Tadhamun) adalah usaha saling melindungi dan tolong-menolong di antara sejumlah orang/pihak melalui investasi dalam bentuk aset dan / atau tabarru' yang memberikan pola pengembalian untuk menghadapi resiko tertentu melalui akad (perikatan) yang sesuai dengan syariah.",
+        "Akad yang sesuai dengan syariah yang dimaksud pada point (1) adalah yang tidak mengandung gharar (penipuan), maysir (perjudian), riba, zhulm (penganiayaan), risywah (suap), barang haram dan maksiat.",
+        "Akad tijarahadalah semua bentuk akad yang dilakukan untuk tujuan komersial.",
+        "Akad tabarru' adalah semua bentuk akad yang dilakukan dengan tujuan kebajikan dan tolong-­menolong, bukan semata untuk tujuan komersial.",
+        "Premi adalah kewajiban peserta Asuransi untuk memberikan sejumlah dana kepada perusahaan asuransi sesuai dengan kesepakatan dalam akad.",
+        "Klaim adalah hak peserta Asuransi yang wajib diberikan oleh perusahaan asuransi sesuai dengan kesepakatan dalam akad."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Akad dalam Asuransi",
+      "pengantar": null,
+      "butir": [
+        "Akad yang dilakukan antara peserta dengan perusahaan terdiri atas akad tijarah dan / atau akad tabarru'.",
+        "Akad tijarahyang dimaksud dalam ayat (1) adalah mudharabah. Sedangkan akad tabarru'adalah hibah.",
+        "Dalam akad, sekurang-kurangnya harus disebutkan :\na. hak & kewajiban peserta dan perusahaan;\nb. cara dan waktu pembayaran premi;\nc. jenis akad tijarah dan / atau akad tabarru' serta syarat-syarat yang disepakati, sesuai dengan jenis asuransi yang diakadkan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Kedudukan Para Pihak dalam Akad Tijarah & Tabarru'",
+      "pengantar": null,
+      "butir": [
+        "Dalam akad tijarah (mudharabah), perusahaan bertindak sebagai mudharib (pengelola) dan peserta bertindak sebagai shahibul mal (pemegang polis);",
+        "Dalam akad tabarru' (hibah), peserta memberikan hibah yang akan digunakan untuk menolong peserta lain yang terkena musibah. Sedangkan perusahaan bertindak sebagai pengelola dana hibah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan dalam Akad Tijarah & Tabarru'",
+      "pengantar": null,
+      "butir": [
+        "Jenis akad tijarah dapat diubah menjadi jenis akad tabarru' bila pihak yang tertahan haknya, dengan rela melepaskan haknya sehingga menggugurkan kewajiban pihak yang belum menunaikan kewajibannya.",
+        "Jenis akad tabarru' tidak dapat diubah menjadi jenis akad tijarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Jenis Asuransi dan Akadnya",
+      "pengantar": null,
+      "butir": [
+        "Dipandang dari segi jenis asuransi itu terdiri atas asuransi kerugian dan asuransi jiwa.",
+        "Sedangkan akad bagi kedua jenis asuransi tersebut adalah mudharabah dan hibah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Premi",
+      "pengantar": null,
+      "butir": [
+        "Pembayaran premi didasarkan atas jenis akad tijarah dan jenis akad tabarru'.",
+        "Untuk menentukan besarnya premi perusahaan asuransi syariah dapat menggunakan rujukan, misalnya tabel mortalita untuk asuransi jiwa dan tabel morbidita untuk asuransi kesehatan, dengan syarat tidak memasukkan unsur riba dalam penghitungannya.",
+        "Premi yang berasal dari jenis akad mudharabahdapat diinvestasikan dan hasil investasinya dibagi-hasilkan kepada peserta.",
+        "Premi yang berasal dari jenis akad tabarru' dapat diinvestasikan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Klaim",
+      "pengantar": null,
+      "butir": [
+        "Klaim dibayarkan berdasarkan akad yang disepakati pada awal perjanjian.",
+        "Klaim dapat berbeda dalam jumlah, sesuai dengan premi yang dibayarkan.",
+        "Klaim atas akad tijarah sepenuhnya merupakan hak peserta, dan merupakan kewajiban perusahaan untuk memenuhinya.",
+        "Klaim atas akad tabarru', merupakan hak peserta dan merupakan kewajiban perusahaan, sebatas yang disepakati dalam akad."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Investasi",
+      "pengantar": null,
+      "butir": [
+        "Perusahaan selaku pemegang amanah wajib melakukan investasi dari dana yang terkumpul.",
+        "Investasi wajib dilakukan sesuai dengan syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesembilan",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Reasuransi Asuransi syariah hanya dapat melakukan reasuransi kepada perusahaan reasuransi yang berlandaskan prinsip syari'ah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesepuluh",
+      "judul": "Pengelolaan",
+      "pengantar": null,
+      "butir": [
+        "Pengelolaan asuransi syariah hanya boleh dilakukan oleh suatu lembaga yang berfungsi sebagai pemegang amanah.",
+        "Perusahaan Asuransi Syariah memperoleh bagi hasil dari pengelolaan dana yang terkumpul atas dasar akad tijarah (mudharabah).",
+        "Perusahaan Asuransi Syariah memperoleh ujrah (fee) dari pengelolaan dana akad tabarru' (hibah)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesebelas",
+      "judul": "Ketentuan Tambahan",
+      "pengantar": null,
+      "butir": [
+        "Implementasi dari fatwa ini harus selalu dikonsultasikan dan diawasi oleh DPS.",
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzSGNSNmYtZVFXRjg/view?usp=sharing&#038;resourcekey=0-UGjKqL--kCYlPkFWaoU3aA",
+    "sha256": "46571de7df681ee4da3449a17bbbf4acac5dd0ce36e95db033f1287ddde0cc78",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pedoman-umum-asuransi-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 32,
+      "butir_sesudah": 32,
+      "sub_butir_terpisah": 3,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

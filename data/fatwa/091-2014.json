@@ -1,0 +1,175 @@
+{
+  "lembaga": "DSN",
+  "id": "091-2014",
+  "nomor": "91/DSN-MUI/IV/2014",
+  "tema": null,
+  "judul": "Pembiayaan Sindikasi (al-Tamwil al-Mashrifi al-Mujamma’)",
+  "tanggal_masehi": "2014-04-02",
+  "tanggal_hijriah": "24 Jumadil Tsani 1435 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "musyarakah-mutanaqishah",
+    "imbt",
+    "murabahah",
+    "salam",
+    "istishna",
+    "ijarah",
+    "mudharabah",
+    "musyarakah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa bisnis secara syariah semakin berkembang sehingga pebisnis meminta agar fikih mumalah maliyah terkait bisnis supaya terus ditingkatkan fungsi dan perannya;",
+    "bahwa Lembaga Keuangan Syariah meminta fatwa untuk pengembangan produk pembiayaan sindikasi berdasarkan syariah (al-tamwil al-mashrifi al-mujamma');",
+    "bahwa atas dasar pertimbangan huruf a dan huruf b, Dewan Syariah Nasional - Majelis Ulama Indonesia memandang perlu untuk menetapkan fatwa tentang pembiayaan sindikasi berdasarkan syariah (al-tamwil al-mashrifi al-mujamma') untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Shad [38]: 24:",
+      "arab": "… وَإِنَّ كَثِيرًۭا مِّنَ ٱلْخُلَطَآءِ لَيَبْغِى بَعْضُهُمْ عَلَىٰ بَعْضٍ إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّٰلِحَٰتِ وَقَلِيلٌۭ مَّا هُمْ ۗ ْ …",
+      "terjemah": "\"... Dan sesungguhnya kebanyakan dari orang-orang yang bersyarikat itu sebagian dari mereka berbuat zalim kepada sebagian lain, kecuali orang yang beriman dan mengerjakan amal saleh; dan amat sedikitlah mereka ini ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 1:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ …",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Abu Daud dari Abu Hurairah, Rasulullah SAW berkata:",
+      "arab": "إنَّ اللهَ تَعَالَى يَقُوْلُ: أَنَا ثَالِثُ الشَّرِيْكَيْنِ مَا لَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ، فَإِذَا خَانَ أَحَدُهُمَا صَاحِبَهُ خَرَجْتُ مِنْ بَيْنِهِمَا.",
+      "terjemah": "\"Allah SWT berfirman: \"Aku adalah pihak ketiga dari dua orang yang bersyarikat selama salah satu pihak tidak mengkhianati pihak yang lain. Jika salah satu pihak telah berkhianat, Aku keluar dari mereka.\"\" (HR. Abu Daud, yang dishahihkan oleh al-Hakim, dari Abu Hurairah);"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (HR. Tirmidzi dari 'Amr bin 'Auf);"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Taqrir Nabi terhadap kegiatan musyarakah yang dilakukan oleh masyarakat pada saat itu;",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma' Ulama tentang kebolehan musyarakah.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat 'Atha`, Thawus, dan Mujahid: حَدَّثَنَا وَكِيعٌ، عَنِ الْحَسَنِ بْنِ صَالِحٍ، عَنْ لَيْثٍ قَالَ: كَانَ عَطَاءٌ وَطَاوُسٌ ومُجَاهِدٌ : يَكْرَهُونَ شَرِكَةَ الْيَهُودِيِّ، وَالنَّصْرَانِيِّ، إِلَّا إِذَا كَانَ الْمُسْلِمُ هُوَ الَّذِي يَرَى الشِّرَاءَ وَالْبَيْعَ. \"Waki' menjelaskan (haddatsana) kepada kami, dari al-Hasan bin Shalih, dari Laits. Dia berkata, \"'Atha`, Thawus, dan Mujahid melarang kerjasama/syirkah (antara muslim) dengan orang Yahudi dan orang Nasrani, kecuali jika pihak muslim (syarik) yang mengawasi (transaksi) beli dan jualnya.\" (Mushannaf Ibn Abi Syaibah, jilid IV, hlm. 269);",
+    "Penjelasan Ibn Qudamah tentang bolehnya pembiayaan sindikasi (al-tamwil al-mashrifi al-mujamma') dengan syarat terhindar dari riba dan akad yang batil sebagaimana disandarkan kepada ulama Syafi'iah, Malikiah, Hanabilah, dan Ahnaf;",
+    "Ketentuan al-Ma'ayir al-Syar'iyyah (Sharia Standards AAOIFI). الأَصْلُ أَنْ يَتِمَّ التَمْوِيْلُ الـمَصْرِفِيّ الـمُجَمَّعُ بَيْنَ الْمُؤَ سَّسَاتِ الْمَالِيَّةِ الإِسْلَامِيَّةِ. \"Pada prinsipnya pembiyaan sindikasi (hanya) boleh dilakukan Antarlembaga Keuangan Syariah.\" (al-Ma'ayir al-Syar'iyyah, 24:5-1); لاَ مَانِعَ شَرْعًا مِنِ اشْتِرَاكِ الْبُنُوْكِ التَقْلِيْدِيَّةِ مَعَ المُؤَ سَّسَاتِ فِي التَّمْوِيْلِ الـمَصْرِفِيِّ الـمُجَمَّعِ مَادَامَتْ المُشَارَكَةُ وَالتَّمْوِيْلُ يَتِمَّانِ وَفْقَ الصِيَغِ الإِسْلَامِيَّةِ المَشْرُوْعِيَّةِ. \"Tidak ada larangan secara syariah untuk mengikutsertakan bank konvensional dalam kerjasama pembiayaan sindikasi, dengan syarat kerjasama dan pembiayaan sindikasi dilakukan sesuai dengan prinsip dan ketentuan syariah.\" (al-Ma'ayir al-Syar'iyyah, 24:5-2); لاَ مَانِعَ مِنْ تَقْدِيْمِ التَّمْوِيْلِ الـمَصْرِفِيّ الـمُجَمَّعِ مِنْ مُؤَسَّسَاتٍ مَالِيَّةٍ إِسْلَامِيَّةٍ لِحِصَّةٍ مِنْ مَشْرُوْعٍ وَاحِدٍ فِي حِينِ أَنَّ الْحِصَّةَ الْأُخْرَى مُمَوَّلَةٌ مِنْ جِهَةٍ أُخْرَى بِطُرُقٍ تَقْلِيْدِيَّةٍ بِشَرْطِ الْفَصْلِ بَيْنَ حِسَابَاتِ التَّمْوِيْلَيْنِ وَطَرِيْقَةِ قِيَادَةِ وَإِدَارَةِ كُلٍّ مِنْهُمَا, عِلْمًا بِأَنَّ الإِقْرَاضَ وَالْاِقْتِرَاضَ الْرِبَوِيّ حَرَامٌ شَرْعًا وَمَسْئُوْلِيَّتُهُ عَلَى مَنْ قَامَ بِهِ. Tidak ada larangan (secara syariah) mengenai pemberian pembiayaan perbankan secara sindikasi oleh Lembaga-lembaga Keuangan Syariah untuk sebagian porsi dari satu proyek sementara porsi yang lain dibiayai oleh pihak lain dengan cara-cara yang konvensional dengan syarat rekening dan lead manager antara kedua tipe pembiayaan tersebut dipisahkan mengingat bahwa transaksi ribawi (sistem bunga) diharamkan/dilarang secara syariah; dan tanggungjawab perbuatan ribawi tersebut menjadi beban pihak yang melakukannya.\" (al-Ma'ayir al-Syar'iyyah, 24:5-5);",
+    "Keputusan Nadwah al-Barakah tentang bolehnya bisnis secara sindikasi (al-tamwil al-mashrifi al-mujamma');",
+    "Pendapat al-Nadwah al-Fiqhiyyah ke-4 (tahun 1995) dalam Seminar yang diselenggarakan Kuwait Finance House tentang bolehnya bisnis secara sindikasi (al-tamwil al-mashrifi al-mujamma');",
+    "Fatwa-fatwa DSN-MUI di antaranya:\na. Fatwa DSN-MUI Nomor: 04/DSN-MUI/IV/2000 tentang Murabahah;\nb. Fatwa DSN-MUI Nomor: 05/DSN-MUI/IV/2000 tentang Jual-Beli Salam;\nc. Fatwa DSN-MUI Nomor: 06/DSN-MUI/IV/2000 tentang Jual-Beli Istishna';\nd. Fatwa DSN-MUI Nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah;\ne. Fatwa DSN-MUI Nomor: 27/DSN-MUI/III/2002 tentang al-Ijarah al-Muntahiyah bi al-Tamlik;\nf. Fatwa DSN-MUI Nomor: 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah;\ng. Fatwa DSN-MUI Nomor: 73/DSN-MUI/XI/2008 tentang Musyarakah Mutanaqishah;\nh. Fatwa DSN-MUI Nomor: 07/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah (Qiradh);\ni. Fatwa DSN-MUI Nomor: 20/DSN-MUI/IV/2001 tentang Pedoman Pelaksanaan Investasi untuk Reksa Dana Syariah;\nj. Fatwa Nomor: 37/ DSN-MUI/X/2002 tentang Pasar Uang Antar Bank Berdasarkan Prinsip Syariah;\nk. Fatwa Nomor: 38/DSN-MUI/X/2002 tentang Sertifikat Investasi Mudharabah antar Bank (Sertifikat IMA);\nl. Fatwa Nomor: 78/DSN-MUI/IX/2010 tentang Mekanisme dan Instrumen Pasar uang Antarbank Berdasarkan Prinsip Syariah;",
+    "Hasil pembahasan Working Group Perbankan Syariah (WGPS) di Hotel Mercure Alam Sutera Tangerang Selatan, Banten tanggal 28-30 November 2013; yang substansinya bahwa pihak Regulator mendorong agar Lembaga Keuangan Syariah memperoleh pengalaman dalam melakukan sindikasi, sementara dari beberapa segi masih kurang memungkinan Lembaga Keuangan Konvensional dapat dipaksa untuk menjalankan sindikasi sesuai syariah; oleh karena itu, dengan tidak mengabaikan substansi al-Mi'yar al-Syar'i Nomor: 24 (5-2), WGPS berkesimpulan bahwa kerjasama usaha sindikasi boleh dilakukan antara Lembaga Keuangan Syariah dengan Bank Konvensional dengan syarat dokumennya disusun sedemikian rupa sehingga tidak terjadi percampuran secara administrasi antara yang halal dengan yang ribawi; di antara caranya adalah dibuatnya dokumen induk, serta dokumen lanjutan yang berbeda antara transaksi ribawi dan transaksi yang halal, dan rekening pembiayaan yang berbeda pula;",
+    "Pendapat peserta Rapat Pleno Dewan Syariah Nasional - Majelis Ulama Indonesia pada hari Rabu, tanggal 02 April 2014."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "butir": [
+        "Pembiayaan Sindikasi (al-tamwil al-mashrifi al-mujamma') adalah akad antara beberapa Lembaga Keuangan, baik antar sesama Lembaga Keuangan Syariah maupun antar Lembaga Keuangan Syariah dengan Lembaga Keuangan Konvensional, dalam rangka membiayai proyek tertentu secara bersama-sama;",
+        "Entitas Sindikasi adalah kumpulan beberapa Lembaga Keuangan Syariah, atau Lembaga Keuangan Syariah dengan Lembaga Keuangan Konvensional, yang memberikan pembiayaan secara bersama kepada nasabah;",
+        "Akad Jual-beli (al-bai') adalah sebagaimana dimaksud dalam Fatwa DSN-MUI Nomor: 04/DSN-MUI/IV/2000 tentang Murabahah; Fatwa DSN-MUI Nomor: 05/DSN-MUI/IV/2000 tentang Jual-Beli Salam; dan Fatwa DSN-MUI Nomor: 06/DSN-MUI/IV/2000 tentang Jual-Beli Istishna';",
+        "Akad Ijarah adalah sebagaimana dimaksud dalam Fatwa DSN-MUI Nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah;",
+        "Akad Ijarah Muntahiyah bi al-Tamlik adalah sebagaimana dimaksud dalam Fatwa DSN-MUI Nomor: 27/DSN-MUI/III/2002 tentang al-Ijarah al-Muntahiyah bi al-Tamlik;",
+        "Akad Musyarakah adalah sebagaimana dimaksud dalam Fatwa DSN-MUI Nomor: 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah;",
+        "Akad Musyarakah Mutanaqishah adalah sebagaimana dimaksud dalam Fatwa DSN-MUI Nomor: 73/DSN-MUI/XI/2008 tentang Musyarakah Mutanaqishah;",
+        "Akad Mudharabah adalah sebagaimana dimaksud dalam Fatwa DSN-MUI Nomor: 07/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah (Qiradh);",
+        "Akad Muzara'ah adalah akad kerjasama usaha pertanian antara pemilik lahan dan pengelola (penggarap), di mana benih tanaman berasal dari pemilik lahan; hasil pertanian dibagi antara pemilik dan penggarap sesuai nisbah yang disepakati;",
+        "Akad Mukhabarah adalah akad kerjasama usaha pertanian antara pemilik lahan dan pengelola (penggarap), di mana benih tanaman berasal dari penggarap lahan; hasil pertanian dibagi antara pemilik dan penggarap sesuai nisbah yang disepakati;",
+        "Akad Musaqah adalah akad kerjasama antara pemilik lahan dan penggarap dalam rangka pemeliharaan tanaman agar tumbuh dan berbuah secara baik yang hasilnya dibagi antara pemilik dengan penggarap sesuai nisbah yang disepakati;",
+        "Akad Mugharasah adalah akad kerjasama antara pemilik lahan dan penggarap dalam rangka penaman pohon keras di mana yang dipanen adalah pohonya (bukan buahnya), yang hasilnya dibagi antara pemilik lahan dengan penggarap sesuai nisbah yang disepakati."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Hukum Pembiayaan Sindikasi antara sesama Lembaga Keuangan Syariah atau antara satu dan/atau sejumlah Lembaga Keuangan Syariah dengan satu dan/atau sejumlah Lembaga Keuangan Konvensioanl boleh dilakukan dengan mengikuti ketentuan-ketentuan yang terdapat dalam Fatwa ini."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad antara Sesama Peserta Sindikasi Akad antara sesama peserta sindikasi dapat berupa",
+      "butir": [
+        "Akad Mudharabah; para peserta sebagai pihak yang menyertakan modal (shahibul mal); dan pihak Leader (Mudharib) hanya menyertakan modal dalam bentuk keahlian/keterampilan usaha, tidak ikut berpartisifasi dalam penyertaan modal (ra`sul mal);",
+        "Akad Musyarakah; peserta dan leader ikut berpartisifasi dalam pengumpulan modal (ra`sul mal), dan di antara syarik ditunjuk (melalui kesepakatan) sebagai leader; leader berhak memperoleh pendapatan/ penghasilan tambahan dengan akad tersendiri karena kedudukannya sebagai pengelola;",
+        "Akad Wakalah; peserta sebagai muwakkil dan leader berkedudukan sebagai wakil. Dalam hal akad yang dilakukan akad Wakalah bil Ujrah, maka wakil berhak mendapatkan ujrah."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Akad antara Entitas Sindikasi dengan Nasabah Akad antara Entitas Sindikasi dengan Nasabah dapat berupa",
+      "butir": [
+        "Akad jual-beli (al-bai'), baik jual-beli musawamah (bai' al-musawamah); di mana harga ditentukan berdasarkan proses tawar-menawar, jual-beli murabahah (bai' al-murabahah), jual-beli salam (bai' al-salam) atau jual beli salam pararel (bai' al-salam al-muwazi), jual-beli istishna' (bai' al-istishna') atau jual-beli istishna' pararel (bai' al-istishna' al-muwazi);",
+        "Akad sewa menyewa (ijarah) atau akad sewa-menyewa yang diakhiri dengan pengalihan kepemilikan obyek sewa (al-ijarah al-muntahiyah bi al-tamlik);",
+        "Akad kerjasama usaha di mana semua pihak menyertakan modal usaha (musyarakah tsabitah) atau akad kerjasama usaha di mana semua pihak menyertakan modal usaha dan modal Entitas Sindikasi dialihkan secara berangsur kepada nasabah lain (musyarakah mutanaqishah);",
+        "Akad kerjasama usaha pertanian: a) muzara'ah, b) mukhabarah, c) mugharasah, dan d) musaqah."
+      ]
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Rekening dan Dokumen Akad",
+      "butir": [
+        "Dalam hal sindikasi dilakukan sesama Lembaga Keuangan Syariah, maka rekening, dokumen kontrak serta dokumen-dokumen pendukung lainnya boleh diadministrasikan/disusun dalam satu dokumen;",
+        "Dalam hal sindikasi dilakukan antara Lembaga Keuangan Syariah dengan Lembaga Keuangan Konvensional, maka harus menggunakan rekening yang terpisah dan dibuatkan dokumen induk (perjanjian bersama) yang kemudian dibuat dokumen untuk Lembaga Keuangan Syariah tersendiri; dan dibuat pula dokumen khusus untuk Lembaga Keuangan Konvensional secara tersendiri."
+      ]
+    },
+    {
+      "bab": "Keenam",
+      "judul": "",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzYUpLT1VRcnVXcjg/view?usp=sharing&#038;resourcekey=0-mEG1GktEZfphGpmKI8_HUg",
+    "sha256": "14660a01292a1513694905095ba6ade8c2a2ed93d10240b96cac1d3bf446a524",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pembiayaan-sindikasi-al-tamwil-al-mashrifi-al-mujamma"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-267",
+  "nomor": "FATWA MUI TAHUN 1984",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Pendayagunaan Tanah Warisan",
+  "tanggal_masehi": "1984-03-07",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/267/10.-Pendayagunaan-Tanah-Warisan.pdf",
+    "sha256": "0d1fa98cf49dfe67b952f88e004cde6f92032a2b98aa4814abd2c89d91b43559",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                 HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n\n\n                                10\n        PENDAYAGUNAAN TANAH WARISAN\n\n\n\n\n    Majelis Ulama Indonesia dalam Rapat Kerja Nasional bulan\nJumadil Akhir 1404 H/ Maret 1984 M merekomendasikan tentang\npendayagunaan tanah warisan sebagai berikut :\n1.   Hendaknya tanah warisan yang relatif sempit jangan dibagi-\n     bagikan secara individual, akan tetapi supaya tetap dipertahankan\n     kesatuannya sebagaimana semula dan dimanfaatkan atas dasar\n     kepentingan bersama para ahli waris secara koperatif atau ebntuk\n     gotong royong lainnya.\n2.   Bila hal tersebut tidak mungkin dilakukan, karena di antara\n     para ahli waris sangat memerlukan uang untuk usaha lain guna\n     mencukupi kebutuhan hidupnya, hendaknya tanah bersangkutan\n     dibayar oleh salah seorang ahli waris yang mampu yang kemudian\n     uang harga tanah waris tersebut diserahkan kepada yang berhak\n     sesuai bagiannya masing-masing.\n3.   Namun bila di antara para ahli waris yang bersangkutan tidak\n     ada yang mampu untuk membayarnya, hendaknya penjualan\n     diprioritaskan kepada pemilik tanah tetangganya.\n4.   Akan tetapi, bila tetangga-tetangga pemilik tanah tidak ada\n     yang bersedia membeli tanah warisan tersebut, penjualannya\n     supaya dilakukan kepada orang sekampung atau sedesanya yang\n     beragama Islam agar tanah warisan tersebut bila kemudian\n     berhasil diusahakan sebagai lading atau sawah dan lain-lain, maka\n     infaq/sadaqah atau zakat tanamannya dapat dimanfaatkan untuk\n     kesejahteraan umum sesuai dengan tuntunan/ajaran Islam.\n\n\n                                Ditetapkan : Jakarta, 7 Maret 1984 M\n                                              4 Jumadil Akhir 1404 H\n\n\n                                                                   309\n\fBIDANG SOSIAL DAN BUDAYA\n\n\n                       KOMISI FATWA\n                  MAJELIS ULAMA INDONESIA\n\n\n\n                Ketua                   Sekretaris\n\n                  ttd                       ttd\n\nProf. KH. Ibrahim Hosen, LML      H. Musytari Yusuf, LA\n\n\n\n\n310\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong, ketentuan kosong); baca teks lengkap / PDF resmi."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "lembaga": "DSN",
+  "id": "026-2002",
+  "nomor": "26/DSN-MUI/III/2002",
+  "tema": null,
+  "judul": "Rahn Emas –dinyatakan tidak berlaku sebagaimana Fatwa DSN-MUI No. 167/DSN-MUI/IX/2026 tentang Akad Rahn dan Produk Rahn–",
+  "tanggal_masehi": "2002-03-28",
+  "tanggal_hijriah": "14 Muharram 1423 H",
+  "industri": [
+    "pegadaian",
+    "bisnis-riil",
+    "umum"
+  ],
+  "akad": [
+    "rahn"
+  ],
+  "status": "dicabut",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": [
+      "167-2026"
+    ]
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk jasa pelayanan yang menjadi kebutuhan masyarakat adalah Rahn, yaitu menahan barang sebagai jaminan atas utang;",
+    "bahwa bank syari'ah perlu merespon kebutuhan masyarakat tersebut dalam berbagai produknya;",
+    "bahwa masyarakat pada umumnya telah lazim menjadikan emas sebagai barang berharga yang disimpan dan menjadikannya objek rahn sebagai jaminan utang untuk mendapatkan pinjaman uang;",
+    "bahwa agar cara tersebut dilakukan sesuai dengan prinsip-prinsip syariah, Dewan Syariah Nasional memandang perlu menetapkan fatwa tentang hal itu untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. al-Baqarah [2]: 283:",
+      "arab": "وَإِنْ كُنْتُمْ عَلَى سَفَرٍ وَلَمْ تَجِدُوْا كَاتِبًا فَرِهَانٌ مَقْبُوْضَةٌ ...",
+      "terjemah": "Dan apabila kamu dalam perjalanan sedang kamu tidak memperoleh seorang juru tulis maka hendaklah ada barang tanggungan yang dipegang ..."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari dan Muslim dari 'A'isyah r.a., ia berkata:",
+      "arab": "أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ اشْتَرَى طَعَامًا مِنْ يَهُوْدِيٍّ إِلَى أَجَلٍ وَرَهَنَهُ دِرْعًا مِنْ حَدِيْدٍ.",
+      "terjemah": "Sesungguhnya Rasulullah s.a.w pernah membeli makanan dengan berutang dari seorang Yahudi, dan Nabi menggadaikan sebuah baju besi kepadanya."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Syafi'i, al-Daraquthni dan Ibnu Majah dari Abu Hurairah, Nabi s.a.w. bersabda:",
+      "arab": "لاَ يُغْلَقُ الرَّهْنُ مِنْ صَاحِبِهِ الَّذِيْ رَهَنَهُ، لَهُ غُنْمُهُ وَعَلَيْهِ غُرْمُهُ.",
+      "terjemah": "\"Tidak terlepas kepemilikan barang gadai dari pemilik yang menggadaikannya. Ia memperoleh manfaat dan menanggung resikonya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Jama'ah, kecuali Muslim dan al-Nasa'i, Nabi s.a.w. bersabda:",
+      "arab": "الظَّهْرُ يُرْكَبُ بِنَفَقَتِهِ إِذَا كَانَ مَرْهُوْنًا، وَلَبَنُ الدَّرِّ يُشْرَبُ بِنَفَقَتِهِ إِذَا كَانَ مَرْهُوْنًا، وَعَلَى الَّذِيْ يَرْكَبُ وَيَشْرَبُ النَّفَقَةُ.",
+      "terjemah": "\"Tunggangan (kendaraan) yang digadaikan boleh dinaiki dengan menanggung biayanya dan binatang ternak yang digadaikan dapat diperah susunya dengan menanggung biayanya. Bagi yang menggunakan kendaraan dan memerah susu wajib menyediakan biaya perawatan dan pemeliharaan.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma': Para ulama sepakat membolehkan akad Rahn (al-Zuhaili, al-Fiqh al-Islami wa Adillatuhu, 1985, V: 181).",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "Pada dasarnya segala bentuk muamalat boleh dilakukan kecuali ada dalil yang mengharamkannya."
+    }
+  ],
+  "memperhatikan": [
+    "Surat dari Bank Syariah Mandiri No3/305/DPM Tanggal 23 Oktober 2001 Tentang Permohonan Fatwa atas Produk Gadai Emas.",
+    "Hasil Rapat Pleno Dewan Syariah Nasional pada hari Kamis, 14 Muharram 1423 H/28 Maret 2002 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "butir": [
+        "Rahn Emas dibolehkan berdasarkan prinsip Rahn (lihat Fatwa DSN nomor: 25/DSN-MUI/III/2002 tentang Rahn).",
+        "Ongkos dan biaya penyimpanan barang (marhun) ditanggung oleh penggadai (rahin).",
+        "Ongkos sebagaimana dimaksud ayat 2 besarnya didasarkan pada pengeluaran yang nyata-nyata diperlukan.",
+        "Biaya penyimpanan barang (marhun) dilakukan berdasarkan akad Ijarah."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1oF996ZlTkJraMeoLDuxRo8zBvQC0wOMF/view?usp=sharing",
+    "sha256": "6eb7c0ab43a4255e3baf6bccfc056642ece029f6f765065513ed8b22d3236c79",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/rahn-emas"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "ocr_ulang": {
+      "status": "DITAHAN - sumber PDF salah lekat",
+      "catatan": "data/manifest.json mencatat sumber.sha256/url_pdf untuk 026-2002 sama persis dengan ['167-2026', '092-2014', '068-2008', '025-2002'] -- bukan PDF 026-2002 sendiri. Diduga salah tempel saat fatwa ini dicabut/digabung. Tidak di-download/di-OCR ulang supaya tidak menimpa teks 026-2002 dengan isi fatwa lain. Teks lama (TafsirQ) dipertahankan; perlu PDF asli 026-2002 yang benar dicari manual sebelum bisa diverifikasi (lihat 00-audit.md / 01-ocr-ulang.md).",
+      "grup": "E_sumber_pdf_salah_lekat"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

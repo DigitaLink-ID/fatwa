@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-269",
+  "nomor": "FATWA MUI TAHUN 1988",
+  "tema": "Sosial Kemasyarakatan",
+  "judul": "Hukum Memerankan Nabi / Rasul dan Orang Suci dalam Film",
+  "tanggal_masehi": "1988-06-02",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/269/12.-Hukum-memerankan-nabirasul-dan-orang-suci-dalam-film.pdf",
+    "sha256": "8737b37bafda2adbc40805520ac9000bb082c7bf25100b89d374f35136947299",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "HUKUM MEMERANKAN NABI / RASUL DAN\nORANG SUCI DALAM FILM\n\n23\n\nDewan Pimpinan Majelis Ulama Indonesia setelah :\n\nMengingat : 1. Keputusan Rapat Kerja Majelis Ulama\nIndonesia tanggal 24 Rajab 1396 H/21 Juli\n1976 M tentang film The Message yang\nberbunyi :\n\na. Menolak menggambarkan — Nabi\nMuhammad dalam bentuk apapun,\nbaik dalam gambar maupun dalam\nfilm.\n\nb. Apabila ada gambar atau film yang\nmenampilkan — Nabi — Muhammad\ndan keluarganya, maka hendaknya\npemerintah melarang gambar atau film\nsemacam itu masuk dan beredar di\nwilayah Republik Indonesia.\n\n2. Hadis Nabi yang berbunyi :\n\n‎Lis 02‏ عَلَيَ مَتَعَمّدًا ‎yan‏ مَقَعَدَهُ ‎JUN La‏ (متفق عليه)\n\n‎“Barang siapa berdusta kepada saya\n\n‎dengan sengaja, maka dipersilahkan\n\n‎untuk menempati tempat duduknya di api\nneraka.” (HR al-Bukhari dan Muslim)\n3. Adanya riwayat bahwa Nabi pada\n\n‎Fath Makkah  (Penaklukan Mekah)\n\n‎memerintahkan untuk  memecahkan/\n\n‎314\n\nHIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\nmenghancurkan gambar/patung para nabi\nyang terdahulu yang terpajang di Ka'bah\n\n4. Adanya Ijma' Sukuti tentang tidak bolehnya\nmelukis/menggambar Nabi/Rasul\n\n5. Kaidah Sadd az-Zari'ah (sebagai tindak\npreventif) untuk menghindari hal-hal yang\ntidak diinginkan oleh agama dan menjaga\nkemurnian Islam, baik segi akidah, akhlak,\nmaupun syari'ah.\n\nMEMUTUSKAN\n\nMenfatwakan : 1. Para Nabi/Rasul dan keluarganya haram\ndivisualisasikan dalam film.\n\n2. Untuk menghindari kesalahpahaman\ntentang pengertian “Nur Muhammad”,\nmaka tidak dibenarkan menggunakan\ncahaya sebagai pengganti Nabi Muhammad\nSAW.\n\nDitetapkan : Jakarta, 17 Syawal 1408 H\n2 Juni 1988 M\n\nDEWAN PIMPINAN\nMAJELIS ULAMA INDONESIA\n\nKetua Umum Sekretaris Umum\nttd ttd\n\nK.H. Hasan Basri H.S. Prodjokusumo\n\n315\n\n",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong); baca teks lengkap / PDF resmi."
+  }
+}

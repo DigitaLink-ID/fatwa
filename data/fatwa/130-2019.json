@@ -1,0 +1,390 @@
+{
+  "lembaga": "DSN",
+  "id": "130-2019",
+  "nomor": "130/DSN-MUI/X/2019",
+  "tema": null,
+  "judul": "Pedoman bagi Lembaga Penjamin Simpanan dalam Pelaksanaan Penanganan atau Penyelesaian Bank Syariah yang Mengalami Permasalahan Solvabilitas",
+  "tanggal_masehi": "2019-10-02",
+  "tanggal_hijriah": "03 Safar 1440 H",
+  "industri": [
+    "perbankan",
+    "penjaminan"
+  ],
+  "akad": [
+    "ijarah",
+    "hawalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Lembaga Penjamin Simpanan (LPS) berdasarkan undang-undang berfungsi menjamin simpanan nasabah bank dan turut aktif dalam memelihara stabilitas sistem perbankan:",
+    "bahwa dalam menjalankan fungsi tersebut di antara tugas yang harus dilaksanakan oleh LPS adalah merumuskan, menetapkan, dan melaksanakan kebijakan penanganan atau penyelesaian bank yang mengalami permasalahan solvabilitas,",
+    "bahwa dalam pelaksanaan kebijakan penanganan atau penyelesaian bank yang mengalami permasalahan solvabilitas oleh LPS tidak ada perbedaan perlakuan antara Bank syariah dan Bank Konvensional,",
+    "bahwa pelaksanaan kebijakan penanganan atau penyelesaian Bank Syariah yang mengalami permasalahan solvabilitas perlu memperhatikan ketentuan (dhawabith) dan batasan (hudud) prinsip syariah,",
+    "bahwa atas dasar pertimbangan pada huruf a, huruf b, huruf c, dan huruf d, DSN-MUI memandang perlu menetapkan fatwa tentang Pedoman bagi Lembaga Penjamin Simpanan dalam Pelaksanaan Penanganan atau Penyelesaian Bank Syariah yang Mengalami Permasalahan Solvabilitas:"
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa” (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang bathil, kecuali dengan jalan perniagaan yang berlaku dengan suka sama-suka di antara kamu.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. an-Nisa (4): 59:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Taatilah Allah dan tatatilah Rasul (Muhammad) dan ulil amri di antara kalian.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Penuhilah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hukum-hukum menurut yang dikehendaki-Nya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Isra” (17): 34:",
+      "arab": "",
+      "terjemah": "“...Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 72:",
+      "arab": "",
+      "terjemah": "“Penyeru-penyeru) itu berseru: “Kami kehilangan piala Raja, dan barang siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Ma'idah (5): 2:",
+      "arab": "",
+      "terjemah": "“...Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 282:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman! Jika kamu bermu'amalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Bagarah (2): 280:",
+      "arab": "",
+      "terjemah": "“Dan jika (orang yang berutang itu) dalam kesukaran, maka berilah tangguh sampai dia berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu, lebih baik bagimu, jika kamu mengetahui.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Daruguthni dan al-Hakim dari Ka'b Ibn Malik:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Nabi SAW pernah menyita harta Mu'adz dan menjualnya untuk membayar utangnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim Abu Sa'id al Khudri:",
+      "arab": "",
+      "terjemah": "\"Pada masa Rasulullah SAW ada seseorang tertimpa musibah (kerusakan) pada hasil tani yang ia beli, sehingga ia banyak utang dan pailit. Rasulullah SAW berkata, 'Bersedekahlah kepadanya,\" maka orang-orang pun bersedekah untuknya. Namun, sedekah itu belum bisa melunasi semua utangnya. Akhirnya Rasulullah SAW berkata kepada para krediturnya: “Ambillah apa yang kalian dapati (dari hartanya), dan tidak ada lagi untuk kalian selain itu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari, Muslim dari Abu Hurairah:",
+      "arab": "",
+      "terjemah": "“Apabila sesorang mengalami pailit, sementara penjual (pemilik piutang) menemukan barang yang dijualnya, maka dia berhak atas barang tersebut dibandingkan para kreditur yang lain.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Malik, Abu Dawud dari Abu Bakar bin Abdurrahman bin al Harits bin Hisyam:",
+      "arab": "",
+      "terjemah": "“Siapa saja menjual barang (kepada seseorang), lalu orang yang membelinya jatuh pailit, sementara penjual belum menerima harga barangnya sedikitpun, kemudian dia mendapati barang tersebut masih utuh, maka dia lebih berhak dengan barang itu. Tetapi jika si pembeli meninggal dunia, maka penjual barang bersekutu (menjadi sama haknya) dengan para kreditur yang lain (terhadap barang tersebut).”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim, Abu Daud, Tirmizi, Nasa'i, dan Ibn Majah, dengan teks Muslim dari “Ubadah bin Shamit, Nabi s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“(Penjualan) emas dengan emas, perak dengan perak, gandum dengan gandum, sya'ir dengan sya'ir, kurma dengan kurma, dan garam dengan garam, Gika dilakukan antara) yang berjenis sama, (maka disyaratkan harus) sama ukurannya dan (diserahterimakan) secara tunai. Jika jenisnya berbeda, juallah sekehendakmu jika dilakukan secara tunai.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“Janganlah kamu menjual emas dengan emas kecuali sama (ukurannya) dan janganlah menambahkan sebagian atas sebagian yang lain, janganlah menjual perak dengan perak kecuali sama (ukurannya) dan janganlah menambahkan sebagian atas sebagian yang lain, dan janganlah menjual emas dan perak tersebut yang tidak tunai dengan yang tunai.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Dawud:",
+      "arab": "",
+      "terjemah": "“Dari Ibn Umar ra, dulu aku menjual unta di Bagi'. Aku menjualnya dengan dinar dan menerima pembayarannya dengan dirham. Aku Guga) menjualnya dengan dirham dan menerima (pembayarannya) dengan dinar. Aku mengambil ini untuk itu, dan memberi itu untuk ini (maksudnya: dinar dan dirham). Lalu aku mendatangi Rasulullah SAW. Saat itu beliau sedang di rumah Hafshah. Aku bertanya, Wahai Rasulullah, sebentar, aku ingin bertanya kepadamu, aku menjual unta di Bagi'. Aku menjualnya dengan dinar dan menerima (pembayarannya) dengan dirham. Aku (juga) menjualnya dengan dinar dan menerima (pembayarannya) dengan dinar. Aku mengambil ini untuk itu, dan memberi itu untuk ini.” Rasulullah SAW menjawab, “Tidak ada masalah jika kamu menerimanya dengan harga di hari itu dan kalian berdua tidak berpisah sementara masih ada sesuatu (yang belum dibayar). '”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari, Muslim, Abu Dawud, dan Ibnu Majah dari Abu Hurairah, Rasulullah bersabda:",
+      "arab": "",
+      "terjemah": "“Menunda-nunda pembayaran utang yang dilakukan oleh orang mampu adalah suatu kezaliman. Maka, jika seseorang di antara kamu dialihkan hak penagihan piutangnya (di-hawalah-kan) kepada pihak yang mampu, terimalah.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam Ahmad dan al-Baihagi dari Ibnu Umar, Nabi s.a.w. bersabda:",
+      "arab": "",
+      "terjemah": "“Siapa saja yang dialihkan hak-nya kepada yang mampu maka dia harus menerima pengalihan itu.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari, Muslim, Nasai, Ibnu Majah dari Ibnu Umar, Rasulullah bersabda:",
+      "arab": "",
+      "terjemah": "“Wajib atas seorang Muslim untuk mendengarkan dan taat (kepada ulil amri) pada apa-apa yang ia cintai atau ia benci, kecuali jika ia disuruh untuk berbuat kemaksiatan. Jika ia disuruh untuk berbuat kemaksiatan, maka tidak boleh mendengar dan tidak boleh taat.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Thabrani dalam al-Kabir dan al-Hakim dalam al-Mustadrak yang menyatakan bahwa hadis ini shahih:",
+      "arab": "",
+      "terjemah": "“Ibnu Abbas meriwayatkan bahwa Nabi SAW, ketika memerintahkan untuk mengusir Bani Nadhir, datanglah beberapa orang dari mereka seraya mengatakan: “Wahai Nabiyallah, sesungguhnya Engkau telah memerintahkan untuk mengusir kami sementara kami mempunyai piutang pada orang- orang yang belum jatuh tempo.” Maka Rasulullah SAW berkata: Berilah keringanan dan tagihlah lebih cepat.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi Riwayat Muslim, beliau bersabda:",
+      "arab": "",
+      "terjemah": "“Orang yang melepaskan kesulitan dari seorang muslim dari kesulitannya di dunia, Allah akan melepaskan kesulitannya di hari kiamat: dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat Ibnu Majah dari “Ubadah bin al-Shamit r.a., riwayat Ahmad dari Ibnu “Abbas r.a., riwayat Malik dari bapaknya Yahya al-Mazini r.a., dan riwayat al-Hakim dan al-Dar al-Outhni dari Abu Sa'id al-Khudriy r.a.:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan/merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi s.a.w. riwayat al-Tirmidzi dari kakeknya “Amr bin “Auf al-Muzani, dan riwayat al-Hakim dari kakeknya Katsir bin Abdillah bin Amr bin “Aun r.a.:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum muslimin terikat dengan syarat-syarat yang diberlakukan di antara mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi saw. riwayat Muslim, dari “Aisyah dan dari Tsabit dari Anas:",
+      "arab": "",
+      "terjemah": "“Kalian lebih mengetahui urusan dunia kalian.”"
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma' ulama tentang larangan bai' al-dain bi al-dain: BEI AU PU an oi TE GG",
+      "arab": "",
+      "terjemah": "“Para ulama telah konsensus bahwa bai” ad-dain bi ad-dain itu tidak dibolehkan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Pada dasarnya, segala bentuk muamalat diperbolehkan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Keperluan dapat menduduki posisi darurat.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Segala madharat (bahaya, kerugian) harus dihindarkan sedapat mungkin.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Segala madharat (bahaya, kerugian) harus dihilangkan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Mencegah mafsadah (kerusakan) harus didahulukan dari mengambil kemaslahatan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Kesulitan dapat mendatangkan kemudahan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara ' (selama tidak bertentangan dengan syariat).”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Adat kebiasaan dapat ditetapkan sebagai hukum.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Ketetapan hukum tergantung pada ada tidaknya 'illah.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "“Kebijakan pemimpin terhadap rakyat harus mengikuti (mengacu/berpihak ) kepada kemaslahatan (masyarakat). ”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih:",
+      "arab": "",
+      "terjemah": "mana terdapat kemaslahatan, di sana terdapat hukum Allah.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Prof. Dr. Wahbah al-Zuhaili, Figh al-Islamy wa Adillatuhu, Jilid 8. H. 121, 1985 M: oleh hakim adalah seseorang yang ditunjuk oleh hakim untuk mengawasi seseorang yang tidak cakap dalam pengelolaan harta.”",
+    "Fatwa DR. \"Izzudin Muhammad Khaujah, al-Dalil al-Syar'i li al- Murabahah, 1998 M, hal. 18 tentang kebolehan pengalihan utang pembiayaan dengan akad hawalah: “Dewan pengawas syariah telah menelaah pertanyaan yang diajukan oleh perusahaan asuransi syariah tentang hukum mengalihkan akad murabahah dari satu nasabah ke pihak lain dengan sisa cicilannya. Menurut Dewan pengawas syariah, pengalihan tersebut termasuk : hawalah dan bukan termasuk pengalihan murabahah, karena akad murabahah antara perusahaan dengan nasabah yang pertama sudah berakhir, dan akadnya tidak bisa dialihkan, tetapi yang mungkin adalah mengalihkan kewajiban (iltizam) yang ditimbulkan akad murabahah dengan akad hawalah.”",
+    "Keputusan Lembaga Fikih Islam OKI No. 101 (11/4| tentang Bai al- Dain: “Tidak boleh menjual piutang yang belum jatuh tempo kepada selain debitur dengan uang yang dibayar tunai, baik mata uang sejenis atau berbeda jenis, karena menyebabkan terjadinya riba. Begitu pula tidak boleh menjual piutang dengan uang yang dibayar tidak tunai, baik dengan mata uang sejenis atau berbeda jenis, karena termasuk bai al-kali' bi al-kali' yang diharamkan menurut syariah. Larangan tersebut berlaku pada piutang yang timbul dari akad gardh atau jual beli tangguh (tidak tunai).”",
+    "Keputusan Nadwah al-Baraka (Oararat wa Taushiyat Nadawat al-Barakah', Al-Amanah al-“Ammah li al-Hai at al-Syar 'iyah), Jeddah, cet. VII, 2006 M): antara bentuk-bentuk (transaksi) yang dilarang menurut Jumhur Ulama Figh, di antaranya pendapat Al-Syafi 'iyyah adalah menjual piutang kepada selain debitur dengan harga (pembayaran) berupa uang yang dibayar oleh pembeli yang lebih kecil jumlahnya dari nilai utang. Karena transaksi ini merupakan salah satu bentuk riba karena terjadi pertukaran dua mata uang sejenis (transaksi sharf) yang tidak memenuhi unsur tamatsul (sama nilainya) dan tagabudh (tunai). Bentuk transaksi yang dilarang ini tidak ada bedanya baik piutang itu ditimbulkan dari akad gardh ataupun jual beli tidak tunai.”",
+    "Keputusan Lembaga Fikih Islam OKI No. 158 (17/7| tentang Bai ' al- Dain: “Diantara bentuk-bentuk bai' al-dain yang dibolehkan adalah menjual piutang dengan komoditas tertentu.”",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI pada hari Rabu, tanggal 03 Safar 1441 H / 02 Oktober 2019 di Bogor."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam Fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Lembaga Penjamin Simpanan, yang selanjutnya disebut LPS, adalah badan hukum yang dibentuk berdasarkan undang-undang yang berfungsi untuk menjamin simpanan nasabah bank dan turut aktif dalam memelihara stabilitas sistem perbankan sesuai dengan kewenangannya.",
+        "Bank Syariah adalah bank yang menjalankan kegiatan usahanya berdasarkan Prinsip Syariah sebagaimana diatur dalam peraturan perundang-undangan, termasuk Unit Usaha Syariah.",
+        "Bank Syariah yang Mengalami Permasalahan Solvabilitas adalah Bank Syariah yang berdasarkan penilaian Otoritas Jasa Keuangan mengalami permasalahan solvabilitas dan ditetapkan sebagai bank dalam pengawasan intensif atau bank dalam pengawasan khusus.",
+        "Bank Sistemik adalah bank yang karena ukuran aset, modal, dan kewajiban: luas jaringan atau kompleksitas transaksi atas jasa perbankan, serta keterkaitan dengan sektor keuangan lain dapat mengakibatkan gagalnya sebagian atau keseluruhan bank Jain atau sektor jasa keuangan, baik secara operasional maupun finansial, jika bank tersebut mengalami gangguan atau gagal.",
+        "Bank selain Bank Sistemik adalah bank yang tidak ditetapkan sebagai Bank Sistemik sebagaimana dimaksud dalam peraturan perundangan yang berlaku.",
+        "Bank Perantara adalah bank umum yang didirikan oleh Lembaga Penjamin Simpanan untuk digunakan sebagai sarana resolusi dengan menerima pengalihan sebagian atau seluruh aset dan/atau kewajiban bank yang ditangani Lembaga Penjamin Simpanan, selanjutnya menjalankan kegiatan usaha perbankan, dan akan dialihkan kepemilikannya kepada pihak lain",
+        "Bank Penerima adalah bank yang menerima pengalihan sebagian atau seluruh aset dan/atau kewajiban bank yang Mengalami Permasalahan Solvabilitas.",
+        "Penanganan adalah tindakan yang dilakukan oleh LPS terhadap bank sistemik yang mengalami permasalahan solvabilitas.",
+        "Penyelesaian adalah tindakan yang dilakukan oleh LPS terhadap bank selain bank sistemik yang mengalami permasalahan solvabilitas.",
+        "Prinsip Syariah adalah prinsip hukum Islam berdasarkan fatwa yang dikeluarkan oleh Dewan Syariah Nasional-Majelis Ulama Indonesia.",
+        "Simpanan adalah dana yang dipercayakan oleh nasabah kepada Bank Syariah sesuai dengan peraturan perundangan yang berlaku baik dalam bentuk giro, tabungan, deposito, sertifikat deposito atau bentuk lainnya yang dipersamakan dengan itu.",
+        "Al-Wishayah adalah pelimpahan wewenang oleh negara kepada perseorangan atau badan hukum untuk menangani atau menyelesaikan Bank Syariah yang mengalami permasalahan solvabilitas.",
+        "Hawalah adalah pengalihan utang dari satu pihak ke pihak lain.",
+        "Akad Jual Beli adalah akad antara penjual dan pembeli yang mengakibatkan berpindahnya kepemilikan obyek yang dipertukarkan (barang dan harga).",
+        "Akad Ijarah adalah akad pemindahan hak guna (manfaat) atas suatu barang atau jasa dalam waktu tertentu dengan pembayaran ujrah atau upah.",
+        "Nasabah Penyimpan adalah Nasabah yang menempatkan dananya di Bank Syariah dalam bentuk Simpanan berdasarkan Akad antara Bank Syariah dan Nasabah yang bersangkutan.",
+        "Nasabah Penerima Fasilitas adalah Nasabah yang memperoleh fasilitas dana atau yang dipersamakan dengan itu, berdasarkan Prinsip Syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Pelaksanaan Penanganan atau Penyelesaian Bank yang Mengalami Permasalahan Solvabilitas dibolehkan dengan syarat sesuai dengan prinsip syariah.",
+        "Pelaksanaan Penanganan atau Penyelesaian Bank yang Mengalami Permasalahan Solvabilitas berdasarkan prinsip syariah wajib mengikuti ketentuan yang terdapat dalam Fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Umum terkait Pedoman Bagi LPS dalam Pelaksanaan",
+      "pengantar": null,
+      "butir": [
+        "PENANGANAN ATAU PENYELESAIAN BANK SYARIAH YANG MENGALAMI PERMASALAHAN SOLVABILITAS",
+        "Pelaksanaan Penanganan atau Penyelesaian Bank yang Mengalami Permasalahan Solvabilitas tidak boleh bertentangan dengan prinsip Syariah, yaitu antara lain terhindar dari riba, gharar, maysir, tadlis, dharar, zhulm, dan haram.",
+        "Negara Kesatuan Republik Indonesia melalui Undang-Undang (Oanun) telah menugaskan LPS untuk merumuskan, menetapkan, dan melaksanakan kebijakan penanganan atau penyelesaian Bank yang Mengalami Permasalahan Solvabilitas sebagai perwujudan fungsi dari konsep al-Wishayah.",
+        "Dalam Pelaksanaan Penanganan atau Penyelesaian Bank yang Mengalami Permasalahan Solvabilitas, atas dasar pertimbangan maslahah dan ketentuan peraturan perundang-undangan, LPS dapat memiliki wewenang sebagai berikut:\na. menetapkan metode Penanganan atau Penyelesaian permasalahan solvabilitas Bank Syariah:\nb. mengambil alih dan menjalankan segala hak dan wewenang pemegang saham, termasuk hak dan wewenang Rapat Umm Pemegang Saham (RUPS),\nc. menguasai dan mengelola aset dan kewajiban bank yang diselamatkan:\nd. meninjau ulang, membatalkan, mengakhiri, dan/atau mengubah setiap kontrak yang mengikat bank yang diselamatkan dengan pihak ketiga yang merugikan bank,\ne. menjual dan/atau mengalihkan aset bank dengan atau tanpa persetujuan para Nasabah Penerima Fasilitas,\nf. menjual dan/atau mengalihkan kewajiban bank dengan atau tanpa persetujuan Nasabah Penyimpan,\ng. menetapkan jenis dan kriteria aset dan kewajiban yang dialihkan,\nh. mengalihkan kewajiban Bank Syariah yang Mengalami Permasalahan Solvabilitas kepada Bank Penerima atau Bank Perantara yang diikuti dengan pengalihan sebagian atau seluruh aset Bank Syariah yang Mengalami Permasalahan Solvabilitas tanpa persetujuan kreditur, debitur, dan/atau pihak lain, dan\ni. melakukan pembayaran kepada Bank Penerima atau Bank Perantara atas selisih kurang antara nilai aset dan nilai kewajiban Bank Syariah yang Mengalami Permasalahan Solvabilitas."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Cara Penanganan atau Penyelesaian Bank Syariah yang Mengalami",
+      "pengantar": null,
+      "butir": [
+        "Permasalahan Solvabilitas",
+        "Cara Penanganan atau Penyelesaian Bank Syariah yang Mengalami Permasalahan Solvabilitas yang dapat dilakukan oleh LPS antara lain:\na. Pengalihan sebagian atau seluruh aset dan/atau kewajiban kepada Bank Penerima:\nb. Pengalihan sebagian atau seluruh aset dan/atau kewajiban kepada Bank Perantara:\nc. Penyertaan Modal Sementara, atau\nd. Likuidasi",
+        "Cara penyelesaian sebagaimana angka 1 huruf d, berlaku khusus untuk Bank selain Bank Sistemik."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan tentang Pengalihan Aset dan/atau Kewajiban Bank",
+      "pengantar": null,
+      "butir": [
+        "Syariah yang Mengalami Permasalahan Solvabilitas Dalam proses pengalihan aset dan/atau kewajiban Bank Syariah yang mengalami permasalahan solvabilitas kepada Bank Penerima atau Bank Perantara dapat dilakukan menggunakan akad Hawalah dengan mekanisme sebagai berikut:",
+        "LPS mengalihkan kewajiban (Bank Syariah yang Mengalami Permasalahan Solvabilitas) kepada Bank Penerima atau Bank Perantara dengan menggunakan Akad Hawalah:",
+        "atas pengalihan tersebut pada angka 1, LPS memiliki kewajiban kepada Bank Penerima atau Bank Perantara,",
+        "untuk memenuhi kewajiban sebagaimana tersebut pada angka 2, LPS dapat mengalihkan aset Bank Syariah yang Mengalami Permasalahan Solvabilitas kepada Bank Penerima atau Bank Perantara:",
+        "dalam hal terdapat selisih kurang antara aset dan kewajiban, maka LPS wajib membayar kekurangannya kepada Bank Penerima atau Bank Perantara: dan",
+        "dalam hal terdapat selisih lebih maka Bank Penerima atau Bank Perantara wajib membayar selisih tersebut kepada Bank Syariah yang Mengalami Permasalahan Solvabilitas melalui LPS."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Tentang Penjualan Aset Bank Syariah yang Mengalami",
+      "pengantar": null,
+      "butir": [
+        "Permasalahan Solvabilitas Dalam proses likuidasi berupa penjualan aset Bank Syariah yang mengalami permasalahan solvabilitas kepada pihak lain wajib memperhatikan prinsip-prinsip syariah sebagai berikut:",
+        "aset yang berupa aset tetap dan inventaris yang digunakan dalam kegiatan usaha Bank dapat dialihkan dengan prinsip jual beli (bai):",
+        "aset pembiayaan Musyarakah, Mudharabah, IMBT, dan/atau MMO pada prinsipnya dapat dipindahkan kepemilikannya melalui mekanisme Jual Beli (al-Ba?),",
+        "aset berupa piutang pembiayaan Oardh, Murabahah, Ijarah Muwazi, dan/atau Ijarah Multijasa dapat dipindahkan kepemilikannya dengan mekanisme pengalihan yang pembayaran harganya (tsaman) berupa barang (ain), 4.",
+        "pengalihan aset secara gabungan (bundling) pada poin 1, 2, dan 3, boleh dilakukan melalui mekanisme Jual Beli (al-Ba?”) dengan syarat nilai valuasi aset 1 dan 2 sekurang-kurangnya 5190 dari total keseluruhan aset yang dijual: dan",
+        "dalam hal nilai valuasi sebagaimana dalam angka 4 kurang dari nilai tersebut dan memenuhi kriteria dharurat/hajiyat, Tim Likuidasi (TL) meminta pendapat DSN-MU I terkait struktur akad yang digunakan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Khusus terkait Pedoman Bagi LPS dalam Pelaksanaan",
+      "pengantar": null,
+      "butir": [
+        "PENANGANAN ATAU PENYELESAIAN BANK SYARIAH YANG MENGALAMI PERMASALAHAN SOLVABILITAS",
+        "LPS boleh berjanji (wa'd) kepada para calon Bank Penerima untuk mengalihkan sebagian atau seluruh aset dan kewajiban Bank Syariah yang mengalami permasalahan solvabilitas, jika diambil cara Penanganan atau Penyelesaian dengan mengalihkan sebagian atau seluruh aset dan/atau kewajiban kepada Bank Penerima, kepada calon Bank Penerima yang telah melakukan proses:\na. Uji Tuntas (Due dilligent) atau menggunakan hasil Uji Tuntas LPS, dan\nb. memberikan penawaran terbaik.",
+        "Dalam hal dipilih cara Penanganan atau Penyelesaian dengan mengalihkan sebagian atau seluruh aset dan/atau kewajiban kepada Bank Penerima, LPS wajib memilih Bank Syariah sebagai Bank Penerima.",
+        "Dalam hal dipilih cara Penanganan atau Penyelesaian dengan mengalihkan sebagian atau seluruh aset dan/atau kewajiban kepada Bank Perantara, LPS wajib mendirikan Bank Syariah sebagai Bank Perantara,",
+        "Dalam proses Penanganan atau Penyelesaian Bank Syariah yang mengalami permasalahan solvabilitas, penilaian aset berupa:\na. piutang, atau\nb. pengembalian pokok dan imbal hasil, dari nasabah penerima fasilitas dilakukan sesuai dengan karakteristik skema akad pembiayaan yang digunakan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dan akan disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1xSrvty9Xt6PLc7TwlPoYUSXdcCCP3Irc/view?usp=sharing",
+    "sha256": "589f632f0ec1e80e669c178a26968bf56e5268e77a8d63b27443f44e1d1d3599",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 0.9851,
+      "butir_diselaraskan": 31,
+      "butir_dipertahankan_teks_lama": 15,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

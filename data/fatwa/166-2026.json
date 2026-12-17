@@ -1,0 +1,383 @@
+{
+  "lembaga": "DSN",
+  "id": "166-2026",
+  "nomor": "166/DSN-MUI/II/2026",
+  "tema": null,
+  "judul": "Kegiatan Usaha Bulion Berdasarkan Prinsip Syariah",
+  "tanggal_masehi": "2026-02-11",
+  "tanggal_hijriah": "23 Sya'ban 1447 H",
+  "industri": [
+    "perbankan",
+    "bisnis-riil"
+  ],
+  "akad": [
+    "ijarah",
+    "mudharabah",
+    "musyarakah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam upaya meningkatkan ekonomi masyarakat dan memperkuat ketahanan serta stabilitas ekonomi nasional, pemerintah telah berinisiatif untuk menggali dan mengembangkan potensi ekonomi pada komoditas emas melalui Kegiatan Usaha Bulion oleh lembaga jasa keuangan,",
+    "bahwa dukungan pemerintah dan regulator atas Kegiatan Usaha Bulion antara lain diwujudkan dengan terbitnya Undang-Undang Nomor 4 Tahun 2023 tentang Pengembangan dan Penguatan Sektor Keuangan dan Peraturan Otoritas Jasa Keuangan Nomor 17 Tahun 2024 tentang Penyelenggaraan Kegiatan Usaha Bulion,",
+    "bahwa penyelenggaraan Kegiatan Usaha Bulion sebagaimana diatur dalam POJK 17 Tahun 2024, dapat dilakukan berdasarkan prinsip syariah, namun ketentuan (dhawabith) dan batasannya (hudud) belum ditetapkan fatwanya,",
+    "bahwa berdasarkan pertimbangan sebagaimana huruf a, huruf b, dan huruf c, DSN-MUI memandang perlu menetapkan fatwa tentang Kegiatan Usaha Bulion Berdasarkan Prinsip Syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Maidah (5): 1:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman, penuhilah akad-akad itu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-A'raf (7): 199:",
+      "arab": "",
+      "terjemah": "(orang-orang) pada yang makruf, dan berpalinglah dari orang-orang bodoh.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa” (4): 58:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya Allah menyuruh kamu menyampaikan amanah kepada pemiliknya...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Yusuf (12): 55:",
+      "arab": "",
+      "terjemah": "“Dia (Yusuf) berkata, — “Jadikanlah aku pengelola perbendaharaan negeri (Mesir). Sesungguhnya aku adalah orang yang pandai menjaga (amanah) lagi sangat berpengetahuan.”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. al-Nisa' (4): 29:",
+      "arab": "",
+      "terjemah": "“Hai orang yang beriman, janganlah kamu memakan harta sesamamu dengan cara yang batil (tidak benar), kecuali berupa perniagaan atas dasar suka sama suka di antara kamu...”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. At-Taubah (9): 34:",
+      "arab": "",
+      "terjemah": "“...Orang-orang yang menyimpan emas dan perak, tetapi tidak menginfakkannya di jalan Allah, berikanlah kabar “gembira”"
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "kepada mereka (bahwa mereka akan mendapat) azab yang",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "O.S. Al-Bagarah (2): 275:",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "“Jika kamu dalam perjalanan, sedangkan kamu tidak mendapatkan seorang pencatat, hendaklah ada barang jaminan yang dipegang. Akan tetapi, jika sebagian kamu memercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya (utangnya) dan hendaklah dia bertakwa kepada Allah...”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "O.S. Shad (38): 24:",
+      "arab": "",
+      "terjemah": "“Sesungguhnya banyak di antara orang-orang yang berserikat itu benar-benar saling merugikan satu sama lain, kecuali orang- orang yang beriman dan beramal saleh, dan sedikit sekali mereka itu...”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Baihagi dan Ibnu Majah:",
+      "arab": "",
+      "terjemah": "“Dari Abu Sa'id al-Khudri bahwa Rasulullah s.a.w. bersabda: “Sesungguhnya jual beli itu harus dilakukan suka sama suka'.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bazzar:",
+      "arab": "",
+      "terjemah": "“Dari “Ubaid bin Rifa 'ah dari ayahnya RA., bahwa Rasulullah saw. ditanya salah seorang sahabat, 'pekerjaan (profesi) '"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Ibn Majah dari Shuhaib:",
+      "arab": "",
+      "terjemah": "“Nabi s.a.w. bersabda, “Ada tiga hal yang mengandung berkah: Jual beli tidak secara tunai, mugaradhah (mudharabah), dan mencampur gandum dengan jewawut untuk keperluan rumah tangga, bukan untuk dijual'.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi: Dari Amar Ibnu Syu'aib, dari ayahnya, dari kakeknya Sallam bersabda: “Tidak dihalalkan menyatukan gardh dengan jual beli, dua jual beli dalam satu transaksi, mengambil kerugian, dan menjual harta yang tidak dikuasainya.” Riwayat Lima Imam. Hadis shahih menurut Tirmidzi, Ibnu Khuzaimah dan Hakim.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari:",
+      "arab": "",
+      "terjemah": "“Dari 'Aisyah radliyallahu 'anha bahwa Nabi shallallahu 'alaihi wa sallam pernah membeli makanan dari orang Yahudi dengan pembayaran tunda sampai waktu yang ditentukan, yang Beliau menggadaikan (menjaminkan) baju besinya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi:",
+      "arab": "",
+      "terjemah": "“Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum Muslimin, kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram, dan kaum Muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Bukhari:",
+      "arab": "",
+      "terjemah": "“Kami bersama Nabi s.a.w. dalam sebuah perjalanan, aku menunggang seekor unta muda milik Umar yang sulit dikendalikan, sehingga unta itu sering mendahului orang-orang, lalu Umar menegurnya dan menariknya kembali. Kemudian ia maju lagi, Umar menegurnya dan menariknya kembali. Nabi s.a.w. berkata kepada Umar: Juallah unta itu kepadaku'. Umar berkata: 'Unta itu untukmu, wahai Rasulullah'. Beliau berkata: Jual lah kepadaku'. Maka Umar menjualnya kepada Rasulullah s.a.w., kemudian beliau bersabda: \"Unta ini untukmu, wahai Abdullah bin Umar, lakukanlah apa yang engkau kehendaki terhadapnya pa “ver w————— h. Hadis Nabi riwayat Imam Abu Dawud dari Jabir r.a.: AI Io AN LalilS TAS IA Li JB Al AS Oi pala HR ISI\" da3 03 dl ad! bai Gl dan caida Sarla peng ale lag akad AS Bls KE OB eling pita A3 Aa SAB JS CI “Dari Jabir bin Abdullah, ia berkata: Saya hendak berangkat ke Khaibar, maka saya mendatangi Nabi Shallallaahu 'alaihi wa Sallam lalu saya mengucapkan salam kepada beliau dan saya berkata: “Sesungguhnya saya hendak berangkat ke Khaibar'"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "maka beliau bersabda: Jika kamu telah sampai pada wakilku, maka ambillah darinya lima belas wasag (karung): jika ia",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibn Majah dari Ibnu Umar, bahwa Nabi bersabda:",
+      "arab": "",
+      "terjemah": "“Berikanlah upah pekerja sebelum keringatnya kering.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat “Abd ar-Razzag dari Abu Hurairah dan Abu Sa'id al-Khudri, Nabi s.a.w. bersabda: B3 adat Kk ali yA",
+      "arab": "",
+      "terjemah": "“Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.”"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi: Dari Abu Hurairah radhiyallahu “anhu, ia berkata: Rasulullah s.a.w. bersabda: “Tunaikanlah amanah kepada orang yang mempercayakan amanah kepadamu, dan janganlah engkau berkhianat kepada orang yang telah berkhianat kepadamu.”",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari “Ubaidah bin al-Shamit, Riwayat Ahmad dari Ibnu “Abbas, dan Riwayat Malik dari “Amr bin Yahya, Rasulullah s.a.w. menetapkan:",
+      "arab": "",
+      "terjemah": "“Tidak boleh membahayakan (merugikan) orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan orang lain) dengan bahaya (perbuatan yang merugikannya).”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih",
+      "arab": "",
+      "terjemah": "“Prinsip dalam muamalah adalah boleh kecuali ada dalil menunjukkan keharamannya.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih",
+      "arab": "",
+      "terjemah": "“Prinsip dalam akad adalah kerelaan kedua belah pihak yang berakad dan kewajibannya adalah apa yang telah mereka bebankan kepada diri mnereka sendiri berdasarkan kesepakatan (saat) berakad.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih",
+      "arab": "",
+      "terjemah": "“Bahaya/kerugian itu harus dihilangkan.”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih",
+      "arab": "",
+      "terjemah": "“Adat Kebiasaan dapat dijadikan dasar hukum”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih",
+      "arab": "",
+      "terjemah": "“Kesepakatan yang sudah makruf di tengah-tengah pelaku bisnis itu sama dengan kesepakatan yang tertulis yang dibuat pelaku transaksi”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih",
+      "arab": "",
+      "terjemah": "“Hukum itu berkaitan dengan Tllatnya, dalam hal ada atau fiadanya (illat tersebut). ”"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fikih",
+      "arab": "",
+      "terjemah": "“Keuntungan berdasarkan kesepakatan antar pihak (pemilik modal dan pengelola), kerugian ditanggung berdasarkan modal.”"
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Mabda' al-FIfta' DSN-MUI antara lain:",
+      "arab": "",
+      "terjemah": "“(Dasar Penetapan fatwa) adalah mengambil pendapat yang lebih rajih dan lebih maslahat jika memungkinkan, jika tidak, maka mengambil pendapat yang lebih maslahat (saja).”"
+    }
+  ],
+  "memperhatikan": [
+    "Ibnu Taimiyah dalam “Ala” al-Din Abu al-Hasan al-Ba'liy al- Dimasygiy, al-Ikhtiyarat al-Fighiyah min Fatawa Syaikh Ibn Taimiyah, al-Gahirah, Dar al Istigamah, 2005, h. 146: “Boleh melakukan jual beli emas dan perak yang dibentuk dengan jenisnya tanpa syarat harus sama kadarnya (tamatsul), dan kelebihannya dijadikan sebagai kompensasi atas jasa pembuatannya, baik jual beli itu dengan pembayaran tunai maupun dengan pembayaran tangguh, selama emas tersebut tidak dimaksudkan sebagai uang.”",
+    "Al-Mausu 'ah al-Fighiyyah al-Kuwaitiyah, Juz 26 h. 290: “Jual beli musya': Tidak ada perbedaan pendapat di antara para Jugaha tentang bolehnya menjual bagian musya' dalam sebuah . rumah, seperti sepertiga atau yang semisalnya, dan bolehnya menjual satu sha? dari tumpukan barang yang bagian-bagiannya sama (seragam), serta bolehnya menjual sepuluh saham dari seratus saham.”",
+    "Wahbah al-Zuhaily dalam al-Fighu al-Islami wa Adillatuhu, Juz “Syarat keempat: Harta yang dimiliki bersama dalam gismah al- jam'i' (pembagian secara kolektif) harus berasal dari satu jenis, seperti barang mitsli berupa gandum, kapas, atau kacang kenari. Jika terdiri dari jenis yang berbeda, seperti gandum dan jelai, kapas dan besi, kacang kenari dan kacang almond, mutiara dan batu yagut, atau berbagai jenis hewan seperti kuda dengan unta, Maman mL NN ON AN NN PN al MA SENANG 0 maka pembagian tersebut tidak diperbolehkan. Sebab, gismah al- jam'i apabila jenisnya sama akan menjadi sarana untuk mencapai tujuan yang dimaksud darinya, yaitu menyempurnakan manfaat kepemilikan. Sedangkan jika jenisnya berbeda, maka pembagian tersebut justru akan menghilangkan manfaat, bukan menyempurnakannya. ” (Al-Figh al-Islami wa Adillatuhu, jilid 6, halaman 522). d. Imam al-Sarakhsi dalam al-Mabsuth, Juz 14, h. 69: G3 CR AATBI Gl Ka RAN AA OI 1933 Enis Nge Hata Laka OI5 3AS MEI Nih Je alat Hina La Kasal! SN 335 3S ONE Lal AT LA Ga Le meli 28 Nala GL “bogaak en) 3345 Y Islads Ad Ol3 — Adya ya: AJI ea LAY Goal) Gores adl Aa gw di IOS GANTI MM AI nb Ale Dgn Randal Lg yu (TA “Tujuh orang berkurban seekor sapi, dan mereka ingin membagi dagingnya di antara mereka: jika mereka membaginya dengan timbangan, maka boleh, karena nilainya mengandung makna (porsi) sepertujuh, sehingga dengan cara ini diperbolehkan. Jika mereka membaginya secara juzafan (tanpa timbangan atau : borongan), maka apabila mereka menyertakan bersama daging sesuatu dari bagian sampingan seperti kepala dan kaki-kaki, maka boleh: namun jika tidak menyertakan bagian tersebut, maka tidak boleh.” (Kitab: Al-Mabsuth, penulis: Muhammad bin Ahmad bin Abi Sahl Syamsul A'immah as-Sarakhsi (wafat 483 H), penerbit: Dar al-Ma'rifah — Beirut, cetakan: tanpa keterangan cetakan, tahun terbit: 1414 H/ 1993 M, jilid 14, halaman 69). e. Imam Burhanuddin al-Hanafi dalam al-Muhith al-Burhani Fi al-Figh al-Nu mani, Juz 6, h. 100: P3 AA La Naah Ol AR dl Rilia yA Ain nil ASIN \"ep Nge Lean BL ala 5 KI ad Wlsaill deal! 3 Jlayd! bawel! 0S). (333 20 adi OI 33) cad! Clay Ilahi! gal HAB dis AI aa) Absio (al alay! da3 #Soal) Hi Gol Sa Ga ha ya Jajal Uu ya Uks Ga Hgkana (ego Tiri Ye YEN II dada old — nu “Al-Za farani: Tujuh orang membeli tujuh ekor kambing untuk mereka kurbankan bersama, dan tidak menyebutkan seekor kambing tertentu untuk masing-masing orang, lalu mereka aa menyembelihnya, maka menurut giyas (aturan umum), hukumnya fidak boleh. (Namun berdasar dalil istihsan: boleh). ” (Kitab: Al- Muhith al-Burhani fi al-Figh al-Nu'mani (Fikih Imam Abu Hanifah r.a.), penulis: Abu al-Ma'ali Burhanuddin Mahmud bin Ahmad bin “Abd al- Aziz bin “Umar bin Mazah al-Bukhari al- Hanafi (wafat 616 H), penyunting: “Abd al-Karim Sami al-Jundi, penerbit: Dar al-Kutub al-'Ilmiyyah, Beirut — Lebanon, cetakan pertama, 1424 H / 2004 M, jilid 6, halaman 100). f. Wahbah al-Zuhaily dalam al-Figh al-Islami wa Adillatuhu, juz 6, h. 521: dala Gaii Ol jd 10S19 (ASASI Ako Aataail Ga BO al Vania Ap NGAAI Plat AKAN Jl G2 Aadadih Eli, IS sabun dial) lesi Laka Ioal3 I4e Aian3 Gaii OI Mgaatis ed pl (oi ce «dalalg dug! “Kerugian (dharar) yang menjadi penghalang pembagian menurut mazhab Syafi'i dan Ahmad (Hanbali) adalah: apabila nilai bagian masing-masing sekutu setelah dibagi menjadi lebih rendah dibandingkan nilainya ketika masih dalam keadaan kepemilikan bersama, baik mereka bisa memanfaatkan bagian itu setelah pembagian maupun tidak. Sebab, penurunan nilai tersebut dianggap sebagai kerugian, dan kerugian dilarang secara syar 1”. (Al-Figh al-Islami wa Adillatuh jilid 6, hlm. 521) g. Zakariya al Ansari dalam Asna al-Mathaalib Fi Syarh Rawdhah al-Thalib, Juz 2 h. 14: ISBN pedas (Fei210) adal gara 333 (Salto Oa € Lo 20551233) 222 ai 3 LN Gal) 05 SG #53 Gold pa mal pakia Ot 9 Yg DI SSI os 2 Aldi (AA Yah) “(Cabang pembahasan) Menjual satu sha? dari tumpukan barang meskipun jumlah total sha'-nya tidak diketahui hukumnya sah, karena kedua pihak yang berakad mengetahui ukuran barang yang dijual, dengan syarat bagian-bagiannya sama (seragam), sehingga tidak ada unsur gharar (ketidakjelasan). ”",
+    "Imam al-Nawawi dalam Raudhah al-Thalibiin wa “Umdah al-Muftiin, Juz 3 h. 358: “Keempat: Jika seseorang menjual bagian yang musya' (tidak terpisah) dari sebuah pedang atau bejana dan semisalnya, maka ———OOUvovw — PPn Berdasarkan Prinsip Syariah — 10 hukumnya sah, dan menjadi kepemilikan bersama. Namun Jika ia menentukan bagian tertentu lalu menjualnya, maka hukumnya tidak sah, karena penyerahannya tidak bisa dilakukan kecuali dengan memotongnya, yang menyebabkan kekurangan dan pemborosan harta.”",
+    "Imam al-Syafii dalam al-Umm, Juz 5, h. 58: “Benda terkecil yang boleh dijadikan mahar adalah benda terkecil yang dianggap harta oleh masyarakat, benda milik seseorang yang dirusak, maka dia berhak mendapatkan ganti rugi berupa nilainya, dan benda yang biasa diperdagangkan oleh masyarakat.”",
+    "Pendapat Thawus dalam Shahih al-Bukhari: “Kitab al-Buyu”, Bab Apabila seseorang membeli sesuatu lalu memberikannya (menghibahkannya) saat itu Juga sebelum berpisah, dan penjual tidak mengingkari pembeli, atau membeli . seorang budak lalu memerdekakannya. \"Thawus berkata tentang Seseorang yang membeli barang dengan suka rela (Ridha), lalu menjualnya (sebelum berpisah dari majelis akad): maka barang itu menjadi miliknya, dan keuntungannya pun menjadi miliknya.”",
+    "Imam al-Nawawi dalam Raudhah al-Thalibin, juz3, h. 176: al-Hukmi (penyerahan secara hukum): “Apabila barang yang dijual termasuk barang bergerak (mangulat), maka menurut mazhab dan pendapat yang masyhur: tidak cukup dengan sekadar takhliyah (memberi akses atau membiarkan pembeli mengambilnya), tetapi disyaratkan adanya pemindahan dan penggerakan. Dalam satu pendapat yang diriwayatkan dari Harmalah: cukup dengan takhliyah. Dalam satu pendapat lain: takhliyah cukup untuk memindahkan tanggung jawab (risiko) kepada pembeli, tetapi belum cukup untuk membolehkannya melakukan transaksi lebih lanjut terhadap barang tersebut.”",
+    "Imam al-Nawawi dalam Raudhah al-Thalibin, juz3, h. 176: “Adil Ahmad “Abd al-Mawjud dan “Ali Muhammad Mu'awwad, penerbit: Dar al-Kutub al-'Ilmiyyah, jilid 3, halaman 176). 1. Muhammad Anwar Shah al-Kashmiri dalam Faidh al-Baari, Juz 3, h. 432: II Eaie gatal! Jk3 dis Ciat NIA (dtelu Ga Cn3) A33 Saka die akal Ang Hai M3 syal dala GRAN “iga Kail dis Canaaa Ala A33 dala Jis LS gatal Oil Ea Wati Jedilg al AA “Ajay Ala) Je Bola SKS gia Je ga SL ce ola ass RTeT (Jtsi) Rar-N AG Goku! aa wis Gold 9513) Gisel! al or Gal!) Gusngaal! S Gal GAS LA palara (Gol Gan JI Gold! sae Apdilo aydgg Lang lal ox) “AYU II adal Loli — a93 Aalat! HASII la 2 iluli P Y..9 \"Lalu ia memberikannya (menghibahkannya) saat itu juga)\" Ini, menurut kami (Hanafiyah), adalah bentuk tindakan (transaksi lanjutan) sebelum terjadi gabdh (serah terima). Akan tetapi, Imam al- Bukhari, karena memperluas makna gabdh, memandangnya sebagai tindakan setelah gabdh. Maka gabdh juga merupakan syarat menurut beliau untuk melakukan transaksi lanjutan, hanya saja beliau memaknainya secara umum dan memasukkan tanda- tanda kerelaan setelah ijab dan gabul sebagai salah satu bentuk \"Dan penjual tidak mengingkari pembeli\", seolah itu merupakan tanda kerelaannya atas tindakan pembeli, sehingga dihitung sebagai “ala Sahih al-Bukhari, penulis: (Amali) Muhammad Anwar Shah bin Mw'azzam Shah al-Kashmiri al- Hindi kemudian al-Diyubandi (wafat 1353 H), penyunting: Muhammad Badr “Alam al-Mirthi, guru hadis di Universitas Islam Dabhel (yang mengumpulkan amali, menyusunnya, dan menambahkan catatan “al-Badr al-Sari” pada Faidh al-Bari), penerbit: Dar al-Kutub al-“Ilmiyyah, Beirut-Lebanon, cetakan pertama, 1426 H / 2005 M), Juz 3, halaman 432) m. Ibnu Rusyd dalam Bidayah al-Mujtahid, juz 3, h. 176: \"0Re3 Je balak 3 Ala AI R15 1033 JUS 2d CAGE GA ASIN Siah 3 LE Kuas (33 HI Ning dita fl La Ng Linn La VA Ga Jep 3524 Aaja! Ie salad ai ST ASI) dial Aiie Gonta! 389 cAsLAlI IS Abal Je oa 15 3343 Asah Ja 819 SUS J3: (3935 Aib sh B3 Ato GasAll JB Ae HA OI dah Uas Kit Li Kail ala GIS 3d WB ISI AI G3 Aiuo AE Ca Asa Ra kis Jak AGE 3s dika Alas Ia Rita! Je kak! SUS 33 2LA Sl gal Ake9 RN 43 Aljall Je A5 IS) ASI SUILa Ale Akta! Je ala Gl5 3 33 Kou da3 189 ian Hb RN ia Las ABRI HS 233 ASI Aas Aa bea Je dio AE Sa sal Aan GB (SI: SUS J3 AN LAI 3A J3 ena Ate 53 dilas aga Al) SL GAN Bill Sis mag! pala ita (VA yo ayal Masalah: barang-barang yang diperjualbelikan terbagi menjadi . dua jenis. Pertama, barang yang hadir dan terlihat, maka tidak ada perbedaan pendapat dalam kebolehannya. Kedua, barang yang gaib atau sulit untuk dilihat, di sinilah para ulama berbeda pendapat. Sebagian berpendapat: jual beli barang gaib sama sekali tidak boleh, baik barang itu telah disebutkan sifatnya maupun tidak, dan ini adalah pendapat yang paling masyhur dari dua pendapat Imam Syafi'i, serta merupakan pendapat yang dinyatakan secara tegas oleh para pengikutnya (yakni bahwa jual beli barang gaib berdasarkan sifat tidak dibolehkan). Imam Malik dan mayoritas ulama Madinah berpendapat: boleh menjual barang gaib berdasarkan sifat, jika barang tersebut termasuk yang sifatnya aman dari perubahan sebelum diserahterimakan. Imam Abu Hanifah berpendapat: boleh menjual barang gaib meskipun tanpa penyebutan sifat, lalu ketika pembeli melihatnya ia memiliki hak untuk memilih, jika ia mau, ia melanjutkan akad jual beli, dan jika ia mau, ia membatalkannya. Demikian pula, barang yang dijual berdasarkan sifat, menurut mereka disyaratkan adanya hak memilih setelah melihat barangnya, meskipun barang tersebut sesuai sifat yang disebutkan. Sedangkan menurut Imam Malik, Jika barang itu sesuai sifat yang disebutkan, maka akadnya mengikat. Menurut Imam Syafi'i, akad jual beli tersebut tidak sah sama sekali dalam kedua kondisi tersebut. Ada pula pendapat dalam mazhab yang mengatakan: boleh menjual barang gaib tanpa penyebutan sifat, dengan syarat adanya hak memilih setelah melihat barangnya. Pendapat ini terdapat dalam kitab al- “Abdul Wahhab karena dianggap bertentangan dengan kaidah dasar mazhab. Imam Malik juga berkata: jika sifat dan lokasi barang telah diketahui oleh penjual dan pembeli, maka akad jual beli itu sah”.",
+    "h. 38: “Telah jelas disebutkan dalam Shahihain bahwa Nabi s.a.w. melarang adanya tambahan harga melebihi harga yang semisal (tsaman al-mitsl) dalam pembebasan bagian (porsi) dari budak yang dimiliki secara bersama. Beliau bersabda: \"Barang siapa yang memerdekakan bagian miliknya dari seorang budak, dan dia memiliki harta yang cukup untuk menutupi harga seluruh budak tersebut, maka budak itu dinilai dengan penilaian yang adil, tanpa pengurangan dan tanpa melebih-lebihkan, lalu ia memberikan kepada para sekutunya bagian mereka, dan budak itu pun menjadi merdeka seluruhnya baginya.\" Maka, pemilik bagian yang tersisa tidak boleh menawar harga yang diinginkan oleh pihak yang memerdekakan. Sebab, ketika wajib baginya untuk membeli bagian milik sekutunya yang telah memerdekakan bagiannya demi menyempurnakan kemerdekaan budak maka nilai kompensasinya ditetapkan dengan menaksir seluruh budak dengan penilaian yang adil, kemudian ia memberikan bagiannya sesuai dengan proporsi nilai tersebut. Hak sekutu adalah pada setengah dari nilai total budak, bukan pada nilai setengah budak, menurut pendapat jumhur. Hadis ini menjadi dasar bahwa sesuatu yang tidak mungkin dibagi secara fisik ((ain-nya) maka ia dijual dan hasil penjualannya dibagi jika salah satu sekutu memintanya, dan pihak yang enggan dapat dipaksa untuk menjual. Sebagian ulama Malikiyah bahkan menukilkan hal itu sebagai ijma' Hal ini juga menjadi dasar bahwa siapa pun yang wajib melakukan transaksi tukar-menukar (mu'awadlah) dapat dipaksa untuk melakukannya dengan harga yang setara (tsaman al-mitsl), bukan dengan harga yang ia inginkan. Hal itu menjadi suatu prinsip (kaidah) dalam membolehkan pengeluaran suatu benda dari kepemilikan pemiliknya secara paksa dengan kompensasi harga, demi kemaslahatan yang lebih besar. Oo. Ibnu Taimiyah dalam Majmu' al-Fatawa, Juz 29, h. 170: Gis Ol Ae Kal GA J3 oa 2S Ella: ole 3 JAS. Geli SJ Ada G9 3 Lg Sada OI Li Lana Wi Oo Lg WISSG 3133 Koro Iikada AA An Ala Gal GS US Ay BII AI Wa SSI GAN Jie Uang ALI 236 Jajilh3 OI 395 gak 22 b93 La JSI yakib Last CAN SE ISI Lada asal Sp (IV. ve/ NA gp 0LEANI #aatma).. Kaki dita 9 dgan 39 ... Abu Thalib berkata: “Aku bertanya kepada Ahmad tentang seorang lelaki yang membeli seorang budak perempuan dengan syarat ia akan dijadikan istri (bukan untuk pekerjaan), karena ia adalah wanita yang berharga dan keluarganya ingin ia dijadikan istri, bukan untuk pekerjaan.” Beliau menjawab: “Tidak mengapa.” Karena dalam tasarri itu ada maksud yang benar bagi penjual budak, maka hal itu dibolehkan. Demikian pula beliau membolehkan jika penjual budak (atau semisalnya) mensyaratkan kepada pembeli agar ia tidak menjualnya kepada selain penjual, dan jika pembeli hendak menjualnya, maka penjual berhak mengambilnya kembali dengan harga pertama. Hal ini sebagaimana diriwayatkan dari “Umar, Ibnu Mas \"ud, dan istrinya Zainab... p. Imam Yahya al-“Umrani dalam al-Bayan fi Madzhab al-Imam As-Syafi 'i Juz 7, h. 175: A5 Ina gal HAJI JB so56EANG mahal Je Saba 33453 Ad Ui JAS Ia Undalgan La GUS selai Jai Gis duh GS Y PSI “ia J3 salad Jai Aile3 data gilg LL JL 43 cie Ga hall Sit JJ GS SB AK 25 Je Gaball 3345) 1A al Si LEG Goball Gi IS (Wiai3 3 Ika OS lol Alia Jalal 5 ia “ll 0533 JUN Get JI A5 SEL OI Se Panga Sati P3 : TT INN MAU £ 2. TNI ON SA Jaa yaa Je sobal Dibolehkan akad giradh (mudharabah) atas dirham dan dinar. Syekh Abu Hamid berkata: Hal ini merupakan ijma'",
+    "(kesepakatan) yang tidak ada perbedaan di antara para ulama. Adapun selain keduanya dari harta, baik yang memiliki keserupaan (al-Mal Al-Mitsli) (misalnya biji-bijian dan minyak), maupun yang tidak memiliki keserupaan (Al-Mal Al-Oimii) (seperti pakaian dan budak), maka tidak sah untuk akad giradh. Demikianlah pendapat Malik, Abu Hanifah, dan mayoritas ulama. Sedangkan al-Awza'i dan Ibn Abi Layla berpendapat: Oiradh boleh dilakukan atas semua itu. Jika harta tersebut mengembalikan nilainya. Dalil kami: sesungguhnya kemitraan modal didasarkan pada prinsip bahwa pemilik modal berhak mengambil modal, dan mereka berbagi keuntungan. Pekerja fidak ikut serta dalam modal pokok, dan pemilik modal tidak boleh menguasai sendiri (dengan meminta) modal pokok beserta keuntungan. Oiradh dengan modal berupa barang, dapat merealisasikan tujuan tersebut...",
+    "351 Ina Bag te SS LA af otg. - 9.5... “Dari Ahmad, memuat riwayat lain yang menyatakan bahwa syirkah dan mudharabah diperbolehkan dengan barang, dan modal dijadikan nilainya pada saat akad. Ahmad berkata, “Jika mereka bersekutu dalam barang, maka keuntungannya dibagi sesuai dengan apa yang mereka sepakati.” Al-Atsram berkata, \"Saya mendengar Abu Abdillah ditanya tentang bagi hasil dengan barang, dan beliau menjawab, 'boleh.'\"\" Makna yang tampak dari hal ini adalah keabsahan kemitraan dengan barang.”",
+    "(Syeikh Abu Umar al-Dubyan dalam al-Mu 'amalat al-Maliyah Ashalah wa Mu 'ashirah, Juz 14, h. 368: “Syaikh Abu Umar al-Dubyan berkata: Saya berpendapat bahwa pendapat yang membolehkan modal syirkah berupa barang dagangan lebih kuat daripada pendapat yang melarang, dan ketika para ulama Malikiyah — semoga Allah merahmati mereka— membolehkan modal syirkah berupa barang dagangan (urudh), seharusnya mereka lebih membolehkan dalam akad mudharabah '\"",
+    "Peraturan Otoritas Jasa Keuangan No. 39 Tahun 2024 tentang",
+    "Hasil rapat-rapat Tim Fatwa DSN-MUI, terakhir Konsinyering Pembahasan Fatwa DSN-MUI pada tanggal 31 Januari - 1 Februari",
+    "Pendapat dan saran Peserta Rapat Pleno Dewan Syariah Nasional- Majelis Ulama Indonesia pada 11 Februari 2026."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": "Dalam fatwa ini yang dimaksud dengan:",
+      "butir": [
+        "Kegiatan Usaha Bulion adalah kegiatan usaha yang berkaitan dengan emas yang dilakukan oleh Lembaga Jasa Keuangan (LJK).",
+        "Emas adalah logam mulia yang merupakan barang (si! 'ah) berbentuk batangan atau lempengan serta tidak berupa mata uang atau substitusi uang, dengan kandungan Aurum (Au) sesuai dengan ketentuan peraturan perundang-undangan.",
+        "LJK Penyelenggara Kegiatan Usaha Bulion (LJK Bulion) adalah LJK yang telah mendapatkan izin dari Otoritas Jasa Keuangan (OJK) untuk menyelenggarakan Kegiatan Usaha Bulion.",
+        "Simpanan Emas adalah penyimpanan sejumlah emas yang terstandardisasi yang dipercayakan oleh masyarakat kepada LJK penyelenggara Kegiatan Usaha Bulion berdasarkan kesepakatan para pihak.",
+        "Pembiayaan Emas adalah penyediaan sejumlah emas yang terstandardisasi berdasarkan persetujuan atau kesepakatan antara LJK penyelenggara Kegiatan Usaha Bulion dan pihak lain yang mewajibkan pihak yang dibiayai untuk mengembalikan emas tersebut setelah jangka waktu tertentu sesuai dengan prinsip syariah.",
+        "Perdagangan Emas adalah transaksi jual beli emas yang terstandardisasi yang dilaksanakan oleh LJK penyelenggara Kegiatan Usaha Bulion dengan pihak lain berdasarkan kesepakatan para pihak. '",
+        "Penitipan Emas adalah penitipan emas milik nasabah yang diterima oleh LJK Penyelenggara Kegiatan Usaha Bulion berdasarkan kesepakatan para pihak.",
+        "Al-Mal al-Musya' (X4 JW) adalah harta yang tidak jelas batas-batas kepemilikannya secara fisik, baik merupakan bagian dari al-Mal al-Musytarak maupun bagian dari harta yang bukan al-Mal al-Musytarak (disebut al-Mal al-Mufraz),",
+        "Al-Mal al-Mufraz (54X JW) adalah harta yang hanya dimiliki oleh satu pihak yang jelas batas-batas kepemilikannya.",
+        "Hak milik sempurna (al-Milk al-Tam) adalah bentuk kepemilikan yang memberikan pemiliknya kewenangan penuh terhadap harta miliknya, termasuk berhak menggunakan (isti mal), mengubah bentuk (tahwil), dan memindahkan kepemilikan (Naglul Milkiyah) kepada pihak lain.",
+        "Akad Wadi 'ah adalah akad penitipan Emas oleh nasabah kepada LJK untuk dijaga dan dipelihara dengan cara tertentu dan dikembalikan sesuai dengan kesepakatan.",
+        "Akad Mudharabah adalah akad kerja sama suatu usaha antara pemilik modal (shahib al-mal) yang menyediakan seluruh modal dengan pengelola (mudharib) dan keuntungan usaha dibagi di antara mereka sesuai nisbah yang disepakati dalam akad.",
+        "Akad Jual Beli (al-Bai”) adalah akad antara penjual (al-Ba'i) dan pembeli (al-Musytari) yang mengakibatkan berpindahnya kepemilikan objek yang dipertukarkan (barang/mabi /mutsman dan harga/tsaman).",
+        "Akad Jual Beli al-Mal al-Musya' adalah penjualan al-Mal al-Musya' yang merupakan bagian dari al-Mal al-Mufraz oleh pemiliknya kepada pihak lain sebagai pembeli.",
+        "Akad Syirkah adalah kerja sama antara dua pihak atau lebih untuk suatu usaha tertentu di mana setiap pihak memberikan kontribusi dana/modal usaha (ra's al-mal) dengan ketentuan bahwa keuntungan dibagi sesuai nisbah yang disepakati atau secara proporsional, sedangkan kerugian ditanggung oleh para pihak secara proporsional.",
+        "Akad Wakalah bi al-Istitsmar adalah akad wakalah untuk menginvestasikan dan mengembangkan modal Muwakkil baik dengan imbalan (Wakalah bi al-Ujrah) maupun tanpa imbalan (Wakalah bi ghairi al-Ujrah).",
+        "Riba adalah tambahan atas utang piutang berdasarkan kesepakatan dan/atau kebiasaan, dari pertukaran barang ribawi sejenis yang tidak memenuhi ketentuan yad bi yad (tunai) dan mitsl bi mitsl (sama kuantitas dan/atau kualitasnya).",
+        "Gharar adalah ketidakpastian dalam suatu akad, baik mengenai kualitas dan/atau kuantitas objek akad maupun mengenai penyerahannya.",
+        "Maysir adalah segala bentuk permainan atau transaksi yang disyaratkan adanya suatu harta/materi yang diambil dari pihak yang kalah untuk diberikan kepada pihak yang menang.",
+        "Dharar adalah tindakan yang dapat menimbulkan bahaya atau kerugian pihak lain.",
+        "Oabdh Hukmi adalah penguasaan emas secara dokumen kepemilikan baik dalam bentuk catatan elektronik maupun non-elektronik yang menunjukkan terjadinya perpindahan hak milik secara sempurna (al-milk al-tamm) meskipun belum diterima secara fisik."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Kegiatan Usaha Bulion boleh dilakukan dengan mengikuti dhawabith (ketentuan) dan hudud (batasan) yang diatur dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan terkait Kegiatan Usaha Bulion",
+      "pengantar": null,
+      "butir": [
+        "Kegiatan Usaha Bulion mencakup simpanan emas, pembiayaan emas, perdagangan emas, penitipan emas, dan/atau kegiatan lain yang mendukung kegiatan usaha bulion.",
+        "Kegiatan Usaha Bulion wajib:\na. menggunakan akad-akad yang sesuai dengan prinsip syariah,\nb. memenuhi prinsip keadilan (“adl), keseimbangan (tawazun), kemaslahatan (maslahah), dan universalisme (“alamiyah), dan\nc. terhindar dari hal yang diharamkan, antara lain riba, gharar, maysir, dharar, zhulm, risywah, dan maksiat.",
+        "Kegiatan Usaha Bulion harus memenuhi rukun dan syarat sesuai dengan karakteristik masing-masing akad yang digunakan.",
+        "Penerimaan (gabdh) emas boleh dilakukan secara fisik (hagigi) atau non-fisik (hukmi).",
+        "Hak dan kewajiban para pihak dalam akad harus jelas.",
+        "Pengakhiran transaksi emas dapat dilakukan sesuai dengan karakteristik akad."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan Emas dalam Kegiatan Usaha Bulion",
+      "pengantar": null,
+      "butir": [
+        "Emas yang menjadi objek transaksi wajib memenuhi ketentuan sebagai berikut:\na. ada wujudnya secara fisik dan diketahui keberadaannya,\nb. dapat menjadi objek kepemilikan penuh (al-Milk al-Tamm),\nc. dapat diserahterimakan penguasaan secara fisik (gabdh hagigi) atau penguasaan secara non-fisik (gabdh hukmi).\nd. terstandardisasi sesuai dengan ketentuan peraturan perundang-undangan dan/atau yang berlaku sesuai praktik internasional. -",
+        "Emas sebagai objek transaksi boleh dijadikan:\na. objek simpanan,\nb. objek titipan,\nc. objek perdagangan secara tunai maupun tidak tunai:\nd. modal pembiayaan.",
+        "Emas dalam kegiatan Simpanan, Perdagangan, dan/atau Pembiayaan dapat ditransaksikan secara musya '",
+        "Emas yang dijadikan sebagai modal pada kegiatan Simpanan dengan akad mudharabah, dan Pembiayaan dengan akad mudharabah atau musyarakah, boleh tidak dilakukan tagwim/valuasi (penilaian aset) selama modal dapat diketahui dengan jelas."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan Kegiatan Simpanan Emas",
+      "pengantar": null,
+      "butir": [
+        "Simpanan Emas dalam Kegiatan Usaha Bulion dapat dilakukan dengan akad:\na. Oardh,\nb. Mudharabah,\nc. Akad lain yang sesuai prinsip syariah.",
+        "Dalam hal Simpanan Emas menggunakan akad Oardh, maka berlaku ketentuan:\na. Para Pihak dalam akad Oardh ialah Nasabah sebagai kreditur (Mugridh) dan LJK sebagai debitur (Mugtaridh).\nb. Emas yang dijadikan objek Oardh harus diketahui dan dipastikan gramasinya pada saat akad.\nc. LJK sebagai debitur (Mugtaridh) wajib mengembalikan Emas sesuai dengan gramasi objek Oardh yang diterimanya.\nd. LJK sebagai debitur (Mugtaridh) berhak menggunakan emas tersebut sesuai dengan keperluannya.\ne. Tidak ada imbalan yang menjadi hak Nasabah kecuali dalam bentuk pemberian yang bersifat sukarela ('athaya) dari pihak LJK, selama tidak diperjanjikan dalam akad atau tidak menjadi kebiasaan.",
+        "Dalam hal Simpanan Emas menggunakan akad Mudharabah, maka berlaku ketentuan:\na. Para pihak dalam akad Mudharabah ialah nasabah sebagai Pemilik Modal (Shahibul Mal) dan LJK sebagai Pengelola (Mudharib).\nb. Kegiatan usaha Mudharabah dapat berupa Perdagangan Emas, Pembiayaan Emas, dan/atau kegiatan lain yang tidak bertentangan dengan prinsip syariah.\nc. Emas yang menjadi ra's al-mal harus jelas gramasinya.\nd. Jangka waktu akad Mudharabah dapat ditentukan sesuai \" kesepakatan.\ne. Pembagian keuntungan harus didasarkan pada nisbah yang disepakati para pihak pada saat akad.\nf. Penghitungan bagi hasil harus mengacu kepada ketentuan Fatwa DSN-MUI No. 15/DSN-MUI/IX/2000 tentang Prinsip Distribusi Hasil Usaha dalam Lembaga Keuangan Syari'ah\ng. Ketentuan dalam Fatwa DSN-MUI No. 115/DSN-MUIYIX/2017 tentang Akad Mudharabah berlaku dalam pelaksanaan produk Simpanan Emas sepanjang relevan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Perdagangan Emas",
+      "pengantar": null,
+      "butir": [
+        "Perdagangan Emas dapat menggunakan akad jual beli (bai”, di antaranya bai ' al-murabahah dan bai' al musya'.",
+        "Para Pihak dalam perdagangan emas ialah LJK dan Nasabah, LJK dapat berperan sebagai penjual atau pembeli, dan Nasabah dapat berperan sebagai penjual atau pembeli.",
+        "Emas yang diperdagangkan harus mu 'ayyan, boleh mufraz dan boleh musya' dengan syarat tidak melebihi emas fisik yang dimiliki oleh penjual.",
+        "Emas yang menjadi objek transaksi perdagangan wajib memenuhi ketentuan sebagai berikut:\na. ada wujudnya secara fisik serta diketahui gramasi dan keberadaannya,\nb. dapat menjadi objek kepemilikan penuh (a/-Milk al-Tamm),\nc. dapat diserahterimakan penguasaan secara fisik (gabdh hagigi) atau penguasaan secara non-fisik (gabdh hukmi).\nd. terstandardisasi sesuai dengan ketentuan peraturan perundang-undangan dan/atau yang berlaku sesuai praktik internasional.",
+        "Dalam hal Perdagangan Emas dengan pembayaran tunai (nagdan), maka berlaku ketentuan (dhawabithy dan batasan (hudud) sebagaimana terdapat dalam substansi Fatwa DSN-MUI No. 110/DSN-MULVIX/2017 tentang Akad Jual Beli.",
+        "Dalam hal Perdagangan Emas dengan pembayaran tidak tunai, maka berlaku ketentuan (dhawabith) dan batasan (hudud) sebagaimana terdapat dalam substansi Fatwa DSN-MUI No. 77/DSN-MUI/V/2010 tentang Jual Beli Emas Secara Tidak Tunai."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Pembiayaan Emas",
+      "pengantar": null,
+      "butir": [
+        "Pembiayaan Emas dapat menggunakan akad musyarakah, mudharabah, dan wakalah bi al-istitsmar.",
+        "Dalam hal Pembiayaan Emas menggunakan akad Musyarakah, maka berlaku ketentuan sebagai berikut: .\na. Para pihak dalam akad Musyarakah ialah LJK dan nasabah sebagai syarik (mitra usaha).\nb. Kegiatan usaha akad Musyarakah harus usaha produktif sesuai prinsip syariah yang disepakati para pihak.\nc. Modal (ra's al-mal) yang disertakan LJK dan nasabah dalam bentuk emas harus jelas gramasinya dan porsi modal masing-masing pihak.\nd. Jangka waktu akad Musyarakah dapat ditentukan oleh para pihak sesuai kesepakatan.\ne. Pembagian keuntungan harus disepakati para pihak dan : dinyatakan dengan jelas dalam bentuk nisbah pada saat akad.\nf. Kerugian ditanggung oleh para pihak secara proporsional.\ng. Pengembalian Emas yang menjadi ra's al-mal oleh Nasabah kepada LJK sesuai standar Emas pada saat akad.\nh. Ketentuan dalam Fatwa DSN-MUI No. 114/DSN-MUI/IX/2017 tentang akad Syirkah berlaku dalam pelaksanaan produk Pembiayaan Emas sepanjang tidak diatur secara spesifik dalam fatwa ini.",
+        "Dalam hal Pembiayaan Emas menggunakan akad Mudharabah, maka berlaku ketentuan sebagai berikut:\na. Para pihak dalam akad Mudharabah ialah LJK sebagai Shahibul Mal dan nasabah sebagai Mudharib.\nb. Kegiatan usaha akad Mudharabah berupa usaha produktif sesuai syariah yang disepakati para pihak.\nc. Emas yang menjadi ra's al-mal harus jelas gramasi, kadar, dan standarnya.\nd. Jangka waktu akad Mudharabah ditentukan sesuai kesepakatan.\ne. Pembagian keuntungan harus didasarkan pada nisbah yang disepakati para pihak pada saat akad.\nf. Pengembalian Emas yang menjadi ra's al-mal oleh Nasabah kepada LJK harus didasarkan pada hasil usaha yang dilakukan oleh wakil.\ng. Ketentuan dalam Fatwa DSN-MUI No. 115/DSN-MUI/IX/2017 tentang Akad Mudharabah berlaku dalam pelaksanaan produk Pembiayaan Emas sepanjang tidak diatur secara spesifik dalam fatwa ini.",
+        "Dalam hal Pembiayaan Emas menggunakan akad Wakalah bi al-Istitsmar, maka berlaku ketentuan sebagai berikut:\na. Para pihak dalam akad Wakalah bi al-Istitsmar ialah LIK sebagai Muwakkil dan nasabah sebagai Wakil untuk menginvestasikan dan mengembangkan modal.\nb. Emas yang menjadi ra's al-mal harus jelas gramasi, kadar, dan \" standarnya.\nc. Jangka waktu Wakalah bi al-Istitsmar dapat ditentukan oleh para pihak sesuai kesepakatan.\nd. Wakil wajib melakukan isfitsmar (investasi dan pengembangan) modal sesuai kesepakatan dalam akad yang tidak bertentangan dengan prinsip syariah.\ne. Dalam hal akad yang digunakan wakalah bi al-ujrah, Wakil berhak menerima ujrah (fee) sesuai kesepakatan, yang dinyatakan secara jelas dalam akad.\nf. Hasil investasi dan pengembangan modal menjadi milik dan diserahkan kepada LJK selaku muwakkil.\ng. Pengembalian Emas yang menjadi ra's al-mal oleh Nasabah kepada LJK harus didasarkan pada hasil usaha yang dilakukan oleh wakil.\nh. Ketentuan dalam Fatwa DSN-MUI No. 126/DSN-MUI/VI1/2019 tentang Wakalah bil Istitsmar berlaku dalam pelaksanaan produk Pembiayaan Emas sepanjang tidak diatur secara spesifik dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "Ketentuan Penitipan Emas",
+      "pengantar": null,
+      "butir": [
+        "Akad yang digunakan dalam Penitipan Emas dapat berupa akad ijarah atau wadi 'ah.",
+        "Dalam hal Penitipan Emas menggunakan akad ijarah, berlaku ketentuan berikut:\na. Para pihak dalam akad Ijarah ialah LJK sebagai Ajir (pemberi jasa) dan nasabah sebagai Musta 'jir (pengguna jasa).\nb. Objek akad adalah jasa penitipan dan penjagaan Emas serta ujrah.\nc. LJK wajib menjaga emas titipan, dan wajib menggantinya apabila ' emas titipan rusak atau hilang karena lalai, melampaui batas, dan/atau menyalahi kesepakatan.\nd. LJK dilarang mengalihkan kepemilikan emas titipan kepada pihak lain dan dilarang memanfaatkannya.\ne. Ketentuan dalam Fatwa DSN-MUI No. 112 tentang Akad Ijarah berlaku dalam pelaksanaan produk Penitipan Emas sepanjang tidak diatur secara spesifik dalam fatwa ini.",
+        "Dalam hal Penitipan Emas menggunakan akad wadi'ah, berlaku ketentuan berikut:\na. Para pihak dalam akad wadi'ah ialah LJK sebagai pihak yang menerima titipan (3:53) dan nasabah sebagai pihak yang menitipkan (2534). :\nb. Para pihak harus cakap hukum untuk melakukan akad Wadi 'ah.\nc. Objek akad wadi 'ah adalah jasa penitipan dan penjagaan Emas.\nd. LJK wajib menjaga emas titipan, dan wajib menggantinya apabila emas titipan rusak atau hilang karena lalai, melampaui batas, dan/atau menyalahi kesepakatan.\ne. LJK dilarang mengalihkan kepemilikan emas titipan kepada pihak lain dan dilarang memanfaatkannya.\nf. Biaya administrasi penitipan dapat dibebankan kepada pihak yang menitipkan (2534)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kesembilan",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan terkait Kegiatan Usaha Bulion yang diatur di dalam ketentuan peraturan perundang-undangan mengikat sepanjang tidak bertentangan dengan fatwa ini.",
+        "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia ' (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+        "Fatwa ini berlaku mulai pada tanggal ditetapkan dengan ketentuan jika dibutuhkan penyempurnaan, akan diperbaiki sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian sengketa wajib dilakukan sesuai dengan prinsip syariah dan peraturan perundang-undangan yang berlaku:\na. melalui musyawarah mufakat,\nb. melalui lembaga penyelesaian sengketa, antara lain melalui Badan Arbitrase Syariah Nasional - Majelis Ulama Indonesia ' (BASYARNAS-MUI) atau Pengadilan Agama apabila musyawarah mufakat tidak tercapai.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/1zzt_wrZLmS5mfNwgQV6CUsQgAlpZcf0P/view?usp=sharing",
+    "sha256": "2a5546275450f91fc36525bf96df2af0fb41e0ade1931a939955263065464797",
+    "diunduh": "2026-12-11",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "ocr-tesseract",
+    "model": "tesseract-5 (ind)",
+    "tanggal": "2026-12-11",
+    "catatan": "OCR otomatis dari PDF scan. Teks Arab belum diekstrak; lihat PDF resmi.",
+    "ocr_ulang": {
+      "metode": "ocr-tesseract-ulang-psm4",
+      "tanggal": "2026-12-16",
+      "skor_glosarium_sebelum": 1.0,
+      "skor_glosarium_sesudah": 0.9959,
+      "butir_diselaraskan": 0,
+      "butir_dipertahankan_teks_lama": 52,
+      "grup": "A_dsn_refresh"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

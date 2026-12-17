@@ -1,0 +1,206 @@
+{
+  "lembaga": "DSN",
+  "id": "004-2000",
+  "nomor": "04/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Murabahah",
+  "tanggal_masehi": "2000-04-01",
+  "tanggal_hijriah": "26 Dzulhijjah 1420 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "murabahah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa masyarakat banyak memerlukan bantuan penyaluran dana dari bank berdasarkan pada prinsip jual beli;",
+    "bahwa dalam rangka membantu masyarakat guna melangsungkan dan meningkatkan kesejahteraan dan berbagai kegiatan, bank syari'ah perlu memiliki fasilitas murabahah bagi yang memerlukannya, yaitu menjual suatu barang dengan menegaskan harga belinya kepada pembeli dan pembeli membayarnya dengan harga yang lebih sebagai laba;",
+    "bahwa oleh karena itu, DSN memandang perlu menetapkan fatwa tentang Murabahah untuk dijadikan pedoman oleh bank syari'ah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Nisa' [4]: 29:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ...",
+      "terjemah": "“Hai orang yang beriman! Janganlah kalian saling memakan (mengambil) harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan sukarela di antaramu…”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ...",
+      "terjemah": "\"... Dan Allah telah menghalalkan jual beli dan mengharamkan riba ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma’idah [5]: 1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "“Hai orang yang beriman! Penuhilah akad-akad itu …”."
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 280:",
+      "arab": "وَإِنْ كَانَ ذُوْعُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ ...",
+      "terjemah": "\"Dan jika (orang berutang itu) dalam kesukaran, maka berilah tangguh sampai ia berkelapangan ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW.:",
+      "arab": "عَنْ أَبِيْ سَعِيْدٍ الْخُدْرِيْ رضي الله عنه أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: إِنِّمَا الْبَيْعُ عَنْ تَرَاضٍ، (رواه البيهقي وابن ماجه وصححه ابن حبان)",
+      "terjemah": "Dari Abu Sa'id Al-Khudri bahwa Rasulullah SAW bersabda, \"Sesungguhnya jual beli itu harus dilakukan suka sama suka.\" (HR. al-Baihaqi dan Ibnu Majah, dan dinilai shahih oleh Ibnu Hibban)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah:",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ: اَلْبَيْعُ إِلَى أَجَلٍ، وَالْمُقَارَضَةُ، وَخَلْطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ (رواه ابن ماجه عن صهيب)",
+      "terjemah": "“Nabi bersabda, ‘Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum dengan jewawut untuk keperluan rumah tangga, bukan untuk dijual.’” (HR. Ibnu Majah dari Shuhaib)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف).",
+      "terjemah": "“Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram” (HR. Tirmidzi dari ‘Amr bin ‘Auf)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat jama'ah:",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ ...",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Nasa'i, Abu Dawud, Ibu Majah, dan Ahmad:",
+      "arab": "لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan pemberian sanksi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat `Abd al-Raziq dari Zaid bin Aslam:",
+      "arab": "أَنَّهُ سُئِلَ رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَنِ الْعُرْبَانِ فِى الْبَيْعِ فَأَحَلَّهُ",
+      "terjemah": "\"Rasulullah SAW. ditanya tentang 'urban (uang muka) dalam jual beli, maka beliau menghalalkannya.\""
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma' Mayoritas ulama tentang kebolehan jual beli dengan cara Murabahah (Ibnu Rusyd, Bidayah al-Mujtahid, juz 2, hal. 161; lihat pula al-Kasani, Bada’i as-Sana’i, juz 5 Hal. 220-222).",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Sabtu, tanggal 26 Dzulhijjah 1420 H/1 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Murabahah dalam Bank Syari'ah",
+      "pengantar": null,
+      "butir": [
+        "Bank dan nasabah harus melakukan akad murabahah yang bebas riba.",
+        "Barang yang diperjualbelikan tidak diharamkan oleh syari'ah Islam.",
+        "Bank membiayai sebagian atau seluruh harga pembelian barang yang telah disepakati kualifikasinya.",
+        "Bank membeli barang yang diperlukan nasabah atas nama bank sendiri, dan pembelian ini harus sah dan bebas riba.",
+        "Bank harus menyampaikan semua hal yang berkaitan dengan pembelian, misalnya jika pembelian dilakukan secara utang.",
+        "Bank kemudian menjual barang tersebut kepada nasabah (pemesan) dengan harga jual senilai harga beli plus keuntungannya. Dalam kaitan ini Bank harus memberitahu secara jujur harga pokok barang kepada nasabah berikut biaya yang diperlukan.",
+        "Nasabah membayar harga barang yang telah disepakati tersebut pada jangka waktu tertentu yang telah disepakati.",
+        "Untuk mencegah terjadinya penyalahgunaan atau kerusakan akad tersebut, pihak bank dapat mengadakan perjanjian khusus dengan nasabah.",
+        "Jika bank hendak mewakilkan kepada nasabah untuk membeli barang dari pihak ketiga, akad jual beli murabahah harus dilakukan setelah barang, secara prinsip, menjadi milik bank."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Murabahah kepada Nasabah",
+      "pengantar": null,
+      "butir": [
+        "Nasabah mengajukan permohonan dan janji pembelian suatu barang atau aset kepada bank.",
+        "Jika bank menerima permohonan tersebut, ia harus membeli terlebih dahulu aset yang dipesannya secara sah dengan pedagang.",
+        "Bank kemudian menawarkan aset tersebut kepada nasabah dan nasabah harus menerima (membeli)-nya sesuai dengan janji yang telah disepakatinya, karena secara hukum janji tersebut mengikat; kemudian kedua belah pihak harus membuat kontrak jual beli.",
+        "Dalam jual beli ini bank dibolehkan meminta nasabah untuk membayar uangmuka saat menandatangani kesepakatan awal pemesanan.",
+        "Jika nasabah kemudian menolak membeli barang tersebut, biaya riil bank harus dibayar dari uang muka tersebut.",
+        "Jika nilai uang muka kurang dari kerugian yang harus ditanggung oleh bank, bank dapat meminta kembali sisa kerugiannya kepada nasabah.",
+        "Jika uang muka memakai kontrak ‘urbunsebagai alternatif dari uang muka, maka\na. jika nasabah memutuskan untuk membeli barang tersebut, ia tinggal membayar sisa harga.\nb. jika nasabah batal membeli, uang muka menjadi milik bank maksimal sebesar kerugian yang ditanggung oleh bank akibat pembatalan tersebut; dan jika uang muka tidak mencukupi, nasabah wajib melunasi kekurangannya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Jaminan dalam Murabahah",
+      "pengantar": null,
+      "butir": [
+        "Jaminan dalam murabahah dibolehkan, agar nasabah serius dengan pesanannya.",
+        "Bank dapat meminta nasabah untuk menyediakan jaminan yang dapat dipegang."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Utang dalam Murabahah",
+      "pengantar": null,
+      "butir": [
+        "Secara prinsip, penyelesaian utang nasabah dalam transaksi murabahah tidak ada kaitannya dengan transaksi lain yang dilakukan nasabah dengan pihak ketiga atas barang tersebut. Jika nasabah menjual kembali barang tersebut dengan keuntungan atau kerugian, ia tetap berkewajiban untuk menyelesaikan utangnya kepada bank.",
+        "Jika nasabah menjual barang tersebut sebelum masa angsuran berakhir, ia tidak wajib segera melunasi seluruh angsurannya.",
+        "Jika penjualan barang tersebut menyebabkan kerugian, nasabah tetap harus menyelesaikan utangnya sesuai kesepakatan awal. Ia tidak boleh memperlambat pembayaran angsuran atau meminta kerugian itu diperhitungkan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Penundaan Pembayaran dalam Murabahah",
+      "pengantar": null,
+      "butir": [
+        "Nasabah yang memiliki kemampuan tidak dibenarkan menunda penyelesaian utangnya.",
+        "Jika nasabah menunda-nunda pembayaran dengan sengaja, atau jika salah satu pihak tidak menunaikan kewajibannya, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Bangkrut dalam Murabahah: Jika nasabah telah dinyatakan pailit dan gagal menyelesaikan utangnya, bank harus menunda tagihan utang sampai ia menjadi sanggup kembali, atau berdasarkan kesepakatan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzdVVoTElXWEdZSFk/view?usp=sharing&#038;resourcekey=0-lsYIYxp_WgutHrwXLadJUQ",
+    "sha256": "2e4da176a89bf0e575120b33bf1e6e27792b838f958df3b7ca79903c45efc6ce",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/murabahah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 24,
+      "butir_sesudah": 24,
+      "sub_butir_terpisah": 2,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

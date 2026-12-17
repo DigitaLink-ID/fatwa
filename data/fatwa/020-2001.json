@@ -1,0 +1,233 @@
+{
+  "lembaga": "DSN",
+  "id": "020-2001",
+  "nomor": "20/DSN-MUI/IV/2001",
+  "tema": null,
+  "judul": "Pedoman Pelaksanaan Investasi untuk Reksa Dana Syari’ah",
+  "tanggal_masehi": "2001-04-18",
+  "tanggal_hijriah": "24 Muharram 1422 H",
+  "industri": [
+    "pasar-modal",
+    "bisnis-riil"
+  ],
+  "akad": [
+    "mudharabah",
+    "wakalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa Islam sangat menganjurkan umatnya untuk melakukan aktifitas ekonomi (mu'amalah) dengan cara yang benar dan baik, serta melarang penimbunan barang, atau membiarkan harta (uang) tidak produktif, sehingga aktifitas ekonomi yang dilakukan dapat meningkatkan ekonomi umat;",
+    "bahwa aktifitas ekonomi dalam Islam, selain bertujuan untuk memperoleh keuntungan, harus memperhatikan etika dan hukum ekonomi Syari’ah;",
+    "bahwa aktifitas ekonomi dalam Islam dilakukan atas dasar suka sama suka (al-taradhiy-التراضي ), berkeadilan (al-‘adalah العدالة ) dan tidak saling merugikan (laa dharara walaa dhiraar- لا ضرر ولا ضرار ).",
+    "bahwa salah satu bentuk mu'amalah pada masa kini adalah Reksa Dana;",
+    "bahwa dalam Reksa Dana konvensional masih banyak terdapat unsur-unsur yang bertentangan dengan Syari'ah Islam, baik dari segi akad, pelaksanaan investasi, maupun dari segi pembagian keuntungan. Oleh karena itu, perlu adanya Reksa Dana yang mengatur hal-hal tersebut sesuai dengan Syari'ah Islam;",
+    "bahwa agar kegiatan Reksa Dana sesuai dengan Syari'ah Islam, DSN memandang perlu menetapkan fatwa tentang reksa dana untuk djadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, antara lain:",
+      "arab": "… وَ أَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا … (البقرة: 275)\nيَا أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ … (النساء: 29)\nيَا أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ … (المائدة: 1)\n… لاَتَظْلِمُوْنَ وَلاَ تُظْلَمُوْنَ (البقرة: 279)\n… لَيْسَ عَلَيْكُمْ جُنَاحٌ أَنْ تَبْتَغُوْا فَضْلاً مِنْ رَبِّكُمْ …(البقرة: 198).",
+      "terjemah": "\"… dan Allah menghalalkan jual beli dan mengharamkan riba ...\" (QS. al-Baqarah [2]: 275)\n\"Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil, kecuali dengan dengan jalan perniagaan yang berlaku dengan suka sama suka di antara kamu,…\" (QS. al-Nisa' [4]: 29)\n\"Hai orang yang beriman! Penuhilah akad-akad itu…\" (QS. al-Ma'idah [5]: 1)\n\"… kamu tidak (boleh) menganiaya dan tidak (pula) dianiaya\" (QS. al-Baqarah [2]: 279)\n\"… Tidak ada dosa bagimu untuk mencari karunia dari Tuhanmu …\" (QS. al-Baqarah [2]: 198)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis-hadis Nabi s.a.w., antara lain:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.\nلاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجه عن عبادة بن الصامت وأحمد عن ابن العباس ومالك عن يحي)",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram\" (HR. Tirmizi dari 'Amr bin 'Auf)\n\"Tidak boleh membahayakan diri sendiri dan tidak boleh pula membahayakan orang lain\" (HR. Ibn Majah dari 'Ubadah bin Shamit, Ahmad dari Ibn 'Abbas, dan Malik dari Yahya)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ مَا لَمْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, segala bentuk mu'amalah boleh dilakukan sepanjang tidak ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Keputusan dan Rekomendasi Lokakarya Alim Ulama tentang Reksadana Syari'ah, tanggal 24-25 Rabi'ul Awal 1417 H/29-30 Juli 1997 M.",
+    "Undang-Undang RI nomor 8 Tahun 1995 tentang Pasar Modal.",
+    "Surat dari PT. Danareksa Investment Management, nomor S-09/01/PS-DIM.",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Senin, 15 Muharram 1422 H./9 April 2001 dan hari Rabu, 24 Muharram 1422 H./18 April 2001."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pasal 1",
+      "judul": "BAB I — KETENTUAN UMUM",
+      "pengantar": null,
+      "butir": [
+        "Reksa Dana adalah wadah yang dipergunakan untuk menghimpun dana dari masyarakat pemodal untuk selanjutnya diinvestasikan kembali dalam portofolio efek oleh Manajer Investasi.",
+        "Portofolio Efek adalah kumpulan efek yang dimiliki secara bersama (kolektif) oleh para pemodal dalam Reksa Dana.",
+        "Manajer Investasi adalah pihak yang kegiatan usahanya mengelola Portofolio Efek untuk para nasabah atau mengelola portofolio investasi kolektif untuk sekelompok nasabah.",
+        "Emiten adalah perusahaan yang menerbitkan Efek untuk ditawarkan kepada publik.",
+        "Efek adalah surat berharga, yaitu surat pengakuan utang, surat berharga komersial, saham, obligasi, tanda bukti utang, unit penyertaan kontrak investasi kolektif, kontrak berjangka atas efek, dan setiap derivatif dari efek.",
+        "Reksa Dana Syari'ah adalah Reksa Dana yang beroperasi menurut ketentuan dan prinsip Syari'ah Islam, baik dalam bentuk akad antara pemodal sebagai pemilik harta (sahib al-mal/ Rabb al Mal) dengan Manajer Investasi sebagai wakil shahib al-mal, maupun antara Manajer Investasi sebagai wakil shahib al-mal dengan pengguna investasi.",
+        "Mudharabah/qirad adalah suatu akad atau sistem di mana seseorang memberikan hartanya kepada orang lain untuk dikelola dengan ketentuan bahwa keuntungan yang diperoleh (dari hasil pengelolaan tersebut) dibagi antara kedua pihak, sesuai dengan syarat-syarat yang disepakati oleh kedua belah pihak, sedangkan kerugian ditanggung oleh shahib al-mal sepanjang tidak ada kelalaian dari mudharib.",
+        "Prospektus adalah setiap informasi tertulis sehubungan dengan Penawaran Umum dengan tujuan agar pihak lain membeli Efek.",
+        "Bank Kustodian adalah pihak yang kegiatan usahanya adalah memberikan jasa penitipan Efek dan harta lain yang berkaitan dengan Efek serta jasa lain, termasuk menerima deviden, dan hak-hak lain, menyelesaikan transaksi Efek, dan mewakili pemegang rekening yang menjadi nasabahnya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 2",
+      "judul": "BAB II — MEKANISME KEGIATAN REKSA DANA SYARI'AH",
+      "pengantar": null,
+      "butir": [
+        "Mekanisme operasional dalam Reksa Dana Syari'ah terdiri atas:\na. antara pemodal dengan Manajer Investasi dilakukan dengan sistem wakalah, dan\nb. antara Manajer Investasi dan pengguna investasi dilakukan dengan sistem mudharabah.",
+        "Karakteristik sistem mudarabahadalah:\na. Pembagian keuntungan antara pemodal (sahib al-mal) yang diwakili oleh Manajer Investasi dan pengguna investasi berdasarkan pada proporsi yang telah disepakati kedua belah pihak melalui Manajer Investasi sebagai wakil dan tidak ada jaminan atas hasil investasi tertentu kepada pemodal.\nb. Pemodal hanya menanggung resiko sebesar dana yang telah diberikan.\nc. Manajer Investasi sebagai wakil tidak menanggung resiko kerugian atas investasi yang dilakukannya sepanjang bukan karena kelalaiannya (gross negligence/tafrith)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 3",
+      "judul": "BAB III — HUBUNGAN, HAK, DAN KEWAJIBAN — Hubungan dan Hak Pemodal",
+      "pengantar": null,
+      "butir": [
+        "Akad antara Pemodal dengan Manajer Investasi dilakukan secara wakalah.",
+        "Dengan akad wakalah sebagaimana dimaksud ayat 1, pemodal memberikan mandat kepada Manajer Investasi untuk melaksanakan investasi bagi kepentingan Pemodal, sesuai dengan ketentuan yang tercantum dalam Prospektus.",
+        "Para pemodal secara kolektif mempunyai hak atas hasil investasi dalam Reksa Dana Syari'ah.",
+        "Pemodal menanggung risiko yang berkaitan dalam Reksa Dana Syari'ah.",
+        "Pemodal berhak untuk sewaktu-waktu menambah atau menarik kembali penyertaannya dalam Reksa Dana Syari'ah melalui Manajer Investasi.",
+        "Pemodal berhak atas bagi hasil investasi sampai saat ditariknya kembali penyertaan tersebut.",
+        "Pemodal yang telah memberikan dananya akan mendapatkan jaminan bahwa seluruh dananya akan disimpan, dijaga, dan diawasi oleh Bank Kustodian.",
+        "Pemodal akan mendapatkan bukti kepemilikan yang berupa Unit Penyertaan Reksa Dana Syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 4",
+      "judul": "BAB III — HUBUNGAN, HAK, DAN KEWAJIBAN — Hak dan Kewajiban Manajer Investasi dan Bank Kustodian",
+      "pengantar": null,
+      "butir": [
+        "Manajer Investasi berkewajiban untuk melaksanakan investasi bagi kepentingan Pemodal, sesuai dengan ketentuan yang tercantum dalam Prospektus.",
+        "Bank Kustodian berkewajiban menyimpan, menjaga, dan mengawasi dana Pemodal dan menghitung Nilai Aktiva Bersih per-Unit Penyertaan dalam Reksa Dana Syari'ah untuk setiap hari bursa.",
+        "Atas pemberian jasa dalam pengelolaan investasi dan penyimpanan dana kolektif tersebut, Manajer Investasi dan Bank Kustodian berhak memperoleh imbal jasa yang dihitung atas persentase tertentu dari Nilai Aktiva Bersih Reksa Dana Syari'ah.",
+        "Dalam hal Manajer Investasi dan/atau Bank Kustodian tidak melaksanakan amanat dari Pemodal sesuai dengan mandat yang diberikan atau Manajer Investasi dan/atau Bank Kustodian dianggap lalai (gross negligence/tafrith), maka Manajer Investasi dan/atau Bank Kustodian bertanggung jawab atas risiko yang ditimbulkannya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 5",
+      "judul": "BAB III — HUBUNGAN, HAK, DAN KEWAJIBAN — Tugas dan Kewajiban Manajer Investasi",
+      "pengantar": null,
+      "butir": [
+        "Mengelola portofolio investasi sesuai dengan kebijakan investasi yang tercantum dalam kontrak dan Prospektus;",
+        "Menyusun tata cara dan memastikan bahwa semua dana para calon pemegang Unit Penyertaan disampaikan kepada Bank Kustodian selambat-lambatnya pada akhir hari kerja berikutnya;",
+        "Melakukan pengembalian dana Unit Penyertaan; dan",
+        "Memelihara semua catatan penting yang berkaitan dengan laporan keuangan dan pengelolaan Reksa Dana sebagaimana ditetapkan oleh instansi yang berwenang."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 6",
+      "judul": "BAB III — HUBUNGAN, HAK, DAN KEWAJIBAN — Tugas dan Kewajiban Bank Kustodian",
+      "pengantar": null,
+      "butir": [
+        "Memberikan pelayanan Penitipan Kolektif sehubungan dengan kekayaan Reksa Dana;",
+        "Menghitung nilai aktiva bersih dari Unit Penyertaan setiap hari bursa;",
+        "Membayar biaya-biaya yang berkaitan dengan Reksa Dana atas perintah Manajer Investasi;",
+        "Menyimpan catatan secara terpisah yang menunjukkan semua perubahan dalam jumlah Unit Penyertaan, jumlah Unit Penyertaan, serta nama, kewarganegaraan, alamat, dan indentitas lainnya dari para pemodal;",
+        "Mengurus penerbitan dan penebusan dari Unit Penyertaan sesuai dengan kontrak;",
+        "Memastikan bahwa Unit Penyertaan diterbitkan hanya atas penerimaan dana dari calon pemodal."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 7",
+      "judul": "BAB IV — PEMILIHAN DAN PELAKSANAAN INVESTASI — Jenis dan Instrumen Investasi",
+      "pengantar": null,
+      "butir": [
+        "Investasi hanya dapat dilakukan pada instrumen keuangan yang sesuai dengan Syari'ah Islam.",
+        "Instrumen keuangan yang dimaksud ayat 1 meliputi:\na. Instrumen saham yang sudah melalui penawaran umum dan pembagian dividen didasarkan pada tingkat laba usaha;\nb. Penempatan dalam deposito pada Bank Umum Syariah;\nc. Surat hutang jangka panjang yang sesuai dengan prinsip Syari'ah;"
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 8",
+      "judul": "BAB IV — PEMILIHAN DAN PELAKSANAAN INVESTASI — Jenis Usaha Emiten",
+      "pengantar": null,
+      "butir": [
+        "Investasi hanya dapat dilakukan pada efek-efek yang diterbitkan oleh pihak (Emiten) yang jenis kegiatan usahanya tidak bertentangan dengan Syari'ah Islam.",
+        "Jenis kegiatan usaha yang bertentangan dengan Syari'ah Islam, antara lain, adalah:\na. Usaha perjudian dan permainan yang tergolong judi atau perdagangan yang dilarang;\nb. Usaha lembaga keuangan konvensional (ribawi), termasuk perbankan dan asuransi konvensional;\nc. Usaha yang memproduksi, mendistribusi, serta memperdagangkan makanan dan minuman yang haram;\nd. Usaha yang memproduksi, mendistribusi, dan/atau menyediakan barang-barang ataupun jasa yang merusak moral dan bersifat mudarat."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 9",
+      "judul": "BAB IV — PEMILIHAN DAN PELAKSANAAN INVESTASI — Jenis Transaksi yang Dilarang",
+      "pengantar": null,
+      "butir": [
+        "Pemilihan dan pelaksanaan transaksi investasi harus dilaksanakan menurut prinsip kehati-hatian (prudential management/ihtiyath), serta tidak diperbolehkan melakukan spekulasi yang di dalamnya mengandung unsur gharar .",
+        "Tindakan yang dimaksud ayat 1 meliputi:\na. Najsy, yaitu melakukan penawaran palsu;\nb. Bai al-Ma'dum yaitu melakukan penjualan atas barang yang belum dimiliki (short selling);\nc. Insider trading yaitu menyebarluaskan informasi yang menyesatkan atau memakai informasi orang dalam untuk memperoleh keuntungan transaksi yang dilarang;\nd. Melakukan investasi pada perusahaan yang pada saat transaksi tingkat (nisbah) hutangnya lebih dominan dari modalnya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 10",
+      "judul": "BAB IV — PEMILIHAN DAN PELAKSANAAN INVESTASI — Kondisi Emiten yang Tidak Layak",
+      "pengantar": null,
+      "butir": [
+        "apabila struktur hutang terhadap modal sangat bergantung kepada pembiayaan dari hutang yang pada intinya merupakan pembiayaan yang mengandung unsur riba;",
+        "apabila suatu emiten memiliki nisbah hutang terhadap modal lebih dari 82% (hutang 45%, modal 55 %);",
+        "apabila manajemen suatu perusahaan diketahui telah bertindak melanggar prinsip usaha yang Islami."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 11",
+      "judul": "BAB V — PENENTUAN DAN PEMBAGIAN HASIL INVESTASI",
+      "pengantar": null,
+      "butir": [
+        "Hasil investasi yang diterima dalam harta bersama milik pemodal dalam Reksa Dana Syari'ah akan dibagikan secara proporsional kepada para pemodal.",
+        "Hasil investasi yang dibagikan harus bersih dari unsur non-halal, sehingga Manajer Investasi harus melakukan pemisahan bagian pendapatan yang mengandung unsur non-halal dari pendapatan yang diyakini halal (tafriq al-halal min al-haram).",
+        "Penghasilan investasi yang dapat diterima oleh Reksa Dana Syari'ah adalah:\na. Dari saham dapat berupa:\nb. Dividen yang merupakan bagi hasil atas keuntungan yang dibagikan dari laba yang dihasilkan emiten, baik dibayarkan dalam bentuk tunai maupun dalam bentuk saham.\nc. Rights yang merupakan hak untuk memesan efek lebih dahulu yang diberikan oleh emiten.\nd. Capital gain yang merupakan keuntungan yang diperoleh dari jual-beli saham di pasar modal.\ne. Dari Obligasi yang sesuai dengan syari'ah dapat berupa:\nf. Bagi hasil yang diterima secara periodik dari laba emiten.\ng. Dari Surat Berharga Pasar Uang yang sesuai dengan syari'ah dapat berupa:\nh. Bagi hasil yang diterima dari issuer.\ni. Dari Deposito dapat berupa:\nj. Bagi hasil yang diterima dari bank-bank Syari'ah.",
+        "Perhitungan hasil investasi yang dapat diterima oleh Reksa Dana Syari'ah dan hasil investasi yang harus dipisahkan dilakukan oleh Bank Kustodian dan setidak-tidaknya setiap tiga bulan dilaporkan kepada Manajer Investasi untuk kemudian disampaikan kepada para pemodal dan Dewan Syari'ah Nasional.",
+        "Hasil investasi yang harus dipisahkan yang berasal dari non halal akan digunakan untuk kemaslahatan umat yang penggunaannya akan ditentukan kemudian oleh Dewan Syari'ah Nasional serta dilaporkan secara transparan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Pasal 12",
+      "judul": "BAB VI — KETENTUAN PENUTUP",
+      "pengantar": null,
+      "butir": [
+        "Hal-hal yang belum diatur dalam Pedoman Pelaksanaan ini akan diatur kemudian oleh Dewan Syari'ah Nasional.",
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Surat Keputusan ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzdk53ZWY5Q3hwS0k/view?usp=sharing&#038;resourcekey=0-togwCIBnfWOztvbIHF7spw",
+    "sha256": "a410cd796af19a2b3b0fb047fadc387531339a0a38824f29317c76807a35f314",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pedoman-pelaksanaan-investasi-untuk-reksa-dana-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 50,
+      "butir_sesudah": 50,
+      "sub_butir_terpisah": 26,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

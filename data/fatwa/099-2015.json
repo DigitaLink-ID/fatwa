@@ -1,0 +1,322 @@
+{
+  "lembaga": "DSN",
+  "id": "099-2015",
+  "nomor": "99/DSN-MUI/XII/2015",
+  "tema": null,
+  "judul": "Anuitas Syariah Untuk Program Pensiun",
+  "tanggal_masehi": "2015-12-22",
+  "tanggal_hijriah": "10 Rabi' al-Awwal 1437 H",
+  "industri": [
+    "dana-pensiun",
+    "penjaminan"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "ijarah",
+    "qardh",
+    "wakalah",
+    "kafalah",
+    "hibah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa jaminan sosial kesehatan yang diselenggarakan oleh Negara berdasarkan peraturan perundang-undangan bermanfaat bagi masyarakat;",
+    "bahwa penyelenggaraan jaminan sosial kesehatan selama ini tidak sesuai syariah karena mengandung unsur riba dan gharar sebagaimana keputusan Ijtima’ Ulama Komisi Fatwa MUI se-Indonesia ke-5 Tahun 2015 di Tegal, Jawa Tengah;",
+    "bahwa masyarakat memerlukan penyelenggaraan jaminan sosial kesehatan yang sesuai dengan syariah;",
+    "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu ditetapkan fatwa Pedoman Penyelenggaraan Jaminan Sosial Kesehatan yang sesuai dengan Syariah Islam untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa` [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأمُرُكُم أَن تُؤَدُّوا الأَمٰنٰتِ إِلىٰ أَهلِها ...",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya. …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَوفوا بِالعُقودِ ...",
+      "terjemah": "\"Hai orang-orang yang beriman! Tunaikanlah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS al-Isra` [17]: 34:",
+      "arab": "... وَأَوفوا بِالعَهدِ إِنَّ العَهدَ كانَ مَسـٔولًا",
+      "terjemah": "\"… Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa` [4]: 29:",
+      "arab": "ٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍۢ مِّنكُمْ ۚ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian saling memakan harta sesama kalian dengan jalan yang batil (tidak benar), kecuali dalam perniagaan yang berlaku atas dasar suka sama suka di antara kalian. ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Hasyr [59]: 18:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ ...",
+      "terjemah": "\"Wahai orang yang beriman! Bertakwalah kepada Allah dan hendaklah setiap diri memperhatikan apa yang telah dibuat untuk hari esok (masa depan) ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "لَّيْسَ ٱلْبِرَّ أَن تُوَلُّوا۟ وُجُوهَكُمْ قِبَلَ ٱلْمَشْرِقِ وَٱلْمَغْرِبِ وَلَٰكِنَّ ٱلْبِرَّ مَنْ ءَامَنَ بِٱللَّهِ وَٱلْيَوْمِ ٱلْءَاخِرِ وَٱلْمَلَٰٓئِكَةِ وَٱلْكِتَٰبِ وَٱلنَّبِيِّۦنَ وَءَاتَى ٱلْمَالَ عَلَىٰ حُبِّهِۦ ذَوِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينَ وَٱبْنَ ٱلسَّبِيلِ وَٱلسَّآئِلِينَ وَفِى ٱلرِّقَابِ وَأَقَامَ ٱلصَّلَوٰةَ وَءَاتَى ٱلزَّكَوٰةَ وَٱلْمُوفُونَ بِعَهْدِهِمْ إِذَا عَٰهَدُوا۟ وَٱلصَّٰبِرِينَ فِى ٱلْبَأْسَآءِ وَٱلضَّرَّآءِ وَحِينَ ٱلْبَأْسِ أُو۟لَٰٓئِكَ ٱلَّذِينَ صَدَقُوا۟ وَأُو۟لَٰٓئِكَ هُمُ ٱلْمُتَّقُونَ",
+      "terjemah": "\"Bukanlah menghadapkan wajahmu ke arah timur dan barat itu suatu kebajikan, akan tetapi sesungguhnya kebajikan itu ialah beriman kepada Allah, hari kemudian, malaikat-malaikat, kitab-kitab, nabi-nabi dan memberikan harta yang dicintainya kepada kerabatnya, anak-anak yatim, orang-orang miskin, musafir (yang memerlukan pertolongan) dan orang-orang yang meminta-minta; dan (memerdekakan) hamba sahaya, mendirikan shalat, dan menunaikan zakat; dan orang-orang yang menepati janjinya apabila ia berjanji, dan orang-orang yang sabar dalam kesempitan, penderitaan dan dalam peperangan. Mereka itulah orang-orang yang benar (imannya); dan mereka itulah orang-orang yang bertakwa.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Nisa` [4]: 36-37:",
+      "arab": "وَٱعْبُدُوا۟ ٱللَّهَ وَلَا تُشْرِكُوا۟ بِهِۦ شَيْـًٔا وَبِٱلْوَٰلِدَيْنِ إِحْسَٰنًا وَبِذِى ٱلْقُرْبَىٰ وَٱلْيَتَٰمَىٰ وَٱلْمَسَٰكِينِ وَٱلْجَارِ ذِى ٱلْقُرْبَىٰ وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ وَٱبْنِ ٱلسَّبِيلِ وَمَا مَلَكَتْ أَيْمَٰنُكُمْ إِنَّ ٱللَّهَ لَا يُحِبُّ مَن كَانَ مُخْتَالًا فَخُورًا (36) ٱلَّذِينَ يَبْخَلُونَ وَيَأْمُرُونَ ٱلنَّاسَ بِٱلْبُخْلِ وَيَكْتُمُونَ مَآ ءَاتَىٰهُمُ ٱللَّهُ مِن فَضْلِهِۦ وَأَعْتَدْنَا لِلْكَٰفِرِينَ عَذَابًا مُّهِينًا (37)",
+      "terjemah": "\"Sembahlah Allah dan janganlah kalian mempersekutukan-Nya dengan sesuatupun. dan berbuat baiklah kepada dua orang ibu-bapak, karib-kerabat, anak-anak yatim, orang-orang miskin, tetangga yang dekat dan tetangga yang jauh, dan teman sejawat, Ibnu sabil dan hamba sahayamu. Sesungguhnya Allah tidak menyukai orang-orang yang sombong dan membangga-banggakan diri. (36) (Yaitu) orang-orang yang kikir, dan menyuruh orang lain berbuat kikir, dan menyembunyikan karunia Allah yang telah diberikan-Nya kepada mereka. dan Kami telah menyediakan untuk orang-orang kafir siksa yang menghinakan. (37)\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Mumtahanah [60]: 8:",
+      "arab": "لَّا يَنْهَىٰكُمُ ٱللَّهُ عَنِ ٱلَّذِينَ لَمْ يُقَٰتِلُوكُمْ فِى ٱلدِّينِ وَلَمْ يُخْرِجُوكُم مِّن دِيَٰرِكُمْ أَن تَبَرُّوهُمْ وَتُقْسِطُوٓا۟ إِلَيْهِمْ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُقْسِطِينَ",
+      "terjemah": "\"Allah tidak melarang kalian untuk berbuat baik dan berlaku adil terhadap orang-orang yang tiada memerangimu karena agama dan tidak (pula) mengusir kamu kalian dari negerimu. Sesungguhnya Allah menyukai orang-orang yang berbuat adil.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibnu Majah dari ‘Ubadah bin al-Shamit RA, riwayat Ahmad dari Ibnu ‘Abbas RA, riwayat Malik dari bapaknya Yahya al-Mazini RA, dan riwayat al-Hakim dan al-Daraquthni dari Abu Sa’id al-Khudriy RA:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ.",
+      "terjemah": "\"Tidak boleh membahayakan/merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Hakim dan al-Baihaqi dari Ibnu Abbas RA:",
+      "arab": "اغْتَنِمْ خَمْسًا قَبْلَ خَمْسٍ: شَبَابَكَ قَبْلَ هَرَمِكَ، وَصِحَّتَكَ قَبْلَ سَقَمِكَ، وَغِنَاءَكَ قَبْلَ فَقْرِكَ، وَفَرَاغَكَ قَبْلَ شُغْلِكَ، وَحَيَاتَكَ قَبْلَ مَوْتِكَ.",
+      "terjemah": "\"Ambillah kesempatan dalam lima kondisi sebelum datang kondisi lainnya: mudamu sebelum tuamu, sehatmu sebelum sakitmu, kayamu sebelum miskinmu, waktu luangmu sebelum sibukmu, dan hidupmu sebelum matimu.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibn Hibban dari bapaknya Ja’far bin Amr RA, riwayat al-Tirmidzi dan al-Baihaqi dari Anas bin Malik RA:",
+      "arab": "قَالَ رَجُلٌ لِلنَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أُرْسِلُ نَاقَتِي وَأَتَوَكَّلُ؟ قَالَ: اِعْقِلْهَا وَتَوَكَّلْ.",
+      "terjemah": "\"Seseorang bertanya kepada Rasulullah SAW terkait untanya, apakah saya (boleh) membiarkan (tidak mengikat) unta saya kemudian bertawakkal (kepada Allah)?. Rasulullah SAW bersabda: “Ikatlah untamu dan bertawakallah (kepada Allah).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Tirmidzi dari ‘Amr bin ‘Auf al-Muzani, dan riwayat al-Hakim dari kakeknya Katsir bin Abdillah bin amr bin ‘Auf RA:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat yang diberlakukan diantara mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat ‘Abd ar-Razzaq dari Abu Hurairah RA dan Abu Sa’id al-Khudri RA:",
+      "arab": "مَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibn Majah dari Ibnu Umar RA, riwayat al-Thabarani dari Jabir RA, dan riwayat al-Baihaqi dari Abu Hurairah RA:",
+      "arab": "أَعْطُوا اْلأَجِيْرَ أَجْرَهُ قَبْلَ أَنْ يَجِفَّ عَرَقُهُ.",
+      "terjemah": "\"Berikanlah upah pekerja sebelum keringatnya kering.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat jama’ah (al-Bukhari, Muslim, Abu Daud, al-Nasa`i, Malik, dan al-Darimi yang semuanya menerima dari Abu Hurairah RA, riwayat al-Tirmizi, Ibn Majah, dan Ahmad yang ketiganya dari Abu Hurairah RA dan Ibn ‘Umar RA):",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ …",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman.…\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Nasa`i, Abu Dawud, Ibn Majah, Ahmad, Ibnu Hibban, al-Thabarani, dan al-Hakim yang semuanya dari al-Syarid (ayah ‘Amr bin al-Syarid) RA:",
+      "arab": "لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ ...",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan pemberian sanksi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Bukhari dari al-Nu’man bin Basyir RA:",
+      "arab": "تَرَى الْمُؤْمِنِينَ فِي تَرَاحُمِهِمْ وَتَوَادِّهِمْ وَتَعَاطُفِهِمْ كَمَثَلِ الْجَسَدِ إِذَا اشْتَكَى عُضْوٌ تَدَاعَى لَهُ سَائِرُ جَسَدِهِ بِالسَّهَرِ وَالْحُمَّى.",
+      "terjemah": "\"Engkau melihat orang-orang yang beriman di dalam saling cinta kasih dan belas kasih seperti satu tubuh. Apabila kepala mengeluh (pusing) maka seluruh tubuh tidak bisa tidur dan demam.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Muslim, al-Baihaqi dan Ibnu Hibban dari Abu Sa’id al-Khudhri RA:",
+      "arab": "مَنْ كَانَ مَعَهُ فَضْلُ ظَهْرٍ فَلْيَعُدْ بِهِ عَلَى مَنْ لَا ظَهْرَ لَهُ وَمَنْ كَانَ لَهُ فَضْلٌ مِنْ زَادٍ فَلْيَعُدْ بِهِ عَلَى مَنْ لَا زَادَ لَهُ .",
+      "terjemah": "\"Barangsiapa yang mempunyai kelebihan kendaraan -yakni lebih dari apa yang diperlukannya sendiri, hendaklah bersedekah dengan kelebihannya itu kepada orang yang tidak mempunyai kendaraan dan barangsiapa yang mempunyai kelebihan bekal makanan, maka hendaklah bersedekah kepada orang yang tidak mempunyai bekal makanan apa-apa.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Bukhari dan Abu Daud dari Abu Hurairah RA:",
+      "arab": "مَنْ تَرَكَ مَالًا فَلِوَرَثَتِهِ وَمَنْ تَرَكَ كَلًّا فَإِلَيْنَا.",
+      "terjemah": "\"Siapa saja meninggalkan harta maka itu bagi ahli warisnya. Dan siapa saja meninggalkan tanggungan keluarga, maka itu tanggungjawabku (sebagai pemimpin).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Bukhari dari Abu Hurairah RA:",
+      "arab": "أَنَا أَوْلَى بِالْمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ فَمَنْ تُوُفِّيَ مِنْ الْمُؤْمِنِينَ فَتَرَكَ دَيْنًا فَعَلَيَّ قَضَاؤُهُ وَمَنْ تَرَكَ مَالًا فَلِوَرَثَتِهِ.",
+      "terjemah": "\"Saya (Rasulullah SAW) lebih berhak atas umat Islam daripada diri mereka sendiri, siapa saja orang mukmin yang wafat kemudian meninggalkan hutang, maka saya (sebagai pemimpin) harus membayarnya. Dan siapa saja (orang mukmin yang wafat) kemudian meninggalkan harta, maka itu bagi ahli warisnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Thabarani dari Salman RA:",
+      "arab": "أَمَرَنَا نَبِيُّ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنْ نَفْدِيَ سَبَايَا الْمُسْلِمِيْنَ، ونُعْطِيَ سَائِلَهُمْ، ثُمَّ قَالَ:\"مَنْ تَرَكَ مَالا فَلِوَرَثَتِهِ، وَمَنْ تَرَكَ دَيْنًا فَعَلَيَّ، وَعَلَى الْوُلاةِ مِنْ بَعْدِي، مِنْ بَيْتِ مَالِ الْمُسْلِمِينَ.",
+      "terjemah": "\"Rasulullah SAW menyuruh kami untuk menebus kaum muslimin yang menjadi tawanan dan memberikan permintaan mereka. Kemudian Beliau bersabda: ”Siapa saja yang meninggalkan harta maka itu bagi ahli warisnya, dan siapa saja yang meninggalkan hutang, maka itu menjadi tanggungjawabku dan tanggung jawab pemerintah sesudahku untuk mengalokasikannya dari perbendaharaan Negara.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ الْإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى التَّحْرِيْمِ.",
+      "terjemah": "\"Pada dasarnya, segala bentuk muamalat diperbolehkan kecuali ada dalil yang mengharamkannya atau meniadakan kebolehannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُزَالُ .",
+      "terjemah": "\"Segala mudharat (bahaya) harus dihilangkan.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ الْإِمْكاَنِ.",
+      "terjemah": "\"Bahaya (dharar) harus dicegah sebisa mungkin.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلَى الرَعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ.",
+      "terjemah": "\"Kebijakan pemimpin terhadap rakyat harus mengikuti kepada kemashlahatan (masyarakat).\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "أَيْنَمَا وُجِدَتِ الْمَصْلَحَةُ فَثَمَّ حُكْمُ اللهُِ .",
+      "terjemah": "\"Di mana terdapat kemaslahatan, di sana terdapat hukum Allah.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Ibn Qudamah, dalam kitab Al-Mughni, al-Riyadh: Dar ‘Alam al-Kutub, 1997, j.VII, h. 205-206: وَيَجُوْزُ التَّوْكِيْلُ بِجُعْلٍ وَبِغَيْرِ جُعْلٍ، فَإِنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَألِهِ وَسَلَّمَ وَكَّلَ أُنَيْسًا فِيْ إِقَامَةِ الْحَدِّ، وَعُرْوَةَ فِيْ شِرَاءِ شَاةٍ، وَعَمْرًا وَأبَا رَافِعٍ فِيْ قَبُوْلِ النِّكَاحِ بِغَيْر جُعْلٍ؛ وَكَانَ يَبْعَثُ عُمَّالَهُ لِقَبْضِ الصَّدَقَاتِ، وَيَجْعَلُ لَهُمْ عُمَالَةً. \"Akad taukil (wakalah) boleh dilakukan dengan imbalan maupun tanpa imbalan. Hal itu karena Nabi SAW pernah mewakilkan kepada Unais untuk melaksanakan hukuman, kepada 'Urwah untuk membeli kambing, kepada ‘Amr dan Abu Rafi dalam menerima pernikahan, tanpa imbalan; beliau pun pernah mengutus para pegawainya untuk menerima sedekah (zakat) dan memberikan imbalan kepada mereka.\"",
+    "Keputusan Lembaga-Lembaga Fikih Internasional tentang at-ta’min ash-shihhi al-hukumi:\na. Keputusan al-Majma’ al-Fiqhi al-Islami li Rabithah al-‘Alam al-Islami tahun 1398 H, Hai’ah Kibar al-Ulama bi al-Mamlakah al-‘Arabiyah as-Su’udiyah No. 51 tahun 1397 H, Majma’ al-Fiqh al-Islami al-Dauli li al-Ta’awun al-Islami No. 2/9: أَنَّ الْعَقْدَ الَّذِيْ يَحْتَرِمُ أُصُوْلَ التَّعَامُلِ اْلإِسْلاَمِيِّ هُوَ عَقْدُ التَّأْمِيْنِ التَّعَاوُنِيِّ الْقَائِمِ عَلَى أَسَاسِ التَّبَرُّعِ وَالتَّعَاوُنِ. \"Bahwa akad yang sesuai dengan Islam adalah akad asuransi yang didasarkan pada akad tabarru’ dan ta’awun.\"\nb. Rekomendasi seminar at-Tasyri’ al-Islami tahun 1972 di Libya:: يَجِبُ تَعْمِيْمُ الضَّمَانِ اْلاِجْتِمَاعِيِّ حَتَّى تَطْمَئِنَّ كُلُّ أُسْرَةٍ إِلَى مَوْرِدٍ يَكْفُلُ رِزْقَهَا عِنْدَ وَفَاةِ عَائِلِهَا أَوْ عَجْزِهِ، أَوْ غَيْرِ ذلِكَ مِنْ أَسْبَابِ انْقِطَاعِ الرِّزْقِ لِسَدِّ حَاجَةِ الْمُحْتَاجِيْنَ. وَجَوَازُ التَّأْمِيْنِ الصِّحِّيِّ يَسْتَنِدُ إِلَى مَصْلَحَةِ الرَّعِيَّةِ الْمَنُوْطِ بِالرَّاعِيْ تَحْقِيْقُهَا فِيْ تَصَرُّفَاتِهِ، وِلاَ نِزَاعَ فِيْ أَنَّ نِظَامَ التَّأْمِيْنِ الصِّحِّيِّ وَسَائِرَ أَنْوَاعِ التَّأْمِيْنَاتِ اْلاِجْتِمَاعِيَّةِ فِيْهِ مَصْلَحَةٌ لِلرَّعِيَّةِ، وَبِخَاصَّةٍ بِالنِّسْبَةِ لِلدُّوَلِ الْفَقِيْرَةِ الَّتِيِ لاَ تَكْفِيْ مَوَارِدُهَا لِتَقْدِيْمِ الْخَدَمَاتِ الصِّحِّيَّةِ وَنَحْوِهَا بِالْمَجَانِ. \"Jaminan sosial harus diperluas supaya setiap keluarga merasa terjamin karena ada yang menjamin pendapatannya saat keluarga meninggal, pensiunnya atau sebab – sebab pendapatan terputus lainnya. Asuransi kesehatan dibolehkan berdasarkan maslahat yang harus ditunaikan oleh negara. Begitu pula asuransi sosial sangat bermanfaat bagi masyarakat, khususnya bagi negara-negara miskin yang tidak bisa memberikan layanan kesehatan kepada masyarakat secara cuma-cuma.\"",
+    "Keputusan dan Rekomendasi Ijtima’ Ulama Komisi Fatwa se-Indonesia V yang diselenggarakan di Pondok Pesantren at-Tauhidiyah, Cikura, Tegal, Jawa Tengah pada tanggal 19-22 Sya’ban 1436 H/ 7-10 Juni 2015 M;",
+    "Hasil Pertemuan antara BPJS Kesehatan, MUI, Pemerintah, DJSN, dan OJK Sehubungan dengan Putusan dan Rekomendasi Ijtima` Ulama Komisi Fatwa MUI se Indonesia tentang Penyelenggaraan Jaminan Kesehatan Nasional oleh BPJS Kesehatan, tertanggal 04 Agustus 2015;",
+    "Pendapat Peserta Rapat Pleno Dewan Syariah Nasional pada hari Selasa tanggal 10 Rabi` al-Awwal1437 H./ 22 Desember 2015 M."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum",
+      "pengantar": null,
+      "butir": [
+        "Anuitas adalah serangkaian pembayaran berkala yang besarnya ditentukan sebelumnya selama hidup Anuitan atau dalam waktu tertentu yang dilakukan oleh Pengelola kepada Anuitan:",
+        "Anuitas Syariah adalah Anuitas yang diselenggarakan berdasarkan Prinsip Syariah:",
+        "Anuitan adalah orang yang memenuhi syarat untuk menerima Manfaat Anuitas berdasarkan Perjanjian Anuitas Syariah,",
+        "Manfaat Anuitas adalah sejumlah dana yang telah ditentukan sebagai pembayaran kepada Anuitan,",
+        "Peserta-Individu adalah setiap orang yang mengikatkan diri dalam Perjanjian Anuitas Syariah yang dikelola oleh Pengelola dengan cara membayarkan Kontribusi Tanahud untuk tolong menolong sesama Peserta-Individu:",
+        "Peserta-Kolektif adalah kumpulan Peserta-Individu yang memiliki idana Hibah Tanahud yang penerimaan dan pengelolaannya diwakili oleh Pengelola,",
+        "Pengelola adalah Perusahaan Asuransi Jiwa Syariah atau Unit Syariah yang mengadakan, menyelenggarakan, dan mengelola Anuitas Syariah,",
+        "Perusahaan Asuransi Jiwa Syariah adalah perusahaan asuransi jiwa yang seluruh kegiatan usahanya diselenggarakan ' berdasarkan Prinsip Syariah:",
+        "Unit Syariah adalah unit kerja di Kantor Pusat Perusahaan Asuransi Jiwa yang berfungsi sebagai kantor induk dari kantor cabang dan/atau kantor pemasaran yang menjalankan usahanya sesuai dengan Prinsip Syariah,",
+        "Dana Pensiun adalah badan hukum yang mengelola dan menjalankan program yang menjanjikan Manfaat Pensiun,",
+        "Dana Pensiun Syariah adalah Dana Pensiun yang menyelenggarakan program pensiun berdasarkan Prinsip Syariah:",
+        "Kontribusi adalah sejumlah uang yang dibayarkan oleh Peserta- Individu secara langsung atau melalui Dana Pensiun kepada Pengelola berdasarkan Perjanjian Anuitas Syariah untuk memperoleh Manfaat Anuitas,",
+        "Perjanjian Anuitas Syariah adalah Polis Anuitas Syariah yang mencakup akad berikut dokumen dan/atau perubahannya yang memuat hak dan kewajiban Peserta-Individu, Peserta-Kolektif, dan Pengelola, |",
+        "Akad Hibah. Tanahud adalah akad hibah sejumlah dana dari Peserta-Individu kepada Peserta-Kolektif untuk membentuk Dana Tanahud,",
+        "Dana Tanahud adalah kumpulan dana hibah milik Peserta-Kolektif',",
+        "Kontribusi Tanahud adalah bagian Kontribusi yang dihibahkan oleh Peserta-Individu kepada Dana Tanahud,",
+        "Nilai Anuitas adalah sejumlah uang yang telah ditentukan sebagai pembayaran Manfaat Anuitas kepada Anuitan:",
+        "Akad Wakalah adalah akad antara Peserta-Kolektif sebagai muwakkil dengan Pengelola sebagai wakil untuk melakukan perbuatan yang dikuasakan,",
+        "Akad Wakalah bil Ujrah adalah Akad Wakalah dengan imbalan upah (ujrah),",
+        "Akad Mudharabah adalah akad kerjasama antara Peserta-Kolektif sebagai shahib al-mal dengan Pengelola sebagai mudharib untuk melakukan investasi atau pengembangan Dana-Tanahud,",
+        "Akad Mudharabah Musytarakah adalah akad mudharabah di mana Pengelola sebagai Mudharib turut menyertakan modalnya dalam kerjasama investasi Dana-Tanahud,",
+        "Akad Oardh adalah akad pinjaman antara Pengelola dengan Peserta-Kolektif untuk menalangi kekurangan Dana-Tanahud."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Anuitas Syariah (al-Ratib al-Taga'udi al-Islami) untuk Program Pensiun boleh dilakukan dengan berpedoman kepada ketentuan- ketentuan yang terdapat dalam Fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Akad antara Peserta-Individu, baik langsung maupun melalui Dana Pensiun, dengan Peserta-Kolektif adalah Akad Hibah-Tanahud,",
+        "Akad antara Peserta-Kolektif dengan Pengelola untuk pengelolaan Anuitas adalah Akad Wakalah bil Ujrah,",
+        "Akad antara Peserta-Kolektif dengan Pengelola untuk pengelolaan investasi Dana Tanahud adalah Akad Wakalah bil Ujrah, Akad Mudharabah, atau Akad Mudharabah Musytarakah,",
+        "Dalam Akad Hibah Tanahud harus memuat pengaturan paling kurang:\na. hak dan kewajiban masing-masing Peserta-Individu, Anuitan, Peserta-Kolektif, maupun Pengelola,\nb. kondisi, cara, dan waktu pembayaran Kontribusi Tanahud dan Manfaat Anuitas, dan |\nc. syarat-syarat lain yang disepakati dan sesuai dengan Prinsip Syariah.",
+        "Akad Wakalah bil Ujrah dalam pengelolaan Anuitas harus memuat pengaturan hak dan kewajiban, meliputi namun tidak terbatas pada:\na. kegiatan administrasi, |\nb. pengelolaan dana,\nc. pembayaran manfaat:\nd. underwriting,\ne. pengelolaan portofolio risiko,\nf. pemasaran.",
+        "Pengelolaan investasi Dana Tanahud dapat merupakan bagian dari Akad Wakalah bil Ujrah dalam pengelolaan Anuitas Syariah:",
+        "Akad antara Pengelola dengan Peserta-Kolektif dalam hal terjadi kekurangan Dana Tanahud adalah Akad Oardh."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Dana Tanahud",
+      "pengantar": null,
+      "butir": [
+        "Dana Tanahud hanya boleh berasal dari Kontribusi Tanahud, hasil investasi Dana Tanahud, Dana @ardh, dan/atau Dana Tanahud dari Reasuransi:",
+        "Dana Tanahud hanya boleh digunakan untuk pembayaran:\na. Manfaat Anuitas kepada Anuitan:\nb. Pengembalian Dana Tanahud,\nc. Reasuransi, dan/atau 1\nd. Pengembalian pinjaman (gardh).",
+        "Pengelola wajib menginvestasikan Dana Tanahud untuk pengembangan Dana Tanahud.",
+        "Pengelola wajib memberikan pinjaman (gardh) apabila terjadi kekurangan Dana Tanahud."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Pengelolaan Dana Tanahud",
+      "pengantar": null,
+      "butir": [
+        "Pengelola dapat memperoleh hasil investasi Dana Tanahud berupa:\na. bagi hasil berdasarkan . Akad Mudharabah, atau Akad Mudharabah Musytarakah, atau\nb. ujrah (fee) berdasarkan Akad Wakalah bil Ujrah.",
+        "Pendapatan dari. hasil investasi Dana-Tanahud setelah dikurangi bagi hasil atau ujrah Pengelola, menjadi hak Peserta-Kolektif dan dibukukan dalam akun Dana-Tanahud:",
+        "Pengelola wajib melakukan pembukuan Dana-Tanahud secara terpisah dari dana lainnya."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan terkait Pengembalian Dana-Tanahud",
+      "pengantar": null,
+      "butir": [
+        "Dalam hal Peserta-Kolektif menyepakati adanya Pengembalian Dana- Tanahud sebelum masa perjanjian berakhir, atau pembayaran Manfaat Anuitas berakhir,. maka Pengelola boleh membayarkan pengembalian Dana-Tanahud sesuai dengan Perjanjian Anuitas Syariah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Apabila terjadi perselisihan di antara para pihak dalam penyelenggaraan Anuitas Syariah untuk Program Pensiun, dilakukan penyelesaian perselisihan sesuai Prinsip Syariah melalui musyawarah, mediasi, arbitrase, atau pengadilan sesuai peraturan perundang-undangan yang berlaku,",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Penyelesaian sengketa di antara para pihak dapat dilakukan melalui musyawarah mufakat. Apabila musyawarah mufakat tidak tercapai, maka penyelesaian sengketa dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah sesuai peraturan perundang-undangan yang berlaku.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzOVJjN0g1QXhfcmc/view?usp=sharing&#038;resourcekey=0-LIBHrczIttcTnfuaY95V2w",
+    "sha256": "5bab966ffc397c0676692e9dd9438c4bfa434b63633cc3ca9d4b2749970c2a50",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/anuitas-syariah-untuk-program-pensiun"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "ocr_ulang": {
+      "status": "DIBANGUN ULANG PENUH - data asli duplikasi konten 098-2015",
+      "catatan": "data/fatwa/099-2015.json asli memuat `ketentuan` yang PERSIS SAMA dengan 098-2015 (Jaminan Sosial Kesehatan Syariah), bukan Anuitas Syariah -- bukti: bab 'Ketentuan terkait Dana Jaminan Sosial Bernilai Negatif' dll muncul identik di kedua id. `ketentuan` di sini dibangun ulang dari OCR tesseract PDF resmi 099-2015 (psm4), struktur bab Pertama-Ketujuh terverifikasi cocok dengan Menimbang/Menetapkan fatwa ini (tentang Anuitas Syariah). `menimbang`/`mengingat`/`memperhatikan` TIDAK direkonstruksi (masih versi lama, kemungkinan juga duplikasi 098-2015) -- JANGAN dikutip sebagai dalil tanpa verifikasi manual terhadap PDF.",
+      "metode": "ocr-tesseract-ulang-psm4 + parser-khusus-satu-file (fix_099_2015.py)",
+      "grup": "A_dsn_refresh_rebuild_khusus"
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "menimbang/dalil kemungkinan duplikasi dari fatwa lain (lihat kodifikasi/01-ocr-ulang.md) -- perlu verifikasi manual."
+  }
+}

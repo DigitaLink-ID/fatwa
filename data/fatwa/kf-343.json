@@ -1,0 +1,62 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-343",
+  "nomor": "FATWA MUI TAHUN 1980",
+  "tema": "POM Iptek",
+  "judul": "Makanan dan Minuman yang Bercampur dengan Najis",
+  "tanggal_masehi": "1980-06-01",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Fatwa",
+      "pengantar": null,
+      "butir": [
+        "Setiap makanan dan minuman yang jelas bercampur dengan barang haram/najis hukumnya adalah haram.",
+        "Setiap makanan dan minuman yang diragukan bercampur dengan barang haram/najis hendaknya ditinggalkan.",
+        "Adanya makanan dan minuman yang diragukan bercampur dengan barang haram/najis hendaklah Majelis Ulama Indonesia meminta kepada instansi yang bersangkutan memerikasanya di Laboraturium untuk dapat ditentukan hukumnya."
+      ],
+      "flags": [
+        "struktur-baru-dari-ocr-ulang-generik"
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/343/07.-Makanan-dan-minuman-yang-bercampur-dengan-najis.pdf",
+    "sha256": "ac53f092bee1777c84aab5cae6e881ac19fa25e17630d535bdbe68b372133855",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                7\n\n MAKANAN DAN MINUMAN YANG BERCAMPUR\n              DENGAN NAJIS\n\n\n\n\n      Majelis Ulama Indonesia dalam Musyawarah Nasioanal II\ntanggal 11-17 Rajab 1400 H, bertepatan dengan tanggal 26 Mei-1 Juni\n1980 M,\n\n                         MEMUTUSKAN\n\nMenfatwakan:\n\n1.    Setiap makanan dan minuman yang jelas bercampur dengan\n      barang haram/najis hukumnya adalah haram.\n2.    Setiap makanan dan minuman yang diragukan bercampur dengan\n      barang haram/najis hendaknya ditinggalkan.\n3.    Adanya makanan dan minuman yang diragukan bercampur\n      dengan barang haram/najis hendaklah Majelis Ulama Indonesia\n      meminta kepada instansi yang bersangkutan memerikasanya di\n      Laboraturium untuk dapat ditentukan hukumnya.\n\n\n                                           Jakarta, 14 Rajab 1400 H\n                                                     01 Juni 1980 M\n\n                        DEWAN PIMPINAN\n                    MUSYAWARAH NASIONAL II\n                    MAJELIS ULAMA INDONESIA\n\n1.       Ketua Umum                          Sekretaris Umum\n\n              ttd                                   ttd\n\n      Prof. Dr. HAMKA                       Drs. H. Kafrawi\n\n\n562\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "jumlah_butir_terdeteksi": 3,
+      "grup": "C_komisi_struktur_baru",
+      "catatan": "Ekstraksi generik (cari 'Memfatwakan/MEMUTUSKAN' lalu daftar bernomor). Menimbang/mengingat tidak diekstrak granular — lihat teks mentah di ekstraksi.catatan."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "lembaga": "DSN",
+  "id": "036-2002",
+  "nomor": "36/DSN-MUI/X/2002",
+  "tema": null,
+  "judul": "Sertifikat Wadi’ah Bank Indonesia (SWBI)",
+  "tanggal_masehi": "2002-10-23",
+  "tanggal_hijriah": "16 Sya’ban 1423 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "wadiah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam rangka pelaksanaan pengendalian moneter berdasarkan prinsip syariah dan sebagai salah satu upaya untuk mengatasi kelebihan likuiditas bank syariah, diperlukan instrumen yang diterbitkan bank sentral yang sesuai dengan syariah;",
+    "bahwa Bank Indonesia selaku bank sentral berkewajiban melakukan pengawasan dan pengembangan terhadap bank syariah sesuai dengan perundang-undangan yang berlaku;",
+    "bahwa Sertifikat Bank Indonesia (SBI) yang berdasarkan sistem bunga tidak boleh dimanfaatkan oleh bank syariah;",
+    "bahwa oleh karena itu, dipandang perlu menetapkan fatwa tentang Sertifikat yang diterbitkan oleh Bank Indonesia yang sesuai dengan prinsip syariah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. An-Nisa [4]: 29:",
+      "arab": "يَا أَيُّهَا الَّذَيْنِ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman, janganlah kamu memakan harta saudaramu dengan cara yang bathil, kecuali dengan cara perniagaan yang saling rela di antara kalian … \""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ اللهُ الْبَيْعَ وَحَرَّمَ الرِّبَا ... (البقرة: 275)",
+      "terjemah": "\"… Allah menghalalkan jual-beli dan mengharamkan riba …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS . Al Baqarah [2]: 283:",
+      "arab": "فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذَيْ اؤْتُمِنَ أَمَانَتَهُ وَلْيَتَّقِ اللهَ رَبَّهُ ... (البقرة: 283)",
+      "terjemah": "\"… Maka jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertaqwa kepada Allah Tuhannya …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. Al-Ma'idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah aqad-aqad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. An-Nisa' [4]: 58:",
+      "arab": "إِنَّ اللهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوْا اْلأَمَانَاتِ إِلىَ أَهْلِهَا ...",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah, QS. Al-Maidah [5]: 2:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلاَ تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Abu Dawud dan al-Tirmidzi:",
+      "arab": "أَدِّ اْلأَمَانَةَ إِلَى مَنِ ائْتَمَنَكَ وَلاَ تَخُنْ مَنْ خَانَكَ (رواه أبو داود والترمذي، وقال حديث حسن)",
+      "terjemah": "\"Tunaikanlah amanat itu kepada orang yang memberi amanat kepadamu dan jangan kamu mengkhianati orang yang mengkhianatimu.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا\nتَصَرُّفُ اْلإِمَامِ عَلىَ الرَّعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ\nاَلْحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ",
+      "terjemah": "“Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan sampai ada dalil yang mengharamkannya.” (As-Suyuthi, Al-Asybah wan Nadzair, 60)\n\"Tindakan Imam [pemegang otoritas] terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, Al-Asybah wan Nadzair, 121)\n\"Keperluan dapat menduduki posisi darurat.\" (As-Suyuthi, Al-Asybah wan Nadzair, 63)"
+    }
+  ],
+  "memperhatikan": [
+    "Kesepakatan para ulama atas kebolehan berakad wadi’ah (al-ida’ wa al-istida’). Lihat Ibnu Qudamah, al-Mughni, juz VI, h. 382; Al-Sarkhasi, al-Mabsuth, XI, h. 109; Wahbah al-Zuhaili, al-Fiqh al-Islami wa Adillatuh, V, h. 4018).",
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Rabu, tanggal 23 Oktober 2002 M./ 16 Sya’ban 1423 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "",
+      "butir": [
+        "Bank Indonesia selaku bank sentral boleh menerbitkan instrumen moneter berdasarkan prinsip syariah yang dinamakan Sertifikat Wadi'ah Bank Indonesia (SWBI), yang dapat dimanfaatkan oleh bank syariah untuk mengatasi kelebihan likuiditasnya.",
+        "Akad yang digunakan untuk instrumen SWBI adalah akad wadi'ah sebagaimana diatur dalam Fatwa DSN No. 01/DSN-MUI/IV/2000 tentang Giro dan Fatwa DSN No. 02/DSN-MUI/IV/2000 tentang Tabungan.",
+        "Dalam SWBI tidak boleh ada imbalan yang disyaratkan, kecuali dalam bentuk pemberian ('athaya) yang bersifat sukarela dari pihak Bank Indonesia.",
+        "SWBI tidak boleh diperjualbelikan."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzcm53QnlvbDZJYWs/view?usp=sharing&#038;resourcekey=0-CLrQJenMBQRs07A1e_jMIw",
+    "sha256": "c8477c824d2b5a95438ef6cbf39574eb0047a471adc65b0239f4dac62a804fdd",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/sertifikat-wadiah-bank-indonesia"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

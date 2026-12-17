@@ -1,0 +1,164 @@
+{
+  "lembaga": "DSN",
+  "id": "007-2000",
+  "nomor": "07/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Pembiayaan Mudharabah (Qiradh)",
+  "tanggal_masehi": "2000-04-04",
+  "tanggal_hijriah": "29 Dzulhijjah 1420 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "mudharabah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa dalam rangka mengembangkan dan meningkatkan dana lembaga keuangan syari’ah (LKS), pihak LKS dapat menyalurkan dananya kepada pihak lain dengan cara mudharabah, yaitu akad kerjasama suatu usaha antara dua pihak di mana pihak pertama (malik, shahib al-mal, LKS) menyediakan seluruh modal, sedang pihak kedua (‘amil, mudharib, nasabah) bertindak selaku pengelola, dan keuntungan usaha dibagi di antara mereka sesuai kesepakatan yang dituangkan dalam kontrak;",
+    "bahwa agar cara tersebut dilakukan sesuai dengan syari’ah Islam, DSN memandang perlu menetapkan fatwa tentang mudharabah untuk dijadikan pedoman oleh LKS."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Nisa' [4]: 29:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا لاَتَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُوْنَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ ...",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian saling memakan (mengambil) harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan sukarela di antaramu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Ma'idah [5]: 1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu ….\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah QS. al-Baqarah [2]: 283:",
+      "arab": "... فَإِنْ أَمِنَ بَعْضُكُمْ بَعْضًا فَلْيُؤَدِّ الَّذِى اؤْتُمِنَ أَمَانَتَهُ، وَلْيَتَّقِ اللهَ رَبَّهُ ...",
+      "terjemah": "\"… Maka, jika sebagian kamu mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Thabrani:",
+      "arab": "كَانَ سَيِّدُنَا الْعَبَّاسُ بْنُ عَبْدِ الْمُطَلِّبِ إِذَا دَفَعَ الْمَالَ مُضَارَبَةً اِشْتَرَطَ عَلَى صَاحِبِهِ أَنْ لاَ يَسْلُكَ بِهِ بَحْرًا، وَلاَ يَنْزِلَ بِهِ وَادِيًا، وَلاَ يَشْتَرِيَ بِهِ دَابَّةً ذَاتَ كَبِدٍ رَطْبَةٍ، فَإِنْ فَعَلَ ذَلِكَ ضَمِنَ، فَبَلَغَ شَرْطُهُ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ فَأَجَازَهُ (رواه الطبراني فى الأوسط عن ابن عباس).",
+      "terjemah": "\"Abbas bin Abdul Muthallib jika menyerahkan harta sebagai mudharabah, ia mensyaratkan kepada mudharib-nya agar tidak mengarungi lautan dan tidak menuruni lembah, serta tidak membeli hewan ternak. Jika persyaratan itu dilanggar, ia (mudharib) harus menanggung resikonya. Ketika persyaratan yang ditetapkan Abbas itu didengar Rasulullah, beliau membenarkannya.\" (HR. Thabrani dari Ibnu Abbas)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah dari Shuhaib:",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ قَالَ: ثَلاَثٌ فِيْهِنَّ الْبَرَكَةُ: اَلْبَيْعُ إِلَى أَجَلٍ، وَالْمُقَارَضَةُ، وَخَلْطُ الْبُرِّ بِالشَّعِيْرِ لِلْبَيْتِ لاَ لِلْبَيْعِ (رواه ابن ماجه عن صهيب)",
+      "terjemah": "\"Nabi bersabda, 'Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum dengan jewawut untuk keperluan rumah tangga, bukan untuk dijual.\" (HR. Ibnu Majah dari Shuhaib)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmizi dari 'Amr bin 'Auf:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW.:",
+      "arab": "لاَضَرَرَ وَلاَضِرَارَ (رواه ابن ماجه والدارقطني وغيرهما عن أبي سعيد الخدري)",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri maupun orang lain.\" (HR, Ibnu Majah, Daraquthni, dan yang lain dari Abu Sa'id al-Khudri)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Ijma. Diriwayatkan, sejumlah sahabat menyerahkan (kepada orang, mudharib) harta anak yatim sebagai mudharabah dan tak ada seorang pun mengingkari mereka. Karenanya, hal itu dipandang sebagai ijma’. (Wahbah Zuhaily, al-Fiqh al-Islami wa Adillatuhu, 1989, 4/838)",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "lainnya",
+      "rujukan": "Qiyas. Transaksi mudharabah diqiyaskan kepada transaksi musaqah.",
+      "arab": "",
+      "terjemah": ""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Selasa, tanggal 29 Dzulhijjah 1420 H./4 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Pembiayaan",
+      "pengantar": null,
+      "butir": [
+        "Pembiayaan Mudharabah adalah pembiayaan yang disalurkan oleh LKS kepada pihak lain untuk suatu usaha yang produktif.",
+        "Dalam pembiayaan ini LKS sebagai shahibul maal (pemilik dana) membiayai 100 % kebutuhan suatu proyek (usaha), sedangkan pengusaha (nasabah) bertindak sebagai mudharib atau pengelola usaha.",
+        "Jangka waktu usaha, tatacara pengembalian dana, dan pembagian keuntungan ditentukan berdasarkan kesepakatan kedua belah pihak (LKS dengan pengusaha).",
+        "Mudharib boleh melakukan berbagai macam usaha yang telah disepakati bersama dan sesuai dengan syari'ah; dan LKS tidak ikut serta dalam managemen perusahaan atau proyek tetapi mempunyai hak untuk melakukan pembinaan dan pengawasan.",
+        "Jumlah dana pembiayaan harus dinyatakan dengan jelas dalam bentuk tunai dan bukan piutang.",
+        "LKS sebagai penyedia dana menanggung semua kerugian akibat dari mudharabah kecuali jika mudharib (nasabah) melakukan kesalahan yang disengaja, lalai, atau menyalahi perjanjian.",
+        "Pada prinsipnya, dalam pembiayaan mudharabah tidak ada jaminan, namun agar mudharib tidak melakukan penyimpangan, LKS dapat meminta jaminan dari mudharib atau pihak ketiga. Jaminan ini hanya dapat dicairkan apabila mudharib terbukti melakukan pelanggaran terhadap hal-hal yang telah disepakati bersama dalam akad.",
+        "Kriteria pengusaha, prosedur pembiayaan, dan mekanisme pembagian keuntungan diatur oleh LKS dengan memperhatikan fatwa DSN.",
+        "Biaya operasional dibebankan kepada mudharib.",
+        "Dalam hal penyandang dana (LKS) tidak melakukan kewajiban atau melakukan pelanggaran terhadap kesepakatan, mudharib berhak mendapat ganti rugi atau biaya yang telah dikeluarkan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Rukun dan Syarat Pembiayaan",
+      "pengantar": null,
+      "butir": [
+        "Penyedia dana (shahibul maal) dan pengelola (mudharib) harus cakap hukum.",
+        "Pernyataan ijab dan qabul harus dinyatakan oleh para pihak untuk menunjukkan kehendak mereka dalam mengadakan kontrak (akad), dengan memperhatikan hal-hal berikut:\na. Penawaran dan penerimaan harus secara eksplisit menunjukkan tujuan kontrak (akad).\nb. Penerimaan dari penawaran dilakukan pada saat kontrak.\nc. Akad dituangkan secara tertulis, melalui korespondensi, atau dengan menggunakan cara-cara komunikasi modern.",
+        "Modal ialah sejumlah uang dan/atau aset yang diberikan oleh penyedia dana kepada mudharibuntuk tujuan usaha dengan syarat sebagai berikut:\na. Modal harus diketahui jumlah dan jenisnya.\nb. Modal dapat berbentuk uang atau barang yang dinilai. Jika modal diberikan dalam bentuk aset, maka aset tersebut harus dinilai pada waktu akad.\nc. Modal tidak dapat berbentuk piutang dan harus dibayarkan kepada mudharib, baik secara bertahap maupun tidak, sesuai dengan kesepakatan dalam akad.",
+        "Keuntungan mudharabahadalah jumlah yang didapat sebagai kelebihan dari modal. Syarat keuntungan berikut ini harus dipenuhi:\na. Harus diperuntukkan bagi kedua pihak dan tidak boleh disyaratkan hanya untuk satu pihak.\nb. Bagian keuntungan proporsional bagi setiap pihak harus diketahui dan dinyatakan pada waktu kontrak disepakati dan harus dalam bentuk prosentasi (nisbah) dari keun-tungan sesuai kesepakatan. Perubahan nisbah harus berdasarkan kesepakatan.\nc. Penyedia dana menanggung semua kerugian akibat dari mudharabah, dan pengelola tidak boleh menanggung kerugian apapun kecuali diakibatkan dari kesalahan disengaja, kelalaian, atau pelanggaran kesepakatan.",
+        "Kegiatan usaha oleh pengelola (mudharib), sebagai perimbangan (muqabil) modal yang disediakan oleh penyedia dana, harus memperhatikan hal-hal berikut:\na. Kegiatan usaha adalah hak eksklusif mudharib, tanpa campur tangan penyedia dana, tetapi ia mempunyai hak untuk melakukan pengawasan.\nb. Penyedia dana tidak boleh mempersempit tindakan pengelola sedemikian rupa yang dapat menghalangi tercapainya tujuan mudharabah, yaitu keuntungan.\nc. Pengelola tidak boleh menyalahi hukum Syari'ah Islam dalam tindakannya yang berhubungan dengan mudharabah, dan harus mematuhi kebiasaan yang berlaku dalam aktifitas itu."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan lain",
+      "pengantar": null,
+      "butir": [
+        "Mudharabah boleh dibatasi pada periode tertentu.",
+        "Kontrak tidak boleh dikaitkan (mu'allaq) dengan sebuah kejadian di masa depan yang belum tentu terjadi.",
+        "Pada dasarnya, dalam mudharabah tidak ada ganti rugi, karena pada dasarnya akad ini bersifat amanah (yad al-amanah), kecuali akibat dari kesalahan disengaja, kelalaian, atau pelanggaran kesepakatan.",
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzTjJlNlp6TVltSG8/view?usp=sharing&#038;resourcekey=0-BNCdLSgVYDNoWz0XhzRWBg",
+    "sha256": "092d6d6d6de43b1d45f43049fa86912d1db0163150ffe9ec516a303f8884a38e",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pembiayaan-mudharabah-qiradh"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 19,
+      "butir_sesudah": 19,
+      "sub_butir_terpisah": 12,
+      "bab_flags": []
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

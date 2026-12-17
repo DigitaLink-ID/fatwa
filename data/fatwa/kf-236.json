@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-236",
+  "nomor": "FATWA MUI TAHUN 1981",
+  "tema": "Ibadah",
+  "judul": "Talak Tiga Sekaligus",
+  "tanggal_masehi": "1981-10-24",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/236/10.-Talak-Tiga-Sekaligus.pdf",
+    "sha256": "2a028a1324395ac0b74b2bad103846ce1d13bf37227d7c073315c25cae5d87f3",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                              10\n               TALAK TIGA SEKALIGUS\n\n\n\n\n     Komisi Fatwa Majelis Ulama Indonesia dalam rapatnya tanggal\n27 Dzulhijjah 1402 H, bertepatan dengan tanggal 24 Oktober 1981 M\nsetelah :\n\n\nMembaca :           Permintaan tertulis dari Direktorat Urusan\n                    Agama Islam, Direktorat Jenderal Bimas Islam\n                    dan Urusan Haji No. D II/02/4468/1981 tanggal\n                    22 September 1981 tentang masalah Talak Tiga\n                    Sekaligus.\n\nMenimbang :         1.   Pendapat Jumhur Sahabat dan Tabi’in serta\n                         Imam Mazhab al-Arba’ah bahwa talak tiga\n                         sekaligus jatuh tiga. Ibnu Hazm dari Mazhab\n                         Zahiri juga berpendapat demikian.\n                    2.   Pendapat Thawus, Mazhab Imamiyah, Ibnu\n                         Taimiyah, dan Ahlu az-Zahir, talak tiga\n                         sekaligus jatuh satu.\n                    3.   Dilihat dari segi dalil, pendapat yang\n                         pertama lebih kuat.\n                    4.   Di Indonesia sudah berlaku UU No. 1 Tahun\n                         1974 tentang Perkawinan, dimana putus\n                         perkawinan dengan talak dan tata cara talak\n                         bagi yang beragama Islam sudah diatur\n                         pada Pasal 10 Jo 31 UU tersebut dan Pasal\n                         14/sd 18 PP No. 9/1975.\n\n\n\n\n150\n\f                                    HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\nMembaca :                UU Perkawinan No. 1/1974 dan PP No.9/1975,\n                         jika dilaksanakan dengan baik tidak akan terjadi\n                         lagi talak tiga sekaligus di Indonesia.\n\n                            MEMUTUSKAN\n\n    Berdasarkan hal-hal yang kami sebutkan diatas, Komisi Fatwa\nMajelis Ulama Indonesia berpendapat :\n1.     Harus diusahakan dengan sungguh-sungguh supaya kasus talak\n       tiga sekaligus jangan sampai terjadi lagi.\n2. Untuk mencapai maksud tersebut di atas ialah dengan melaksanakan\n   UU No. 1/1977 dan PP No. 9/1975.\n3. Peranan Pengadilan Agama sangat menetukan bagi tercapainya\n   maksud itu.\n4. Kecuali itu, penyuluhan Undang-undang Perkawinan dan\n   Peraturan Pelaksanaannya bagi masyarakat harus dilaksanakan\n   secara sungguh.\n\n\n\n                               Ditetapkan : Jakarta, 27 Dzulhijah 1402 H\n                                                      24 Oktober 1981 M\n\n\n                       KOMISI FATWA\n                  MAJELIS ULAMA INDONESIA\n\n\n\n                 Ketua                              Sekretaris\n\n                   ttd                                  ttd\n\n     Prof. K.H. Ibrahim Hosen, LML           H. Musytari Yusuf, LA\n\n\n\n\n                                                                      151\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

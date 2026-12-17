@@ -1,0 +1,107 @@
+{
+  "lembaga": "DSN",
+  "id": "022-2002",
+  "nomor": "22/DSN-MUI/III/2002",
+  "tema": null,
+  "judul": "Jual Beli Istishna’ Paralel",
+  "tanggal_masehi": "2002-03-28",
+  "tanggal_hijriah": "14 Muharram 1423 H",
+  "industri": [
+    "perbankan",
+    "umum"
+  ],
+  "akad": [
+    "istishna"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa akad jual beli Istishna’ yang dilakukan oleh Lembaga Keuangan Syari’ah (LKS) pada umumnya secara paralel (الاستصناع الموازي ), yaitu sebuah bentuk akad Istishna’ antara nasabah dengan LKS, kemudian untuk memenuhi kewajibannya kepada nasabah, LKS memerlukan pihak lain sebagai Shani’;",
+    "bahwa agar praktek tersebut sesuai dengan syari’ah Islam, DSN memandang perlu menetapkan fatwa tentang istishna’ paralel untuk menjadi pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadist Nabi riwayat Tirmizi dari 'Amr bin 'Auf:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadist Nabi:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ (رواه ابن ماجه والدارقطني وغيرهما عن أبي سعيد الخدري)",
+      "terjemah": "\"Tidak boleh membahayakan (merugikan) diri sendiri maupun orang lain\" (HR, Ibnu Majah, Al-Daraquthni, dan yang lain dari Abu Sa'id al-Khudri)."
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا",
+      "terjemah": "\"Pada dasarnya, semua bentuk mu'amalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "المشَقَّةُ تَجْلِبُ التَّيْسِيْرَ",
+      "terjemah": "\"Kesulitan itu dapat menarik kemudahan.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "الحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ",
+      "terjemah": "\"Keperluan itu dapat menduduki posisi darurat.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "الثَّابِتُ بِالْعُرْفِ كَالثَّابِتِ بِالشَّرْعِ",
+      "terjemah": "\"Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syariat).\""
+    }
+  ],
+  "memperhatikan": [
+    "Surat dari Dewan Standar Akuntansi Keuangan No. 2293/DSAK/IAI/I/2002 tertanggal 17 Januari 2002 perihal Permohonan Fatwa Istishna’ Paralel.",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syari’ah Nasional pada hari Kamis, tanggal 14 Muharram 1423 H./ 28 Maret 2002."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Ketentuan",
+      "judul": "Ketentuan Umum",
+      "butir": [
+        "Jika LKS melakukan transaksi Istishna’, untuk memenuhi kewajibannya kepada nasabah ia dapat melakukan istishna’ lagi dengan pihak lain pada obyek yang sama, dengan syarat istishna’ pertama tidak bergantung (mu’allaq) pada istishna’ kedua.",
+        "LKS selaku mustashni’ tidak diperkenankan untuk memungut MDC (margin during construction) dari nasabah (shani’) karena hal ini tidak sesuai dengan prinsip syariah.",
+        "Semua rukun dan syarat yang berlaku dalam akad Istishna’ (Fatwa DSN nomor 06/DSN-MUI/IV/2000) berlaku pula dalam Istishna’ Paralel."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Lain",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari’ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzYlNpbmd2cjdXTDQ/view?usp=sharing&#038;resourcekey=0-PCWMXHyWRQOxnYGK4-HMhw",
+    "sha256": "51bf9775058281183953a991c113b24bfcbc516758b516159856ba77c8faa443",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/jual-beli-istishna-paralel"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

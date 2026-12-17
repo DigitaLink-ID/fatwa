@@ -1,0 +1,246 @@
+{
+  "lembaga": "DSN",
+  "id": "074-2009",
+  "nomor": "74/DSN-MUI/I/2009",
+  "tema": null,
+  "judul": "Penjaminan Syariah",
+  "tanggal_masehi": "2009-01-15",
+  "tanggal_hijriah": "18 Muharram 1430 H",
+  "industri": [
+    "asuransi",
+    "penjaminan"
+  ],
+  "akad": [
+    "kafalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa masyarakat memerlukan penjaminan dalam berbagai macam transaksi;",
+    "bahwa penjaminan berdasarkan prinsip Syariah belum ada fatwanya;",
+    "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang Penjaminan Syariah."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 1:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ الأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّي الصَّيْدِ وَأَنتُمْ حُرُمٌ إِنَّ اللّهَ يَحْكُمُ مَا يُرِيْدُ.",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hukum-hukum menurut yang dikehendaki-Nya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS.Yusuf [12]: 72:",
+      "arab": "قَالُوْا نَفْقِدُ صُوَاعَ الْمَلِكِ وَلِمَنْ جَاءَ بِهِ حِمْلُ بَعِيْرٍ وَأَنَا بِهِ زَعِيْمٌ.",
+      "terjemah": "\"Penyeru-penyeru itu berseru, \"Kami kehilangan piala Raja; dan barang siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya.\"\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma'idah [5]: 2:",
+      "arab": "... وَتَعَاوَنُواْ عَلَى الْبرِّ وَالتَّقْوَى وَلاَ تَعَاوَنُواْ عَلَى الإِثْمِ وَالْعُدْوَانِ وَاتَّقُواْ اللّهَ إِنَّ اللّهَ شَدِيدُ الْعِقَابِ.",
+      "terjemah": "\"… Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Qashash [28]: 26:",
+      "arab": "قَالَتْ إِحْدَاهُمَا يَآأَبَتِ اسْتَأْجِرْهُ، إِنَّ خَيْرَ مَنِ اسْتَأْجَرْتَ الْقَوِيُّ اْلأَمِيْنُ.",
+      "terjemah": "\"Salah seorang dari kedua wanita itu berkata, \"Hai ayahku! Ambillah ia sebagai orang yang bekerja (pada kita), karena sesungguhnya orang paling baik yang engkau pekerjakan (pada kita) adalah orang yang kuat lagi dapat dipercaya.\"\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 29:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَن تَكُوْنَ تِجَارَةً عَن تَرَاضٍ مِّنكُمْ، وَلاَ تَقْتُلُوْا أَنْفُسَكُمْ، إِنَّ اللّهَ كَانَ بِكُمْ رَحِيْمًا.",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kamu saling memakan harta sesamamu dengan jalan yang batil, kecuali dengan jalan perniagaan yang berlaku dengan suka sama-suka di antara kamu. Dan janganlah kamu membunuh dirimu; sesungguhnya Allah adalah Maha Penyayang kepadamu.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 282:",
+      "arab": "يأَيُّهَا الَّذِيْنَ آمَنُوْا إِذَا تَدَايَنْتُمْ بِدَيْنِ إِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوْهُ ...",
+      "terjemah": "\"Hai orang yang beriman! Jika kamu bermu'amalah tidak secara tunai sampai waktu tertentu, buatlah secara tertulis …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 280:",
+      "arab": "وَإِنْ كَانَ ذُوْ عُسْرَةٍ فَنَظِرَةٌ إِلَى مَيْسَرَةٍ، وَأَنْ تَصَدَّقُواْ خَيْرٌ لَّكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ.",
+      "terjemah": "\"Dan jika (orang yang berutang itu) dalam kesukaran, maka berilah tangguh sampai dia berkelapangan. Dan menyedekahkan (sebagian atau semua utang) itu, lebih baik bagimu, jika kamu mengetahui.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Tirmidzi dari 'Amr bin 'Auf al-Muzani, Nabi SAW bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin, kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Ibnu Majah, al-Daraquthni, dan yang lain, dari Abu Sa'id al-Khudri, Nabi SAW bersabda:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ .",
+      "terjemah": "\"Tidak boleh membahayakan/merugikan (orang lain) dan tidak boleh membalas bahaya dengan bahaya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Al-Bukhari dari Salamah bin al-Akwa':",
+      "arab": "أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ أُتِيَ بِجَنَازَةٍ لِيُصَلِّيَ عَلَيْهَا، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: لاَ، فَصَلَّى عَلَيْهِ، ثُمَّ أُتِيَ بِجَنَازَةٍ أُخْرَى، فَقَالَ: هَلْ عَلَيْهِ مِنْ دَيْنٍ؟ قَالُوْا: نَعَمْ، قَالَ: صَلُّوْا عَلَى صَاحِبِكُمْ، قَالَ أَبُوْ قَتَادَةَ: عَلَيَّ دَيْنُهُ يَا رَسُوْلَ اللهِ، فَصَلَّى عَلَيْهِ.",
+      "terjemah": "\"Telah dihadapkan kepada Rasulullah SAW jenazah seorang laki-laki untuk disalatkan. Rasulullah bertanya, \"Apakah ia mempunyai hutang?\" Sahabat menjawab, \"Tidak.\" Lalu beliau mensalatkannya. Kemudian dihadapkan lagi jenazah lain, Rasulullah bertanya, \"Apakah ia mempunyai hutang?\" Mereka menjawab, \"Ya.\" Rasulullah berkata, \"Salatkanlah teman kalian itu!\" (beliau enggan mensalatkannya. Red). Abu Qatadah berkata, \"Saya menjamin utangnya, Rasulullah.\" Lalu Rasulullah pun menshalatkan jenazah tersebut.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud, Tirmizi dan Ibn Hibban dari Abu Umamah al-Bahili, Anas bin Malik, dan Abdullah bin Abbas, Nabi SAW bersabda:",
+      "arab": "الزَّعِيْمُ غَارِمٌ.",
+      "terjemah": "\"Za'im (penjamin) adalah gharim (orang yang menang-gung utang).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Daud dari Sa`d Ibn Abi Waqqash, ia berkata:",
+      "arab": "كُنَّا نُكْرِي اْلأَرْضَ بِمَا عَلَى السَّوَاقِيْ مِنَ الزَّرْعِ وَمَا سَعِدَ بِالْمَاءِ مِنْهَا، فَنَهَانَا رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ عَنْ ذَلِكَ وَأَمَرَنَا أَنْ نُكْرِيَهَا بِذَهَبٍ أَوْ فِضَّةٍ.",
+      "terjemah": "\"Kami pernah menyewankan tanah dengan (bayaran) hasil pertanian (tanaman) yang tumbuh di ujung kali dan di tanah yang teraliri air kali tersebut; maka, Rasulullah melarang kami melakukan hal tersebut dan memerintahkan agar kami menyewakannya dengan emas atau perak.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat al-Baihaqi dari Abu Hurairah, Nabi SAW bersabda:",
+      "arab": "... وَمَنِ اسْتَأْجَرَ أَجِيْرًا فَلْيُعْلِمْهُ أَجْرَهُ.",
+      "terjemah": "\"… Barang siapa mempekerjakan pekerja, beritahukanlah upahnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Hurairah, Rasulullah SAW bersabda:",
+      "arab": "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ يَسَّرَ اللَّهُ عَلَيْهِ فِى الدُّنْيَا وَالآخِرَةِ وَمَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللَّهُ فِى الدُّنْيَا وَالآخِرَةِ وَاللَّهُ فِى عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِى عَوْنِ أَخِيهِ ...",
+      "terjemah": "\"Orang yang melepaskan seorang muslim dari kesulitannya di dunia, Allah akan melepaskan kesulitannya di hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Jama'ah, (Al-Bukhari, Muslim, Al-Tirmizi, Al-Nasa'i, Abu Daud, Ibn Majah, Ahmad, Malik, dan Ad-Darami dari Abu Hurairah), Nabi SAW bersabda:",
+      "arab": "... مَطْلُ الْغَنِيِّ ظُلْمٌ …",
+      "terjemah": "\"… Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu adalah suatu kezaliman …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Al-Nasa'i, Abu Daud, Ibn Majah, dan Ahmad dari Syuraid bin Suwaid, Nabi SAW bersabda:",
+      "arab": "لَيُّ الْوَاجِدِ يُحِلُّ عِرْضَهُ وَعُقُوْبَتَهُ",
+      "terjemah": "\"Menunda-nunda (pembayaran) yang dilakukan oleh orang mampu menghalalkan harga diri dan memberikan sanksi kepadanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Al-Bukhari dari Abu Hurairah, Nabi SAW bersabda:",
+      "arab": "إِنَّ خَيْرَكُمْ أَحْسَنُكُمْ قَضَاءً .",
+      "terjemah": "\"Orang yang terbaik di antara kamu adalah orang yang paling baik dalam pembayaran utangnya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah:",
+      "arab": "المَشَقَّةُ تَجْلِبُ التَّيْسِيْرَ.",
+      "terjemah": "\"Kesulitan dapat menarik kemudahan.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah:",
+      "arab": "الحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ.",
+      "terjemah": "\"Keperluan dapat menduduki posisi darurat.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah:",
+      "arab": "الثَّابِتُ بِالْعُرْفِ كَالثَّابِتِ بِالشَّرْعِ.",
+      "terjemah": "\"Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syari'at).\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah:",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ",
+      "terjemah": "\"Menghindarkan kerusakan (kerugian) harus didahulukan (diprioritaskan) atas mendatangkan kemaslahatan.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat fuqaha', antara lain:\na. Imam al-Dimyathi dalam kitab I'anah al-Thalibin, jilid III, h. 77-78: (لاَ بِمَا سَيَجِبُ كَدَيْنِ قَرْضٍ) سَيَقَعُ... وَذلِكَ كَأَنْ قَالَ: أَقْرِضْ هذَا مِائَةً وَأَنَا ضَامِنُهَا، فَلاَ يَصِحُّ ضَمَانُهُ لأَنَّهُ غَيْرُ ثَابِتٍ. وَقَدْ تَقَدَّمَ لِلشَّارِحِ فِيْ فَصْلِ الْقَرْضِ ذِكْرُ هذِهِ الْمَسْأَلَةِ وَأَنَّهُ يَكُوْنُ ضَامِنًا فِيْهَا. وَعِبَارَتُهُ هُنَاكَ: وَلَوْ قَالَ : أَقْرِضْ هذَا مِائَةً... وَأَنَا لَهَا ضَامِنٌ فَأَقْرَضَهُ الْمِائَةَ أَوْ بَعْضَهَا كَانَ ضَامِنًا عَلَى اْلأَوْجَهِ. فَيَكُوْنُ مَا هُنَا مِنْ عَدَمِ صِحَّةِ الضَّمَانِ مُنَافِيًا لِمَا مَرَّ عَنْهُ مِنْ أَنَّ اْلأَوْجَهَ الضَّمَانُ. \"(Tidak sah akad penjaminan [dhaman] terhadap sesuatu [hak] yang akan terjadi [muncul], seperti piutang dari akad qardh) yang akan dilakukan…. Misalnya ia berkata: 'Berilah orang ini utang sebanyak seratus dan aku menjaminnya.' Penjaminan tersebut tidak sah, karena piutang orang itu belum terjadi (muncul). Dalam pasal tentang qardh, pensyarah telah menuturkan masalah ini --penjaminan terhadap suatu hak (piutang) yang belum terjadi -- dan menyatakan bahwa ia sah menjadi penjamin. Redaksi dalam pasal tersebut adalah sebagai berikut: 'Seandainya seseorang berkata, Berilah orang ini utang sebanyak seratus… dan aku menjaminnya. Kemudian orang yang diajak bicara memberikan utang kepada orang dimaksud sebanyak seratus atau sebagiannya, maka orang (yang memerintahkan) tersebut adalah penjamin menurut pendapat yang paling kuat (awjah).' Dengan demikian, pernyataan pensyarah di sini (dalam pasal tentang dhaman) yang menyatakan dhaman (terhadap suatu hak yang akan muncul [terjadi]) itu tidak sah bertentangan dengan pernyataannya sendiri dalam pasal tentang qardh di atas yang menegaskan bahwa yang paling kuat (awjah) adalah (sah sebagai) dhaman.\"\nb. al-Khathib Syirbaini dalam kitab Mughni al-Muhtaj, jilid III, h. 202: (وَيُشْتَرَطُ فِى الْمَضْمُوْنِ) وَهُوَ الدَّيْنُ… (كَوْنُهُ) حَقًّا (ثَابِتًا) حَالَ الْعَقْدِ، فَلاَ يَصِحُّ ضَمَانُ مَا لَمْ يَجِبْ… (وَصَحَّحَ الْقَدِيْمُ ضَمَانَ مَا سَيَجِبُ) كَثَمَنِ مَا سَيَبِيْعُهُ أَوْ مَا سَيُقْرِضُهُ، لأَنَّ الْحَاجَةَ قَدْ تَدْعُوْ إِلَيْهِ. \"(Hal yang dijamin) yaitu piutang (disyaratkan harus berupa hak yang telah terjadi) pada saat akad. Oleh karena itu, tidak sah menjamin piutang yang belum terjadi … (Qaul qadim --Imam al-Syafi'i-- menyatakan sah penjaminan terhadap piutang yang akan terjadi), seperti harga barang yang akan dijual atau sesuatu yang akan diutangkan. Hal itu karena hajat --kebutuhan orang-- terkadang mendorong adanya penjaminan tersebut.\"\nc. Sayyid Sabiq dalam kitab Fiqh al-Sunnah, jilid 4, h. 221-222 : وَالْكَفَالَةُ بِالْمَالِ هِيَ الَّتِى يَلْتَزِمُ فِيْهَا الْكَفِيْلُ اِلْتِزَامًا مَالِيًا. \"Kafalah (jaminan) harta yaitu kafil (penjamin) berkewajib-an memberikan jaminan dalam bentuk harta.\"\nd. Mushthafa 'Abdullah al-Hamsyari sebagaimana dikutip oleh Syaikh 'Athiyah Shaqr, dalam kitab Ahsan al-Kalam fi al-Fatawa wa al-Ahkam, jilid 5, h. 542-543: إِنَّ اْلإِعْتِمَادَاتِ الْمُسْتَنَدِيَّةَ الَّتِيْ يَتَعَهَّدُ فِيْهَا الْبَنْكُ لِلْمُصَدِّرِ بِدَفْعِ الْمُسْتَحَقَّاتِ لَهُ عَلَى الْمُسْتَوْرِدِ جَائِزَةٌ، وَاْلأَجْرُ الَّذِيْ يُؤْخَذُ فِيْ مُقَابِلِهَا جَائِزٌ. وَخَرَّجَ الْجَوَازَ عَلَى أَنَّ طَبِيْعَةَ هَذَا التَّعَامُلِ تَدُوْرُ بَيْنَ الْوَكَالَةِ وَالْحَوَالَةِ وَالضَّمَانِ. وَالْوَكَالَةُ بِأَجْرٍ لاَ حُرْمَةَ فِيْهَا، وَكَذَلِكَ الْحَوَالَةُ بِأَجْرٍ. وَالضَّمَانُ بِأَجْرٍ خَرَّجَهُ عَلَى ثَمَنِ الْجَاهِ الَّذِيْ قِيْلَ فِيْهِ بِالْحُرْمَةِ وَبِالْكَرَاهَةِ، وَقَالَ بِجَوَازِهِ الشَّافِعِيَّةُ، كَمَا خَرَّجَهُ عَلَى الْجُعَالَةِ الَّتِيْ أَجَازَهَا الشَّافِعِيَّةُ أَيْضًا. وَتَحَدَّثَ عَنْ خِطَابَاتِ الضَّمَانِ وَأَنْوَاعِهَا، وَهِيَ الَّتِيْ يَتَعَهَّدُ فِيْهَا الْبَنْكُ بِمَكْتُوْبٍ يُرْسِلُهُ --بِنَاءً عَلَى طَلَبِ عَمِيْلِهِ-- إِلَى دَائِنِ الْعَمِيْلِ يَضْمَنُ فِيْهِ تَنْفِيْذَ الْعَمِيْلِ لاِلْتِزَامَاتِهِ، وَقَالَ إِنَّهَا جَائِزَةٌ. وَخَرَّجَ ذَلِكَ عَلَى أَنَّهَا وَكَالَةٌ أَوْ كَفَالَةٌ، وَهُمَا جَائِزَتَانِ، وَالْعُمُوْلَةُ عَلَيْهِمَا لاَ حُرْمَةَ فِيْهَا. وَاعْتَمَدَ فِيْ دِرَاسَتِهِ عَلَى الْمَرَاجِعِ وَالْمَصَادِرِ الاِقْتِصَادِيَّةِ وَعَلَى كُتُبِ الْفِقْهِ فِي الْمَذََاهِبِ الْمُخْتَلِفَةِ. \"Letter of Credit (L/C) yang berisi ketetapan bahwa bank berjanji kepada eksportir untuk membayar hak-haknya (eksportir) atas importir adalah boleh. Upah yang diterima oleh bank sebagai imbalan atas penerbitan L/C adalah boleh. Hukum \"boleh\" ini oleh Muhsthafa al-Hamsyari didasarkan pada karakteristik muamalah L/C tersebut yang berkisar pada akad wakalah, hawalah dan dhaman (kafalah). Wakalah dengan imbalan (fee) tidak haram; demikian juga (tidak haram) hawalah dengan imbalan. Adapun dhaman (kafalah) dengan imbalan oleh Musthafa al-Hamsyari disandarkan pada imbalan atas jasa jah (dignity, kewibawaan) yang menurut mazhab Syafi'i, hukumnya boleh (jawaz) walaupun menurut beberapa pendapat yang lain hukumnya haram atau makruh. Musthafa al-Hamsyari juga menyandarkan dhaman (kafalah) dengan imbalan pada ju'alah yang dibolehkan oleh madzhab Syafi'i. Mushthafa 'Abdullah al-Hamsyari juga berpendapat tentang bank garansi dan berbagai jenisnya. Bank garansi adalah dokumen yang diberikan oleh bank --atas permohonan nasabahnya-- yang berisi jaminan bank bahwa bank akan memenuhi kewajiban-kewajiban nasabahnya terhadap rekanan nasabah. Musthafa menyatakan bahwa bank garansi hukumnya boleh. Bank garansi tersebut oleh Musthafa disejajarkan dengan wakalah atau kafalah; dan kedua akad ini hukumnya boleh. Demikian juga pengambilan imbalan (fee) atas kedua akad itu tidak diharamkan.",
+    "Fatwa-fatwa DSN-MUI :\na. Fatwa DSN No.11/DSN-MUI/IV/2000 tentang Kafalah\nb. Fatwa DSN No.17/DSN-MUI/IX/2000 tentang Sanksi atas Nasabah Mampu yang Menunda-nunda Pembayaran\nc. Fatwa DSN No.19/DSN-MUI/IV/2001 tentang Qardh;\nd. Fatwa DSN No.43/DSN-MUI/VIII/2004 tentang Ta’widh"
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan ",
+      "butir": [
+        "Penjaminan Syariah adalah penjaminan antara para pihak berdasarkan prinsip Syariah sebagaimana diatur dalam fatwa ini.",
+        "Imbal Jasa Kafalah adalah fee atas penggunaan fasilitas penjaminan untuk penjaminan pembiayaan berdasarkan prinsip syariah (kafalah bil ujrah).",
+        "Ta’widh adalah ganti rugi terhadap biaya-biaya yang dikeluarkan oleh pihak penerima jaminan akibat keterlambatan pihak terjamin dalam membayar kewajibannya yang telah jatuh tempo.",
+        "Denda keterlambatan (late charge) adalah denda akibat keterlambatan pembayaran kewajiban yang akan diakui seluruhnya sebagai dana sosial."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Hukum Penjaminan syariah dibolehkan, dengan ketentuan sebagaimana diatur dalam fatwa ini."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad Akad yang dapat digunakan dalam Penjaminan Syariah adalah Kafalah bil ujrah dengan ketentuan",
+      "butir": [
+        "Obyek yang dijamin dapat seluruh atau sebagian dari :\n(1) kewajiban bayar (dayn) yang timbul dari transaksi syariah;\n(2) hal lain yang dapat dijamin berdasarkan prinsip Syariah.",
+        "Pernyataan ijab dan qabul harus dinyatakan oleh para pihak untuk menunjukkan kehendak mereka dalam mengadakan kontrak (akad).",
+        "Besaran fee harus ditetapkan dalam akad berdasarkan kesepakatan.",
+        "Kafalah bil ujrah bersifat mengikat dan tidak boleh dibatalkan secara sepihak."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan dan Batasan (Dhawabith wa Hudud) Penjaminan Syariah",
+      "butir": [
+        "Penjaminan Syariah tidak boleh digunakan untuk menjamin transaksi dan obyek yang tidak sesuai dengan syariah.",
+        "Pihak terjamin harus memiliki kemampuan finansial untuk melunasi pada waktunya.",
+        "Tidak memberikan fasilitas yang bertentangan dengan syariah.",
+        "Dalam hal penjaminan dilakukan oleh bank syariah, maka bank dapat meminta jaminan secara keseluruhan, sebagian, atau menggunakan wa’ad line facility.",
+        "Dalam hal penjaminan dilakukan oleh perusahaan asuransi syariah, maka pembayaran klaim penjaminan tidak boleh diambil dari dana tabarru’ karena bukan kegiatan asuransi syariah.",
+        "Dalam hal terjadi pembayaran klaim penjaminan, maka pihak penjamin berhak menagih kepada pihak terjamin sebesar pembayaran klaim atau melepaskan haknya.",
+        "Tidak boleh memperjualbelikan hak tagih yang timbul dari poin f.",
+        "Penjaminan pada pembiayaan atau akad yang berbasis bagi hasil hanya boleh dilakukan pada nilai pokok (ra’sul maal).",
+        "Penjaminan syariah boleh dilakukan oleh bank syariah, asuransi syariah, lembaga penjaminan syariah, dan LKS lainnya.",
+        "Penjaminan dapat dilakukan -antara lain- atas: kemampuan bayar, kemampuan penyelesaian kualitas dan kuantitas obyek pembiayaan atau pekerjaan."
+      ]
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan Ta'widh dan Denda",
+      "butir": [
+        "Ta'widh Pihak terjamin dapat dikenakan ta'widh, sebagaimana diatur dalam fatwa DSN-MUI No. 43/DSN-MUI/VIII/2004 tentang Ganti Rugi (Ta'widh).",
+        "Ta'zir Pihak terjamin dapat dikenakan ta'zir, sebagaimana diatur dalam fatwa DSN-MUI No. 43/DSN-MUI/VIII/2004 tentang Ganti Rugi (Ta'widh)."
+      ]
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan perundang-undangan yang berlaku dan sesuai dengan prinsip syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan berdasarkan peraturan perundang-undangan yang berlaku dan sesuai dengan prinsip syariah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzbEdnNmUzNWMtUEE/view?usp=sharing&#038;resourcekey=0-PFfBtibTZrTvWO9eemPASQ",
+    "sha256": "138ca974bd660d8e9b3b6e7930cbd38f1421fcc44fd61f6b07932e66488bbd3a",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/penjaminan-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

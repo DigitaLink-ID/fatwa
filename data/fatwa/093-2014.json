@@ -1,0 +1,171 @@
+{
+  "lembaga": "DSN",
+  "id": "093-2014",
+  "nomor": "93/DSN-MUI/IV/2014",
+  "tema": null,
+  "judul": "Keperantaraan (Wasathah) dalam Bisnis Properti",
+  "tanggal_masehi": "2014-04-02",
+  "tanggal_hijriah": "24 Jumadil Tsani 1435 H",
+  "industri": [
+    "perbankan",
+    "bisnis-riil"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah",
+    "ijarah",
+    "musyarakah",
+    "jualah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa keperantaraan/keagenan dalam bisnis properti semakin berkembang sehingga diperlukan kejelasan hukumnya dari segi syariah;",
+    "bahwa Lembaga Keuangan Syariah meminta fatwa tentang hukum keperantaraan/keagenan dalam bisnis properti;",
+    "bahwa atas dasar pertimbangan huruf a dan huruf b, DSN-MUI memandang perlu menetapkan fatwa tentang keperantaraan (wasathah) dalam bisnis properti untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓا۟ أَوْفُوا۟ بِٱلْعُقُودِ ۚ …",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS al-Isra` [17] : 34:",
+      "arab": "... وَأَوْفُوا۟ بِٱلْعَهْدِ ۖ إِنَّ ٱلْعَهْدَ كَانَ مَسْـُٔولًۭا",
+      "terjemah": "\"… Dan tunaikanlah janji-janji itu, sesungguhnya janji itu akan dimintai pertanggungjawaban.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Baqarah [2]: 283:",
+      "arab": "... فَإِنْ أَمِنَ بَعْضُكُم بَعْضًۭا فَلْيُؤَدِّ ٱلَّذِى ٱؤْتُمِنَ أَمَٰنَتَهُۥ وَلْيَتَّقِ ٱللَّهَ رَبَّهُۥ ۗ …",
+      "terjemah": "\"… Maka, jika sebagian kalian mempercayai sebagian yang lain, hendaklah yang dipercayai itu menunaikan amanatnya dan hendaklah ia bertakwa kepada Allah Tuhannya …\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Imam Tirmidzi dalam Sunan Tirmidzi, kitab: Ahkam, bab: ma dzukira 'an Rasulillah, No: 1272:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Shulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali shulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis riwayat Imam al-Bukhari:",
+      "arab": "قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ : لاَ تَلَقَّوْا الرُّكْبَانَ وَلاَ يَبِعْ حَاضِرٌ لِبَادٍ . قَالَ ، فَقُلْتُ لِابْنِ عَبَّاسٍ : مَا قَوْلُهُ لاَ يَبِيعُ حَاضِرٌ لِبَادٍ . قَالَ : لاَ يَكُونُ لَهُ سِمْسَارًا ، قَالَ ابْنُ حَجَرٍ: فَإِنَّ مَفْهُوْمَهُ أَنَّهُ يَجُوْزُ أَنْ يَكُوْنَ سِمْسَارًا فِي بَيْعِ الْحَاضِرِ لِلْحَاضِرِ . ( صحيح البخاري، ج 2، ص 757 ، وفتح الباري لابن حجر العسقلاني، ج 4، ص 452)",
+      "terjemah": "\"Rasulullah s.a.w. bersabda, \"Janganlah melakukan talaqi al-rukban, (yaitu pihak yang mengetahui harga pasar [al-hadhir] mencegat di tengah perjalanan [menuju pasar] untuk membeli barang milik calon penjual yang berasal dari pedalaman [yang tidak mengetahui harga yang berlaku di pasar pada saat itu atas barang yang akan dijualnya]), dan jangan pula orang kota (hadhir) melakukan penjualan kepada orang pedalaman (bad).\" Perawi berkata, \"Saya bertanya kepada Ibn Abbas, apa yang dimaksud dengan 'orang kota (al-hadhir) tidak melakukan penjualan kepada orang pedalaman (bad)?\" Ibn Abas menjawab, \"Orang kota tidak boleh menjadi simsar bagi orang pedalaman.\" Ibn Hajar berkata, \"Artinya, seseorang boleh menjadi simsar dalam jual-beli yang dilakukan oleh sesama orang kota (simsar boleh dilakukan di antara para pihak yang mengetahui harga wajar [yang berlaku di pasar pada saat itu] atas barang yang akan dijualnya).\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat (aqwal) Ulama\na. Imam al-Bukhari berkata: لَمْ يَرَ ابْنُ سِيرِينَ وَعَطَاءٌ وَ إبْرَاهِيْمُ وَالْحَسَنُ بِأَجْرِ السِّمْسَارِ بَأسًا. ( صحيح البخاري، ج 2، ص 794) \"Ibn Sirin, 'Atha`, Ibrahim, dan al-Hasan tidak mempermasalahkan (melarang) ujrah atas samsarah.\"\nb. Ibn Abbas berkata: لاَ بَأْسَ بِأَنْ يَقُوْلَ : بِعْ هَذَا الثَّوْبَ فَمَا زَادَ عَلَى كَذَا وَكَذَا فَهُوَ لَكَ. ( صحيح البخاري، ج 2، ص 794) \"Tidaklah mengapa seseorang berkata, \"Juallah pakaian ini dengan harga sekian. Adapun kelebihan dari harga tersebut untuk kamu. \"\"\nc. Ibn Sirin berkata: إِذَا قَالَ: بِعْهُ بِكَذَا فَمَا كَانَ مِنْ رِبْحٍ فَهُوَ لَكَ أَوْ بَيْنِيْ وَبَيْنَكَ فَلَا بَأْسَ بِهِ. ( صحيح البخاري، ج 2، ص 794) \"Jika seseorang berkata, \"Juallah benda itu dengan harga sekian, Adapun keuntungan (kelebihan harga jual dari harga yang ditentukan pemilik) untuk kamu, atau untuk saya dan kamu (dibagi sesuai kesepakatan) tidaklah mengapa. \"\"\nd. Pendapat Ulama lainnya:\n1) Ibrahim, Ibn Sirin, dan 'Atha` membolehkan samsarah/wasathah secara multlak;\n2) Ulama Hanafiah membolehkan samsarah/wasathah dengan syarat ditentukan dengan jelas jangka waktunya;\n3) Ulama Malikiah membolehkan samsarah/wasathah dengan syarat ditentukan dengan jelas jangka waktunya, jenis/bentuk perbuataannya, dan jumlah ujrah yang berhak diterima perantara (sil'ah ma'lumah wa 'ajal ma'lum bi ajr ma'lum);\n4) Ulama Syafi'iah membolehkan samsarah/wasathah dengan syarat perantara (wasith) melakukan pekerjaan tertentu (tidak boleh tidak melakukan apa-apa);\n5) Imam al-Kasani berpendapat bahwa wasathah dibolehkan dengan syarat terhindar dari gharar fahisy dan jahalah fahisyah; karenanya harus jelas jenis/bentuk pekerjaan, jumlah ujrah, dan jangka waktunya.",
+    "Ketentuan al-Ma'ayir al-Syar'iyyahNo. 15 (8:4): تُطَبَّقُ الْجُعَالَةُ عَلَى السَّمْسَرَةِ فِي الْحَالَةِ الَّتِى يَكُوْنُ اسْتِحْقَاقُ الْجُعْلِ فِيْهَا مَشْرُوْطًا بِإِبْرَامِ الْعَقْدِ الَّذِيْ جَرَى التَّوَسُّطُ مِنْ أَجْلِهِ. \"Akad ju'alah (boleh) diterapkan dalam samsarah apabila imbalan samsarah hanya boleh diterima oleh Perantara (Simsar) ketika Simsar berhasil melakukan tugasnya.\"",
+    "Fatwa-fatwa DSN-MUI:\na. Fatwa DSN-MUI Nomor: 10/DSN-MUI/IV/2000 tentang Wakalah;\nb. Fatwa DSN-MUI Nomor: 52/DSN-MUI/III/2006 tentang Wakalah bil Ujrah pada Asuransi dan Reasuransi Syariah;\nc. Fatwa DSN-MUI Nomor: 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah;\nd. Fatwa DSN-MUI Nomor: 09/DSN-MUI/IV/2000 tentang Pembiayaan Ijarah;\ne. Fatwa DSN-MUI Nomor: 07/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah (Qiradh);\nf. Fatwa DSN-MUI Nomor: 62/DSN-MUI/XII/2007 tentang Akad Ju’alah;",
+    "Surat dari Capitalinc Surat Finance Ref. No. 905/CF/DIR/IX/13 tertanggal 24 September 2013;",
+    "Hasil pembahasan Focus Group Discussion (FGD) antara Tim Capitalinc dan Dewan Syariah Nasional Majelis Ulama Indonesia (DSN-MUI) di Jakarta tanggal 11 - 12 Oktober 2013 dan tanggal 08 - 09 November 2013;",
+    "Pendapat peserta Rapat Pleno Dewan Syariah Nasional - Majelis Ulama Indonesia pada hari Rabu, tanggal 2 April 2014."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "butir": [
+        "Akad Wasathah adalah akad keperantaraan (brokerage) yang menimbulkan hak bagi Wasith (perantara) untuk memperoleh pendapatan/imbalan baik berupa keuntungan (al-ribh) atau upah (ujrah) yang diketahui (ma'lum) atas pekerjaan yang dilakukannya;",
+        "Akad Bai' al-Samsarah (brokerage) adalah jasa perantara untuk menjual barang, di mana Perantara (Simsar/Broker) berhak memperoleh pendapatan atas kelebihan harga jual dari harga yang disepakati sebelumnya;",
+        "Akad Wakalah bil ujrah adalah sebagaimana dimaksud dalam fatwa DSN-MUI Nomor: 52/DSN-MUI/III/2006 tentang Akad Wakalah bil Ujrah pada Asuransi dan Reasuransi;",
+        "Akad Ju'alah adalah sebagaimana dimaksud dalam fatwa DSN-MUI Nomor: 62/DSN-MUI/XII/2007 tentang Akad Ju'alah;",
+        "Akad Jual-beli (al-bai') adalah sebagaimana dimaksud dalam fatwa DSN-MUI Nomor: 04/DSN-MUI/IV/2000 tentang Murabahah; fatwa DSN-MUI Nomor: 05/DSN-MUI/IV/2000 tentang Jual-Beli Salam; dan fatwa DSN-MUI Nomor: 06/DSN-MUI/IV/2000 tentang Jual-Beli Istishna';",
+        "Akad Musyarakah adalah sebagaimana dimaksud dalam fatwa DSN-MUI Nomor: 08/DSN-MUI/IV/2000 tentang Pembiayaan Musyarakah;",
+        "Taqwim al-'urudh adalah sebagaimana dimaksud dalam fatwa DSN-MUI Nomor: 89/DSN-MUI/2013 tentang Pembiayaan Ulang (Refinancing) Syariah;",
+        "Gharar adalah gharar yang dilarang (yaitu gharar katsir) dalam akad mu'awadhat, merupakan obyek inti akad/ashliyyah (bukan taba'iyyah), dan tidak ada hajah sebagaimana ditentukan dalam Ma'ayir Syar'iyyah Nomor 31 (4)."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Hukum Keperantaraan (wasathah) dalam bisnis properti boleh dijalankan dengan mengikuti ketentuan yang terdapat dalam Fatwa ini."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan terkait Institusi Keperantaraan (Wasathah)",
+      "butir": [
+        "Akad wasathah harus terhindar darigharar fahisy;",
+        "Akad wasathah harus jelas obyeknya (jenis pekerjaan yang dikuasakan kepada wasith); baik obyek tersebut termasuk yang mudah dilakukan maupun yang sulit dilakukan;",
+        "Akad wasathah harus jelas jangka waktu berlaku atau efektifnya, kecuali akad yang digunakan akad ju'alah atau samsarah (bai' al-samsarah);",
+        "Perantara (wasith) harus melakukan pekerjaan tertentu yang menjadi dasar diterimanya upah (ujrah);",
+        "Pemilik barang dan perantara memiliki pengetahuan yang cukup (memadai) tentang harga barang yang akan dijual (bai' al-hadhir li hadhir, bukan bai' al-hadhir li bad)."
+      ]
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Ketentuan terkait Akad Wasathah tanpa Melibatkan LKS Wasathah tanpa melibatkan LKS boleh menggunakan akad wakalah bil ujrah, akad ju’alah, atau akad samsarah (bai’ al-samsarah) dengan ketentuan sebagai berikut",
+      "butir": [
+        "Dalam hal wasathah dijalankan dengan akad wakalah bil ujrah berlaku ketentuan akad ijarah; di antaranya harus jelas jangka waktu pelaksanaanya dan jumlah ujrah yang akan diterima perantara (Wasith/wakil). Dalam hal tujuan tidak tercapai, Ajir (perantara) berhak mendapat ujrah yang telah disepakati atau ujrah mitsli (wajar yang sepadan dengan kualitas/kuantitas usaha yang telah dilakukannya);",
+        "Dalam hal wasathah (samsarah) dilaksanakan dengan akad ju'alah, berlaku ketentuan fatwa DSN-MUI No. 62/DSN-MUI/XII/2007 tentang Akad Ju'alah;",
+        "Dalam hal wasathah dijalankan dengan akad samsarah (bai' al-samsarah), maka jangka waktu pelaksanaan wasathah tidak harus jelas, dan pendapatan yang diterima Wasith sesuai dengan hasil penjualan; dan jika tidak berhasil melakukan penjualan atau menjual dengan harga yang sama dengan harga yang ditentukan oleh pemiliknya, maka Wasith tidak berhak memperoleh imbalan/keuntungan."
+      ]
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Ketentuan terkait Akad Wasathah yang Melibatkan LKS Wasathah yang melibatkan LKS boleh menggunakan skema akad sebagai berikut",
+      "butir": [
+        "Akad keperantaraan (akad wakalah bil ujrah, akad ju'alah, atau akad bai' al-samsarah) dan akad bai', serta dapat disertai akad ijarah;",
+        "akad jual-beli (aqd al-bai'), akad ijarah, dan akad keperantaraan (akad wakalah bil ujrah, akad ju'alah, atau akad bai' al-samsarah);",
+        "akad keperantaraan (akad wakalah bil ujrah, akad ju'alah, atau akad bai' al-samsarah), akad musyarakah, atau akad mudharabah."
+      ]
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan terkait Mekanisme Wasathah yang Melibatkan LKS",
+      "butir": [
+        "Mekanisme 1:\n1) Calon Nasabah yang memiliki properti ('urudh) mengajukan pembiayaan kepada LKS;\n2) LKS melakukan penaksiran terhadap properti (taqwim al-'urudh) milik calon nasabah untuk ditentukan harga (tsaman) yang wajar, dalam rangka pembelian sebagiannya oleh LKS;\n3) LKS membeli (aqd al-bai') sebagian properti milik Nasabah, sehingga terjadi syirkah milik atas properti antara LKS dan Nasabah;\n4) Nasabah boleh menyewa properti sesuai dengan porsi kepemilikan LKS dengan akad ijarah;\n5) Nasabah dan LKS sebagai entitas syirkah melakukan akad wasathah dengan wasith dalam rangka penjualan properti kepada pihak lain, dengan akad wakalah bil ujrah, akad ju'alah, atau akad bai' al-samsarah.",
+        "Mekanisme 2:\n1) Calon Nasabah yang memiliki properti ('urudh) mengajukan pembiayaan kepada LKS;\n2) LKS melakukan penaksiran terhadap properti (taqwim al-'urudh) milik calon nasabah untuk ditentukan harga (tsaman) yang wajar, dalam rangka pembelian sebagiannya oleh LKS;\n3) LKS dan Wasith membeli (aqd al-bai') properti milik Nasabah, sehingga terjadi syirkah milik atas properti antara LKS dan Wasith;\n4) Wasith boleh menyewa properti sesuai dengan porsi kepemilikan LKS dengan akad ijarah;\n5) LKS melakukan akad wasathah dengan wasith dalam rangka penjualan properti kepada pihak lain, dengan akad wakalah bil ujrah, akad ju'alah, atau akad bai' al-samsarah.",
+        "Mekanisme 3:\n1) Pemilik properti mengajukan permohonan akad wasathah kepada Wasith dalam rangka penjualan properti ('urudh) miliknya;\n2) Wasith mengajukan pembiayaan kepada LKS dalam rangka bisnis keperantaraan (wasathah);\n3) LKS menyalurkan pembiayaan kepada Wasith dalam rangka bisnis keperantaraan dengan akad musyarakah atau mudharabah;\n4) Wasith (selaku mudharib atau syarik) melakukan kegiatan usaha antara lain dengan membeli ('aqd al-bai') properti dari pemilik sebagaimana dimaksud angka 1 untuk dijual;\n5) Keuntungan usaha Wasith (selaku mudharib atau syarik) dibagi antara Wasith dengan LKS (selaku shahibul mal/syarik) sesuai nisbah yang disepakati pada saat akad."
+      ]
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    },
+    {
+      "bab": "Kedelapan",
+      "judul": "",
+      "butir": [
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzaUcyT2pBTnhZWHM/view?usp=sharing&#038;resourcekey=0-QprcOlmc97vWaDcP2Z7GsQ",
+    "sha256": "751fce47521bc80f2d59e226a3038c3ba4c437cfe7b0f1dd4a53ff19c76e546b",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/keperantaraan-wasathah-dalam-bisnis-properti"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

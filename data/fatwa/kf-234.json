@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-234",
+  "nomor": "FATWA MUNAS MUI TAHUN 1980",
+  "tema": "Ibadah",
+  "judul": "Penentuan Awal Ramadhan, Awal Syawal / Idul Fitri dan Awal Zulhijjah / Idul Adha",
+  "tanggal_masehi": "1980-07-27",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/234/08.-Penentuan-Awal-Ramadhan,-Awal-Syawal-Idul-Fitri-Dan-Awal.pdf",
+    "sha256": "619bdb05bc27eb2ea529798b4bf4938ec6f7819e3aaccaae0b4dde8a787db0f0",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                   8\n            Penentuan awal Ramadhan,\n            Awal Syawal / Idul Fitri dan\n            Awal Zulhijjah / Idul Adha\n\n\n\n\n     Dewan Pimpinan Majelis Ulama Indonesia dalam Musyawarah\nNasional II Tahun 1980.\n\n\n                           MEMUTUSKAN\n\nMemfatwakan :\n1. Mengenai penetapan awal Ramadhan dan Awal Syawal / Idul Fitri\n   di kalangan fuqaha’ terdapat dua aliran, yaitu pertama aliran yang\n   berpegang pada matla’ (tempat terbitnya fajar dan terbenamnya\n   matahari). Aliran ini ditokohi oleh Imam Syafi’i dan kedua aliran\n   yang tidak perpegang ada matla’ (jumhur fuqaha).\n      Untuk mewujudkan ukhuwwah Islamiyah, Komisi Fatwa MUI\n      mengambil kesimpulan agar dalam penetapan awal Ramadhan dan\n      awal Syawal/Idul Fitri berpedoman pada pendapat jumhur, sehingga\n      rukyat yang terjadi di suatu negara Islam dapat diberlakukan\n      secara internasional (berlaku bagi negara-negara Islam yang lain).\n      Hal ini memerlukan kesempatan untuk membentuk lembaga\n      yang berstatus sebagai “Qadi Internasional” yang dipatuhi oleh\n      seluruh negara-negara Islam. Sebelum itu, berlakulah ketetapan\n      pemerintah masing-masing.\n2. Berbeda dengan masalah penetapan awal Ramadhan dan awal\n   Syawal/Idul Fitri ialah masalah penetapan awal bulan Zulhijjah/\n   Idul Adha. Dalam hal ini berlaku dengan matla’ masing-masing\n   negara. Dalam hal ini ulama telah konsesus. Dengan demikian,\n   Indonesia dalam melakukan shalat Idul Adha tidak dibenarkan\n   mengikuti negara lain yang berbeda matla’nya.\n\n\n\n146\n\f                          HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n                          Ditetapkan : Jakarta, 27 Juli 1980 M\n\n\n                 KOMISI FATWA\n            MAJELIS ULAMA INDONESIA\n\n\n\n           Ketua                          Sekretaris\n\n             ttd                              ttd\n\nProf. K.H. Ibrahim Hosen, LML      H. Musytari Yusuf, LA\n\n\n\n\n                                                            147\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong, mengingat kosong); baca teks lengkap / PDF resmi."
+  }
+}

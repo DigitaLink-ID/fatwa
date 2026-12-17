@@ -1,0 +1,48 @@
+{
+  "lembaga": "Komisi Fatwa",
+  "id": "kf-245",
+  "nomor": "FATWA MUI TAHUN 1996",
+  "tema": "Ibadah",
+  "judul": "Pemberian Zakat untuk Beasiswa",
+  "tanggal_masehi": "1996-02-19",
+  "tanggal_hijriah": null,
+  "industri": [],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [],
+  "mengingat": [],
+  "memperhatikan": [],
+  "ketentuan": [],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://fatwamui.com/storage/245/19.-Pemberian-Zakat-Untuk-Bea-Siswa.pdf",
+    "sha256": "a08ccd294e7a35ffbcc7928b6719eb251bf4eee4341d37150a715777200bb264",
+    "diunduh": "2026-12-13",
+    "teks_dari": null
+  },
+  "ekstraksi": {
+    "metode": "text-layer",
+    "model": "pdftotext (poppler)",
+    "tanggal": "2026-12-13",
+    "catatan": "                                19\n       PEMBERIAN ZAKAT UNTUK BEASISWA\n\n\n\n\n      Dewan Pimpinan Majelis Ulama Indonesia setelah :\n\n\nMemperhatikan : 1.        Penjelasan   Menteri     Pendidikan   dan\n                          Kebudayaan RI Prod. DR. Ing. Wardiman\n                          Djojonegoro dan Ketua Umum Majelis\n                          Ulama Indonesia K.H. Hasan Basri pada hari\n                          Kamis tanggal 25 Januari 1996.\n                     2. Rapat Pimpinan Harian Majelis Ulama\n                        Indonesia tanggal 13 Februari 1996.\n\nMengingat :          1.   Al-Qur’an dan Sunnah Rasullah SAW.\n                     2. Pedoman Dasar dan Pedoman Rumah\n                        Tangga, serta Program Kerja Majelis Ulama\n                        Indonesia 1995 2000.\n\n               Dengan bertawakkal kepada Allah SWT,\n\n                          MEMUTUSKAN\n\nMenetapkan :         Fatwa Majelis Ulama Indonesia tentang\n                     pemberian zakat untuk beasiswa sebagaimana\n                     terlampir pada Surat Fatwa ini.\n\n\n\n\n180\n\f                        HIMPUNAN FATWA MAJELIS ULAMA INDONESIA\n\n\n                   Ditetapkan : Jakarta, 29 Ramadhan 1416H\n                                          19 Februari 1996 M\n\n\n                DEWAN PIMPINAN\n            MAJELIS ULAMA INDONESIA\n\n\n Ketua Umum                         Sekretaris Umum\n\n      ttd                                   ttd\n\nK.H. Hasan Basri                 Drs. H.A. Nazri Adlani\n\n\n\n\n                                                          181\n\f               BIDANG IBADAH\n\n\n                LAMPIRAN SURAT FATWA MAJELIS ULAMA INDONESIA\n                                    Tentang\n                         Pemberian Zakat Untuk Beasiswa\n                           Nomor Kep.-120/MU/II/1996\n\n\n                Dewan Pimpinan Majelis Ulama Indonesia dengan ini\n           menyampaikan bahwa pada hari Sabtu tanggal 20 Ramadhan 1416\n           Hijriah, bertepatan dengan tanggal 10 Februari 1996 Miladiyah,\n           dilanjutkan pada hari Rabu 24 Ramadhan 1416 Hijriah, bertepatan\n           tanggal 14 Februari 1996 Miladiyah, Komisi Fatwa Majelis Ulama\n           Indonesia telah bersidang untuk membahas pemberian zakat untuk\n           beasiswa, yaitu :\n           Bagaimana hukum pemberian zakat untuk keperluan pendidikan,\n           khususnya pemberian beasiswa?\n                Sehubungan dengan masalah tersebut Sidang merumuskan\n           sebagai berikut :\n           Memberikan uang zakat untuk keperluan pendidikan, khususnya dalam\n           bentuk beasiswa, hukumnya adalah SAH, karena termasuk dalam\n           ashnaf fi sabilillah, yaitu bantuan yang dikeluarkan dari dana zakat\n           berdasarkan Al-Qur’an surat At-Taubah ayat 60 dengan alasan bahwa\n           pengertian fi sabilillah menurut sebagian ulama fiqh dari beberapa\n\n           mazhab dan ulama tafsir adalah “lafaznya umum”. Oleh karena itu,\n           berlakulah qaidah ushuliyah :\n\n                                                              ‫ﻪ‬‫ﻣ‬‫ﻮ‬‫ﻤ‬‫ﻋ‬‫ﻠﹶﻰ‬‫ﻋ‬‫ﻡ‬‫ﻮ‬‫ﻤ‬‫ﺍﻟﹾﻌ‬‫ﻘﹶﻰ‬‫ﺒ‬‫ﻳ‬\n               Sidang memberikan pertimbangan bahwa pelajar / mahasiswa / sarjana\n               muslim, penerima zakat beasiswa, hendaknya :\n               1. Berprestasi akademik.\n               2. Diprioritaskan bagi mereka yang kurang mampu.\n               3. Mempelajari ilmu pengetahuan yang bermanfaat bagi bangsa\n                   Indonesia.\n\n                                        Ditetapkan : Jakarta, 29 Ramadhan 1416 H\n                                                                19 Februari 1996 M\n\n\n                     Ketua Umum                     Ketua Komisi Fatwa\n\n                          ttd                                ttd\n\n                 K.H. Hasan Basri            Prof. K.H. Ibrahim Hosen, LML\n\n               182\n\f",
+    "ocr_ulang": {
+      "metode": "text-layer-ulang",
+      "tanggal": "2026-12-16",
+      "skor_glosarium": 1.0,
+      "grup": "D_komisi_di_luar_cakupan",
+      "catatan": "Di luar cakupan kodifikasi industri (tema bukan POM Iptek) — hanya teks mentah di-refresh, struktur ketentuan TIDAK dipaksakan. Lihat Lampiran A."
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": "Struktur tidak terdeteksi otomatis (menimbang kosong); baca teks lengkap / PDF resmi."
+  }
+}

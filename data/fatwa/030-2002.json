@@ -1,0 +1,118 @@
+{
+  "lembaga": "DSN",
+  "id": "030-2002",
+  "nomor": "30/DSN-MUI/VI/2002",
+  "tema": null,
+  "judul": "Pembiayaan Rekening Koran Syari’ah",
+  "tanggal_masehi": "2002-06-26",
+  "tanggal_hijriah": "15 Rabi’ul Akhir 1423 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa salah satu bentuk jasa pelayanan keuangan yang menjadi kebutuhan masyarakat adalah fasilitas pembiayaan rekening koran, yaitu fasilitas pinjaman atau pembiayaan dari rekening koran dengan ketentuan yang disepakati;",
+    "bahwa lembaga keuangan syari'ah (LKS) perlu merespon kebutuhan masyarakat tersebut dalam berbagai produknya;",
+    "bahwa agar fasilitas tersebut dilaksanakan sesuai dengan Syari'ah Islam, Dewan Syari'ah Nasional memandang perlu menetapkan fatwa mengenai hal tersebut untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Ma'idah [5]:1:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ …",
+      "terjemah": "\"Hai orang yang beriman! Penuhilah aqad-aqad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Isra' [17]: 34:",
+      "arab": "… وَأَوْفُوْا بِالْعَهْدِ، إِنَّ الْعَهْدَ كَانَ مَسْئُوْلاً",
+      "terjemah": "\"… Dan penuhilah janji; sesungguhnya janji itu pasti diminta pertanggunganjawabannya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Baqarah [2]: 275:",
+      "arab": "… وَأَحَلَّ اللهُ البَيْعَ وَحَرَّمَ الرَّبَا …",
+      "terjemah": "\"... dan Allah telah menghalalkan jual beli dan mengharamkan riba …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "Firman Allah SWT, QS. al-Baqarah [2]: 275:",
+      "arab": "الَّذِيْنَ يَأْكُلُونَ الرِّبَا لاَ يَقُومُونَ إِلاَّ كَمَا يَقُومُ الَّذِي يَتَخَبَّطُهُ الشَّيْطَانُ مِنَ الْمَسِّ، ذَلِكَ بِأَنَّهُمْ قَالُوا إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا، وَأَحَلَّ اللَّهُ الْبَيْعَ وَحَرَّمَ الرِّبَا، فَمَنْ جَاءَهُ مَوْعِظَةٌ مِنْ رَبِّهِ فَانْتَهَى فَلَهُ مَا سَلَفَ، وَأَمْرُهُ إِلَى اللَّهِ، وَمَنْ عَادَ فَأُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُوْنَ",
+      "terjemah": "\"Orang yang makan (mengambil) riba tidak dapat berdiri melainkan seperti berdirinya orang yang kemasukan syaitan lantaran (tekanan) penyakit gila. Keadaan mereka yang demikian itu adalah disebabkan mereka berkata (berpendapat), sesungguhnya jual beli itu sama dengan riba, padahal Allah telah menghalalkan jual beli dan mengharamkan riba. Orang yang telah sampai kepadanya larangan dari Tuhannya, lalu terus berhenti (dari mengambil riba), maka baginya apa yang telah diambilnya dahulu (sebelum datang larangan); dan urusannya (terserah) kepada Allah. Orang yang mengulangi (mengambil riba), maka orang itu adalah penghuni-penghuni neraka; mereka kekal di dalamnya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Imam al-Tirmidzi dari 'Amr bin 'Auf al-Muzani, Nabi s.a.w. bersabda:",
+      "arab": "الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Perjanjian boleh dilakukan di antara kaum muslimin kecuali perjanjian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadits Nabi riwayat Imam Ibnu Majah, al-Daraquthni, dan yang lain, dari Abu Sa'id al-Khudri, Nabi s.a.w. bersabda:",
+      "arab": "لاَ ضَرَرَ وَلاَ ضِرَارَ .",
+      "terjemah": "\"Tidak boleh membahayakan (merugikan) diri sendiri maupun orang lain.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah Fiqh:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا\nالـمَشَقَّةُ تَجْلِبُ التَّيْسِيْرَ\nالحَاجَةُ قَدْ تَنْزِلُ مَنْزِلَةَ الضَّرُوْرَةِ\nالثَّابِتُ بِالْعُرْفِ كَالثَّابِتِ بِالشَّرْعِ",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\"\n\"Kesulitan dapat menarik kemudahan.\"\n\"Keperluan dapat menduduki posisi darurat.\"\n\"Sesuatu yang berlaku berdasarkan adat kebiasaan sama dengan sesuatu yang berlaku berdasarkan syara' (selama tidak bertentangan dengan syari'at).\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari’ah Nasional pada hari Rabu, 15 Rabi’ul Akhir 1423 H. / 26 Juni 2002."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini, yang dimaksud dengan",
+      "butir": [
+        "Pembiayaan Rekening Koran Syariah (PRKS) adalah suatu bentuk pembiayaan rekening koran yang dijalankan berdasarkan prinsip syari’ah;",
+        "Wa’d (الوعد) adalah kesepakatan atau janji dari satu pihak (LKS) kepada pihak lain (nasabah) untuk melaksanakan sesuatu;",
+        "Wakalah adalah pelimpahan kekuasaan dari satu pihak (LKS) kepada pihak lain (nasabah) untuk melakukan akad (transaksi) tertentu yang diperlukan oleh nasabah;",
+        "Akad adalah transaksi atau perjanjian syar’i yang menimbulkan hak dan kewajiban."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "butir": [
+        "Ketentuan Akad"
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Penutup",
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara pihak-pihak terkait, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzZk1RcERMNEg4TWc/view?usp=sharing&#038;resourcekey=0-86eleWIwcI5_TChFasqOIg",
+    "sha256": "7cdbc804ccbc2da0ebb1307cda09b51c624de6020912e958a366d2fa69ed9d77",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/pembiayaan-rekening-koran-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

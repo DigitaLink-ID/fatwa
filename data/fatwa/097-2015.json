@@ -1,0 +1,219 @@
+{
+  "lembaga": "DSN",
+  "id": "097-2015",
+  "nomor": "97/DSN-MUI/XII/2015",
+  "tema": null,
+  "judul": "Sertifikat Deposito Syariah",
+  "tanggal_masehi": "2015-12-22",
+  "tanggal_hijriah": "10 Rabi' al-Awwal 1437 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa perbankan syariah memerlukan keragaman produk dan instrumen dalam peningkatan penghimpunan dana;",
+    "bahwa di antara produk dan instrumen penghimpunan dana yang dapat diterapkan di perbankan syariah adalah Sertifikat Deposito Syariah;",
+    "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan b perlu ditetapkan fatwa tentang Sertifikat Deposito Syariah (SDS) untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 1:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَوفوا بِالعُقودِ ...",
+      "terjemah": "\"Hai orang-orang yang beriman! Tunaikanlah akad-akad itu …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa` [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأمُرُكُم أَن تُؤَدُّوا الأَمٰنٰتِ إِلىٰ أَهلِها ...",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya. …\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Yusuf [12]: 72:",
+      "arab": "قَالُوا۟ نَفْقِدُ صُوَاعَ ٱلْمَلِكِ وَلِمَن جَآءَ بِهِۦ حِمْلُ بَعِيرٍ وَأَنَا۠ بِهِۦ زَعِيمٌ",
+      "terjemah": "\"Penyeru-penyeru itu berseru: ‘Kami kehilangan piala Raja; dan barang siapa yang dapat mengembalikannya, akan memperoleh bahan makanan (seberat) beban unta, dan aku menjamin terhadapnya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 275:",
+      "arab": "... وَأَحَلَّ ٱللَّهُ ٱلْبَيْعَ وَحَرَّمَ ٱلرِّبَوٰا۟ ...",
+      "terjemah": "\"... Allah telah menghalalkan jual beli dan mengharamkan riba ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah [2]: 278:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱتَّقُوا۟ ٱللَّهَ وَذَرُوا۟ مَا بَقِىَ مِنَ ٱلرِّبَوٰٓا۟ إِن كُنتُم مُّؤْمِنِينَ",
+      "terjemah": "\"Hai orang yang beriman! Bertakwalah kepada Allah dan tinggalkan sisa riba jika kamu orang yang beriman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa’ [4] : 29:",
+      "arab": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ لَا تَأْكُلُوٓا۟ أَمْوَٰلَكُم بَيْنَكُم بِٱلْبَٰطِلِ إِلَّآ أَن تَكُونَ تِجَٰرَةً عَن تَرَاضٍ مِّنكُمْ …",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah [5]: 2:",
+      "arab": "وَتَعَاوَنُوا۟ عَلَى ٱلْبِرِّ وَٱلتَّقْوَىٰ وَلَا تَعَاوَنُوا۟ عَلَى ٱلْإِثْمِ وَٱلْعُدْوَٰنِ",
+      "terjemah": "\"... Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan. ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibnu Majah dari Shuhaib RA:",
+      "arab": "ثَلَاثٌ فِيهِنَّ الْبَرَكَةُ الْبَيْعُ إِلَى أَجَلٍ وَالْمُقَارَضَةُ وَأَخْلَاطُ الْبُرِّ بِالشَّعِيرِ لِلْبَيْتِ لَا لِلْبَيْعِ.",
+      "terjemah": "\"Ada tiga hal yang mengandung berkah: jual beli tidak secara tunai, muqaradhah (mudharabah), dan mencampur gandum halus dengan gandum kasar (jewawut) untuk keperluan rumah tangga, bukan untuk dijual.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Baihaqi, al-Hakim, al-Daraquthni, Abu Dawud dari Abu Hurairah RA:",
+      "arab": "إِنَّ اللَّهَ يَقُولُ: أَناَ ثَالِثُ الشَرِيْكَيْنِ ما لَمْ يَخُنْ أَحَدُهُمَا صَاحِبَهُ، فَإِذَا خَانَ أَحَدُهُمَا صَاحِبَهُ خَرَجْتُ مِنْ بَيْنِهِمَا.",
+      "terjemah": "\"Sesungguhnya Allah berfirman: Aku (Allah) adalah yang ketiga dari dua pihak yang berserikat selama salah satu pihak tidak mengkhianati pihak yang lain. Apabila salah satu pihak telah berkhianat, Aku keluar dari mereka.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Muslim, al-Tirmidzi, al-Nasa`i, Abu Dawud, Ibnu Hibban, dan Ibnu Majah dari Abu Hurairah RA, riwayat Malik dari Sa’id bin al-Musayyab RA, riwayat Ahmad dari Ibnu Abbas RA dan Ibnu Umar RA:",
+      "arab": "نَهَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ بَيْعِ الْغَرَرِ .",
+      "terjemah": "\"Rasulullah SAW melarang jual beli yang mengandung gharar.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat Ibnu Majah dari ‘Ubadah bin al-Shamit RA, riwayat Ahmad dari Ibnu ‘Abbas RA, riwayat Malik dari Yahya al-Mazini RA, dan riwayat al-Hakim dan al-Daraquthni dari Abu Sa’id al-Khudriy RA:",
+      "arab": "لاَضَرَرَ وَلاَضِرَارَ .",
+      "terjemah": "\"Tidak boleh membahayakan / merugikan orang lain dan tidak boleh (pula) membalas bahaya (kerugian yang ditimbulkan oleh orang lain) dengan bahaya (perbuatan yang merugikannya).\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW riwayat al-Thabarani dari ‘Amr bin ‘Auf al-Muzani, riwayat al-Hakim dari Abu Hurairah RA:",
+      "arab": "وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا.",
+      "terjemah": "\"Kaum muslimin terikat dengan syarat-syarat yang mereka buat, kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, segala sesuatu dalam muamalah boleh dilakukan, kecuali ada dalil yang mengharamkannya.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُدْفَعُ بِقَدْرِ اْلإِمْكَانِ.",
+      "terjemah": "\"Segala madharat (bahaya) harus dihindarkan sedapat mungkin.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 62)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الضَّرَرُ يُزَالُ.",
+      "terjemah": "\"“Segala madharat (bahaya) harus dihilangkan.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 60)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "تَصَرُّفُ اْلإِمَامِ عَلَى الرَعِيَّةِ مَنُوْطٌ بِالْمَصْلَحَةِ.",
+      "terjemah": "\"Tindakan Imam (pemegang otoritas) terhadap rakyat harus mengikuti mashlahat.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 121)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "دَرْءُ الْمَفَاسِدِ مُقَدَّمٌ عَلَى جَلْبِ الْمَصَالِحِ.",
+      "terjemah": "\"Mencegah mafsadah (kerusakan) harus didahulukan daripada mengambil kemaslahatan.\" (As-Suyuthi, Al-Asybah wa al-Nazha`ir, 78, 105)"
+    }
+  ],
+  "memperhatikan": [
+    "Fatwa Dewan Syariah Nasional MUI No. 3/DSN-MUI/IV/2000 tentang Deposito;",
+    "Fatwa Dewan Syariah Nasional MUI No. 7/DSN-MUI/IV/2000 tentang Pembiayaan Mudharabah;",
+    "Fatwa Dewan Syariah Nasional MUI No. 94/DSN-MUI/IV/2014 tentang Repo Surat Berharga Syariah (SBS) Berdasarkan Prinsip Syariah;",
+    "Peraturan Otoritas Jasa Keuangan Nomor 10 /POJK.03/2015 tentang Penerbitan Sertifikat Deposito oleh Bank;",
+    "Rekomendasi Working Group Perbankan Syariah (WGPS) tentang Islamic Negotiable Certificate Of Deposit (NCD Syariah/Sertifikat Deposito Syariah) tanggal 27-29 September 2013 di Bandung;",
+    "Rekomendasi Working Group Perbankan Syariah (WGPS) tentang Rancangan Fatwa Sertifikat Deposito Syariah (SDS) tanggal 17 September 2015 di Makassar; dan",
+    "Pendapat dan saran peserta Rapat Pleno DSN-MUI pada Selasa, 22 Desember 2015 M./10 Rabi` al-Awwal 1437 H."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Sertifikat Deposito adalah simpanan dalam bentuk deposito yang sertifikat bukti kepemilikannya dapat dipindahtangankan sesuai dengan peraturan perundang-undangan yang berlaku;",
+        "Sertifikat Deposito Syariah (SDS) adalah simpanan dalam bentuk deposito berdasarkan prinsip syariah yang sertifikat bukti kepemilikannya dapat dipindahtangankan;",
+        "Bank Syariah adalah Bank Umum Syariah dan Unit Usaha Syariah sebagaimana dimaksud dalam peraturan perundang-undangan yang berlaku."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Penerbitan Sertifikat Deposito Syariah (SDS) dapat dilakukan dengan menggunakan akad Mudharabah;",
+        "Penerbitan SDS hanya boleh dilakukan oleh Bank Syariah sebagai pengelola dana (Mudharib);",
+        "Penerbit SDS wajib mengembalikan dana kepada Pemegang SDS pada saat jatuh tempo;",
+        "Bagi hasil SDS yang diterbitkan harus berasal dari kegiatan usaha yang didanai oleh SDS, baik kegiatan usaha yang memiliki imbal hasil tetap maupun yang memiliki imbal hasil tidak tetap, sesuai dengan akad;",
+        "Mekanisme bagi hasil dilakukan berdasarkan kesepakatan para pihak sesuai dengan prinsip syariah;",
+        "Penerbitan SDS tidak boleh menggunakan mekanisme bunga, termasuk mekanisme diskonto;",
+        "SDS hanya boleh dipindahtangankan setelah dana SDS digunakan dalam kegiatan usaha Penerbit SDS;",
+        "SDS boleh dipindahtangankan sebelum jatuh tempo;",
+        "Transaksi yang dilakukan untuk pemindahtanganan SDS hanya boleh menggunakan akad jual beli (bai’) dengan harga yang disepakati;",
+        "Pembelian SDS boleh dilakukan oleh individu, maupun entitas berupa:\na. lembaga keuangan syariah\nb. lembaga keuangan konvensional\nc. lembaga lainnya",
+        "SDS boleh diperdagangkan secara repo berdasarkan prinsip syariah di pasar sekunder."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan PenutupFatwa ini berlaku sejak tanggal ditetapkan, dan akan diubah serta disempurnakan sebagaimana mestinya jika di kemudian hari ternyata terdapat kekeliruan."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Penyelesaian Perselisihan Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzdS0zVmM0X2xSMVU/view?usp=sharing&#038;resourcekey=0-JHKnI-PHZbc7fSUMQZbeFw",
+    "sha256": "2411f029e90c1c675b61f9124a19c0dd19a04a0c36e721b6ba7b35d48d6ee4b6",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/sertifikat-deposito-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 16,
+      "butir_sesudah": 16,
+      "sub_butir_terpisah": 3,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

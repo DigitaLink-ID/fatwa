@@ -1,0 +1,230 @@
+{
+  "lembaga": "DSN",
+  "id": "052-2006",
+  "nomor": "52/DSN-MUI/III/2006",
+  "tema": null,
+  "judul": "Akad Wakalah bil Ujrah pada Asuransi Syari’ah dan reasuransi Syari’ah",
+  "tanggal_masehi": "2006-03-23",
+  "tanggal_hijriah": "23 Shafar 1427 H",
+  "industri": [
+    "asuransi",
+    "umum"
+  ],
+  "akad": [
+    "wakalah-bil-ujrah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa fatwa DSN No.10/DSN-MUI/2000 tentang Wakalah dan fatwa No. 21/DSN-MUI/X/2001 tentang Pedoman Umum Asuransi Syariah dinilai sifatnya masih sangat umum sehingga perlu dilengkapi dengan fatwa yang lebih rinci;",
+    "bahwa salah satu fatwa yang diperlukan adalah fatwa tentang Wakalah bil Ujrah untuk asuransi, yaitu salah satu bentuk akad Wakalah di mana peserta memberikan kuasa kepada perusahaan asuransi dengan imbalan pemberian ujrah (fee);",
+    "bahwa oleh karena itu, Dewan Syariah Nasional memandang perlu menetapkan fatwa tentang Wakalah bil Ujrah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Al-Nisa' [4]: 9:",
+      "arab": "وَلْيَخْشَ الَّذِينَ لَوْ تَرَكُواْ مِنْ خَلْفِهِمْ ذُرِّيَّةً ضِعَافاً خَافُواْ عَلَيْهِمْ فَلْيَتَّقُوا اللّهَ وَلْيَقُولُواْ قَوْلاً سَدِيداً",
+      "terjemah": "\"Dan hendaklah takut kepada Allah orang-orang yang seandainya meninggalkan dibelakang mereka anak-anak yang lemah, yang mereka khawatir terhadap (kesejahteraan) mereka. Oleh sebab itu hendaklah mereka bertakwa kepada Allah dan hendaklah mereka mengucapkan perkataan yang benar.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Hasyr [59]: 18:",
+      "arab": "يَآأَيُّهَا الَّذِيْنَ آمَنُوا اتَّقُوا اللّهَ وَلْتَنْظُرْ نَفْسٌ مَاقَدَّمَتْ لِغَدٍ، وَاتَّقُوا اللّهَ، إِنَّ اللّهَ خَبِيْرٌ بِمَاتَعْمَلُوْنَ",
+      "terjemah": "\"Hai orang yang beriman! Bertaqwalah kepada Allah dan hendaklah setiap diri memperhatikan apa yang telah dibuat untuk hari esok (masa depan). Dan bertaqwalah kepada Allah. Sesungguhnya Allah Maha Mengetahui apa yang kamu kerjakan.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Taubah [9]: 60:",
+      "arab": "إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاء وَالْمَسَاكِيْنِ وَالْعَامِلِيْنَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوْبُهُمْ وَفِي الرِّقَابِ وَالْغَارِمِيْنَ وَفِيْ سَبِيْلِ اللّهِ وَابْنِ السَّبِيْلِ، فَرِيضَةً مِّنَ اللّهِ، وَاللّهُ عَلِيمٌ حَكِيْمٌ",
+      "terjemah": "\"Sesungguhnya zakat-zakat itu, hanyalah untuk orang-orang fakir, orang-orang miskin, pengurus-pengurus zakat, para mu'allaf yang dibujuk hatinya, untuk (memerdekakan) budak, orang-orang yang berhutang, untuk jalan Allah dan untuk mereka yuang sedang dalam perjalanan, sebagai suatu ketetapan yang diwajibkan Allah, dan Allah Maha Mengetahui lagi Maha Bijaksana.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Kahf [18]: 19:",
+      "arab": "وَكَذلِكَ بَعَثْنَاهُمْ لِيَتَسَآءَلُوْا بَيْنَهُمْ، قَالَ قَائِلٌ مِنْهُمْ كَمْ لَبِثْتُمْ، قَالُوْا لَبِثْنَا يَوْمًا أَوْ بَعْضَ يَوْمٍ، قَالُوْا رَبُّكُمْ أَعْلَمُ بِمَالَبِثْتُمْ، فَابْعَثُوْا أَحَدَكُمْ بِوَرِقِكُمْ هَذِه إِلَى الْمَدِيْنَةِ فَلْيَنْظُرْ أَيُّهَا أَزْكَى طَعَامًا فَلْيَأْتِكُمْ بِرِزْقٍ مِنْهُ، وَلْيَتَلَطَّفْ وَلاَ يُشْعِرَنَّ بِكُمْ أَحَدًا.",
+      "terjemah": "\"Dan demikianlah Kami bangkitkan mereka agar saling bertanya di antara mereka sendiri. Berkata salah seorang di antara mereka: 'Sudah berapa lamakah kamu berada (di sini)?' Mereka menjawab: 'Kita sudah berada (di sini) satu atau setengah hari.' Berkata (yang lain lagi): 'Tuhan kamu lebih mengetahui berapa lama kamu berada (di sini). Maka suruhlah salah seorang kamu pergi ke kota dengan membawa uang perakmu ini, dan hendaklah ia lihat manakah makanan yang lebih baik, maka hendaklah ia membawa makanan itu untukmu, dan hendaklah ia berlaku lemah lembut, dan janganlah sekali-kali menceritakan halmu kepada seseorang pun.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. Yusuf [12]: 55:",
+      "arab": "اجْعَلْنِيْ عَلَى خَزَائِنِ اْلأَرْضِ، إِنِّيْ حَفِيْظٌ عَلِيْمٌ.",
+      "terjemah": "\"Jadikanlah aku bendaharawan negara (Mesir). Sesung-guhnya aku adalah orang yang pandai menjaga lagi berpengalaman.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 58:",
+      "arab": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَى أَهْلِهَا وَإِذَا حَكَمْتُمْ بَيْنَ النَّاسِ أَنْ تَحْكُمُوا بِالْعَدْلِ إِنَّ اللهَ نِعِمَّا يَعِظُكُمْ بِهِ، إِنَّ اللهَ كَانَ سَمِيْعًا بَصِيْرًا",
+      "terjemah": "\"Sesungguhnya Allah menyuruh kamu menyampaikan amanat kepada yang berhak menerimanya dan apabila kamu menetapkan hukum di antara manusia, hendaklah dengan adil. Sesungguhnya Allah memberi pengajaran yang sebaik-baiknya kepadamu. Sesungguhnya Allah adalah Maha Mendengar lagi Maha Melihat.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 35:",
+      "arab": "وَإِنْ خِفْتُمْ شِقَاقَ بَيْنِهِمَا فَابْعَثُواْ حَكَماً مِّنْ أَهْلِهِ وَحَكَماً مِّنْ أَهْلِهَا إِن يُرِيدَا إِصْلاَحاً يُوَفِّقِ اللّهُ بَيْنَهُمَا إِنَّ اللّهَ كَانَ عَلِيماً خَبِيراً",
+      "terjemah": "\"Dan jika kalian khawatirkan terjadi persengketaan di antara keduanya, maka kirimlah seorang hakam dari keluarga laki-laki dan seorang hakam dari keluarga wanita. Jika kedua hakam itu bermaksud mengadakan perbaikan, niscaya Allah memberi taufik kepada suami-istri itu. Sesungguhnya Allah Maha Mengetahui lagi Maha Menilik.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]: 2:",
+      "arab": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ وَاتَّقُوا اللَّهَ إِنَّ اللَّهَ شَدِيدُ الْعِقَابِ",
+      "terjemah": "\"Dan tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan pelanggaran. Dan bertakwalah kamu kepada Allah, sesungguhnya Allah amat berat siksa-Nya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Maidah [5]: 1:",
+      "arab": "يَآ أَيُّهَا الَّذِيْنَ آمَنُوْا أَوْفُوْا بِالْعُقُوْدِ أُحِلَّتْ لَكُمْ بَهِيْمَةُ اْلأَنْعَامِ إِلاَّ مَا يُتْلَى عَلَيْكُمْ غَيْرَ مُحِلِّى الصَّيْدِ وَأَنْتُمْ حُرُمٌ، إِنَّ اللهَ يَحْكُمُ مَا يُرِيْدُ",
+      "terjemah": "\"Hai orang yang beriman! Tunaikanlah akad-akad itu. Dihalalkan bagimu binatang ternak, kecuali yang akan dibacakan kepadamu. (Yang demikian itu) dengan tidak menghalalkan berburu ketika kamu sedang mengerjakan haji. Sesungguhnya Allah menetapkan hokum-hukum menurut yang dikehendaki-Nya.\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Nisa' [4]: 29:",
+      "arab": "يَاأَيُّهَا الَّذِيْنَ ءَامَنُوْا لاَ تَأْكُلُوْا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ إِلاَّ أَنْ تَكُونَ تِجَارَةً عَنْ تَرَاضٍ مِنْكُمْ وَلاَ تَقْتُلُوْا أَنْفُسَكُمْ، إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا",
+      "terjemah": "\"Hai orang yang beriman! Janganlah kalian memakan (mengambil) harta orang lain secara batil, kecuali jika berupa perdagangan yang dilandasi atas sukarela di antara kalian. Dan janganlah kamu membunuh dirimu; sesung-guhnya Allah adalah Maha Penyayang kepadamu.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Bukhari:",
+      "arab": "حَدَّثَنَا عَلِيُّ بْنُ عَبْدِ اللهِ، حَدَّثَنَا سُفْيَانُ، حَدَّثَنَا شَبِيْبُ بْنُ غَرْقَدَةَ، قَالَ: سَمِعْتُ الْحَيَّ يُتَحَدَّثُوْنَ عَنْ عُرْوَةَ: أَنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَألِهِ وَسَلَّمَ أَعْطَاهُ دِيْنَارًا يَشْتَرِيْ لَهُ بِهِ شَاةً، فَاشْتَرَى لَهُ بِهِ شَاتَيْنِ، فَبَاعَ إِحْدَاهُمَا بِدِيْنَارٍ، فَجَاءَ بِدِيْنَارٍ وَشَاةٍ، فَدَعَا لَهُ بِالْبَرَكَةِ فِيْ بَيْعِهِ، وَكَانَ لَوِ اَشْتَرَى التُّرَابَ لَرَبِحَ فِيْهِ (رواه البخاري، [بيروت: دار الفكر، 1995]، ج 2، ص 323، رقم 3642)",
+      "terjemah": "\"Ali bin Abdullah menceritakan kepada kami, Sufyan menceritakan kepada kami, Syabib binGharqadah menceritakan kepada kami, ia berkata: saya mendengar penduduk bercerita tentang 'Urwah, bahwa Nabi s.a.w. memberikan uang satu dinar kepadanya agar dibelikan seekor kambing untuk beliau; lalu dengan uang tersebut ia membeli dua ekor kambing, kemudian ia jual satu ekor dengan harga satu dinar. Ia pulang membawa satu dinar dan satu eor kambing. Nabi s.a.w. mendoakannya dengan keberkatan dalam jual belinya. Seandainya 'Urwah membeli tanah pun, ia pasti beruntung.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Bukhari:",
+      "arab": "عَنْ أَبِيْ حُمَيْدٍ السَّاعِدِيِّ رَضِيَ اللهُ عَنْهُ، قَالَ: اِسْتَعْمَلَ رَسُوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَألِهِ وَسَلَّمَ رَجُلاً مِنَ اْلأَسْدِ عَلَى صَدَقَاتِ بَنِيْ سُلَيْمٍ يُدْعَى ابْنَ اللُّتْبِيَّةِ، فَلَمَّا جَاءَ حَاسَبَهُ (رواه البخاري، [بيروت: دار الفكر، 1995]، ج 1، ص 322، رقم 1500)",
+      "terjemah": "\"Diriwayatkan dai Abu Humaid al-Sa'idi r.a., ia berkata: Rasulullah s.a.w. mengangkat seorang laki-laki dari suku Asd bernama Ibn Lutbiyah sebagai amil (petugas) untuk menarik zakat dari Bani Sulaim; ketika pulang (dari tugas tersebut), Rasulullah memeriksanya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Bukhari dan Muslim:",
+      "arab": "عَنْ بُسْرِ بْنِ سَعِيْدٍ أَنَّ ابْنَ السَّعْدِيِّ الْمَالِكِيِّ قَالَ: اسْتَعْمَلَنِيْ عُمَرُ عَلَى الصَّدَقَةِ، فَلَمَّا فَرَغْتُ مِنْهَا وَأَدَّيْتُ إِلَيْهِ أَمَرَ لِيْ بِعُمَالَةٍ، فَقُلْتُ: إِنَّمَا عَمِلْتُ للهِ، فَقَالَ: خُذْ مَا أُعْطِيْتَ، فَإِنِّيْ عَمِلْتُ عَلَى عَهْدِ رَسًوْلِ اللهِ صَلَّى اللهُ عَلَيْهِ وَألِهِ وَسَلَّمَ فَعَمَّلَنِيْ، فَقُلْتُ مِثْلَ قَوْلِكَ، فَقَالَ لِيْ رَسًوْلُ اللهِ صَلَّى اللهُ عَلَيْهِ وَألِهِ وَسَلَّمَ: إِذَا أُعْطِيْتَ شَيْئًا مِنْ غَيْرِ أَنْ تَسْألَ فَكُلْ وَتَصَدَّقْ. (متفق عليه؛ نيل الأوطار للشوكاني، [القاهرة: دار الحديث، 2000] ، ج.: 4؛ ص.: 527)",
+      "terjemah": "\"Diriwayatkan dari Busr bin Sa'id bahwa Ibn Sa'diy al-Maliki berkata: Umar mempekerjakan saya untuk mengambil sedekah (zakat). Setelah selesai dan sesudah saya menyerahkan zakat kepadanya, Umar memerintahkan agar saya diberi imbalan (fee). Saya berkata: saya bekerja hanya karena Allah. Umar menjawab: Ambillah apa yang kamu beri; saya pernah bekerja (seperti kamu) pada masa Rasul, lalu beliau memberiku imbalan; saya pun berkata seperti apa yang kamu katakan. Kemudian Rasul bersabda kepada saya: Apabila kamu diberi sesuatu tanpa kamu minta, makanlah (terimalah) dan bersedekahlah.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim dari Abu Hurairah:",
+      "arab": "مَنْ فَرَّجَ عَنْ مُسْلِمٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا، فَرَّجَ اللهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ، وَاللهُ فِيْ عَوْنِ الْعَبْدِ مَادَامَ الْعَبْدُ فِيْ عَوْنِ أَخِيْهِ (رواه مسلم)",
+      "terjemah": "\"Barang siapa melepaskan dari seorang muslim suatu kesulitan di dunia, Allah akan melepaskan kesulitan darinya pada hari kiamat; dan Allah senantiasa menolong hamba-Nya selama ia (suka) menolong saudaranya.\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi dari 'Amr bin 'Auf:",
+      "arab": "... وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا. (رواه الترمذي عن عمرو بن عوف)",
+      "terjemah": "\"… Kaum muslimin terikat dengan syarat-syarat yang mereka buat kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh yang menegaskan:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "\"Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat para ulama, antara lain:\na. وَيَجُوْزُ التَّوْكِيْلُ بِجُعْلٍ وَغَيْرِ جُعْلٍ، فَإِنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَألِهِ وَسَلَّمَ وَكَّلَ أُنَيِسًا فِيْ إِقَامَةِ الْحَدِّ، وَعُرْوَةَ فِيْ شِرَاءِ شَاةٍ، وَأبَا رَافِعٍ فِيْ قَبُوْلِ النِّكَاحِ بِغَيْرِ جُعْلٍ؛ وَكَانَ يَبْعَثُ عُمَّالَهُ لِقَبْضِ الصَّدَقَاتِ وَيَجْعَلُ لَهُمْ عُمَالَةً (المغنى لإبن قدامة، [القاهرة: دار الحديث، 2004]، ج. 6، ص. 468) \"Akad taukil (wakalah) boleh dilakukan, baik dengan imbalan maupun tanpa imbalan. Hal itu karena Nabi shallallahu 'alaihi wa alihi wa sallam pernah mewakilkan kepada Unais untuk melaksanakan hukuman, kepada Urwah untuk membeli kambing, dan kepada Abu Rafi' untuk melakukan qabul nikah, (semuanya) tanpa memberi-kan imbalan. Nabi pernah juga mengutus para pegawainya untuk memungut sedekah (zakat) dan beliau memberikan imbalan kepada mereka.\" (Ibn Qudamah, al-Mughni, [Kairo: Dar al-Hadis, 2004], juz 6, h. 468)\nb. Pendapat Imam Syaukani ketika menjelaskan hadis Busr bin Sa'id : وَفِيْهِ أَيْضًا دَلِيْلٌ عَلَى أَنَّ مَنْ نَوَى التَّبَرُّعَ يَجُوْزُ لَهُ أَخْذُ اْلأُجْرَةِ بَعْدَ ذَلِكَ (نيل الأوطار للشوكاني، [القاهرة: دار الحديث، 2000] ، ج.: 4؛ ص.: 527) \"Hadis Busr bin Sa'id tersebut menunjukkan pula bahwa orang yang melakukan sesuatu dengan niat tabarru' (semata-mata mencari pahala, dalam hal ini menjadi wakil) boleh menerima imbalan.\" (Al-Syaukani, Nail al-Authar, [Kairo: Dar al-Hadits, 2000], j. 4, h. 527).\nc. وَأَجْمَعَتِ اْلأُمَّةُ عَلَى جَوَازِ الْوَكَالَةِ لِلْحَاجَةِ إِلَيْهَا، وَتَصِحُّ بِأَجْرٍ وَبِغَيْرِ أَجْرٍ. (المعاملات المالية المعاصرة للدكتور وهبة الزحيلى ص.: 89) \"Umat sepakat bahwa wakalah boleh dilakukan karena diperlukan. Wakalah sah dilakukan baik dengan imbalan maupun tanpa imbalan.\" (Wahbah al-Zuhaili, al-Mu'amalat al-Maliyyah al-Mu'ashirah, [Dimasyq: Dar al-Fikr, 2002], h. 89)\nd. تَصِحُّ الْوَكَالَةُ بِأَجْرٍ وَبِغَيْرِ أَجْرٍ، لأنَّ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَألِهِ وَسَلَّمَ كَانَ يَبْعَثُ عُمَّالَهُ لِقَبْضِِ الصَّدَقَاتِ وَيَجْعَلُ لَهُمْ عُمُوْلَةً... وَإِذَا كَانَتِ الْوَكَالَةُ بِأَجْرٍ أَيْ (بِجُعْلٍ) فَحُكْمُهَا حُكْمُ اْلإِجَارَاتِ. (تكملة فتح القدير، ج. 6، ص. 2؛ الفقه الإسلامى وأدلته للدكتور وهبة الزحيلى ج.5 ص. 4058) \"Wakalah sah dilakukan baik dengan imbalan maupun tanpa imbalan, hal itu karena Nabi shallallahu 'alaihi wa alihi wa sallam pernah mengutus para pegawainya untuk memungut sedekah (zakat) dan beliau memberikan imbalan kepada mereka… Apabila wakalah dilakukan dengan memberikan imbalan maka hukumnya sama dengan hukum ijarah.\" (Fath al-Qadir, juz 6, h. 2; Wahbah al-Zuhaili, al-Fiqh alIslami wa Adillatuh, [Dimasyq: Dar al-Fikr, 2002], juz 5, h. 4058).\ne. أَذِنَ (الْمُوَكِّلُ) لَهُ (الْوَكِيْلِ) فِي التَّوْكِيْلِ فَيَجُوْزُ لَهُ ذَلِكَ، لأَنَّهُ عَقْدٌ أَذِنَ لَهُ بِهِ، فَكَانَ لَهُ فِعْلُهُ. (المغنى لإبن قدامة، [القاهرة: دار الحديث، 2004]، ج. 6، ص. 470) \"(Jika) muwakkil mengizinkan wakil untuk mewakilkan (kepada orang lain), maka hal itu boleh; karena hal tersebut merupakan akad yang telah diizinkan kepada wakil; oleh karena itu, ia boleh melakukannya (mewakilkan kepada orang lain).\" (Ibn Qudamah, al-Mughni, [Kairo: Dar al-Hadis, 2004], juz 6, h. 470).",
+    "Hasil Lokakarya Asuransi Syari'ah DSN-MUI dan AASI (Asosiasi Asuransi Syariah Indonesia) tanggal 7-8 Jumadi al-Ula 1426 H / 14-15 Juni 2005 M.",
+    "Pendapat dan saran peserta Rapat Pleno Dewan Syari'ah Nasional pada 23 Shafar 1427 H/23 Maret 2006."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam Fatwa ini, yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "asuransi adalah asuransi jiwa, asuransi kerugian dan reasuransi syariah;",
+        "peserta adalah peserta asuransi (pemegang polis) atau perusahaan asuransi dalam reasuransi syari'ah."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan Hukum",
+      "pengantar": null,
+      "butir": [
+        "Wakalah bil Ujrah boleh dilakukan antara perusahaan asuransi dengan peserta.",
+        "Wakalah bil Ujrah adalah pemberian kuasa dari peserta kepada perusahaan asuransi untuk mengelola dana peserta dengan imbalan pemberian ujrah (fee).",
+        "Wakalah bil Ujrah dapat diterapkan pada produk asuransi yang mengandung unsur tabungan (saving) maupun unsur tabarru' (non-saving)."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Akad yang digunakan adalah akad Wakalah bil Ujrah.",
+        "Objek Wakalah bil Ujrah meliputi antara lain:\na. kegiatan administrasi\nb. pengelolaan dana\nc. pembayaran klaim\nd. underwriting\ne. pengelolaan portofolio risiko\nf. pemasaran\ng. investasi",
+        "Dalam akad Wakalah bil Ujrah, harus disebutkan sekurang-kurangnya:\na. hak dan kewajiban peserta dan perusahaan asuransi;\nb. besaran, cara dan waktu pemotongan ujrah fee atas premi;\nc. syarat-syarat lain yang disepakati, sesuai dengan jenis asuransi yang diakadkan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "Kedudukan dan Ketentuan Para Pihak dalam Akad Wakalah bil Ujrah",
+      "pengantar": null,
+      "butir": [
+        "Dalam akad ini, perusahaan bertindak sebagai wakil (yang mendapat kuasa) untuk mengelola dana.",
+        "Peserta (pemegang polis) sebagai individu, dalam produk saving dan tabarru', bertindak sebagai muwakkil (pemberi kuasa) untuk mengelola dana.",
+        "Peserta sebagai suatu badan/kelompok, dalam akun tabarru' bertindak sebagai muwakkil (pemberi kuasa) untuk mengelola dana.",
+        "Wakil tidak boleh mewakilkan kepada pihak lain atas kuasa yang diterimanya, kecuali atas izin muwakkil (pemberi kuasa);",
+        "Akad Wakalah adalah bersifat amanah (yad amanah) dan bukan tanggungan (yad dhaman) sehingga wakil tidak menanggung risiko terhadap kerugian investasi dengan mengurangi fee yang telah diterimanya, kecuali karena kecerobohan atau wanprestasi.",
+        "Perusahaan asuransi sebagai wakil tidak berhak memperoleh bagian dari hasil investasi, karena akad yang digunakan adalah akad Wakalah. ."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "Investasi",
+      "pengantar": null,
+      "butir": [
+        "Perusahaan asuransi selaku pemegang amanah wajib menginvestasikan dana yang terkumpul dan investasi wajib dilakukan sesuai dengan syariah.",
+        "Dalam pengelolaan dana investasi, baik tabarru' maupun saving, dapat digunakan akad Wakalah bil Ujrah dengan mengikuti ketentuan seperti di atas, akad Mudharabah dengan mengikuti ketentuan fatwa Mudharabah."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrase Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan, dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzYzRwN0xTLUx0cVU/view?usp=sharing&#038;resourcekey=0-l48SDBpnVmSZo10Z2Pnn9w",
+    "sha256": "4575e68bb2fb9ed1a5ec6038d8a6c957b1f8c511a81a60ed8257f2e7b64825b6",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/akad-wakalah-bil-ujrah-pada-asuransi-syariah-dan-reasuransi-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 18,
+      "butir_sesudah": 18,
+      "sub_butir_terpisah": 10,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

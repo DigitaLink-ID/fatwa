@@ -1,0 +1,205 @@
+{
+  "lembaga": "DSN",
+  "id": "103-2016",
+  "nomor": "103/DSN-MUI/X/2016",
+  "tema": null,
+  "judul": "Novasi Subjektif Berdasarkan Prinsip Syariah",
+  "tanggal_masehi": "2016-10-01",
+  "tanggal_hijriah": "29 Dzulhijjah 1436 H",
+  "industri": [
+    "perbankan"
+  ],
+  "akad": [
+    "hawalah"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa masyarakat dan Lembaga Keuangan Syariah (LKS) memerlukan penjelasan tentang Novasi Subjektif dari segi prinsip syariah;",
+    "bahwa ketentuan hukum mengenai Novasi Subjektif berdasarkan prinsip syariah belum diatur dalam fatwa DSN-MUI;",
+    "bahwa atas dasar pertimbangan huruf a dan b, DSN-MUI memandang perlu menetapkan fatwa tentang Novasi Subjektif berdasarkan prinsip syariah untuk dijadikan pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Ma`idah (5): 1:",
+      "arab": "يٰأَيُّهَا الَّذينَ ءامَنوا أَوفوا بِالعُقودِ ...",
+      "terjemah": "\"Hai orang yang beriman, penuhilah akad-akad itu ...\""
+    },
+    {
+      "jenis": "ayat",
+      "rujukan": "QS. al-Baqarah (2): 282:",
+      "arab": "يَا أَيُّهَا الَّذِيْنَ آمَنُواْ إِذَا تَدَايَنتُم بِدَيْنٍ إِلَى أَجَلٍ مُّسَمًّى فَاكْتُبُوهُ وَلْيَكْتُبْ بَّيْنَكُمْ كَاتِبٌ بِالْعَدْلِ وَلاَ يَأْبَ كَاتِبٌ أَنْ يَكْتُبَ كَمَا عَلَّمَهُ اللّهُ فَلْيَكْتُبْ وَلْيُمْلِلِ الَّذِيْ عَلَيْهِ الْحَقُّ وَلْيَتَّقِ اللّهَ رَبَّهُ وَلاَ يَبْخَسْ مِنْهُ شَيْئًا ...",
+      "terjemah": "\"Hai orang yang beriman! Apabila kamu bermu'amalah tidak secara tunai untuk waktu yang ditentukan, hendaklah kamu menuliskannya. Dan hendaklah seorang penulis di antara kamu menuliskannya dengan benar. Dan janganlah penulis enggan menuliskannya sebagaimana Allah mengajarkannya, maka hendaklah ia menulis, dan hendaklah orang yang berutang itu mengimlakkan (apa yang akan ditulis itu), dan hendaklah ia bertakwa kepada Allah Tuhannya, dan janganlah ia mengurangi sedikitpun daripada hutangnya ...\""
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Imam al-Bukhari, Muslim, Abu Dawud, dan Ibnu Majah dari Abu Hurairah, Rasulullah bersabda:",
+      "arab": "مَطْلُ الْغَنِيِّ ظُلْمٌ، فَإِذَا أُتْبِعَ أَحَدُكُمْ عَلَى مَلِيْءٍ فَلْيَتْبَعْ.",
+      "terjemah": "\"Menunda-nunda pembayaran utang yang dilakukan oleh orang mampu adalah suatu kezaliman. Maka, jika seseorang di antara kamu dialihkan hak penagihan piutangnya (dihawalahkan) kepada pihak yang mampu, terimalah\" (HR. Bukhari)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Al-Tirmidzi:",
+      "arab": "عَنْ عَمْرِو بْنِ عَوْفٍ الْمُزَنِيِّ رضي الله تعالى عنه أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ : الصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إلَّا صُلْحًا حَرَّمَ حَلَالًا أَوْ أَحَلَّ حَرَامًا. وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ، إلَّا شَرْطًا حَرَّمَ حَلَالًا، أَوْ أَحَلَّ حَرَامًا. رَوَاهُ التِّرْمِذِيُّ وَصَحَّحَهُ.",
+      "terjemah": "\"Dari ‘Amr bin ‘Auf al-Muzani, bahwa Rasulullah SAW bersabda: Sulh (penyelesaian sengketa melalui musyawarah untuk mufakat) dapat dilakukan di antara kaum muslimin kecuali sulh yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram.\" (H.R. Al-Tirmidzi dan beliau menilainya shahih)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Muslim:",
+      "arab": "عَنْ عُبَادَةَ بْنِ الصَّامِتِ قَالَ قَالَ رَسُولُ اللهِ صلى الله عليه وسلم : الذَّهَبُ بِالذَّهَبِ وَالْفِضَّةُ بِالْفِضَّةِ وَالْبُرُّ بِالْبُرِّ وَالشَّعِيرُ بِالشَّعِيرِ وَالتَّمْرُ بِالتَّمْرِ وَالْمِلْحُ بِالْمِلْحِ مِثْلاً بِمِثْلٍ سَوَاءً بِسَوَاءٍ يَدًا بِيَدٍ فَإِذَا اخْتَلَفَتْ هَذِهِ الأَصْنَافُ فَبِيعُوا كَيْفَ شِئْتُمْ إِذَا كَانَ يَدًا بِيَدٍ. رواه مسلم.",
+      "terjemah": "\"Dari ‘Ubadah bin al-Shamit RA. Dia berkata, Rasulullah SAW bersabda: (Juallah) emas dengan emas, perak dengan perak, gandum dengan gandum, sya'ir dengan sya'ir, kurma dengan kurma, dan garam dengan garam (dengan syarat harus) sama dan sejenis serta secara tunai. Jika jenisnya berbeda, juallah sekehendakmu jika dilakukan secara tunai.\" (H.R. Muslim)"
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Abu Dawud:",
+      "arab": "عَنْ ابْنِ عُمَرَ ، قَالَ: كُنْتُ أَبِيعُ الْإِبِلَ بِالْبَقِيعِ فَأَبِيعُ بِالدَّنَانِيرِ، وَآخُذُ الدَّرَاهِمَ وَأَبِيعُ بِالدَّرَاهِمِ وَآخُذُ الدَّنَانِيرَ، آخُذُ هَذِهِ مِنْ هَذِهِ وَأُعْطِي هَذِهِ مِنْ هَذِهِ فَأَتَيْتُ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَهُوَ فِي بَيْتِ حَفْصَةَ فَقُلْتُ: يَا رَسُولَ اللَّهِ، رُوَيْدَكَ أَسْأَلُكَ إِنِّي أَبِيعُ الْإِبِلَ بِالْبَقِيعِ فَأَبِيعُ بِالدَّنَانِيرِ وَآخُذُ الدَّرَاهِمَ ، وَأَبِيعُ بِالدَّرَاهِمِ وَآخُذُ الدَّنَانِيرَ ، آخُذُ هَذِهِ مِنْ هَذِهِ وَأُعْطِي هَذِهِ مِنْ هَذِهِ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «لَا بَأْسَ أَنْ تَأْخُذَهَا بِسِعْرِ يَوْمِهَا مَا لَمْ تَفْتَرِقَا وَبَيْنَكُمَا شَيْءٌ» (رواه أبو داود)",
+      "terjemah": "\"Dari Ibn Umar RA, dulu aku menjual unta di Baqi’. Aku menjualnya dengan dinar dan menerima pembayarannya dengan dirham. Aku (juga) menjualnya dengan dirham dan menerima (pembayarannya) dengan dinar. Aku mengambil ini untuk itu, dan memberi itu untuk ini (maksudnya: dinar dan dirham). Lalu aku mendatangi Rasulullah SAW. Saat itu beliau sedang di rumah Hafshah. Aku bertanya, \"Wahai Rasulullah. Sebentar, aku ingin bertanya kepadamu, aku menjual unta di Baqi’. Aku menjualnya dengan dinar dan menerima (pembayarannya) dengan dirham. Aku (juga) menjualnya dengan dinar dan menerima (pembayarannya) dengan dinar. Aku mengambil ini untuk itu, dan memberi itu untuk ini.\" Rasulullah SAW menjawab, \"Tidak ada masalah jika kamu menerimanya dengan harga di hari itu dan kalian berdua tidak berpisah sementara masih ada sesuatu (yang belum dibayar).\" (H.R. Abu Dawud)"
+    },
+    {
+      "jenis": "ijma",
+      "rujukan": "Ijma’ ulama tentang larangan bai’ al-dain bi al-dain:",
+      "arab": "وَأَجْمَعُوْا عَلَى أَنَّ بَيْعَ الدَّيْنِ بِالدَّيْنِ لَا يَجُوْزُ",
+      "terjemah": "\"Para ulama telah konsensus bahwa bai’ ad-dain bi ad-dain itu tidak dibolehkan.\""
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fikih:",
+      "arab": "الأَصْلُ فِي الْمُعَامَلَاتِ الإِبَاحَةُ إِلاَّ أَنْ يَّدُلَّ دَلِيلٌ عَلَى تَحْرِيمِهَا .",
+      "terjemah": "\"Pada dasarnya, segala bentuk muamalat itu boleh dilakukan kecuali ada dalil yang mengharamkannya.\""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat Jumhur ulama yang ditranmisikan (nuqil) dari Ibn Umar, Hasan Bashri, Thawus, Zuhri, dan Qatadah, tentang bolehnya penjualan piutang kepada pihak yang berutang (Madin);",
+    "Pendapat ulama Zhahiriah yang ditranmisikan (nuqil) dari Ibn Abbas dan Ibn Syubrumah tentang dilarangnya penjualan piutang kepada pihak yang berutang (Madin);",
+    "Fatwa kontemporer tentang hawalah yang menegaskan bahwa pengalihan utang pembiayaan dengan akad hawalah bil ujrah dibolehkan. Di antaranya: اطَّلَعَتِ الْهَيْئَةُ عَلىَ اسْتِفْسَارِ الشَّرِكَةِ الإِسْلَامِيَّةِ لِلتَّأْمِيْنِ بِشَأْنِ مَشْرُوْعِيَّةِ نَقْلِ الْمُرَابَحَةِ مِنْ عَمِيْلٍ إِلَى آخَر بِرَصِيْدِهَا الْمُتَبَقِّى، وَرَأَتِ الْهَيْئَةُ أَنْ ذَلِكَ مِنْ قَبِيْلِ حِوَالَةِ الدَّيْنِ وَلَا تُسَمَّى نَقْلًا لِلْمُرَابَحَةِ لِأَنَّ الْمُرَابَحَةَ تَمَّتْ بَيْنَ الشِّرْكَةِ وَالْعَمِيْلِ الْأَوَّلِ وَانْتَهَتْ، وَلَا يُمْكِنُ نَقلُ الْعَقْدِ، وَإِنَّمَا يُمْكِنُ نَقْلُ الْإِلْتِزَامِ النَّاشِئِ عَنِ الْمُرَابَحَةِ بِوَاسِطَةِ عَقْدِ الْحِوَالَةِ. \"Dewan pengawas syariah telah menelaah pertanyaan yang diajukan oleh perusahaan asuransi syariah tentang hukum mengalihkan akad murabahah dari satu nasabah ke pihak lain dengan sisa cicilannya. Menurut Dewan pengawas syariah, pengalihan tersebut termasuk hawalah dan bukan termasuk pengalihan murabahah, karena akad murabahah antara perusahaan dengan nasabah yang pertama sudah berakhir, dan akadnya tidak bisa dialihkan, tetapi yang mungkin adalah mengalihkan kewajiban (iltizam) yang ditimbulkan akad murabahah dengan akad hawalah.\" (DR 'Izzudin Muhammad Khaujah, editor: Dr. Abdu Sattar Abu Gudah, al-Dalil al-Syar'i li al-Murabahah, Majmu'ah Dallah aI-Barakah al-Amanah aI-'Ammah- Ii al-Haiah aI-Syar'iyah aIMuwahhadah, Cet. 1, tahun 1998, hal. 18).",
+    "Fatwa-fatwa kontemporer:\na. Keputusan Lembaga Fikih Islam OKI لَا يَجُوْزُ بَيْعُ الدَّيْنِ الْمُؤَجَّلِ مِنْ غَيْرِ الْمَدِيْنِ بِنَقْدٍ مُعَجَّلٍ مِنْ جِنْسِهِ أَوْ مِنْ غَيْرِ جِنْسِهِ لِإْفَضَائِهِ إِلَى الرِّبَا، كَمَا لَا يَجُوْزُ بَيْعُهُ بِنَقْدٍ مُؤَجَّلٍ مِنْ جِنْسِهِ أَوْ مِنْ غَيْرِ جِنْسِهِ لِأَنَّهُ مِنْ بَيْعِ الْكَالِئِ بِالْكَالِئِ الْمَنْهِيِّ عَنْهُ شَرْعًا، وَلَا فَرْقَ فِيْ ذَلِكَ بَيْنَ كَوْنِ الدَّيْنِ نَاشِئًا عَنْ قَرْضٍ أَوْ بَيْعٍ آجِلٍ. \"Tidak boleh menjual piutang yang belum jatuh tempo kepada selain debitur dengan uang yang dibayar tunai, baik mata uang sejenis atau berbeda jenis, karena menyebabkan terjadinya riba. Begitu pula tidak boleh menjual piutang dengan uang yang dibayar tidak tunai, baik dengan mata uang sejenis atau berbeda jenis, karena termasuk bai’ al-kali` bi al-kali` yang diharamkan menurut syariah. Larangan tersebut berlaku pada piutang yang timbul dari akad qardh atau jual beli tangguh (tidak tunai).\" (Keputusan Lembaga Fikih Islam OKI no. 101 [11/4] tentang bai al-dain)\nb. Keputusan Nadwah al-Baraka : وَمِنَ الصُّوَرِ الْمَمْنُوْعَةِ عِنْدَ جُمْهُوْرِ الْفُقَهَاءِ وَمِنْهُمُ الشَّافِعِيَّةُ بَيْعُ الدَّيْنِ لِغَيْرِ الْمَدِيْنِ بِنَقْدٍ يَدْفَعُهُ الْمُشْتَرِى أَقَلَّ مِنْ قِيْمَةِ الدَّيْنِ لِأَنَّ ذَلِكَ مِنْ الرِّبَا لِوُقُوْعِ الْمُبَادَلَةِ بَيْنَ النَّقْدَيْنِ من جِنْسٍ وَاحِدٍ دُوْنَ مُرَاعَاةِ التَّمَاثُلِ وَالتَّقَابُضِ وَلَا فَرْقَ فِيْ هَذِهِ الصُّوْرَةِ الْمَمْنُوْعَةِ بَيْنَ أَنْ تَكُوْنَ الْمَدْيُوْنِيَّةُ نَاشِئَةً عَنْ قَرْضٍ أَوْ بَيْعٍ آجِلٍ. \"Di antara bentuk-bentuk (transaksi, pen.) yang dilarang adalah menjual piutang kepada selain debitur dengan harga (pembayaran) berupa uang yang dibayar tunai dan lebih kecil dari pokok utang. Transaksi ini merupakan salah satu bentuk riba karena terjadi pertukaran dua mata uang sejenis (transaksi sharf) yang tidak memenuhi unsur tamatsul (saling sama) dan taqabudh (saling tunai). Bentuk transaksi yang dilarang ini berlaku pada piutang yang ditimbulkan dari akad qardh ataupun jual beli tidak tunai.\" (Qararat wa Taushiyat Nadawat al-Barakah, Al-Amanah al-'Ammah li al-Hai`at al-Syar'iyah, Majmu'ah Dallah al-Barakah, Jeddah, cet. VII, Tahun 2006)",
+    "Keputusan Lembaga Fikih Islam OKI: مِنْ صُوَرِ بَيْعِ الدَّيْنِ الْجَائِزَةِ : بَيْعُ الدَّيْنِ بِسِلْعَةٍ مُعَيَّنَةٍ. \"Diantara bentuk-bentuk bai' al-dain yang dibolehkan adalah menjual piutang dengan komoditas tertentu. (Keputusan Lembaga Fikih Islam OKI no. 158 [17/7] tentang bai' al-dain)",
+    "Fatwa-fatwa DSN-MUI yang terkait Pembaruan Utang\na. Fatwa DSN-MUI Nomor: 12 /DSN-MUI/IV/2000 tentang Hawalah.\nb. Fatwa DSN-MUI Nomor: 58/DSN-MUI/V/2007 tentang Hawalah bil Ujrah.",
+    "Rekomendasi Ijtima' Sanawi (Annual Meeting) Dewan Pengawas Syariah pada tanggal 16-18 Desember 2015 di Bandung;",
+    "Keputusan Rapat Kerja DSN-MUI tanggal 11-13 Pebruari 2016 di Bogor;",
+    "Pembahasan Working Group Perbankan Syariah (WGPS) tentang Pembaruan Utang (Novasi/al-Tajdid fi al-Wafa) Berdasarkan Prinsip Syariah tanggal 23 Agustus 2015 di Jakarta;",
+    "Pembahasan Working Group Perbankan Syariah (WGPS) tentang Subrogasi Berdasarkan Prinsip Syariah tanggal 24 September 2016 di Yogyakarta;",
+    "Pendapat peserta Rapat Pleno DSN-MUI pada hari Sabtu, tanggal 01 Oktober 2016 di Bogor;"
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan Umum Dalam fatwa ini yang dimaksud dengan",
+      "pengantar": null,
+      "butir": [
+        "Novasi adalah akad baru yang menggantikan dan menghapuskan akad yang lama.",
+        "Novasi berdasarkan prinsip syariah adalah novasi yang dijalankan berdasarkan prinsip syariah.",
+        "Novasi subjektif aktif adalah novasi terkait penggantian da`in.",
+        "Novasi subjektif pasif adalah novasi terkait penggantian madin.",
+        "Da`in adalah pihak yang memiliki hak tagih (piutang).",
+        "Madin adalah pihak yang memiliki kewajiban untuk membayar utang.",
+        "Akad hawalah adalah akad pengalihan utang (hawalat al-dain) dan piutang (hawalat al-haqq).",
+        "Kompensasi ('Iwadh) adalah imbalan (prestasi) yang diterima para pihak (da`in lama dan dain baru) pada novasi yang disertai pertukaran prestasi, baik bersifat menguntungan atau tidak."
+      ],
+      "flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Ketentuan Hukum Pelaksanaan novasi subjektif berdasarkan prinsip syariah boleh dilakukan dan wajib mengikuti ketentuan yang terdapat dalam fatwa ini."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan Akad",
+      "pengantar": null,
+      "butir": [
+        "Novasi subjektif aktif yang berupa penggantian da`in berlaku ketentuan hawalat al-haqq; dan",
+        "Novasi subjektif pasif yang berupa penggantian madin berlaku ketentuan hawalat al-dain."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keempat",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Mekanisme Novasi Subjektif Aktif (Penggantian Da`in) Tanpa Kompensasi ('Iwadh)\na. Da`in (LKS A) memiliki piutang kepada madin (nasabah).\nb. Da`in (LKS A/da`in lama) mengajukan penawaran kepada pihak lain (calon da`in baru) untuk mengalihkan piutangnya; dan calon da`in baru menyetujuinya.\nc. LKS A (muhil) dan da`in baru (muhal lahu) melakukan akad Novasi pengalihan piutang.\nd. Da`in baru menerima pembayaran dari nasabah secara bertahap sesuai kesepakatan.",
+        "Mekanisme Novasi Subjektif Aktif (Penggantian Da`in) dengan Kompensasi ('Iwadh)\na. Da`in (LKS A) memiliki piutang kepada madin (nasabah).\nb. Da`in (LKS A) mengajukan penawaran kepada pihak lain (calon da`in) untuk mengalihkan piutangnya; dan calon da`in menyetujuinya.\nc. LKS A (muhil) dan da`in baru (muhal lahu) melakukan akad pengalihan piutang uang dengan proses berikut:\nd. Da`in baru membeli barang dari pihak ketiga untuk membayar piutang uang kepada LKS A (dalam hal belum mempunyai barang);\ne. Da`in baru membayar/melunasi piutang dengan menyerahkan barang (sebagai tsaman [kompensasi]) kepada LKS A;\nf. Para pihak setuju dan sepakat untuk membebaskan da`in lama (LKS A) dari hak tagih atas piutangnya; dan\ng. Da`in baru menerima pembayaran dari nasabah secara bertahap sesuai kesepakatan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Kelima",
+      "judul": "",
+      "pengantar": null,
+      "butir": [
+        "Mekanisme Novasi Subjektif Pasif (Penggantian Madin) Tanpa Kompensasi ('Iwadh)\na. Madin A mempunyai utang kepada LKS;\nb. Madin A mengajukan permohonan kepada pihak lain (calon madin) untuk melanjutkan pembayaran utang kepada LKS; dan calon madin menyetujuinya;\nc. Calon madin dan madin A melakukan akad (perjanjian) novasi atas persetujuan LKS serta para pihak setuju dan sepakat untuk membatalkan akad (perjanjian) sebelumnya;\nd. Madin baru dan LKS membuat akad (perjanjian) terkait kesanggupan dan kesediaan madin baru untuk membayar utang madin lama secara bertahap sesuai perjanjian; dan\ne. Madin baru membayar utang madin lama kepada LKS secara bertahap sesuai perjanjian.",
+        "Mekanisme Novasi Subjektif Aktif (Penggantian Da`in) dengan Kompensasi ('Iwadh)\na. Madin A mempunyai utang kepada LKS;\nb. Madin A (madin lama) mengajukan permohonan kepada pihak lain (calon madin baru) untuk melanjutkan pembayaran utang kepada LKS; dan calon madin baru menyetujuinya;\nc. Calon madin baru dan madin A (madin lama) melakukan akad (perjanjian) jual-beli atas obyek murabahah (sebelumnya) atas persetujuan LKS serta para pihak setuju dan sepakat untuk membatalkan akad (perjanjian) sebelumnya;\nd. Madin baru dan LKS membuat akad (perjanjian) terkait kesanggupan dan kesediaan madin baru untuk membayar utang madin lama secara bertahap sesuai perjanjian; dan\ne. Madin baru membayar utang madin lama kepada LKS secara bertahap sesuai perjanjian."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Keenam",
+      "judul": "Ketentuan Khusus",
+      "pengantar": null,
+      "butir": [
+        "Pihak-pihak yang melakukan novasi subjektif harus cakap hukum dan memiliki kewenangan;",
+        "Kehendak untuk mengadakan novasi subjektif harus dinyatakan secara tegas dan jelas oleh para pihak dalam akta perjanjian;",
+        "Dalam akta perjanjian novasi subyektif pasif harus dinyatakan secara tegas mengenai pembebasan madin lama dari utangnya;",
+        "Dalam akta perjanjian novasi subjektif aktif harus dinyatakan secara tegas mengenai pembebasan da`in lama dari piutangnya;",
+        "Bentuk novasi subjektif aktif (penggantian da`in) dengan kompensasi ('Iwadh) dalam hukum perdata Indonesia dikenal dengan Cessie;",
+        "Dalam novasi subjektif pasif (penggantian madin) dengan obyek pembiayaan murabahah, pengalihan utang oleh madin lama kepada madin baru dilakukan atas dasar itikad baik para pihak;",
+        "Mekanisme novasi subjektif pasif (penggantian madin) dapat dilakukan dengan menggunakan akad hawalah bil ujrah dengan berpedoman pada fatwa DSN-MUI Nomor 58/DSN-MUI/V/2007 tentang Hawalah bil Ujrah;",
+        "Novasi subjektif hanya boleh dilakukan atas utang-piutang yang sah berdasarkan syariah dan peraturan perundang-undangan yang berlaku; dan",
+        "Ketentuan mengenai jaminan dan pengikatannya diatur sesuai dengan kesepakatan."
+      ],
+      "flags": []
+    },
+    {
+      "bab": "Ketujuh",
+      "judul": "Penutup",
+      "pengantar": null,
+      "butir": [
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.",
+        "Fatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya."
+      ],
+      "flags": []
+    }
+  ],
+  "penyelesaian_sengketa": "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara para pihak, maka penyelesaiannya dilakukan melalui lembaga penyelesaian sengketa berdasarkan syariah setelah tidak tercapai kesepakatan melalui musyawarah.\nFatwa ini berlaku sejak tanggal ditetapkan dengan ketentuan jika di kemudian hari ternyata terdapat kekeliruan, akan diubah dan disempurnakan sebagaimana mestinya.",
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzb192SkNxbENGQnM/view?usp=sharing&#038;resourcekey=0-2ANJaqLzn5e-Pld9MCl3Qw",
+    "sha256": "bfd180524ad9ca4034adf928be1eec3042bea8bf3de6c9649e90493d4081ec91",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/novasi-subjektif-berdasarkan-prinsip-syariah"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi.",
+    "parse_ulang": {
+      "metode": "kodifikasi/scripts/fase1b_parse_ulang.py",
+      "tanggal": "2026-12-16",
+      "butir_sebelum": 26,
+      "butir_sesudah": 26,
+      "sub_butir_terpisah": 21,
+      "bab_flags": [
+        "judul_bab_mungkin_terpotong"
+      ]
+    }
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}

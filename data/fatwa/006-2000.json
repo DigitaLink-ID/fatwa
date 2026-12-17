@@ -1,0 +1,108 @@
+{
+  "lembaga": "DSN",
+  "id": "006-2000",
+  "nomor": "06/DSN-MUI/IV/2000",
+  "tema": null,
+  "judul": "Jual Beli Istishna’",
+  "tanggal_masehi": "2000-04-04",
+  "tanggal_hijriah": "29 Dzulhijjah 1420 H",
+  "industri": [
+    "umum"
+  ],
+  "akad": [
+    "istishna"
+  ],
+  "status": "berlaku",
+  "relasi": {
+    "mengubah": [],
+    "diubah_oleh": [],
+    "mencabut": [],
+    "dicabut_oleh": []
+  },
+  "menimbang": [
+    "bahwa kebutuhan masyarakat untuk memperoleh sesuatu, sering memerlukan pihak lain untuk membuatkannya, dan hal seperti itu dapat dilakukan melalui jual beli istishna' (الاستصناع), yaitu akad jual beli dalam bentuk pemesanan pembuatan barang tertentu dengan kriteria dan persyaratan tertentu yang disepakati antara pemesan (pembeli, mustashni') dan penjual (pembuat, shani');",
+    "bahwa transaksi istishna' pada saat ini telah dipraktekkan oleh lembaga keuangan syari'ah.",
+    "bahwa agar praktek tersebut sesuai dengan syari'ah Islam, DSN memandang perlu menetapkan fatwa tentang istishna' untuk menjadi pedoman."
+  ],
+  "mengingat": [
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi riwayat Tirmidzi:",
+      "arab": "اَلصُّلْحُ جَائِزٌ بَيْنَ الْمُسْلِمِينَ إِلاَّ صُلْحًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا وَالْمُسْلِمُونَ عَلَى شُرُوطِهِمْ إِلاَّ شَرْطًا حَرَّمَ حَلاَلاً أَوْ أَحَلَّ حَرَامًا (رواه الترمذي عن عمرو بن عوف).",
+      "terjemah": "“Perdamaian dapat dilakukan di antara kaum muslimin kecuali perdamaian yang mengharamkan yang halal atau menghalalkan yang haram; dan kaum muslimin terikat dengan syarat-syarat mereka kecuali syarat yang mengharamkan yang halal atau menghalalkan yang haram” (HR. Tirmidzi dari ‘Amr bin ‘Auf)."
+    },
+    {
+      "jenis": "hadits",
+      "rujukan": "Hadis Nabi SAW.:",
+      "arab": "لاَضَرَرَ وَلاَضِرَارَ (رواه ابن ماجه والدارقطني وغيرهما عن أبي سعيد الخدري)",
+      "terjemah": "\"Tidak boleh membahayakan diri sendiri maupun orang lain.\" (HR, Ibnu Majah, Daraquthni, dan yang lain dari Abu Sa'id al-Khudri)"
+    },
+    {
+      "jenis": "kaidah",
+      "rujukan": "Kaidah fiqh:",
+      "arab": "اَلأَصْلُ فِى الْمُعَامَلاَتِ اْلإِبَاحَةُ إِلاَّ أَنْ يَدُلَّ دَلِيْلٌ عَلَى تَحْرِيْمِهَا.",
+      "terjemah": "“Pada dasarnya, semua bentuk muamalah boleh dilakukan kecuali ada dalil yang mengharamkannya.”"
+    },
+    {
+      "jenis": "pendapat",
+      "rujukan": "Menurut mazhab Hanafi, istishna' hukumnya boleh (jawaz) karena hal itu telah dilakukan oleh masyarakat muslim sejak masa awal tanpa ada pihak (ulama) yang mengingkarinya.",
+      "arab": "",
+      "terjemah": ""
+    }
+  ],
+  "memperhatikan": [
+    "Pendapat peserta Rapat Pleno Dewan Syari'ah Nasional pada hari Selasa, tanggal 29 Dzulhijjah 1420 H./4 April 2000."
+  ],
+  "ketentuan": [
+    {
+      "bab": "Pertama",
+      "judul": "Ketentuan tentang Pembayaran",
+      "butir": [
+        "Alat bayar harus diketahui jumlah dan bentuknya, baik berupa uang, barang, atau manfaat.",
+        "Pembayaran dilakukan sesuai dengan kesepakatan.",
+        "Pembayaran tidak boleh dalam bentuk pembebasan hutang."
+      ]
+    },
+    {
+      "bab": "Kedua",
+      "judul": "Ketentuan tentang Barang",
+      "butir": [
+        "Harus jelas ciri-cirinya dan dapat diakui sebagai hutang.",
+        "Harus dapat dijelaskan spesifikasinya.",
+        "Penyerahannya dilakukan kemudian.",
+        "Waktu dan tempat penyerahan barang harus ditetapkan berdasarkan kesepakatan.",
+        "Pembeli (mustashni') tidak boleh menjual barang sebelum menerimanya.",
+        "Tidak boleh menukar barang, kecuali dengan barang sejenis sesuai kesepakatan.",
+        "Dalam hal terdapat cacat atau barang tidak sesuai dengan kesepakatan, pemesan memiliki hak khiyar (hak memilih) untuk melanjutkan atau membatalkan akad."
+      ]
+    },
+    {
+      "bab": "Ketiga",
+      "judul": "Ketentuan lain",
+      "butir": [
+        "Dalam hal pesanan sudah dikerjakan sesuai dengan kesepakatan, hukumnya mengikat.",
+        "Semua ketentuan dalam jual beli salam yang tidak disebutkan di atas berlaku pula pada jual beli istishna'.",
+        "Jika salah satu pihak tidak menunaikan kewajibannya atau jika terjadi perselisihan di antara kedua belah pihak, maka penyelesaiannya dilakukan melalui Badan Arbitrasi Syari'ah setelah tidak tercapai kesepakatan melalui musyawarah."
+      ]
+    }
+  ],
+  "penyelesaian_sengketa": null,
+  "ringkasan_awam": null,
+  "sumber": {
+    "url_pdf": "https://drive.google.com/file/d/0BxTl-lNihFyzZUZ4a0EzTXlvdmM/view?usp=sharing&#038;resourcekey=0-Q5fIOkU5aXxnfC0UQ8NrXw",
+    "sha256": "6353ef7dbe1ad51b9e43686aadd40922da53527252102b0a7259fdf2855b1387",
+    "diunduh": "2026-12-11",
+    "teks_dari": "https://tafsirq.com/fatwa/dsn-mui/jual-beli-istishna"
+  },
+  "ekstraksi": {
+    "metode": "html-tafsirq",
+    "model": null,
+    "tanggal": "2026-12-11",
+    "catatan": "Teks diambil dari TafsirQ (tafsirq.com), belum dicocokkan dengan PDF resmi."
+  },
+  "verifikasi": {
+    "status": "draft",
+    "oleh": [],
+    "catatan": ""
+  }
+}
