@@ -8,6 +8,7 @@ declare global {
     hcaptcha?: {
       render: (el: HTMLElement, opts: Record<string, unknown>) => string;
       reset: (id: string) => void;
+      remove?: (id: string) => void;
     };
     onHcaptchaLoad?: () => void;
   }
@@ -31,24 +32,36 @@ function hcaptchaSiap(): Promise<void> {
   return siap;
 }
 
-/** Widget hCaptcha terpasang on-demand ke sebuah <div ref={ref}>. Panggil pasang() saat modal
- * dibuka, reset() setelah submit (token hCaptcha sekali pakai & kedaluwarsa ~2 menit). */
+/** Widget hCaptcha untuk sebuah `<div ref={ref}>`. `ref` adalah callback ref: widget dirender
+ * setiap kali div itu masuk DOM (modal dibuka lagi, form ditampilkan lagi setelah sukses) dan
+ * dibersihkan saat div dilepas. Dulu widget hanya dirender sekali per halaman, sehingga modal yang
+ * dibuka kedua kalinya tidak punya captcha dan tombol Kirim tidak pernah aktif.
+ * Panggil pasang() saat modal dibuka untuk mulai memuat script; reset() setelah submit
+ * (token hCaptcha sekali pakai & kedaluwarsa ~2 menit). */
 export function useHcaptchaWidget() {
-  const ref = useRef<HTMLDivElement>(null);
   const widgetId = useRef<string | null>(null);
   const [token, setToken] = useState("");
 
-  const pasang = useCallback(() => {
-    hcaptchaSiap().then(() => {
-      if (widgetId.current === null && ref.current && window.hcaptcha) {
-        widgetId.current = window.hcaptcha.render(ref.current, {
-          sitekey: HCAPTCHA_SITE_KEY,
-          callback: (t: string) => setToken(t),
-          "expired-callback": () => setToken(""),
-        });
+  const ref = useCallback((el: HTMLDivElement | null) => {
+    if (!el) {
+      if (widgetId.current !== null) {
+        try { window.hcaptcha?.remove?.(widgetId.current); } catch { /* widget sudah hilang bersama DOM-nya */ }
       }
+      widgetId.current = null;
+      setToken("");
+      return;
+    }
+    hcaptchaSiap().then(() => {
+      if (!el.isConnected || !window.hcaptcha || el.childElementCount > 0) return;
+      widgetId.current = window.hcaptcha.render(el, {
+        sitekey: HCAPTCHA_SITE_KEY,
+        callback: (t: string) => setToken(t),
+        "expired-callback": () => setToken(""),
+      });
     });
   }, []);
+
+  const pasang = useCallback(() => { void hcaptchaSiap(); }, []);
 
   const reset = useCallback(() => {
     if (widgetId.current !== null) window.hcaptcha?.reset(widgetId.current);

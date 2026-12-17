@@ -194,3 +194,6 @@ mark { background: #FCE7A8; color: inherit; padding: 0 2px; border-radius: 3px; 
   li, details > div > div { break-inside: avoid; }
   h1, h2, h3 { break-after: avoid; }
 }
+
+/* Bilah hitung mundur tutup otomatis di PanelSukses (components/Modal.tsx). */
+@keyframes susut { from { transform: scaleX(1); } to { transform: scaleX(0); } }
