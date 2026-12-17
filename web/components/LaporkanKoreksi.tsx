@@ -2,7 +2,7 @@
 import { createContext, useCallback, useContext, useState } from "react";
 import { GithubIcon, MailIcon } from "./Badges";
 import { useHcaptchaWidget } from "../lib/hcaptcha";
-import Modal from "./Modal";
+import Modal, { HeaderModal, PanelSukses, useTutupOtomatis } from "./Modal";
 import { BadgeLembaga } from "./KartuFatwa";
 
 const WEB3FORMS_KEY = "dd1706d6-fb1f-4bd4-9702-2b9dd35473b9";
@@ -46,6 +46,7 @@ export function LaporkanKoreksiProvider({ children }: { children: React.ReactNod
     captcha.pasang();
   }, [captcha]);
   const tutup = useCallback(() => { setBuka(null); setStatus("diam"); }, []);
+  useTutupOtomatis(status === "sukses", tutup);
 
   const kirim = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -79,24 +80,15 @@ export function LaporkanKoreksiProvider({ children }: { children: React.ReactNod
       {children}
       <Modal terbuka={!!buka} onTutup={tutup} lebar={600}>
         <form onSubmit={kirim} className="flex flex-col text-ink text-left">
-          <div className="relative flex items-start gap-3 px-5 sm:px-6 pt-5 sm:pt-6 pb-4 sm:pb-5 bg-brand text-white">
-            <span aria-hidden="true" className="sm:hidden absolute top-2 left-1/2 -translate-x-1/2 w-10 h-1 rounded-full bg-white/40" />
-            <span aria-hidden="true" className="flex-none w-9 h-9 sm:w-10 sm:h-10 mt-0.5 rounded-[10px] bg-white/15 border border-white/25 flex items-center justify-center">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>
-            </span>
-            <div className="flex-1 min-w-0 flex flex-col gap-1">
-              <h2 className="m-0 text-lg sm:text-xl font-bold text-white">Laporkan koreksi</h2>
-              <p className="m-0 text-xs sm:text-sm text-on-brand">
-                <span className="sm:hidden">Dicek manual sebelum diterapkan</span>
-                <span className="hidden sm:inline">Setiap {k?.lembaga ? "fatwa" : "pasal"} terbuka untuk dikoreksi. Masukan Anda dicek manual sebelum diterapkan.</span>
-              </p>
-            </div>
-            <button type="button" onClick={tutup} aria-label="Tutup"
-              className="flex-none w-10 h-10 -mr-2 -mt-1 rounded-xl text-white hover:bg-white/15 flex items-center justify-center cursor-pointer">
-              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
-            </button>
-          </div>
+          <HeaderModal onTutup={tutup} judul="Laporkan koreksi"
+            ikon={<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" /></svg>}
+            subMobile="Dicek manual sebelum diterapkan"
+            sub={`Setiap ${k?.lembaga ? "fatwa" : "pasal"} terbuka untuk dikoreksi. Masukan Anda dicek manual sebelum diterapkan.`} />
 
+          {status === "sukses" ? (
+            <PanelSukses onTutup={tutup} judul="Koreksi terkirim"
+              pesan={<>Terima kasih. Koreksi Anda akan dicek manual dengan PDF resmi sebelum diterapkan{email ? "; kami kabari lewat email" : ""}.</>} />
+          ) : (<>
           <div className="flex flex-col gap-5 px-5 sm:px-6 py-5">
             {k ? (
               <figure className="m-0 flex flex-col gap-2 p-4 rounded-xl bg-bg border border-line-soft">
@@ -147,7 +139,6 @@ export function LaporkanKoreksiProvider({ children }: { children: React.ReactNod
 
             <div ref={captcha.ref} />
             {status === "gagal" && <p role="alert" className="m-0 text-sm text-cabut">Gagal mengirim. Coba lagi, atau lewat GitHub.</p>}
-            {status === "sukses" && <p role="status" className="m-0 text-sm text-ok font-semibold">Terima kasih, koreksi Anda terkirim.</p>}
           </div>
 
           <div className="sticky bottom-0 flex flex-wrap items-center gap-3 px-5 sm:px-6 py-4 border-t border-line-soft bg-white">
@@ -158,12 +149,13 @@ export function LaporkanKoreksiProvider({ children }: { children: React.ReactNod
             )}
             <div className="flex gap-2 ml-auto">
               <button type="button" onClick={tutup} className="h-11 px-4 rounded-xl border border-line bg-white text-sm font-semibold cursor-pointer hover:border-brand">Batal</button>
-              <button type="submit" disabled={!captcha.token || status === "kirim" || status === "sukses"}
+              <button type="submit" disabled={!captcha.token || status === "kirim"}
                 className="h-11 px-5 rounded-xl bg-brand text-white text-sm font-bold cursor-pointer disabled:opacity-60">
-                {status === "kirim" ? "Mengirim…" : status === "sukses" ? "Terkirim ✓" : "Kirim koreksi"}
+                {status === "kirim" ? "Mengirim…" : "Kirim koreksi"}
               </button>
             </div>
           </div>
+          </>)}
         </form>
       </Modal>
     </Ctx.Provider>

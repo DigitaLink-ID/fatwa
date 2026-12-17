@@ -1,8 +1,8 @@
 "use client";
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import { CheckIcon } from "./Badges";
 import { useHcaptchaWidget } from "../lib/hcaptcha";
-import Modal from "./Modal";
+import Modal, { HeaderModal, PanelSukses, useTutupOtomatis } from "./Modal";
 import { BadgeLembaga } from "./KartuFatwa";
 
 const WEB3FORMS_KEY = "dd1706d6-fb1f-4bd4-9702-2b9dd35473b9";
@@ -26,7 +26,8 @@ export default function KonfirmasiVerifikasi({ konteks, varian = "pita", fatwa }
   const captcha = useHcaptchaWidget();
 
   const buka = () => { setTerbuka(true); captcha.pasang(); };
-  const tutup = () => { setTerbuka(false); setStatus("diam"); };
+  const tutup = useCallback(() => { setTerbuka(false); setStatus("diam"); }, []);
+  useTutupOtomatis(status === "sukses", tutup);
 
   const kirim = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -68,22 +69,14 @@ export default function KonfirmasiVerifikasi({ konteks, varian = "pita", fatwa }
 
       <Modal terbuka={terbuka} onTutup={tutup} lebar={560}>
         <form onSubmit={kirim} className="flex flex-col text-ink text-left">
-          <div className="relative flex items-start gap-3 px-5 sm:px-6 pt-5 sm:pt-6 pb-4 sm:pb-5 bg-brand text-white">
-            <span aria-hidden="true" className="sm:hidden absolute top-2 left-1/2 -translate-x-1/2 w-10 h-1 rounded-full bg-white/40" />
-            <span aria-hidden="true" className="flex-none w-9 h-9 sm:w-10 sm:h-10 mt-0.5 rounded-[10px] bg-white/15 border border-white/25 flex items-center justify-center"><CheckIcon size={18} /></span>
-            <div className="flex-1 min-w-0 flex flex-col gap-1">
-              <h2 className="m-0 text-lg sm:text-xl font-bold text-white">Konfirmasi sudah cocok</h2>
-              <p className="m-0 text-xs sm:text-sm text-on-brand">
-                <span className="sm:hidden">Dicek tim sebelum status naik</span>
-                <span className="hidden sm:inline">Anda sudah mencocokkan teks di halaman ini dengan PDF resmi? Konfirmasi dicek tim sebelum status naik.</span>
-              </p>
-            </div>
-            <button type="button" onClick={tutup} aria-label="Tutup"
-              className="flex-none w-10 h-10 -mr-2 -mt-1 rounded-xl text-white hover:bg-white/15 flex items-center justify-center cursor-pointer">
-              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
-            </button>
-          </div>
+          <HeaderModal onTutup={tutup} judul="Konfirmasi sudah cocok" ikon={<CheckIcon size={18} />}
+            subMobile="Dicek tim sebelum status naik"
+            sub="Anda sudah mencocokkan teks di halaman ini dengan PDF resmi? Konfirmasi dicek tim sebelum status naik." />
 
+          {status === "sukses" ? (
+            <PanelSukses onTutup={tutup} judul="Konfirmasi terkirim"
+              pesan="Terima kasih. Nama Anda akan dicatat sebagai peninjau setelah dicek tim." />
+          ) : (<>
           <div className="flex flex-col gap-5 px-5 sm:px-6 py-5">
             {fatwa ? (
               <figure className="m-0 flex flex-col gap-2 p-4 rounded-xl bg-bg border border-line-soft">
@@ -118,16 +111,16 @@ export default function KonfirmasiVerifikasi({ konteks, varian = "pita", fatwa }
 
             <div ref={captcha.ref} />
             {status === "gagal" && <p role="alert" className="m-0 text-sm text-cabut">Gagal mengirim, coba lagi nanti.</p>}
-            {status === "sukses" && <p role="status" className="m-0 text-sm text-ok font-semibold">Terima kasih atas konfirmasinya.</p>}
           </div>
 
           <div className="sticky bottom-0 flex items-center justify-end gap-2 px-5 sm:px-6 py-4 border-t border-line-soft bg-white">
             <button type="button" onClick={tutup} className="h-11 px-4 rounded-xl border border-line bg-white text-sm font-semibold cursor-pointer hover:border-brand">Batal</button>
-            <button type="submit" disabled={!captcha.token || status === "kirim" || status === "sukses"}
+            <button type="submit" disabled={!captcha.token || status === "kirim"}
               className="h-11 px-5 rounded-xl bg-brand text-white text-sm font-bold cursor-pointer disabled:opacity-60">
-              {status === "kirim" ? "Mengirim…" : status === "sukses" ? "Terkirim ✓" : "Kirim konfirmasi"}
+              {status === "kirim" ? "Mengirim…" : "Kirim konfirmasi"}
             </button>
           </div>
+          </>)}
         </form>
       </Modal>
     </>
